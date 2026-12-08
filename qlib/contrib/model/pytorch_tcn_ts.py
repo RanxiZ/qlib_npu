@@ -56,6 +56,7 @@ class TCN(Model):
         n_jobs=10,
         GPU=0,
         seed=None,
+        compatibility_v102=False,
         use_fp16=False,
         pred_batch_size=16000,
         **kwargs,
@@ -80,6 +81,8 @@ class TCN(Model):
         self.device = resolve_torch_device(gpu=GPU)
         self.n_jobs = n_jobs
         self.seed = seed
+        self.compatibility_v102 = compatibility_v102
+        self._v102_runtime = None
         self.use_fp16 = use_fp16
         self.pred_batch_size = pred_batch_size
 
@@ -124,6 +127,8 @@ class TCN(Model):
         )
 
         if self.seed is not None:
+            import random
+            random.seed(self.seed)
             np.random.seed(self.seed)
             torch.manual_seed(self.seed)
 
@@ -146,6 +151,16 @@ class TCN(Model):
 
         self.fitted = False
         self.TCN_model.to(self.device)
+        if self.compatibility_v102:
+            if (d_feat,n_chans,kernel_size,num_layers,dropout,batch_size,optimizer.lower()) != (20,32,7,5,0.5,2000,"adam"):
+                raise ValueError("V102 requires its validated Alpha158 production model specification")
+            if self.device.type != "npu":
+                raise ValueError("V102 requires an NPU device")
+            torch.use_deterministic_algorithms(True)
+            torch.npu.conv.allow_hf32 = False
+            torch.npu.matmul.allow_hf32 = False
+            from .tcn_npu_v102.initialization import initialize
+            initialize(self.TCN_model)
 
     @property
     def use_gpu(self):
@@ -215,6 +230,10 @@ class TCN(Model):
         evals_result=dict(),
         save_path=None,
     ):
+        if self.compatibility_v102:
+            from .tcn_npu_v102.runtime import Runtime
+            self._v102_runtime = Runtime(self)
+            return self._v102_runtime.fit(dataset, evals_result, save_path)
         dl_train = dataset.prepare("train", col_set=["feature", "label"], data_key=DataHandlerLP.DK_L)
         dl_valid = dataset.prepare("valid", col_set=["feature", "label"], data_key=DataHandlerLP.DK_L)
 
@@ -272,7 +291,19 @@ class TCN(Model):
         if self.use_gpu:
             empty_torch_cache(self.device)
 
-    def predict(self, dataset):
+    def __getstate__(self):
+        state = self.__dict__.copy()
+        state["_v102_runtime"] = None
+        return state
+
+    def predict(self, dataset, segment="test"):
+        if self.compatibility_v102:
+            if not self.fitted:
+                raise ValueError("Model is not fitted")
+            if self._v102_runtime is None:
+                from .tcn_npu_v102.runtime import Runtime
+                self._v102_runtime = Runtime(self)
+            return self._v102_runtime.predict(dataset, segment)
         if not self.fitted:
             raise ValueError("model is not fitted yet!")
 

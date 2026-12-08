@@ -4,3 +4,4 @@ include qlib/*/*
 include qlib/*/*/*
 include qlib/*/*/*/*
 include qlib/*/*/*/*/*
+recursive-include qlib/contrib/model/tcn_npu_v102 *.asc *.cpp

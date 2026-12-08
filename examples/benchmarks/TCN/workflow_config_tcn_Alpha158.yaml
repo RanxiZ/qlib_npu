@@ -71,6 +71,8 @@ task:
             optimizer: adam
             n_jobs: 20
             GPU: "npu:0"
+            seed: null
+            compatibility_v102: true
     dataset:
         class: TSDatasetH
         module_path: qlib.data.dataset
