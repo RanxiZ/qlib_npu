@@ -1,0 +1,1815 @@
+{
+  "scope": "Opaque file hashes,metadata and existing text only; no numerical analysis or deserialization",
+  "records": [
+    {
+      "source": "remote_archive_first.log",
+      "record": {
+        "root": "/workspace/alstm_nativeact_v2.GvoSwm/fullcompat_v1_qrun_20261202",
+        "exists": true,
+        "entries": [
+          "run.py",
+          "launch.sh",
+          "first_layer.py",
+          "identity.py",
+          "linked_layer.py",
+          "mature_l1_dw.py",
+          "l1_input_rna.py",
+          "collect_metrics_cpu.py",
+          "collect.py",
+          "source.sha256",
+          "release",
+          "authorized_submit_once",
+          "supervisor.log",
+          "fifo.log",
+          "once",
+          "qrun.log",
+          "seconds",
+          "mlruns",
+          "workspace",
+          "completed.status"
+        ]
+      }
+    },
+    {
+      "source": "remote_archive_first.log",
+      "record": {
+        "root": "/workspace/alstm_B_five_20261125",
+        "exists": true,
+        "entries": [
+          "submitted",
+          "b_five.py",
+          "pid",
+          "driver.log",
+          "lock",
+          "seeded.yaml",
+          "run01",
+          "rank_b.py",
+          "rank_submitted",
+          "rank_driver.log",
+          "run02",
+          "run03",
+          "rank.log",
+          "rank.exit",
+          "repair1",
+          "run04",
+          "run05",
+          "run06",
+          "run07",
+          "run08",
+          "run09",
+          "run10",
+          "pred64.pkl",
+          "daily.pkl"
+        ]
+      }
+    },
+    {
+      "source": "remote_archive_first.log",
+      "record": {
+        "root": "/workspace/qlib_alstm_github_1902eb3",
+        "exists": true,
+        "entries": [
+          ".commitlintrc.js",
+          ".deepsource.toml",
+          ".dockerignore",
+          ".gitignore",
+          ".mypy.ini",
+          ".pre-commit-config.yaml",
+          ".pylintrc",
+          ".readthedocs.yaml",
+          "CHANGELOG.md",
+          "CHANGES.rst",
+          "CODE_OF_CONDUCT.md",
+          "Dockerfile",
+          "LICENSE",
+          "MANIFEST.in",
+          "Makefile",
+          "NPU_OPERATOR_REPLACEMENT_REPORT.md",
+          "README.md",
+          "SECURITY.md",
+          "build_docker_image.sh",
+          "package-lock.json",
+          "package.json",
+          "pyproject.toml",
+          "setup.py",
+          ".git",
+          "scripts",
+          "examples",
+          ".github",
+          "tests",
+          "docs",
+          "build",
+          "qlib"
+        ]
+      }
+    },
+    {
+      "source": "remote_archive_first.log",
+      "record": {
+        "path": "/workspace/alstm_nativeact_v2.GvoSwm/fullcompat_v1_qrun_20261202/mlruns/711565139557465041/c9197dfcb75e4b2e85d77e5a76ece955/meta.yaml",
+        "bytes": 436,
+        "mtime": 1796182587.3420246
+      }
+    },
+    {
+      "source": "remote_archive_first.log",
+      "record": {
+        "path": "/workspace/alstm_nativeact_v2.GvoSwm/fullcompat_v1_qrun_20261202/mlruns/711565139557465041/c9197dfcb75e4b2e85d77e5a76ece955/metrics/IC",
+        "bytes": 37,
+        "mtime": 1796182560.0000265
+      }
+    },
+    {
+      "source": "remote_archive_first.log",
+      "record": {
+        "path": "/workspace/alstm_nativeact_v2.GvoSwm/fullcompat_v1_qrun_20261202/mlruns/711565139557465041/c9197dfcb75e4b2e85d77e5a76ece955/metrics/ICIR",
+        "bytes": 36,
+        "mtime": 1796182560.0010264
+      }
+    },
+    {
+      "source": "remote_archive_first.log",
+      "record": {
+        "path": "/workspace/alstm_nativeact_v2.GvoSwm/fullcompat_v1_qrun_20261202/mlruns/711565139557465041/c9197dfcb75e4b2e85d77e5a76ece955/metrics/Rank IC",
+        "bytes": 37,
+        "mtime": 1796182560.0020263
+      }
+    },
+    {
+      "source": "remote_archive_first.log",
+      "record": {
+        "path": "/workspace/alstm_nativeact_v2.GvoSwm/fullcompat_v1_qrun_20261202/mlruns/711565139557465041/c9197dfcb75e4b2e85d77e5a76ece955/metrics/Rank ICIR",
+        "bytes": 34,
+        "mtime": 1796182560.0020263
+      }
+    },
+    {
+      "source": "remote_archive_first.log",
+      "record": {
+        "path": "/workspace/alstm_nativeact_v2.GvoSwm/fullcompat_v1_qrun_20261202/mlruns/711565139557465041/c9197dfcb75e4b2e85d77e5a76ece955/metrics/1day.excess_return_without_cost.mean",
+        "bytes": 39,
+        "mtime": 1796182586.7460246
+      }
+    },
+    {
+      "source": "remote_archive_first.log",
+      "record": {
+        "path": "/workspace/alstm_nativeact_v2.GvoSwm/fullcompat_v1_qrun_20261202/mlruns/711565139557465041/c9197dfcb75e4b2e85d77e5a76ece955/metrics/1day.excess_return_without_cost.std",
+        "bytes": 37,
+        "mtime": 1796182586.7770247
+      }
+    },
+    {
+      "source": "remote_archive_first.log",
+      "record": {
+        "path": "/workspace/alstm_nativeact_v2.GvoSwm/fullcompat_v1_qrun_20261202/mlruns/711565139557465041/c9197dfcb75e4b2e85d77e5a76ece955/metrics/1day.excess_return_without_cost.annualized_return",
+        "bytes": 36,
+        "mtime": 1796182586.8430247
+      }
+    },
+    {
+      "source": "remote_archive_first.log",
+      "record": {
+        "path": "/workspace/alstm_nativeact_v2.GvoSwm/fullcompat_v1_qrun_20261202/mlruns/711565139557465041/c9197dfcb75e4b2e85d77e5a76ece955/metrics/1day.excess_return_without_cost.information_ratio",
+        "bytes": 35,
+        "mtime": 1796182586.8940246
+      }
+    },
+    {
+      "source": "remote_archive_first.log",
+      "record": {
+        "path": "/workspace/alstm_nativeact_v2.GvoSwm/fullcompat_v1_qrun_20261202/mlruns/711565139557465041/c9197dfcb75e4b2e85d77e5a76ece955/metrics/1day.excess_return_without_cost.max_drawdown",
+        "bytes": 37,
+        "mtime": 1796182586.9490247
+      }
+    },
+    {
+      "source": "remote_archive_first.log",
+      "record": {
+        "path": "/workspace/alstm_nativeact_v2.GvoSwm/fullcompat_v1_qrun_20261202/mlruns/711565139557465041/c9197dfcb75e4b2e85d77e5a76ece955/metrics/1day.excess_return_with_cost.mean",
+        "bytes": 39,
+        "mtime": 1796182586.9850247
+      }
+    },
+    {
+      "source": "remote_archive_first.log",
+      "record": {
+        "path": "/workspace/alstm_nativeact_v2.GvoSwm/fullcompat_v1_qrun_20261202/mlruns/711565139557465041/c9197dfcb75e4b2e85d77e5a76ece955/metrics/1day.excess_return_with_cost.std",
+        "bytes": 38,
+        "mtime": 1796182586.9850247
+      }
+    },
+    {
+      "source": "remote_archive_first.log",
+      "record": {
+        "path": "/workspace/alstm_nativeact_v2.GvoSwm/fullcompat_v1_qrun_20261202/mlruns/711565139557465041/c9197dfcb75e4b2e85d77e5a76ece955/metrics/1day.excess_return_with_cost.annualized_return",
+        "bytes": 36,
+        "mtime": 1796182586.9860246
+      }
+    },
+    {
+      "source": "remote_archive_first.log",
+      "record": {
+        "path": "/workspace/alstm_nativeact_v2.GvoSwm/fullcompat_v1_qrun_20261202/mlruns/711565139557465041/c9197dfcb75e4b2e85d77e5a76ece955/metrics/1day.excess_return_with_cost.information_ratio",
+        "bytes": 35,
+        "mtime": 1796182586.9990246
+      }
+    },
+    {
+      "source": "remote_archive_first.log",
+      "record": {
+        "path": "/workspace/alstm_nativeact_v2.GvoSwm/fullcompat_v1_qrun_20261202/mlruns/711565139557465041/c9197dfcb75e4b2e85d77e5a76ece955/metrics/1day.excess_return_with_cost.max_drawdown",
+        "bytes": 35,
+        "mtime": 1796182587.0220246
+      }
+    },
+    {
+      "source": "remote_archive_first.log",
+      "record": {
+        "path": "/workspace/alstm_nativeact_v2.GvoSwm/fullcompat_v1_qrun_20261202/mlruns/711565139557465041/c9197dfcb75e4b2e85d77e5a76ece955/metrics/1day.ffr",
+        "bytes": 20,
+        "mtime": 1796182587.0460248
+      }
+    },
+    {
+      "source": "remote_archive_first.log",
+      "record": {
+        "path": "/workspace/alstm_nativeact_v2.GvoSwm/fullcompat_v1_qrun_20261202/mlruns/711565139557465041/c9197dfcb75e4b2e85d77e5a76ece955/metrics/1day.pa",
+        "bytes": 20,
+        "mtime": 1796182587.0700247
+      }
+    },
+    {
+      "source": "remote_archive_first.log",
+      "record": {
+        "path": "/workspace/alstm_nativeact_v2.GvoSwm/fullcompat_v1_qrun_20261202/mlruns/711565139557465041/c9197dfcb75e4b2e85d77e5a76ece955/metrics/1day.pos",
+        "bytes": 20,
+        "mtime": 1796182587.0970247
+      }
+    },
+    {
+      "source": "remote_archive_first.log",
+      "record": {
+        "path": "/workspace/alstm_nativeact_v2.GvoSwm/fullcompat_v1_qrun_20261202/mlruns/711565139557465041/c9197dfcb75e4b2e85d77e5a76ece955/params/cmd-sys.argv",
+        "bytes": 49,
+        "mtime": 1796182095.2820551
+      }
+    },
+    {
+      "source": "remote_archive_first.log",
+      "record": {
+        "path": "/workspace/alstm_nativeact_v2.GvoSwm/fullcompat_v1_qrun_20261202/mlruns/711565139557465041/c9197dfcb75e4b2e85d77e5a76ece955/params/dataset.class",
+        "bytes": 10,
+        "mtime": 1796182095.2820551
+      }
+    },
+    {
+      "source": "remote_archive_first.log",
+      "record": {
+        "path": "/workspace/alstm_nativeact_v2.GvoSwm/fullcompat_v1_qrun_20261202/mlruns/711565139557465041/c9197dfcb75e4b2e85d77e5a76ece955/params/dataset.kwargs.handler.class",
+        "bytes": 8,
+        "mtime": 1796182095.283055
+      }
+    },
+    {
+      "source": "remote_archive_first.log",
+      "record": {
+        "path": "/workspace/alstm_nativeact_v2.GvoSwm/fullcompat_v1_qrun_20261202/mlruns/711565139557465041/c9197dfcb75e4b2e85d77e5a76ece955/params/dataset.kwargs.handler.kwargs.end_time",
+        "bytes": 10,
+        "mtime": 1796182095.283055
+      }
+    },
+    {
+      "source": "remote_archive_first.log",
+      "record": {
+        "path": "/workspace/alstm_nativeact_v2.GvoSwm/fullcompat_v1_qrun_20261202/mlruns/711565139557465041/c9197dfcb75e4b2e85d77e5a76ece955/params/dataset.kwargs.handler.kwargs.fit_end_time",
+        "bytes": 10,
+        "mtime": 1796182095.2850552
+      }
+    },
+    {
+      "source": "remote_archive_first.log",
+      "record": {
+        "path": "/workspace/alstm_nativeact_v2.GvoSwm/fullcompat_v1_qrun_20261202/mlruns/711565139557465041/c9197dfcb75e4b2e85d77e5a76ece955/params/dataset.kwargs.handler.kwargs.fit_start_time",
+        "bytes": 10,
+        "mtime": 1796182095.2850552
+      }
+    },
+    {
+      "source": "remote_archive_first.log",
+      "record": {
+        "path": "/workspace/alstm_nativeact_v2.GvoSwm/fullcompat_v1_qrun_20261202/mlruns/711565139557465041/c9197dfcb75e4b2e85d77e5a76ece955/params/dataset.kwargs.handler.kwargs.infer_processors",
+        "bytes": 416,
+        "mtime": 1796182095.286055
+      }
+    },
+    {
+      "source": "remote_archive_first.log",
+      "record": {
+        "path": "/workspace/alstm_nativeact_v2.GvoSwm/fullcompat_v1_qrun_20261202/mlruns/711565139557465041/c9197dfcb75e4b2e85d77e5a76ece955/params/dataset.kwargs.handler.kwargs.instruments",
+        "bytes": 6,
+        "mtime": 1796182095.2870553
+      }
+    },
+    {
+      "source": "remote_archive_first.log",
+      "record": {
+        "path": "/workspace/alstm_nativeact_v2.GvoSwm/fullcompat_v1_qrun_20261202/mlruns/711565139557465041/c9197dfcb75e4b2e85d77e5a76ece955/params/dataset.kwargs.handler.kwargs.label",
+        "bytes": 41,
+        "mtime": 1796182095.2880552
+      }
+    },
+    {
+      "source": "remote_archive_first.log",
+      "record": {
+        "path": "/workspace/alstm_nativeact_v2.GvoSwm/fullcompat_v1_qrun_20261202/mlruns/711565139557465041/c9197dfcb75e4b2e85d77e5a76ece955/params/dataset.kwargs.handler.kwargs.learn_processors",
+        "bytes": 88,
+        "mtime": 1796182095.2880552
+      }
+    },
+    {
+      "source": "remote_archive_first.log",
+      "record": {
+        "path": "/workspace/alstm_nativeact_v2.GvoSwm/fullcompat_v1_qrun_20261202/mlruns/711565139557465041/c9197dfcb75e4b2e85d77e5a76ece955/params/dataset.kwargs.handler.kwargs.start_time",
+        "bytes": 10,
+        "mtime": 1796182095.2880552
+      }
+    },
+    {
+      "source": "remote_archive_first.log",
+      "record": {
+        "path": "/workspace/alstm_nativeact_v2.GvoSwm/fullcompat_v1_qrun_20261202/mlruns/711565139557465041/c9197dfcb75e4b2e85d77e5a76ece955/params/dataset.kwargs.handler.module_path",
+        "bytes": 25,
+        "mtime": 1796182095.289055
+      }
+    },
+    {
+      "source": "remote_archive_first.log",
+      "record": {
+        "path": "/workspace/alstm_nativeact_v2.GvoSwm/fullcompat_v1_qrun_20261202/mlruns/711565139557465041/c9197dfcb75e4b2e85d77e5a76ece955/params/dataset.kwargs.segments.test",
+        "bytes": 54,
+        "mtime": 1796182095.289055
+      }
+    },
+    {
+      "source": "remote_archive_first.log",
+      "record": {
+        "path": "/workspace/alstm_nativeact_v2.GvoSwm/fullcompat_v1_qrun_20261202/mlruns/711565139557465041/c9197dfcb75e4b2e85d77e5a76ece955/params/dataset.kwargs.segments.train",
+        "bytes": 56,
+        "mtime": 1796182095.290055
+      }
+    },
+    {
+      "source": "remote_archive_first.log",
+      "record": {
+        "path": "/workspace/alstm_nativeact_v2.GvoSwm/fullcompat_v1_qrun_20261202/mlruns/711565139557465041/c9197dfcb75e4b2e85d77e5a76ece955/params/dataset.kwargs.segments.valid",
+        "bytes": 56,
+        "mtime": 1796182095.2910552
+      }
+    },
+    {
+      "source": "remote_archive_first.log",
+      "record": {
+        "path": "/workspace/alstm_nativeact_v2.GvoSwm/fullcompat_v1_qrun_20261202/mlruns/711565139557465041/c9197dfcb75e4b2e85d77e5a76ece955/params/dataset.kwargs.step_len",
+        "bytes": 2,
+        "mtime": 1796182095.2910552
+      }
+    },
+    {
+      "source": "remote_archive_first.log",
+      "record": {
+        "path": "/workspace/alstm_nativeact_v2.GvoSwm/fullcompat_v1_qrun_20261202/mlruns/711565139557465041/c9197dfcb75e4b2e85d77e5a76ece955/params/dataset.module_path",
+        "bytes": 17,
+        "mtime": 1796182095.2910552
+      }
+    },
+    {
+      "source": "remote_archive_first.log",
+      "record": {
+        "path": "/workspace/alstm_nativeact_v2.GvoSwm/fullcompat_v1_qrun_20261202/mlruns/711565139557465041/c9197dfcb75e4b2e85d77e5a76ece955/params/model.class",
+        "bytes": 5,
+        "mtime": 1796182095.2920551
+      }
+    },
+    {
+      "source": "remote_archive_first.log",
+      "record": {
+        "path": "/workspace/alstm_nativeact_v2.GvoSwm/fullcompat_v1_qrun_20261202/mlruns/711565139557465041/c9197dfcb75e4b2e85d77e5a76ece955/params/model.kwargs.GPU",
+        "bytes": 5,
+        "mtime": 1796182095.2920551
+      }
+    },
+    {
+      "source": "remote_archive_first.log",
+      "record": {
+        "path": "/workspace/alstm_nativeact_v2.GvoSwm/fullcompat_v1_qrun_20261202/mlruns/711565139557465041/c9197dfcb75e4b2e85d77e5a76ece955/params/model.kwargs.batch_size",
+        "bytes": 3,
+        "mtime": 1796182095.2920551
+      }
+    },
+    {
+      "source": "remote_archive_first.log",
+      "record": {
+        "path": "/workspace/alstm_nativeact_v2.GvoSwm/fullcompat_v1_qrun_20261202/mlruns/711565139557465041/c9197dfcb75e4b2e85d77e5a76ece955/params/model.kwargs.d_feat",
+        "bytes": 2,
+        "mtime": 1796182095.2920551
+      }
+    },
+    {
+      "source": "remote_archive_first.log",
+      "record": {
+        "path": "/workspace/alstm_nativeact_v2.GvoSwm/fullcompat_v1_qrun_20261202/mlruns/711565139557465041/c9197dfcb75e4b2e85d77e5a76ece955/params/model.kwargs.dropout",
+        "bytes": 3,
+        "mtime": 1796182095.293055
+      }
+    },
+    {
+      "source": "remote_archive_first.log",
+      "record": {
+        "path": "/workspace/alstm_nativeact_v2.GvoSwm/fullcompat_v1_qrun_20261202/mlruns/711565139557465041/c9197dfcb75e4b2e85d77e5a76ece955/params/model.kwargs.early_stop",
+        "bytes": 2,
+        "mtime": 1796182095.293055
+      }
+    },
+    {
+      "source": "remote_archive_first.log",
+      "record": {
+        "path": "/workspace/alstm_nativeact_v2.GvoSwm/fullcompat_v1_qrun_20261202/mlruns/711565139557465041/c9197dfcb75e4b2e85d77e5a76ece955/params/model.kwargs.hidden_size",
+        "bytes": 2,
+        "mtime": 1796182095.293055
+      }
+    },
+    {
+      "source": "remote_archive_first.log",
+      "record": {
+        "path": "/workspace/alstm_nativeact_v2.GvoSwm/fullcompat_v1_qrun_20261202/mlruns/711565139557465041/c9197dfcb75e4b2e85d77e5a76ece955/params/model.kwargs.loss",
+        "bytes": 3,
+        "mtime": 1796182095.293055
+      }
+    },
+    {
+      "source": "remote_archive_first.log",
+      "record": {
+        "path": "/workspace/alstm_nativeact_v2.GvoSwm/fullcompat_v1_qrun_20261202/mlruns/711565139557465041/c9197dfcb75e4b2e85d77e5a76ece955/params/model.kwargs.lr",
+        "bytes": 5,
+        "mtime": 1796182095.2940552
+      }
+    },
+    {
+      "source": "remote_archive_first.log",
+      "record": {
+        "path": "/workspace/alstm_nativeact_v2.GvoSwm/fullcompat_v1_qrun_20261202/mlruns/711565139557465041/c9197dfcb75e4b2e85d77e5a76ece955/params/model.kwargs.metric",
+        "bytes": 4,
+        "mtime": 1796182095.2940552
+      }
+    },
+    {
+      "source": "remote_archive_first.log",
+      "record": {
+        "path": "/workspace/alstm_nativeact_v2.GvoSwm/fullcompat_v1_qrun_20261202/mlruns/711565139557465041/c9197dfcb75e4b2e85d77e5a76ece955/params/model.kwargs.n_epochs",
+        "bytes": 3,
+        "mtime": 1796182095.2940552
+      }
+    },
+    {
+      "source": "remote_archive_first.log",
+      "record": {
+        "path": "/workspace/alstm_nativeact_v2.GvoSwm/fullcompat_v1_qrun_20261202/mlruns/711565139557465041/c9197dfcb75e4b2e85d77e5a76ece955/params/model.kwargs.n_jobs",
+        "bytes": 2,
+        "mtime": 1796182095.2940552
+      }
+    },
+    {
+      "source": "remote_archive_first.log",
+      "record": {
+        "path": "/workspace/alstm_nativeact_v2.GvoSwm/fullcompat_v1_qrun_20261202/mlruns/711565139557465041/c9197dfcb75e4b2e85d77e5a76ece955/params/model.kwargs.num_layers",
+        "bytes": 1,
+        "mtime": 1796182095.2950552
+      }
+    },
+    {
+      "source": "remote_archive_first.log",
+      "record": {
+        "path": "/workspace/alstm_nativeact_v2.GvoSwm/fullcompat_v1_qrun_20261202/mlruns/711565139557465041/c9197dfcb75e4b2e85d77e5a76ece955/params/model.kwargs.rnn_type",
+        "bytes": 3,
+        "mtime": 1796182095.2950552
+      }
+    },
+    {
+      "source": "remote_archive_first.log",
+      "record": {
+        "path": "/workspace/alstm_nativeact_v2.GvoSwm/fullcompat_v1_qrun_20261202/mlruns/711565139557465041/c9197dfcb75e4b2e85d77e5a76ece955/params/model.kwargs.seed",
+        "bytes": 8,
+        "mtime": 1796182095.2950552
+      }
+    },
+    {
+      "source": "remote_archive_first.log",
+      "record": {
+        "path": "/workspace/alstm_nativeact_v2.GvoSwm/fullcompat_v1_qrun_20261202/mlruns/711565139557465041/c9197dfcb75e4b2e85d77e5a76ece955/params/model.module_path",
+        "bytes": 35,
+        "mtime": 1796182095.296055
+      }
+    },
+    {
+      "source": "remote_archive_first.log",
+      "record": {
+        "path": "/workspace/alstm_nativeact_v2.GvoSwm/fullcompat_v1_qrun_20261202/mlruns/711565139557465041/c9197dfcb75e4b2e85d77e5a76ece955/params/record",
+        "bytes": 762,
+        "mtime": 1796182095.296055
+      }
+    },
+    {
+      "source": "remote_archive_first.log",
+      "record": {
+        "path": "/workspace/alstm_nativeact_v2.GvoSwm/fullcompat_v1_qrun_20261202/mlruns/711565139557465041/c9197dfcb75e4b2e85d77e5a76ece955/artifacts/task",
+        "bytes": 2048,
+        "mtime": 1796182095.2810552
+      }
+    },
+    {
+      "source": "remote_archive_first.log",
+      "record": {
+        "path": "/workspace/alstm_nativeact_v2.GvoSwm/fullcompat_v1_qrun_20261202/mlruns/711565139557465041/c9197dfcb75e4b2e85d77e5a76ece955/artifacts/params.pkl",
+        "bytes": 668488,
+        "mtime": 1796182558.3350265
+      }
+    },
+    {
+      "source": "remote_archive_first.log",
+      "record": {
+        "path": "/workspace/alstm_nativeact_v2.GvoSwm/fullcompat_v1_qrun_20261202/mlruns/711565139557465041/c9197dfcb75e4b2e85d77e5a76ece955/artifacts/dataset",
+        "bytes": 85093,
+        "mtime": 1796182558.3380265
+      }
+    },
+    {
+      "source": "remote_archive_first.log",
+      "record": {
+        "path": "/workspace/alstm_nativeact_v2.GvoSwm/fullcompat_v1_qrun_20261202/mlruns/711565139557465041/c9197dfcb75e4b2e85d77e5a76ece955/artifacts/pred.pkl",
+        "bytes": 2123230,
+        "mtime": 1796182559.2680264
+      }
+    },
+    {
+      "source": "remote_archive_first.log",
+      "record": {
+        "path": "/workspace/alstm_nativeact_v2.GvoSwm/fullcompat_v1_qrun_20261202/mlruns/711565139557465041/c9197dfcb75e4b2e85d77e5a76ece955/artifacts/label.pkl",
+        "bytes": 2123277,
+        "mtime": 1796182559.2770264
+      }
+    },
+    {
+      "source": "remote_archive_first.log",
+      "record": {
+        "path": "/workspace/alstm_nativeact_v2.GvoSwm/fullcompat_v1_qrun_20261202/mlruns/711565139557465041/c9197dfcb75e4b2e85d77e5a76ece955/artifacts/config",
+        "bytes": 757701,
+        "mtime": 1796182587.3500247
+      }
+    },
+    {
+      "source": "remote_archive_first.log",
+      "record": {
+        "path": "/workspace/alstm_nativeact_v2.GvoSwm/fullcompat_v1_qrun_20261202/mlruns/711565139557465041/c9197dfcb75e4b2e85d77e5a76ece955/artifacts/sig_analysis/ic.pkl",
+        "bytes": 21835,
+        "mtime": 1796182560.0000265
+      }
+    },
+    {
+      "source": "remote_archive_first.log",
+      "record": {
+        "path": "/workspace/alstm_nativeact_v2.GvoSwm/fullcompat_v1_qrun_20261202/mlruns/711565139557465041/c9197dfcb75e4b2e85d77e5a76ece955/artifacts/sig_analysis/ric.pkl",
+        "bytes": 21835,
+        "mtime": 1796182560.0010264
+      }
+    },
+    {
+      "source": "remote_archive_first.log",
+      "record": {
+        "path": "/workspace/alstm_nativeact_v2.GvoSwm/fullcompat_v1_qrun_20261202/mlruns/711565139557465041/c9197dfcb75e4b2e85d77e5a76ece955/artifacts/portfolio_analysis/report_normal_1day.pkl",
+        "bytes": 67741,
+        "mtime": 1796182586.7460246
+      }
+    },
+    {
+      "source": "remote_archive_first.log",
+      "record": {
+        "path": "/workspace/alstm_nativeact_v2.GvoSwm/fullcompat_v1_qrun_20261202/mlruns/711565139557465041/c9197dfcb75e4b2e85d77e5a76ece955/artifacts/portfolio_analysis/positions_normal_1day.pkl",
+        "bytes": 3567163,
+        "mtime": 1796182586.9620247
+      }
+    },
+    {
+      "source": "remote_archive_first.log",
+      "record": {
+        "path": "/workspace/alstm_nativeact_v2.GvoSwm/fullcompat_v1_qrun_20261202/mlruns/711565139557465041/c9197dfcb75e4b2e85d77e5a76ece955/artifacts/portfolio_analysis/indicators_normal_1day.pkl",
+        "bytes": 49878,
+        "mtime": 1796182586.9860246
+      }
+    },
+    {
+      "source": "remote_archive_first.log",
+      "record": {
+        "path": "/workspace/alstm_nativeact_v2.GvoSwm/fullcompat_v1_qrun_20261202/mlruns/711565139557465041/c9197dfcb75e4b2e85d77e5a76ece955/artifacts/portfolio_analysis/indicators_normal_1day_obj.pkl",
+        "bytes": 8275356,
+        "mtime": 1796182587.2790246
+      }
+    },
+    {
+      "source": "remote_archive_first.log",
+      "record": {
+        "path": "/workspace/alstm_nativeact_v2.GvoSwm/fullcompat_v1_qrun_20261202/mlruns/711565139557465041/c9197dfcb75e4b2e85d77e5a76ece955/artifacts/portfolio_analysis/port_analysis_1day.pkl",
+        "bytes": 1091,
+        "mtime": 1796182587.3390248
+      }
+    },
+    {
+      "source": "remote_archive_first.log",
+      "record": {
+        "path": "/workspace/alstm_nativeact_v2.GvoSwm/fullcompat_v1_qrun_20261202/mlruns/711565139557465041/c9197dfcb75e4b2e85d77e5a76ece955/artifacts/portfolio_analysis/indicator_analysis_1day.pkl",
+        "bytes": 663,
+        "mtime": 1796182587.3390248
+      }
+    },
+    {
+      "source": "remote_archive_first.log",
+      "record": {
+        "path": "/workspace/alstm_nativeact_v2.GvoSwm/fullcompat_v1_qrun_20261202/mlruns/711565139557465041/c9197dfcb75e4b2e85d77e5a76ece955/tags/mlflow.user",
+        "bytes": 4,
+        "mtime": 1796182095.2710552
+      }
+    },
+    {
+      "source": "remote_archive_first.log",
+      "record": {
+        "path": "/workspace/alstm_nativeact_v2.GvoSwm/fullcompat_v1_qrun_20261202/mlruns/711565139557465041/c9197dfcb75e4b2e85d77e5a76ece955/tags/mlflow.source.name",
+        "bytes": 4,
+        "mtime": 1796182095.2710552
+      }
+    },
+    {
+      "source": "remote_archive_first.log",
+      "record": {
+        "path": "/workspace/alstm_nativeact_v2.GvoSwm/fullcompat_v1_qrun_20261202/mlruns/711565139557465041/c9197dfcb75e4b2e85d77e5a76ece955/tags/mlflow.source.type",
+        "bytes": 5,
+        "mtime": 1796182095.2710552
+      }
+    },
+    {
+      "source": "remote_archive_first.log",
+      "record": {
+        "path": "/workspace/alstm_nativeact_v2.GvoSwm/fullcompat_v1_qrun_20261202/mlruns/711565139557465041/c9197dfcb75e4b2e85d77e5a76ece955/tags/mlflow.runName",
+        "bytes": 15,
+        "mtime": 1796182095.2720551
+      }
+    },
+    {
+      "source": "remote_archive_first.log",
+      "record": {
+        "path": "/workspace/alstm_nativeact_v2.GvoSwm/fullcompat_v1_qrun_20261202/mlruns/711565139557465041/c9197dfcb75e4b2e85d77e5a76ece955/tags/hostname",
+        "bytes": 12,
+        "mtime": 1796182095.296055
+      }
+    },
+    {
+      "source": "remote_archive_targeted.log",
+      "record": {
+        "recorder": "d30f002d168c499494bbe4732576049c",
+        "matched_roots": [
+          "/workspace/alstm_phase2/MSPEC07_full/mlruns/331364249529155648/d30f002d168c499494bbe4732576049c"
+        ],
+        "bounded_patterns": "/workspace/alstm*/[one optional level]/mlruns/*/exact_recorder"
+      }
+    },
+    {
+      "source": "remote_archive_targeted.log",
+      "record": {
+        "text_file": "/workspace/alstm_phase2/MSPEC07_full/mlruns/331364249529155648/d30f002d168c499494bbe4732576049c/meta.yaml",
+        "text": "artifact_uri: file:///workspace/alstm_phase2/MSPEC07_full/mlruns/331364249529155648/d30f002d168c499494bbe4732576049c/artifacts\nend_time: 1795750026875\nentry_point_name: ''\nexperiment_id: '331364249529155648'\nlifecycle_stage: active\nrun_id: d30f002d168c499494bbe4732576049c\nrun_name: mlflow_recorder\nsource_name: ''\nsource_type: 4\nsource_version: ''\nstart_time: 1795749691998\nstatus: 3\ntags: []\nuser_id: root\n"
+      }
+    },
+    {
+      "source": "remote_archive_targeted.log",
+      "record": {
+        "text_file": "/workspace/alstm_phase2/MSPEC07_full/mlruns/331364249529155648/d30f002d168c499494bbe4732576049c/params/cmd-sys.argv",
+        "text": "qrun /workspace/alstm_B_five_20261125/seeded.yaml"
+      }
+    },
+    {
+      "source": "remote_archive_targeted.log",
+      "record": {
+        "text_file": "/workspace/alstm_phase2/MSPEC07_full/mlruns/331364249529155648/d30f002d168c499494bbe4732576049c/params/dataset.class",
+        "text": "TSDatasetH"
+      }
+    },
+    {
+      "source": "remote_archive_targeted.log",
+      "record": {
+        "text_file": "/workspace/alstm_phase2/MSPEC07_full/mlruns/331364249529155648/d30f002d168c499494bbe4732576049c/params/dataset.kwargs.handler.class",
+        "text": "Alpha158"
+      }
+    },
+    {
+      "source": "remote_archive_targeted.log",
+      "record": {
+        "text_file": "/workspace/alstm_phase2/MSPEC07_full/mlruns/331364249529155648/d30f002d168c499494bbe4732576049c/params/dataset.kwargs.handler.kwargs.end_time",
+        "text": "2020-08-01"
+      }
+    },
+    {
+      "source": "remote_archive_targeted.log",
+      "record": {
+        "text_file": "/workspace/alstm_phase2/MSPEC07_full/mlruns/331364249529155648/d30f002d168c499494bbe4732576049c/params/dataset.kwargs.handler.kwargs.fit_end_time",
+        "text": "2014-12-31"
+      }
+    },
+    {
+      "source": "remote_archive_targeted.log",
+      "record": {
+        "text_file": "/workspace/alstm_phase2/MSPEC07_full/mlruns/331364249529155648/d30f002d168c499494bbe4732576049c/params/dataset.kwargs.handler.kwargs.fit_start_time",
+        "text": "2008-01-01"
+      }
+    },
+    {
+      "source": "remote_archive_targeted.log",
+      "record": {
+        "text_file": "/workspace/alstm_phase2/MSPEC07_full/mlruns/331364249529155648/d30f002d168c499494bbe4732576049c/params/dataset.kwargs.handler.kwargs.infer_processors",
+        "text": "[{'class': 'FilterCol', 'kwargs': {'col_list': ['RESI5', 'WVMA5', 'RSQR5', 'KLEN', 'RSQR10', 'CORR5', 'CORD5', 'CORR10', 'ROC60', 'RESI10', 'VSTD5', 'RSQR60', 'CORR60', 'WVMA60', 'STD5', 'RSQR20', 'CORD60', 'CORD10', 'CORR20', 'KLOW'], 'fields_group': 'feature'}}, {'class': 'RobustZScoreNorm', 'kwargs': {'clip_outlier': True, 'fields_group': 'feature'}}, {'class': 'Fillna', 'kwargs': {'fields_group': 'feature'}}]"
+      }
+    },
+    {
+      "source": "remote_archive_targeted.log",
+      "record": {
+        "text_file": "/workspace/alstm_phase2/MSPEC07_full/mlruns/331364249529155648/d30f002d168c499494bbe4732576049c/params/dataset.kwargs.handler.kwargs.instruments",
+        "text": "csi300"
+      }
+    },
+    {
+      "source": "remote_archive_targeted.log",
+      "record": {
+        "text_file": "/workspace/alstm_phase2/MSPEC07_full/mlruns/331364249529155648/d30f002d168c499494bbe4732576049c/params/dataset.kwargs.handler.kwargs.label",
+        "text": "['Ref($close, -2) / Ref($close, -1) - 1']"
+      }
+    },
+    {
+      "source": "remote_archive_targeted.log",
+      "record": {
+        "text_file": "/workspace/alstm_phase2/MSPEC07_full/mlruns/331364249529155648/d30f002d168c499494bbe4732576049c/params/dataset.kwargs.handler.kwargs.learn_processors",
+        "text": "[{'class': 'DropnaLabel'}, {'class': 'CSRankNorm', 'kwargs': {'fields_group': 'label'}}]"
+      }
+    },
+    {
+      "source": "remote_archive_targeted.log",
+      "record": {
+        "text_file": "/workspace/alstm_phase2/MSPEC07_full/mlruns/331364249529155648/d30f002d168c499494bbe4732576049c/params/dataset.kwargs.handler.kwargs.start_time",
+        "text": "2008-01-01"
+      }
+    },
+    {
+      "source": "remote_archive_targeted.log",
+      "record": {
+        "text_file": "/workspace/alstm_phase2/MSPEC07_full/mlruns/331364249529155648/d30f002d168c499494bbe4732576049c/params/dataset.kwargs.handler.module_path",
+        "text": "qlib.contrib.data.handler"
+      }
+    },
+    {
+      "source": "remote_archive_targeted.log",
+      "record": {
+        "text_file": "/workspace/alstm_phase2/MSPEC07_full/mlruns/331364249529155648/d30f002d168c499494bbe4732576049c/params/dataset.kwargs.segments.test",
+        "text": "[datetime.date(2017, 1, 1), datetime.date(2020, 8, 1)]"
+      }
+    },
+    {
+      "source": "remote_archive_targeted.log",
+      "record": {
+        "text_file": "/workspace/alstm_phase2/MSPEC07_full/mlruns/331364249529155648/d30f002d168c499494bbe4732576049c/params/dataset.kwargs.segments.train",
+        "text": "[datetime.date(2008, 1, 1), datetime.date(2014, 12, 31)]"
+      }
+    },
+    {
+      "source": "remote_archive_targeted.log",
+      "record": {
+        "text_file": "/workspace/alstm_phase2/MSPEC07_full/mlruns/331364249529155648/d30f002d168c499494bbe4732576049c/params/dataset.kwargs.segments.valid",
+        "text": "[datetime.date(2015, 1, 1), datetime.date(2016, 12, 31)]"
+      }
+    },
+    {
+      "source": "remote_archive_targeted.log",
+      "record": {
+        "text_file": "/workspace/alstm_phase2/MSPEC07_full/mlruns/331364249529155648/d30f002d168c499494bbe4732576049c/params/dataset.kwargs.step_len",
+        "text": "20"
+      }
+    },
+    {
+      "source": "remote_archive_targeted.log",
+      "record": {
+        "text_file": "/workspace/alstm_phase2/MSPEC07_full/mlruns/331364249529155648/d30f002d168c499494bbe4732576049c/params/dataset.module_path",
+        "text": "qlib.data.dataset"
+      }
+    },
+    {
+      "source": "remote_archive_targeted.log",
+      "record": {
+        "text_file": "/workspace/alstm_phase2/MSPEC07_full/mlruns/331364249529155648/d30f002d168c499494bbe4732576049c/params/model.class",
+        "text": "ALSTM"
+      }
+    },
+    {
+      "source": "remote_archive_targeted.log",
+      "record": {
+        "text_file": "/workspace/alstm_phase2/MSPEC07_full/mlruns/331364249529155648/d30f002d168c499494bbe4732576049c/params/model.kwargs.GPU",
+        "text": "npu:0"
+      }
+    },
+    {
+      "source": "remote_archive_targeted.log",
+      "record": {
+        "text_file": "/workspace/alstm_phase2/MSPEC07_full/mlruns/331364249529155648/d30f002d168c499494bbe4732576049c/params/model.kwargs.batch_size",
+        "text": "800"
+      }
+    },
+    {
+      "source": "remote_archive_targeted.log",
+      "record": {
+        "text_file": "/workspace/alstm_phase2/MSPEC07_full/mlruns/331364249529155648/d30f002d168c499494bbe4732576049c/params/model.kwargs.d_feat",
+        "text": "20"
+      }
+    },
+    {
+      "source": "remote_archive_targeted.log",
+      "record": {
+        "text_file": "/workspace/alstm_phase2/MSPEC07_full/mlruns/331364249529155648/d30f002d168c499494bbe4732576049c/params/model.kwargs.dropout",
+        "text": "0.0"
+      }
+    },
+    {
+      "source": "remote_archive_targeted.log",
+      "record": {
+        "text_file": "/workspace/alstm_phase2/MSPEC07_full/mlruns/331364249529155648/d30f002d168c499494bbe4732576049c/params/model.kwargs.early_stop",
+        "text": "10"
+      }
+    },
+    {
+      "source": "remote_archive_targeted.log",
+      "record": {
+        "text_file": "/workspace/alstm_phase2/MSPEC07_full/mlruns/331364249529155648/d30f002d168c499494bbe4732576049c/params/model.kwargs.hidden_size",
+        "text": "64"
+      }
+    },
+    {
+      "source": "remote_archive_targeted.log",
+      "record": {
+        "text_file": "/workspace/alstm_phase2/MSPEC07_full/mlruns/331364249529155648/d30f002d168c499494bbe4732576049c/params/model.kwargs.loss",
+        "text": "mse"
+      }
+    },
+    {
+      "source": "remote_archive_targeted.log",
+      "record": {
+        "text_file": "/workspace/alstm_phase2/MSPEC07_full/mlruns/331364249529155648/d30f002d168c499494bbe4732576049c/params/model.kwargs.lr",
+        "text": "0.001"
+      }
+    },
+    {
+      "source": "remote_archive_targeted.log",
+      "record": {
+        "text_file": "/workspace/alstm_phase2/MSPEC07_full/mlruns/331364249529155648/d30f002d168c499494bbe4732576049c/params/model.kwargs.metric",
+        "text": "loss"
+      }
+    },
+    {
+      "source": "remote_archive_targeted.log",
+      "record": {
+        "text_file": "/workspace/alstm_phase2/MSPEC07_full/mlruns/331364249529155648/d30f002d168c499494bbe4732576049c/params/model.kwargs.n_epochs",
+        "text": "200"
+      }
+    },
+    {
+      "source": "remote_archive_targeted.log",
+      "record": {
+        "text_file": "/workspace/alstm_phase2/MSPEC07_full/mlruns/331364249529155648/d30f002d168c499494bbe4732576049c/params/model.kwargs.n_jobs",
+        "text": "20"
+      }
+    },
+    {
+      "source": "remote_archive_targeted.log",
+      "record": {
+        "text_file": "/workspace/alstm_phase2/MSPEC07_full/mlruns/331364249529155648/d30f002d168c499494bbe4732576049c/params/model.kwargs.num_layers",
+        "text": "2"
+      }
+    },
+    {
+      "source": "remote_archive_targeted.log",
+      "record": {
+        "text_file": "/workspace/alstm_phase2/MSPEC07_full/mlruns/331364249529155648/d30f002d168c499494bbe4732576049c/params/model.kwargs.rnn_type",
+        "text": "GRU"
+      }
+    },
+    {
+      "source": "remote_archive_targeted.log",
+      "record": {
+        "text_file": "/workspace/alstm_phase2/MSPEC07_full/mlruns/331364249529155648/d30f002d168c499494bbe4732576049c/params/model.kwargs.seed",
+        "text": "20261123"
+      }
+    },
+    {
+      "source": "remote_archive_targeted.log",
+      "record": {
+        "text_file": "/workspace/alstm_phase2/MSPEC07_full/mlruns/331364249529155648/d30f002d168c499494bbe4732576049c/params/model.module_path",
+        "text": "qlib.contrib.model.pytorch_alstm_ts"
+      }
+    },
+    {
+      "source": "remote_archive_targeted.log",
+      "record": {
+        "text_file": "/workspace/alstm_phase2/MSPEC07_full/mlruns/331364249529155648/d30f002d168c499494bbe4732576049c/params/record",
+        "text": "[{'class': 'SignalRecord', 'kwargs': {'dataset': '<DATASET>', 'model': '<MODEL>'}, 'module_path': 'qlib.workflow.record_temp'}, {'class': 'SigAnaRecord', 'kwargs': {'ana_long_short': False, 'ann_scaler': 252}, 'module_path': 'qlib.workflow.record_temp'}, {'class': 'PortAnaRecord', 'kwargs': {'config': {'backtest': {'account': 100000000, 'benchmark': 'SH000300', 'end_time': datetime.date(2020, 8, 1), 'exchange_kwargs': {'close_cost': 0.0015, 'deal_price': 'close', 'limit_threshold': 0.095, 'min_cost': 5, 'open_cost': 0.0005}, 'start_time': datetime.date(2017, 1, 1)}, 'strategy': {'class': 'TopkDropoutStrategy', 'kwargs': {'n_drop': 5, 'signal': '<PRED>', 'topk': 50}, 'module_path': 'qlib.contrib.strategy'}}}, 'module_path': 'qlib.workflow.record_temp'}]"
+      }
+    },
+    {
+      "source": "remote_archive_targeted.log",
+      "record": {
+        "file": "/workspace/alstm_phase2/MSPEC07_full/mlruns/331364249529155648/d30f002d168c499494bbe4732576049c/artifacts/task",
+        "bytes": 2048,
+        "sha256": "b85109856131fc70e5a8bb38889f9480402feab2d82a6699b2cc25eb464bd569"
+      }
+    },
+    {
+      "source": "remote_archive_targeted.log",
+      "record": {
+        "file": "/workspace/alstm_phase2/MSPEC07_full/mlruns/331364249529155648/d30f002d168c499494bbe4732576049c/artifacts/params.pkl",
+        "bytes": 668478,
+        "sha256": "12212cad928c445f488f9ae98c5b247f9e214167d86ee0ba22e9918010b0fea8"
+      }
+    },
+    {
+      "source": "remote_archive_targeted.log",
+      "record": {
+        "file": "/workspace/alstm_phase2/MSPEC07_full/mlruns/331364249529155648/d30f002d168c499494bbe4732576049c/artifacts/dataset",
+        "bytes": 85093,
+        "sha256": "192d4d27330d5fb8cc9be3bf58b91d29d9a9d1e29e98e5b32280254fac1754aa"
+      }
+    },
+    {
+      "source": "remote_archive_targeted.log",
+      "record": {
+        "file": "/workspace/alstm_phase2/MSPEC07_full/mlruns/331364249529155648/d30f002d168c499494bbe4732576049c/artifacts/pred.pkl",
+        "bytes": 2123230,
+        "sha256": "7b40df4d8bea1e6b72c2c4d5602ea8f20e7eb1a3c5f774fd04fdf5f1ef599a1f"
+      }
+    },
+    {
+      "source": "remote_archive_targeted.log",
+      "record": {
+        "file": "/workspace/alstm_phase2/MSPEC07_full/mlruns/331364249529155648/d30f002d168c499494bbe4732576049c/artifacts/label.pkl",
+        "bytes": 2123277,
+        "sha256": "88b596ac89cd997ce5dbf8e968d565b1f853f4a786b7048984cafee0639944b6"
+      }
+    },
+    {
+      "source": "remote_archive_targeted.log",
+      "record": {
+        "file": "/workspace/alstm_phase2/MSPEC07_full/mlruns/331364249529155648/d30f002d168c499494bbe4732576049c/artifacts/config",
+        "bytes": 757691,
+        "sha256": "089ed92c281d92e3232461f96ab401e71c041e56fdf845fd75daab0a1098f09c"
+      }
+    },
+    {
+      "source": "remote_archive_targeted.log",
+      "record": {
+        "file": "/workspace/alstm_phase2/MSPEC07_full/mlruns/331364249529155648/d30f002d168c499494bbe4732576049c/artifacts/sig_analysis/ic.pkl",
+        "bytes": 21835,
+        "sha256": "6aaad0bd365b632a82cb95767be49413bc480c61ed668b0b590bbc5083e616ff"
+      }
+    },
+    {
+      "source": "remote_archive_targeted.log",
+      "record": {
+        "file": "/workspace/alstm_phase2/MSPEC07_full/mlruns/331364249529155648/d30f002d168c499494bbe4732576049c/artifacts/sig_analysis/ric.pkl",
+        "bytes": 21835,
+        "sha256": "0e3ca653f56d80d68163b2c58f67d32075a9336bb58e6d28480c53cce25b9cc2"
+      }
+    },
+    {
+      "source": "remote_archive_targeted.log",
+      "record": {
+        "file": "/workspace/alstm_phase2/MSPEC07_full/mlruns/331364249529155648/d30f002d168c499494bbe4732576049c/artifacts/portfolio_analysis/report_normal_1day.pkl",
+        "bytes": 67741,
+        "sha256": "7b399dceacd3f602cc4ef79b1d8050ee40ac454707e2cb15983b2dd3809eea1f"
+      }
+    },
+    {
+      "source": "remote_archive_targeted.log",
+      "record": {
+        "file": "/workspace/alstm_phase2/MSPEC07_full/mlruns/331364249529155648/d30f002d168c499494bbe4732576049c/artifacts/portfolio_analysis/positions_normal_1day.pkl",
+        "bytes": 3567178,
+        "sha256": "7fb843b54d9b07a1a9dce9a61628e68415a5ba7e4ccd4745c061950719c9bf86"
+      }
+    },
+    {
+      "source": "remote_archive_targeted.log",
+      "record": {
+        "file": "/workspace/alstm_phase2/MSPEC07_full/mlruns/331364249529155648/d30f002d168c499494bbe4732576049c/artifacts/portfolio_analysis/indicators_normal_1day.pkl",
+        "bytes": 49878,
+        "sha256": "910ea1b836af917c6fe7501de793798073df3538f926763c94088f5a2511766f"
+      }
+    },
+    {
+      "source": "remote_archive_targeted.log",
+      "record": {
+        "file": "/workspace/alstm_phase2/MSPEC07_full/mlruns/331364249529155648/d30f002d168c499494bbe4732576049c/artifacts/portfolio_analysis/indicators_normal_1day_obj.pkl",
+        "bytes": 8273508,
+        "sha256": "d59da140750a7c88c1a56821aeef6bda5510c7cef2ba2b4b91985c9965b8c54f"
+      }
+    },
+    {
+      "source": "remote_archive_targeted.log",
+      "record": {
+        "file": "/workspace/alstm_phase2/MSPEC07_full/mlruns/331364249529155648/d30f002d168c499494bbe4732576049c/artifacts/portfolio_analysis/port_analysis_1day.pkl",
+        "bytes": 1091,
+        "sha256": "9b9ce54047028162770cc589ed09344412943044b41ab1f3b850694b91c4bb44"
+      }
+    },
+    {
+      "source": "remote_archive_targeted.log",
+      "record": {
+        "file": "/workspace/alstm_phase2/MSPEC07_full/mlruns/331364249529155648/d30f002d168c499494bbe4732576049c/artifacts/portfolio_analysis/indicator_analysis_1day.pkl",
+        "bytes": 663,
+        "sha256": "73f37569140848d805bf987555bbdc8d2f75a00b1227d1218cb1dcf124b75048"
+      }
+    },
+    {
+      "source": "remote_archive_targeted.log",
+      "record": {
+        "text_file": "/workspace/alstm_phase2/MSPEC07_full/mlruns/331364249529155648/d30f002d168c499494bbe4732576049c/tags/mlflow.user",
+        "text": "root"
+      }
+    },
+    {
+      "source": "remote_archive_targeted.log",
+      "record": {
+        "text_file": "/workspace/alstm_phase2/MSPEC07_full/mlruns/331364249529155648/d30f002d168c499494bbe4732576049c/tags/mlflow.source.name",
+        "text": "qrun"
+      }
+    },
+    {
+      "source": "remote_archive_targeted.log",
+      "record": {
+        "text_file": "/workspace/alstm_phase2/MSPEC07_full/mlruns/331364249529155648/d30f002d168c499494bbe4732576049c/tags/mlflow.source.type",
+        "text": "LOCAL"
+      }
+    },
+    {
+      "source": "remote_archive_targeted.log",
+      "record": {
+        "text_file": "/workspace/alstm_phase2/MSPEC07_full/mlruns/331364249529155648/d30f002d168c499494bbe4732576049c/tags/mlflow.runName",
+        "text": "mlflow_recorder"
+      }
+    },
+    {
+      "source": "remote_archive_targeted.log",
+      "record": {
+        "text_file": "/workspace/alstm_phase2/MSPEC07_full/mlruns/331364249529155648/d30f002d168c499494bbe4732576049c/tags/hostname",
+        "text": "9af35600db3a"
+      }
+    },
+    {
+      "source": "remote_archive_targeted.log",
+      "record": {
+        "recorder": "6a6385578a6b46b69c3ddfed80dcbd58",
+        "matched_roots": [],
+        "bounded_patterns": "/workspace/alstm*/[one optional level]/mlruns/*/exact_recorder"
+      }
+    },
+    {
+      "source": "remote_archive_targeted.log",
+      "record": {
+        "recorder": "c9197dfcb75e4b2e85d77e5a76ece955",
+        "matched_roots": [
+          "/workspace/alstm_nativeact_v2.GvoSwm/fullcompat_v1_qrun_20261202/mlruns/711565139557465041/c9197dfcb75e4b2e85d77e5a76ece955"
+        ],
+        "bounded_patterns": "/workspace/alstm*/[one optional level]/mlruns/*/exact_recorder"
+      }
+    },
+    {
+      "source": "remote_archive_targeted.log",
+      "record": {
+        "text_file": "/workspace/alstm_nativeact_v2.GvoSwm/fullcompat_v1_qrun_20261202/mlruns/711565139557465041/c9197dfcb75e4b2e85d77e5a76ece955/meta.yaml",
+        "text": "artifact_uri: file:///workspace/alstm_nativeact_v2.GvoSwm/fullcompat_v1_qrun_20261202/mlruns/711565139557465041/c9197dfcb75e4b2e85d77e5a76ece955/artifacts\nend_time: 1796182587342\nentry_point_name: ''\nexperiment_id: '711565139557465041'\nlifecycle_stage: active\nrun_id: c9197dfcb75e4b2e85d77e5a76ece955\nrun_name: mlflow_recorder\nsource_name: ''\nsource_type: 4\nsource_version: ''\nstart_time: 1796182095270\nstatus: 3\ntags: []\nuser_id: root\n"
+      }
+    },
+    {
+      "source": "remote_archive_targeted.log",
+      "record": {
+        "text_file": "/workspace/alstm_nativeact_v2.GvoSwm/fullcompat_v1_qrun_20261202/mlruns/711565139557465041/c9197dfcb75e4b2e85d77e5a76ece955/params/cmd-sys.argv",
+        "text": "qrun /workspace/alstm_B_five_20261125/seeded.yaml"
+      }
+    },
+    {
+      "source": "remote_archive_targeted.log",
+      "record": {
+        "text_file": "/workspace/alstm_nativeact_v2.GvoSwm/fullcompat_v1_qrun_20261202/mlruns/711565139557465041/c9197dfcb75e4b2e85d77e5a76ece955/params/dataset.class",
+        "text": "TSDatasetH"
+      }
+    },
+    {
+      "source": "remote_archive_targeted.log",
+      "record": {
+        "text_file": "/workspace/alstm_nativeact_v2.GvoSwm/fullcompat_v1_qrun_20261202/mlruns/711565139557465041/c9197dfcb75e4b2e85d77e5a76ece955/params/dataset.kwargs.handler.class",
+        "text": "Alpha158"
+      }
+    },
+    {
+      "source": "remote_archive_targeted.log",
+      "record": {
+        "text_file": "/workspace/alstm_nativeact_v2.GvoSwm/fullcompat_v1_qrun_20261202/mlruns/711565139557465041/c9197dfcb75e4b2e85d77e5a76ece955/params/dataset.kwargs.handler.kwargs.end_time",
+        "text": "2020-08-01"
+      }
+    },
+    {
+      "source": "remote_archive_targeted.log",
+      "record": {
+        "text_file": "/workspace/alstm_nativeact_v2.GvoSwm/fullcompat_v1_qrun_20261202/mlruns/711565139557465041/c9197dfcb75e4b2e85d77e5a76ece955/params/dataset.kwargs.handler.kwargs.fit_end_time",
+        "text": "2014-12-31"
+      }
+    },
+    {
+      "source": "remote_archive_targeted.log",
+      "record": {
+        "text_file": "/workspace/alstm_nativeact_v2.GvoSwm/fullcompat_v1_qrun_20261202/mlruns/711565139557465041/c9197dfcb75e4b2e85d77e5a76ece955/params/dataset.kwargs.handler.kwargs.fit_start_time",
+        "text": "2008-01-01"
+      }
+    },
+    {
+      "source": "remote_archive_targeted.log",
+      "record": {
+        "text_file": "/workspace/alstm_nativeact_v2.GvoSwm/fullcompat_v1_qrun_20261202/mlruns/711565139557465041/c9197dfcb75e4b2e85d77e5a76ece955/params/dataset.kwargs.handler.kwargs.infer_processors",
+        "text": "[{'class': 'FilterCol', 'kwargs': {'col_list': ['RESI5', 'WVMA5', 'RSQR5', 'KLEN', 'RSQR10', 'CORR5', 'CORD5', 'CORR10', 'ROC60', 'RESI10', 'VSTD5', 'RSQR60', 'CORR60', 'WVMA60', 'STD5', 'RSQR20', 'CORD60', 'CORD10', 'CORR20', 'KLOW'], 'fields_group': 'feature'}}, {'class': 'RobustZScoreNorm', 'kwargs': {'clip_outlier': True, 'fields_group': 'feature'}}, {'class': 'Fillna', 'kwargs': {'fields_group': 'feature'}}]"
+      }
+    },
+    {
+      "source": "remote_archive_targeted.log",
+      "record": {
+        "text_file": "/workspace/alstm_nativeact_v2.GvoSwm/fullcompat_v1_qrun_20261202/mlruns/711565139557465041/c9197dfcb75e4b2e85d77e5a76ece955/params/dataset.kwargs.handler.kwargs.instruments",
+        "text": "csi300"
+      }
+    },
+    {
+      "source": "remote_archive_targeted.log",
+      "record": {
+        "text_file": "/workspace/alstm_nativeact_v2.GvoSwm/fullcompat_v1_qrun_20261202/mlruns/711565139557465041/c9197dfcb75e4b2e85d77e5a76ece955/params/dataset.kwargs.handler.kwargs.label",
+        "text": "['Ref($close, -2) / Ref($close, -1) - 1']"
+      }
+    },
+    {
+      "source": "remote_archive_targeted.log",
+      "record": {
+        "text_file": "/workspace/alstm_nativeact_v2.GvoSwm/fullcompat_v1_qrun_20261202/mlruns/711565139557465041/c9197dfcb75e4b2e85d77e5a76ece955/params/dataset.kwargs.handler.kwargs.learn_processors",
+        "text": "[{'class': 'DropnaLabel'}, {'class': 'CSRankNorm', 'kwargs': {'fields_group': 'label'}}]"
+      }
+    },
+    {
+      "source": "remote_archive_targeted.log",
+      "record": {
+        "text_file": "/workspace/alstm_nativeact_v2.GvoSwm/fullcompat_v1_qrun_20261202/mlruns/711565139557465041/c9197dfcb75e4b2e85d77e5a76ece955/params/dataset.kwargs.handler.kwargs.start_time",
+        "text": "2008-01-01"
+      }
+    },
+    {
+      "source": "remote_archive_targeted.log",
+      "record": {
+        "text_file": "/workspace/alstm_nativeact_v2.GvoSwm/fullcompat_v1_qrun_20261202/mlruns/711565139557465041/c9197dfcb75e4b2e85d77e5a76ece955/params/dataset.kwargs.handler.module_path",
+        "text": "qlib.contrib.data.handler"
+      }
+    },
+    {
+      "source": "remote_archive_targeted.log",
+      "record": {
+        "text_file": "/workspace/alstm_nativeact_v2.GvoSwm/fullcompat_v1_qrun_20261202/mlruns/711565139557465041/c9197dfcb75e4b2e85d77e5a76ece955/params/dataset.kwargs.segments.test",
+        "text": "[datetime.date(2017, 1, 1), datetime.date(2020, 8, 1)]"
+      }
+    },
+    {
+      "source": "remote_archive_targeted.log",
+      "record": {
+        "text_file": "/workspace/alstm_nativeact_v2.GvoSwm/fullcompat_v1_qrun_20261202/mlruns/711565139557465041/c9197dfcb75e4b2e85d77e5a76ece955/params/dataset.kwargs.segments.train",
+        "text": "[datetime.date(2008, 1, 1), datetime.date(2014, 12, 31)]"
+      }
+    },
+    {
+      "source": "remote_archive_targeted.log",
+      "record": {
+        "text_file": "/workspace/alstm_nativeact_v2.GvoSwm/fullcompat_v1_qrun_20261202/mlruns/711565139557465041/c9197dfcb75e4b2e85d77e5a76ece955/params/dataset.kwargs.segments.valid",
+        "text": "[datetime.date(2015, 1, 1), datetime.date(2016, 12, 31)]"
+      }
+    },
+    {
+      "source": "remote_archive_targeted.log",
+      "record": {
+        "text_file": "/workspace/alstm_nativeact_v2.GvoSwm/fullcompat_v1_qrun_20261202/mlruns/711565139557465041/c9197dfcb75e4b2e85d77e5a76ece955/params/dataset.kwargs.step_len",
+        "text": "20"
+      }
+    },
+    {
+      "source": "remote_archive_targeted.log",
+      "record": {
+        "text_file": "/workspace/alstm_nativeact_v2.GvoSwm/fullcompat_v1_qrun_20261202/mlruns/711565139557465041/c9197dfcb75e4b2e85d77e5a76ece955/params/dataset.module_path",
+        "text": "qlib.data.dataset"
+      }
+    },
+    {
+      "source": "remote_archive_targeted.log",
+      "record": {
+        "text_file": "/workspace/alstm_nativeact_v2.GvoSwm/fullcompat_v1_qrun_20261202/mlruns/711565139557465041/c9197dfcb75e4b2e85d77e5a76ece955/params/model.class",
+        "text": "ALSTM"
+      }
+    },
+    {
+      "source": "remote_archive_targeted.log",
+      "record": {
+        "text_file": "/workspace/alstm_nativeact_v2.GvoSwm/fullcompat_v1_qrun_20261202/mlruns/711565139557465041/c9197dfcb75e4b2e85d77e5a76ece955/params/model.kwargs.GPU",
+        "text": "npu:0"
+      }
+    },
+    {
+      "source": "remote_archive_targeted.log",
+      "record": {
+        "text_file": "/workspace/alstm_nativeact_v2.GvoSwm/fullcompat_v1_qrun_20261202/mlruns/711565139557465041/c9197dfcb75e4b2e85d77e5a76ece955/params/model.kwargs.batch_size",
+        "text": "800"
+      }
+    },
+    {
+      "source": "remote_archive_targeted.log",
+      "record": {
+        "text_file": "/workspace/alstm_nativeact_v2.GvoSwm/fullcompat_v1_qrun_20261202/mlruns/711565139557465041/c9197dfcb75e4b2e85d77e5a76ece955/params/model.kwargs.d_feat",
+        "text": "20"
+      }
+    },
+    {
+      "source": "remote_archive_targeted.log",
+      "record": {
+        "text_file": "/workspace/alstm_nativeact_v2.GvoSwm/fullcompat_v1_qrun_20261202/mlruns/711565139557465041/c9197dfcb75e4b2e85d77e5a76ece955/params/model.kwargs.dropout",
+        "text": "0.0"
+      }
+    },
+    {
+      "source": "remote_archive_targeted.log",
+      "record": {
+        "text_file": "/workspace/alstm_nativeact_v2.GvoSwm/fullcompat_v1_qrun_20261202/mlruns/711565139557465041/c9197dfcb75e4b2e85d77e5a76ece955/params/model.kwargs.early_stop",
+        "text": "10"
+      }
+    },
+    {
+      "source": "remote_archive_targeted.log",
+      "record": {
+        "text_file": "/workspace/alstm_nativeact_v2.GvoSwm/fullcompat_v1_qrun_20261202/mlruns/711565139557465041/c9197dfcb75e4b2e85d77e5a76ece955/params/model.kwargs.hidden_size",
+        "text": "64"
+      }
+    },
+    {
+      "source": "remote_archive_targeted.log",
+      "record": {
+        "text_file": "/workspace/alstm_nativeact_v2.GvoSwm/fullcompat_v1_qrun_20261202/mlruns/711565139557465041/c9197dfcb75e4b2e85d77e5a76ece955/params/model.kwargs.loss",
+        "text": "mse"
+      }
+    },
+    {
+      "source": "remote_archive_targeted.log",
+      "record": {
+        "text_file": "/workspace/alstm_nativeact_v2.GvoSwm/fullcompat_v1_qrun_20261202/mlruns/711565139557465041/c9197dfcb75e4b2e85d77e5a76ece955/params/model.kwargs.lr",
+        "text": "0.001"
+      }
+    },
+    {
+      "source": "remote_archive_targeted.log",
+      "record": {
+        "text_file": "/workspace/alstm_nativeact_v2.GvoSwm/fullcompat_v1_qrun_20261202/mlruns/711565139557465041/c9197dfcb75e4b2e85d77e5a76ece955/params/model.kwargs.metric",
+        "text": "loss"
+      }
+    },
+    {
+      "source": "remote_archive_targeted.log",
+      "record": {
+        "text_file": "/workspace/alstm_nativeact_v2.GvoSwm/fullcompat_v1_qrun_20261202/mlruns/711565139557465041/c9197dfcb75e4b2e85d77e5a76ece955/params/model.kwargs.n_epochs",
+        "text": "200"
+      }
+    },
+    {
+      "source": "remote_archive_targeted.log",
+      "record": {
+        "text_file": "/workspace/alstm_nativeact_v2.GvoSwm/fullcompat_v1_qrun_20261202/mlruns/711565139557465041/c9197dfcb75e4b2e85d77e5a76ece955/params/model.kwargs.n_jobs",
+        "text": "20"
+      }
+    },
+    {
+      "source": "remote_archive_targeted.log",
+      "record": {
+        "text_file": "/workspace/alstm_nativeact_v2.GvoSwm/fullcompat_v1_qrun_20261202/mlruns/711565139557465041/c9197dfcb75e4b2e85d77e5a76ece955/params/model.kwargs.num_layers",
+        "text": "2"
+      }
+    },
+    {
+      "source": "remote_archive_targeted.log",
+      "record": {
+        "text_file": "/workspace/alstm_nativeact_v2.GvoSwm/fullcompat_v1_qrun_20261202/mlruns/711565139557465041/c9197dfcb75e4b2e85d77e5a76ece955/params/model.kwargs.rnn_type",
+        "text": "GRU"
+      }
+    },
+    {
+      "source": "remote_archive_targeted.log",
+      "record": {
+        "text_file": "/workspace/alstm_nativeact_v2.GvoSwm/fullcompat_v1_qrun_20261202/mlruns/711565139557465041/c9197dfcb75e4b2e85d77e5a76ece955/params/model.kwargs.seed",
+        "text": "20261123"
+      }
+    },
+    {
+      "source": "remote_archive_targeted.log",
+      "record": {
+        "text_file": "/workspace/alstm_nativeact_v2.GvoSwm/fullcompat_v1_qrun_20261202/mlruns/711565139557465041/c9197dfcb75e4b2e85d77e5a76ece955/params/model.module_path",
+        "text": "qlib.contrib.model.pytorch_alstm_ts"
+      }
+    },
+    {
+      "source": "remote_archive_targeted.log",
+      "record": {
+        "text_file": "/workspace/alstm_nativeact_v2.GvoSwm/fullcompat_v1_qrun_20261202/mlruns/711565139557465041/c9197dfcb75e4b2e85d77e5a76ece955/params/record",
+        "text": "[{'class': 'SignalRecord', 'kwargs': {'dataset': '<DATASET>', 'model': '<MODEL>'}, 'module_path': 'qlib.workflow.record_temp'}, {'class': 'SigAnaRecord', 'kwargs': {'ana_long_short': False, 'ann_scaler': 252}, 'module_path': 'qlib.workflow.record_temp'}, {'class': 'PortAnaRecord', 'kwargs': {'config': {'backtest': {'account': 100000000, 'benchmark': 'SH000300', 'end_time': datetime.date(2020, 8, 1), 'exchange_kwargs': {'close_cost': 0.0015, 'deal_price': 'close', 'limit_threshold': 0.095, 'min_cost': 5, 'open_cost': 0.0005}, 'start_time': datetime.date(2017, 1, 1)}, 'strategy': {'class': 'TopkDropoutStrategy', 'kwargs': {'n_drop': 5, 'signal': '<PRED>', 'topk': 50}, 'module_path': 'qlib.contrib.strategy'}}}, 'module_path': 'qlib.workflow.record_temp'}]"
+      }
+    },
+    {
+      "source": "remote_archive_targeted.log",
+      "record": {
+        "file": "/workspace/alstm_nativeact_v2.GvoSwm/fullcompat_v1_qrun_20261202/mlruns/711565139557465041/c9197dfcb75e4b2e85d77e5a76ece955/artifacts/task",
+        "bytes": 2048,
+        "sha256": "b85109856131fc70e5a8bb38889f9480402feab2d82a6699b2cc25eb464bd569"
+      }
+    },
+    {
+      "source": "remote_archive_targeted.log",
+      "record": {
+        "file": "/workspace/alstm_nativeact_v2.GvoSwm/fullcompat_v1_qrun_20261202/mlruns/711565139557465041/c9197dfcb75e4b2e85d77e5a76ece955/artifacts/params.pkl",
+        "bytes": 668488,
+        "sha256": "36617e6c7994c07a1ef7865c22d555f7e8108e0490ba8f5e7b9621fdd835cdd8"
+      }
+    },
+    {
+      "source": "remote_archive_targeted.log",
+      "record": {
+        "file": "/workspace/alstm_nativeact_v2.GvoSwm/fullcompat_v1_qrun_20261202/mlruns/711565139557465041/c9197dfcb75e4b2e85d77e5a76ece955/artifacts/dataset",
+        "bytes": 85093,
+        "sha256": "192d4d27330d5fb8cc9be3bf58b91d29d9a9d1e29e98e5b32280254fac1754aa"
+      }
+    },
+    {
+      "source": "remote_archive_targeted.log",
+      "record": {
+        "file": "/workspace/alstm_nativeact_v2.GvoSwm/fullcompat_v1_qrun_20261202/mlruns/711565139557465041/c9197dfcb75e4b2e85d77e5a76ece955/artifacts/pred.pkl",
+        "bytes": 2123230,
+        "sha256": "915974fd86ce1e75d5abe3a9227d6d9c5d2939f03040e1a850c9bf51d97e8814"
+      }
+    },
+    {
+      "source": "remote_archive_targeted.log",
+      "record": {
+        "file": "/workspace/alstm_nativeact_v2.GvoSwm/fullcompat_v1_qrun_20261202/mlruns/711565139557465041/c9197dfcb75e4b2e85d77e5a76ece955/artifacts/label.pkl",
+        "bytes": 2123277,
+        "sha256": "88b596ac89cd997ce5dbf8e968d565b1f853f4a786b7048984cafee0639944b6"
+      }
+    },
+    {
+      "source": "remote_archive_targeted.log",
+      "record": {
+        "file": "/workspace/alstm_nativeact_v2.GvoSwm/fullcompat_v1_qrun_20261202/mlruns/711565139557465041/c9197dfcb75e4b2e85d77e5a76ece955/artifacts/config",
+        "bytes": 757701,
+        "sha256": "2dc406b87352d97b6ccfd6659d90abcd356438eda5a0d2ebdbd0e5aa65f95e48"
+      }
+    },
+    {
+      "source": "remote_archive_targeted.log",
+      "record": {
+        "file": "/workspace/alstm_nativeact_v2.GvoSwm/fullcompat_v1_qrun_20261202/mlruns/711565139557465041/c9197dfcb75e4b2e85d77e5a76ece955/artifacts/sig_analysis/ic.pkl",
+        "bytes": 21835,
+        "sha256": "b71d35b6605138b4ce175fc022eddce25d32c9c8945bfcd0370dbd3d4fd59638"
+      }
+    },
+    {
+      "source": "remote_archive_targeted.log",
+      "record": {
+        "file": "/workspace/alstm_nativeact_v2.GvoSwm/fullcompat_v1_qrun_20261202/mlruns/711565139557465041/c9197dfcb75e4b2e85d77e5a76ece955/artifacts/sig_analysis/ric.pkl",
+        "bytes": 21835,
+        "sha256": "25ededb257b5c1ae70519eac78c8d689a2d6b0577ef23fd05de9e82af07dfb73"
+      }
+    },
+    {
+      "source": "remote_archive_targeted.log",
+      "record": {
+        "file": "/workspace/alstm_nativeact_v2.GvoSwm/fullcompat_v1_qrun_20261202/mlruns/711565139557465041/c9197dfcb75e4b2e85d77e5a76ece955/artifacts/portfolio_analysis/report_normal_1day.pkl",
+        "bytes": 67741,
+        "sha256": "2f4f3528b449dabff7597773a59d52983f79df77bbffa9dbe055eeb3ad64fc74"
+      }
+    },
+    {
+      "source": "remote_archive_targeted.log",
+      "record": {
+        "file": "/workspace/alstm_nativeact_v2.GvoSwm/fullcompat_v1_qrun_20261202/mlruns/711565139557465041/c9197dfcb75e4b2e85d77e5a76ece955/artifacts/portfolio_analysis/positions_normal_1day.pkl",
+        "bytes": 3567163,
+        "sha256": "b31e200c97472252567de514746bf2f0299cef60d282ac6afd5905cc5f8bb19c"
+      }
+    },
+    {
+      "source": "remote_archive_targeted.log",
+      "record": {
+        "file": "/workspace/alstm_nativeact_v2.GvoSwm/fullcompat_v1_qrun_20261202/mlruns/711565139557465041/c9197dfcb75e4b2e85d77e5a76ece955/artifacts/portfolio_analysis/indicators_normal_1day.pkl",
+        "bytes": 49878,
+        "sha256": "0326141606bbc412fa568d8fb50a5e222641fd2ebbc9b8b6631636489e755bbd"
+      }
+    },
+    {
+      "source": "remote_archive_targeted.log",
+      "record": {
+        "file": "/workspace/alstm_nativeact_v2.GvoSwm/fullcompat_v1_qrun_20261202/mlruns/711565139557465041/c9197dfcb75e4b2e85d77e5a76ece955/artifacts/portfolio_analysis/indicators_normal_1day_obj.pkl",
+        "bytes": 8275356,
+        "sha256": "3c1133ef840c31c619057ef31575777dae49ed12d29b392467c80b7f476bc6ca"
+      }
+    },
+    {
+      "source": "remote_archive_targeted.log",
+      "record": {
+        "file": "/workspace/alstm_nativeact_v2.GvoSwm/fullcompat_v1_qrun_20261202/mlruns/711565139557465041/c9197dfcb75e4b2e85d77e5a76ece955/artifacts/portfolio_analysis/port_analysis_1day.pkl",
+        "bytes": 1091,
+        "sha256": "67844305a0649cc8731a42c338b31255074efe12c86145883f63e08320ebaf28"
+      }
+    },
+    {
+      "source": "remote_archive_targeted.log",
+      "record": {
+        "file": "/workspace/alstm_nativeact_v2.GvoSwm/fullcompat_v1_qrun_20261202/mlruns/711565139557465041/c9197dfcb75e4b2e85d77e5a76ece955/artifacts/portfolio_analysis/indicator_analysis_1day.pkl",
+        "bytes": 663,
+        "sha256": "73f37569140848d805bf987555bbdc8d2f75a00b1227d1218cb1dcf124b75048"
+      }
+    },
+    {
+      "source": "remote_archive_targeted.log",
+      "record": {
+        "text_file": "/workspace/alstm_nativeact_v2.GvoSwm/fullcompat_v1_qrun_20261202/mlruns/711565139557465041/c9197dfcb75e4b2e85d77e5a76ece955/tags/mlflow.user",
+        "text": "root"
+      }
+    },
+    {
+      "source": "remote_archive_targeted.log",
+      "record": {
+        "text_file": "/workspace/alstm_nativeact_v2.GvoSwm/fullcompat_v1_qrun_20261202/mlruns/711565139557465041/c9197dfcb75e4b2e85d77e5a76ece955/tags/mlflow.source.name",
+        "text": "qrun"
+      }
+    },
+    {
+      "source": "remote_archive_targeted.log",
+      "record": {
+        "text_file": "/workspace/alstm_nativeact_v2.GvoSwm/fullcompat_v1_qrun_20261202/mlruns/711565139557465041/c9197dfcb75e4b2e85d77e5a76ece955/tags/mlflow.source.type",
+        "text": "LOCAL"
+      }
+    },
+    {
+      "source": "remote_archive_targeted.log",
+      "record": {
+        "text_file": "/workspace/alstm_nativeact_v2.GvoSwm/fullcompat_v1_qrun_20261202/mlruns/711565139557465041/c9197dfcb75e4b2e85d77e5a76ece955/tags/mlflow.runName",
+        "text": "mlflow_recorder"
+      }
+    },
+    {
+      "source": "remote_archive_targeted.log",
+      "record": {
+        "text_file": "/workspace/alstm_nativeact_v2.GvoSwm/fullcompat_v1_qrun_20261202/mlruns/711565139557465041/c9197dfcb75e4b2e85d77e5a76ece955/tags/hostname",
+        "text": "9af35600db3a"
+      }
+    },
+    {
+      "source": "remote_archive_targeted.log",
+      "record": {
+        "existing_text_file": "/workspace/alstm_nativeact_v2.GvoSwm/fullcompat_v1_qrun_20261202/source.sha256",
+        "sha256": "7dd8cd51eecaa7e369471add02b483952f661ad946b54555aea916ec5eeecac4",
+        "text": "77a40bac10e9a0c448a326a18a3aad8aff9b4b9863baac869e379722fdc065e9  collect.py\n32a6852c910a0419294b509eab5789a5e6dd320eb3fd8056f4aab6e0b66837e2  collect_metrics_cpu.py\n36de0397a4bcc0c418626f508eb05af73776164066e5760bd7a27a4ab22748fe  first_layer.py\n38b6f96b0e6fc2ae65a922715092121839886c6faaf47d6a18029f20daac9072  identity.py\n4e3878997386dce8daa31451c4c26cdd0fd5a284066be7139480bebc94d3b0e5  l1_input_rna.py\n8886c22fecc3483e86b5dc794412470103b08b5b00f4600eb9521c071b4be32b  launch.sh\n7e78cb6c480ec2748a311c2d23092310a556338e3e6c25b5d9cfceb59d2d1521  linked_layer.py\n43e8a386b6723d980d27625ac8f11d6ccc8ce2125a4dc9336ea5eed4215c2b6c  mature_l1_dw.py\n818a1a47c1d776b461f02412c238f7f0fc151431ddcccbc580dbef5ec409a90a  run.py\n"
+      }
+    },
+    {
+      "source": "remote_archive_targeted.log",
+      "record": {
+        "existing_text_file": "/workspace/alstm_nativeact_v2.GvoSwm/fullcompat_v1_qrun_20261202/launch.sh",
+        "sha256": "8886c22fecc3483e86b5dc794412470103b08b5b00f4600eb9521c071b4be32b",
+        "text": "#!/usr/bin/env bash\nset -eo pipefail\ntest \"${MODEL_DEVICE_QUEUE_OWNER:-}\" = ALSTM\nsource /usr/local/Ascend/cann-9.1.0/set_env.sh >/dev/null\nexport PYTHONPATH=/workspace/qlib_alstm_github_1902eb3 PYTHONHASHSEED=0 PYTHONDONTWRITEBYTECODE=1\npy=/usr/local/python3.12.13/bin/python3.12\nmkdir once\nexec /usr/bin/time -f '%e' -o seconds \"$py\" -u run.py >qrun.log 2>&1\n\n"
+      }
+    },
+    {
+      "source": "remote_archive_targeted.log",
+      "record": {
+        "existing_text_file": "/workspace/alstm_nativeact_v2.GvoSwm/fullcompat_v1_qrun_20261202/identity.py",
+        "sha256": "38b6f96b0e6fc2ae65a922715092121839886c6faaf47d6a18029f20daac9072",
+        "text": "\"\"\"Content-addressed identity for a shared FP32/H64 GRU cell package.\"\"\"\nimport hashlib\nimport json\nfrom pathlib import Path\nimport re\n\nSHA = re.compile(r'[0-9a-f]{64}')\n\n\ndef digest(path):\n    return hashlib.sha256(path.read_bytes()).hexdigest()\n\n\ndef fail_if(condition, message):\n    if condition:\n        raise ValueError(message)\n\n\ndef read_revision(path, expected_sha):\n    fail_if(not SHA.fullmatch(expected_sha) or digest(path) != expected_sha,\n            'revision manifest SHA mismatch')\n    data = json.loads(path.read_text())\n    fail_if(data.get('schema') != 1 or data.get('scope') != 'aten-gru-cell-fp32-h64',\n            'unsupported revision contract')\n    fail_if(not re.fullmatch(r'[A-Za-z0-9][A-Za-z0-9._-]{0,63}', data['version']),\n            'invalid version')\n    fail_if(data.get('implementation') not in {\n        'manual-ascendc', 'cannbot-assisted', 'cannbot-generated', 'cannbot-tuned'\n    }, 'implementation origin missing')\n    for field in ('changed_mechanism','native_evidence','execution_evidence','unknown'):\n        fail_if(not isinstance(data.get(field), str) or not data[field].strip(), f'missing {field}')\n    wrapper = data.get('wrapper')\n    files = data['files']\n    fail_if(wrapper not in files or Path(wrapper).suffix != '.py', 'wrapper identity missing')\n    fail_if(not any(Path(name).suffix=='.so' for name in files), 'shared library identity missing')\n    root = path.resolve().parent\n    for name, checksum in files.items():\n        component = root / name\n        fail_if(Path(name).name!=name or component.is_symlink() or\n                component.suffix not in ('.py','.so','.asc','.cpp','.h') or\n                not SHA.fullmatch(checksum) or digest(component)!=checksum,\n                f'unverified revision file: {name}')\n    # Reject undeclared runtime code, including Python import shadowing files.\n    actual = {p.name for p in root.iterdir() if p.name != path.name}\n    fail_if(actual != set(files), 'revision directory has undeclared files')\n    return data\n"
+      }
+    },
+    {
+      "source": "remote_archive_targeted.log",
+      "record": {
+        "existing_text_file": "/workspace/alstm_nativeact_v2.GvoSwm/fullcompat_v1_qrun_20261202/run.py",
+        "sha256": "818a1a47c1d776b461f02412c238f7f0fc151431ddcccbc580dbef5ec409a90a",
+        "text": "import hashlib,json,sys,time\nfrom collections import Counter\nfrom pathlib import Path\nimport torch,torch_npu\nfrom torch.nn import functional as F\nfrom qlib.cli import run as cli\nfrom qlib.contrib.model import npu_rnn,pytorch_alstm_ts as mod\nfrom qlib.utils import init_instance_by_config\nfrom torch.utils.data import DataLoader\nsha=lambda b:hashlib.sha256(b).hexdigest()\ncfg=Path('/workspace/alstm_B_five_20261125/seeded.yaml')\nassert sha(cfg.read_bytes())=='5d3cace4c247e74e5bca0c10f18effba0b5472cad6cca0effb36145badc6c601'\nassert sha(Path(mod.__file__).read_bytes())=='24a7f59fbe7c97e006b06bc9fc3628c3197c30abc2073fdbf076d0435680c897'\nassert not torch.npu.matmul.allow_hf32\ncalls=Counter()\nphase=\"evaluation\"\nfrom types import FunctionType, SimpleNamespace\nfrom contextlib import ExitStack\nfrom first_layer import input_projection_only\nfrom torch.utils.data import BatchSampler, RandomSampler\nimport os\nimport importlib.util\nfrom identity import read_revision\nfrom linked_layer import run_layer\nfull_roles=[]\nassert os.environ.get('MODEL_DEVICE_QUEUE_OWNER') == 'ALSTM'\nmanifest = Path('release/manifest.json')\nrevision = read_revision(manifest, '73f039b518dcf61f3e7413acb9b70ceea4f3740b66ce470322cb0de9537852ce')\nspec = importlib.util.spec_from_file_location('native_act_v2', manifest.resolve().parent / revision['wrapper'])\ncell = importlib.util.module_from_spec(spec)\nspec.loader.exec_module(cell)\nassert sha(Path(npu_rnn.__file__).read_bytes()) == 'c7ea94b3293ea04b390befa15f86eac1ee13ad0f381879ba021a63c59f4610eb'\nprint('NATIVEACT_MANIFEST',sha(manifest.read_bytes()),flush=True)\n\nassert sha(Path('first_layer.py').read_bytes())=='36de0397a4bcc0c418626f508eb05af73776164066e5760bd7a27a4ab22748fe'\nprint('SOURCE',sha(Path(__file__).read_bytes()),sha(Path(npu_rnn.__file__).read_bytes()),flush=True)\nstack=ExitStack()\nlinear=F.linear\nsampler_iter=BatchSampler.__iter__\ndef audited_order(sampler):\n    observe=isinstance(sampler.sampler,RandomSampler) and len(sampler)==614\n    if not observe:\n        yield from sampler_iter(sampler)\n        return\n    import numpy as np\n    h=hashlib.sha256()\n    for batch in sampler_iter(sampler):\n        h.update(np.asarray(batch,dtype='<i8').tobytes())\n        yield batch\n    print('TRAIN_ORDER',h.hexdigest(),flush=True)\nBatchSampler.__iter__=audited_order\norig=mod.ALSTM.train_epoch\ntest_epoch = mod.ALSTM.test_epoch\neval_count = 0\ndef measure_mse(model, loader):\n    global eval_count\n    started=time.monotonic()\n    loss, score = test_epoch(model,loader)\n    print(\"FULL_PHASE_TIME\",json.dumps(dict(phase=(\"train_eval\",\"valid_eval\")[eval_count%2],epoch=eval_count//2,seconds=time.monotonic()-started)),flush=True)\n    print('NATIVEACT_MSE',json.dumps(dict(epoch=eval_count//2, split=('train','valid')[eval_count%2],\n          loss=repr(float(loss)), mse=repr(-float(score)))),flush=True)\n    eval_count += 1\n    return loss,score\nmod.ALSTM.test_epoch = measure_mse\nstack.callback(setattr,mod.ALSTM,'test_epoch',test_epoch)\ndef train_stage(m,loader):\n    global phase\n    assert phase==\"evaluation\" and not torch.npu.matmul.allow_hf32\n    phase=\"training\"\n    def scoped_batches():\n        for batch in loader:\n            assert not full_roles\n            try:\n                yield batch\n                assert len(full_roles)==2 and all(r.output is not None for r in full_roles)\n            finally:\n                for role in full_roles: role.close()\n                full_roles.clear()\n    started=time.monotonic()\n    try: return orig(m,scoped_batches())\n    finally:\n        print(\"FULL_PHASE_TIME\",json.dumps(dict(phase=\"train\",epoch=eval_count//2,seconds=time.monotonic()-started)),flush=True)\n        phase=\"evaluation\"\n        assert not torch.npu.matmul.allow_hf32\n\ndef first(m,loader):\n    net=m.ALSTM_model\n    parts={k:{n:[str(v.dtype),list(v.shape),sha(v.detach().cpu().contiguous().numpy().tobytes())] for n,v in seq} for k,seq in [('parameters',net.named_parameters()),('buffers',net.named_buffers())]}\n    assert sha(json.dumps(parts,sort_keys=True).encode())=='2f5d7fa4f1522821ee8280d14c333038ae90bcb6137431a961d1726cb926a4c3'\n    assert m.seed==20261123 and type(m.train_optimizer) is torch.optim.Adam and not m.train_optimizer.state\n    assert isinstance(net.rnn,torch.nn.GRU) and net.rnn.num_layers==2 and m.pred_batch_size==16000\n    assert all(p.requires_grad for p in net.parameters())\n    names={id(getattr(net.rnn,f'weight_{kind}_l{i}')):f'L{i}.{kind}' for kind in ('ih','hh') for i in range(2)}\n    def observed(x,w,b=None):\n        name=names.get(id(w),'other')\n        assert bool(torch.npu.matmul.allow_hf32)==(name=='L0.ih'), (name,phase)\n        calls[(name,torch.is_grad_enabled(),len(x))]+=1\n        calls[(phase,name,bool(torch.npu.matmul.allow_hf32))]+=1\n        return linear(x,w,b)\n    F.linear=observed\n    stack.callback(setattr,F,'linear',linear)\n    native=npu_rnn.gru_layer_forward\n    stack.enter_context(input_projection_only(npu_rnn,net.rnn,torch.npu.matmul))\n    l0_dispatch=npu_rnn.gru_layer_forward\n    fused_calls=Counter()\n    def fused(x,wi,wh,bi,bh):\n        assert x.device.type=='npu' and phase=='training' and torch.is_grad_enabled()\n        label=names[id(wi)]\n        assert not torch.npu.matmul.allow_hf32\n        if wi is net.rnn.weight_ih_l1:\n            assert not full_roles\n            calls[('L1.ih',True,len(x))]+=1\n            calls[('training','L1.ih',False)]+=1\n            result=run_layer(x,wi,wh,bi,bh,cell=cell.AlignedGRUCell.apply,roles=full_roles)\n            fused_calls[label]+=1\n            return result\n        assert wi is net.rnn.weight_ih_l0\n        try:\n            torch.npu.matmul.allow_hf32=True\n            projected=F.linear(x,wi)\n        finally: torch.npu.matmul.allow_hf32=False\n        h=x.new_zeros(x.shape[0],wh.shape[1])\n        seq=[]\n        for gates in projected.unbind(1):\n            h=cell.AlignedGRUCell.apply(gates,F.linear(h,wh),h,bi,bh)\n            seq.append(h)\n        fused_calls[label]+=1\n        return torch.stack(seq,dim=1)\n    def stage_dispatch(x,wi,wh,bi,bh):\n        return (fused if phase=='training' else l0_dispatch)(x,wi,wh,bi,bh)\n    npu_rnn.gru_layer_forward=stage_dispatch\n    stack.callback(setattr,npu_rnn,'gru_layer_forward',l0_dispatch)\n    def backward_flag(grad):\n        assert not torch.npu.matmul.allow_hf32\n    handles=[p.register_hook(backward_flag) for p in net.parameters()]\n    for handle in handles: stack.callback(handle.remove)\n    def batches():\n        for i,b in enumerate(loader):\n            if i==0:\n                assert [sha(v.contiguous().numpy().tobytes()) for v in b]==['4f017d79509eebe650c60dc35d298c77011071359d4a8903520184f8ae107400','e6b8b8a54e4eff0e6eac5d5ba655608355c51ab266ca8247c9c31f27b5a08c5c']\n            yield b\n            if i==0:\n                assert len(m.train_optimizer.state)==15 and calls[('L0.ih',True,800)]==1 and calls[('training','L1.ih',False)]==1 and fused_calls=={'L0.ih':1,'L1.ih':1} and not torch.npu.matmul.allow_hf32\n                assert all(v.grad is not None and torch.isfinite(v.grad).all() for v in net.parameters())\n                print('FIRST_UPDATE_VERIFIED FUSED_LAYERS',dict(fused_calls),'PARAMETERS',len(m.train_optimizer.state),flush=True)\n    mod.ALSTM.train_epoch=train_stage\n    return train_stage(m,batches())\nmod.ALSTM.train_epoch=first\nsys.argv=['qrun',str(cfg)]\npublish=npu_rnn.gru_layer_forward\nwith stack:\n    cli.run()\nassert npu_rnn.gru_layer_forward is publish and F.linear is linear and not torch.npu.matmul.allow_hf32\nfor name,per in [('L0.ih',1),('L0.hh',20),('L1.ih',1),('L1.hh',20),('other',4)]:\n    assert calls[(name,False,16000)]==16*per and calls[(name,False,5207)]==per\nassert calls[('training','L1.ih',False)]>0 and calls[('evaluation','L1.ih',False)]>0\nassert not calls[('evaluation','L1.ih',True)] and not calls[('training','L1.ih',True)]\nprint('COVERAGE',calls,'PEAK_BYTES',torch.npu.max_memory_allocated(),flush=True)\n"
+      }
+    },
+    {
+      "source": "remote_archive_targeted.log",
+      "record": {
+        "existing_text_file": "/workspace/alstm_nativeact_v2.GvoSwm/fullcompat_v1_qrun_20261202/qrun.log",
+        "sha256": "2d69ee6e5a07146a2f4a9448d0cb7b380fc74e05890388262571e17d00bf5b3b",
+        "text": "[79917:MainThread](2026-12-02 03:28:15,213) INFO - qlib.Initialization - [config.py:478] - default_conf: client.\n[79917:MainThread](2026-12-02 03:28:15,215) INFO - qlib.Initialization - [__init__.py:82] - qlib successfully initialized based on client settings.\n[79917:MainThread](2026-12-02 03:28:15,215) INFO - qlib.Initialization - [__init__.py:84] - data_path={'__DEFAULT_FREQ': PosixPath('/root/.qlib/qlib_data/cn_data')}\nn_epochs : 200\ndevice : npu:0\nseed : 20261123\n[79917:MainThread](2026-12-02 03:28:28,875) INFO - qlib.timer - [log.py:127] - Time cost: 11.515s | Loading data Done\n[79917:MainThread](2026-12-02 03:28:30,867) INFO - qlib.ALSTM - [pytorch_alstm_ts.py:269] - Epoch0:\nFULL_PHASE_TIME {\"phase\": \"train\", \"epoch\": 0, \"seconds\": 24.830712761729956}\nFULL_PHASE_TIME {\"phase\": \"train_eval\", \"epoch\": 0, \"seconds\": 7.153948632068932}\nNATIVEACT_MSE {\"epoch\": 0, \"split\": \"train\", \"loss\": \"0.992361098002308\", \"mse\": \"0.992361098002308\"}\nFULL_PHASE_TIME {\"phase\": \"valid_eval\", \"epoch\": 0, \"seconds\": 2.6881812643259764}\nNATIVEACT_MSE {\"epoch\": 0, \"split\": \"valid\", \"loss\": \"0.9950129228584108\", \"mse\": \"0.9950129228584108\"}\n  if self.device.type != 'cpu':\n[79917:MainThread](2026-12-02 03:29:05,547) INFO - qlib.ALSTM - [pytorch_alstm_ts.py:269] - Epoch1:\nFULL_PHASE_TIME {\"phase\": \"train\", \"epoch\": 1, \"seconds\": 24.574251207523048}\nFULL_PHASE_TIME {\"phase\": \"train_eval\", \"epoch\": 1, \"seconds\": 7.13729199860245}\nNATIVEACT_MSE {\"epoch\": 1, \"split\": \"train\", \"loss\": \"0.988057781904953\", \"mse\": \"0.988057781904953\"}\nFULL_PHASE_TIME {\"phase\": \"valid_eval\", \"epoch\": 1, \"seconds\": 2.5102646509185433}\nNATIVEACT_MSE {\"epoch\": 1, \"split\": \"valid\", \"loss\": \"0.9943838390672964\", \"mse\": \"0.9943838390672964\"}\n[79917:MainThread](2026-12-02 03:29:39,773) INFO - qlib.ALSTM - [pytorch_alstm_ts.py:269] - Epoch2:\nFULL_PHASE_TIME {\"phase\": \"train\", \"epoch\": 2, \"seconds\": 24.500845621339977}\nFULL_PHASE_TIME {\"phase\": \"train_eval\", \"epoch\": 2, \"seconds\": 7.179820466786623}\nNATIVEACT_MSE {\"epoch\": 2, \"split\": \"train\", \"loss\": \"0.9837097757903096\", \"mse\": \"0.9837097757903096\"}\nFULL_PHASE_TIME {\"phase\": \"valid_eval\", \"epoch\": 2, \"seconds\": 2.497014069929719}\nNATIVEACT_MSE {\"epoch\": 2, \"split\": \"valid\", \"loss\": \"0.9931164877559441\", \"mse\": \"0.9931164877559441\"}\n[79917:MainThread](2026-12-02 03:30:13,955) INFO - qlib.ALSTM - [pytorch_alstm_ts.py:269] - Epoch3:\nFULL_PHASE_TIME {\"phase\": \"train\", \"epoch\": 3, \"seconds\": 24.505577582865953}\nFULL_PHASE_TIME {\"phase\": \"train_eval\", \"epoch\": 3, \"seconds\": 7.256504985503852}\nNATIVEACT_MSE {\"epoch\": 3, \"split\": \"train\", \"loss\": \"0.9802614566227745\", \"mse\": \"0.9802614566227745\"}\nFULL_PHASE_TIME {\"phase\": \"valid_eval\", \"epoch\": 3, \"seconds\": 2.5241968631744385}\nNATIVEACT_MSE {\"epoch\": 3, \"split\": \"valid\", \"loss\": \"0.9983343546336632\", \"mse\": \"0.9983343546336632\"}\n[79917:MainThread](2026-12-02 03:30:48,244) INFO - qlib.ALSTM - [pytorch_alstm_ts.py:269] - Epoch4:\nFULL_PHASE_TIME {\"phase\": \"train\", \"epoch\": 4, \"seconds\": 24.48235929105431}\nFULL_PHASE_TIME {\"phase\": \"train_eval\", \"epoch\": 4, \"seconds\": 7.180803711526096}\nNATIVEACT_MSE {\"epoch\": 4, \"split\": \"train\", \"loss\": \"0.9760124073333808\", \"mse\": \"0.9760124073333808\"}\nFULL_PHASE_TIME {\"phase\": \"valid_eval\", \"epoch\": 4, \"seconds\": 2.697827534750104}\nNATIVEACT_MSE {\"epoch\": 4, \"split\": \"valid\", \"loss\": \"0.9977922663903809\", \"mse\": \"0.9977922663903809\"}\n[79917:MainThread](2026-12-02 03:31:22,608) INFO - qlib.ALSTM - [pytorch_alstm_ts.py:269] - Epoch5:\nFULL_PHASE_TIME {\"phase\": \"train\", \"epoch\": 5, \"seconds\": 24.591284645721316}\nFULL_PHASE_TIME {\"phase\": \"train_eval\", \"epoch\": 5, \"seconds\": 7.269967082887888}\nNATIVEACT_MSE {\"epoch\": 5, \"split\": \"train\", \"loss\": \"0.9700047111204776\", \"mse\": \"0.9700047111204776\"}\nFULL_PHASE_TIME {\"phase\": \"valid_eval\", \"epoch\": 5, \"seconds\": 2.6057225186377764}\nNATIVEACT_MSE {\"epoch\": 5, \"split\": \"valid\", \"loss\": \"1.0003538287952884\", \"mse\": \"1.0003538287952884\"}\n[79917:MainThread](2026-12-02 03:31:57,079) INFO - qlib.ALSTM - [pytorch_alstm_ts.py:269] - Epoch6:\nFULL_PHASE_TIME {\"phase\": \"train\", \"epoch\": 6, \"seconds\": 24.841916751116514}\nFULL_PHASE_TIME {\"phase\": \"train_eval\", \"epoch\": 6, \"seconds\": 7.270556136965752}\nNATIVEACT_MSE {\"epoch\": 6, \"split\": \"train\", \"loss\": \"0.9646568991390182\", \"mse\": \"0.9646568991390182\"}\nFULL_PHASE_TIME {\"phase\": \"valid_eval\", \"epoch\": 6, \"seconds\": 2.66014975681901}\nNATIVEACT_MSE {\"epoch\": 6, \"split\": \"valid\", \"loss\": \"1.005881945366591\", \"mse\": \"1.005881945366591\"}\n[79917:MainThread](2026-12-02 03:32:31,854) INFO - qlib.ALSTM - [pytorch_alstm_ts.py:269] - Epoch7:\nFULL_PHASE_TIME {\"phase\": \"train\", \"epoch\": 7, \"seconds\": 24.716721434146166}\nFULL_PHASE_TIME {\"phase\": \"train_eval\", \"epoch\": 7, \"seconds\": 7.159748015925288}\nNATIVEACT_MSE {\"epoch\": 7, \"split\": \"train\", \"loss\": \"0.9584248696126307\", \"mse\": \"0.9584248696126307\"}\nFULL_PHASE_TIME {\"phase\": \"valid_eval\", \"epoch\": 7, \"seconds\": 2.5192449800670147}\nNATIVEACT_MSE {\"epoch\": 7, \"split\": \"valid\", \"loss\": \"1.0082287452816552\", \"mse\": \"1.0082287452816552\"}\n[79917:MainThread](2026-12-02 03:33:06,253) INFO - qlib.ALSTM - [pytorch_alstm_ts.py:269] - Epoch8:\nFULL_PHASE_TIME {\"phase\": \"train\", \"epoch\": 8, \"seconds\": 24.54669261071831}\nFULL_PHASE_TIME {\"phase\": \"train_eval\", \"epoch\": 8, \"seconds\": 7.286663635633886}\nNATIVEACT_MSE {\"epoch\": 8, \"split\": \"train\", \"loss\": \"0.9500881639247628\", \"mse\": \"0.9500881639247628\"}\nFULL_PHASE_TIME {\"phase\": \"valid_eval\", \"epoch\": 8, \"seconds\": 2.4715719586238265}\nNATIVEACT_MSE {\"epoch\": 8, \"split\": \"valid\", \"loss\": \"1.014869358369738\", \"mse\": \"1.014869358369738\"}\n[79917:MainThread](2026-12-02 03:33:40,561) INFO - qlib.ALSTM - [pytorch_alstm_ts.py:269] - Epoch9:\nFULL_PHASE_TIME {\"phase\": \"train\", \"epoch\": 9, \"seconds\": 24.752905919216573}\nFULL_PHASE_TIME {\"phase\": \"train_eval\", \"epoch\": 9, \"seconds\": 7.175845240242779}\nNATIVEACT_MSE {\"epoch\": 9, \"split\": \"train\", \"loss\": \"0.9434050991956515\", \"mse\": \"0.9434050991956515\"}\nFULL_PHASE_TIME {\"phase\": \"valid_eval\", \"epoch\": 9, \"seconds\": 2.480912160128355}\nNATIVEACT_MSE {\"epoch\": 9, \"split\": \"valid\", \"loss\": \"1.02113426871435\", \"mse\": \"1.02113426871435\"}\n[79917:MainThread](2026-12-02 03:34:14,974) INFO - qlib.ALSTM - [pytorch_alstm_ts.py:269] - Epoch10:\nFULL_PHASE_TIME {\"phase\": \"train\", \"epoch\": 10, \"seconds\": 24.610013448633254}\nFULL_PHASE_TIME {\"phase\": \"train_eval\", \"epoch\": 10, \"seconds\": 7.145385408774018}\nNATIVEACT_MSE {\"epoch\": 10, \"split\": \"train\", \"loss\": \"0.9362180082409067\", \"mse\": \"0.9362180082409067\"}\nFULL_PHASE_TIME {\"phase\": \"valid_eval\", \"epoch\": 10, \"seconds\": 2.522735819220543}\nNATIVEACT_MSE {\"epoch\": 10, \"split\": \"valid\", \"loss\": \"1.030079287913566\", \"mse\": \"1.030079287913566\"}\n[79917:MainThread](2026-12-02 03:34:49,255) INFO - qlib.ALSTM - [pytorch_alstm_ts.py:269] - Epoch11:\nFULL_PHASE_TIME {\"phase\": \"train\", \"epoch\": 11, \"seconds\": 24.660495705902576}\nFULL_PHASE_TIME {\"phase\": \"train_eval\", \"epoch\": 11, \"seconds\": 7.354023115709424}\nNATIVEACT_MSE {\"epoch\": 11, \"split\": \"train\", \"loss\": \"0.9292001906473282\", \"mse\": \"0.9292001906473282\"}\nFULL_PHASE_TIME {\"phase\": \"valid_eval\", \"epoch\": 11, \"seconds\": 2.668357627466321}\nNATIVEACT_MSE {\"epoch\": 11, \"split\": \"valid\", \"loss\": \"1.0303466986043892\", \"mse\": \"1.0303466986043892\"}\n[79917:MainThread](2026-12-02 03:35:23,941) INFO - qlib.ALSTM - [pytorch_alstm_ts.py:269] - Epoch12:\nFULL_PHASE_TIME {\"phase\": \"train\", \"epoch\": 12, \"seconds\": 24.56305275671184}\nFULL_PHASE_TIME {\"phase\": \"train_eval\", \"epoch\": 12, \"seconds\": 7.170552555471659}\nNATIVEACT_MSE {\"epoch\": 12, \"split\": \"train\", \"loss\": \"0.9205835412460571\", \"mse\": \"0.9205835412460571\"}\nFULL_PHASE_TIME {\"phase\": \"valid_eval\", \"epoch\": 12, \"seconds\": 2.6367978947237134}\nNATIVEACT_MSE {\"epoch\": 12, \"split\": \"valid\", \"loss\": \"1.0402174868290954\", \"mse\": \"1.0402174868290954\"}\n[79917:MainThread](2026-12-02 03:35:58,314) INFO - qlib.ALSTM - [pytorch_alstm_ts.py:290] - best score: -0.993116 @ 2\n('Warning: torch.save with \"_use_new_zipfile_serialization = False\" is not recommended for npu tensor, which may bring unexpected errors and hopefully set \"_use_new_zipfile_serialization = True\"', 'if it is necessary to use this, please convert the npu tensor to cpu tensor for saving')\n[79917:MainThread](2026-12-02 03:35:58,340) INFO - qlib.fill_placeholder - [__init__.py:857] - <PRED> lookes like a placeholder, but it can't match to any given values\n[79917:MainThread](2026-12-02 03:35:59,270) INFO - qlib.workflow - [record_temp.py:204] - Signal record 'pred.pkl' has been saved as the artifact of the Experiment 711565139557465041\n'The following are prediction results of the ALSTM model.'\nDownloading artifacts:   0%|          | 0/1 [00:00<?, ?it/s]\nDownloading artifacts:   0%|          | 0/1 [00:00<?, ?it/s]\nDownloading artifacts:   0%|          | 0/1 [00:00<?, ?it/s]\nDownloading artifacts: 100%|██████████| 1/1 [00:00<00:00, 1091.98it/s]\nDownloading artifacts: 100%|██████████| 1/1 [00:00<00:00, 1014.59it/s]\nDownloading artifacts:   0%|          | 0/1 [00:00<?, ?it/s]\nDownloading artifacts:   0%|          | 0/1 [00:00<?, ?it/s]\nDownloading artifacts:   0%|          | 0/1 [00:00<?, ?it/s]\nDownloading artifacts: 100%|██████████| 1/1 [00:00<00:00, 1043.62it/s]\nDownloading artifacts: 100%|██████████| 1/1 [00:00<00:00, 975.42it/s] \nDownloading artifacts:   0%|          | 0/1 [00:00<?, ?it/s]\nDownloading artifacts:   0%|          | 0/1 [00:00<?, ?it/s]\nDownloading artifacts:   0%|          | 0/1 [00:00<?, ?it/s]\nDownloading artifacts: 100%|██████████| 1/1 [00:00<00:00, 1707.78it/s]\nDownloading artifacts: 100%|██████████| 1/1 [00:00<00:00, 1545.43it/s]\n[79917:MainThread](2026-12-02 03:36:26,739) INFO - qlib.workflow - [record_temp.py:527] - Portfolio analysis record 'port_analysis_1day.pkl' has been saved as the artifact of the Experiment 711565139557465041\n[79917:MainThread](2026-12-02 03:36:26,744) INFO - qlib.workflow - [record_temp.py:552] - Indicator analysis record 'indicator_analysis_1day.pkl' has been saved as the artifact of the Experiment 711565139557465041"
+      }
+    },
+    {
+      "source": "remote_archive_bounded_text.log",
+      "record": {
+        "python_executable": "/usr/local/python3.12.13/bin/python3.12",
+        "python_version": "3.12.13 (main, Aug  3 2026, 07:03:35) [GCC 11.4.0]",
+        "mode": "stdlib metadata only; no training-stack import"
+      }
+    },
+    {
+      "source": "remote_archive_bounded_text.log",
+      "record": {
+        "root": "/workspace/alstm_phase2/MSPEC07_full",
+        "top_entries": [
+          "._run.py",
+          "run.py",
+          "._launch.sh",
+          "launch.sh",
+          "first_layer.py",
+          "launcher.log",
+          "once",
+          "device.txt",
+          "qrun.log",
+          "seconds",
+          "mlruns",
+          "workspace",
+          "exit.status"
+        ]
+      }
+    },
+    {
+      "source": "remote_archive_bounded_text.log",
+      "record": {
+        "bounded_file": "/workspace/alstm_phase2/MSPEC07_full/._run.py",
+        "bytes": 163
+      }
+    },
+    {
+      "source": "remote_archive_bounded_text.log",
+      "record": {
+        "bounded_file": "/workspace/alstm_phase2/MSPEC07_full/run.py",
+        "bytes": 3923
+      }
+    },
+    {
+      "source": "remote_archive_bounded_text.log",
+      "record": {
+        "bounded_file": "/workspace/alstm_phase2/MSPEC07_full/._launch.sh",
+        "bytes": 163
+      }
+    },
+    {
+      "source": "remote_archive_bounded_text.log",
+      "record": {
+        "bounded_file": "/workspace/alstm_phase2/MSPEC07_full/launch.sh",
+        "bytes": 529
+      }
+    },
+    {
+      "source": "remote_archive_bounded_text.log",
+      "record": {
+        "bounded_file": "/workspace/alstm_phase2/MSPEC07_full/first_layer.py",
+        "bytes": 1177
+      }
+    },
+    {
+      "source": "remote_archive_bounded_text.log",
+      "record": {
+        "bounded_file": "/workspace/alstm_phase2/MSPEC07_full/launcher.log",
+        "bytes": 0
+      }
+    },
+    {
+      "source": "remote_archive_bounded_text.log",
+      "record": {
+        "bounded_file": "/workspace/alstm_phase2/MSPEC07_full/device.txt",
+        "bytes": 133829
+      }
+    },
+    {
+      "source": "remote_archive_bounded_text.log",
+      "record": {
+        "bounded_file": "/workspace/alstm_phase2/MSPEC07_full/qrun.log",
+        "bytes": 40209
+      }
+    },
+    {
+      "source": "remote_archive_bounded_text.log",
+      "record": {
+        "bounded_file": "/workspace/alstm_phase2/MSPEC07_full/seconds",
+        "bytes": 7
+      }
+    },
+    {
+      "source": "remote_archive_bounded_text.log",
+      "record": {
+        "bounded_file": "/workspace/alstm_phase2/MSPEC07_full/exit.status",
+        "bytes": 2
+      }
+    },
+    {
+      "source": "remote_archive_bounded_text.log",
+      "record": {
+        "existing_text": "/workspace/alstm_phase2/MSPEC07_full/run.py",
+        "sha256": "ccc16781666aedac865de1986d81a6065b23653ced7fc44396af086e915ae45d",
+        "text": "import hashlib,json,sys\nfrom collections import Counter\nfrom pathlib import Path\nimport torch,torch_npu\nfrom torch.nn import functional as F\nfrom qlib.cli import run as cli\nfrom qlib.contrib.model import npu_rnn,pytorch_alstm_ts as mod\nfrom qlib.utils import init_instance_by_config\nfrom torch.utils.data import DataLoader\nsha=lambda b:hashlib.sha256(b).hexdigest()\ncfg=Path('/workspace/alstm_B_five_20261125/seeded.yaml')\nassert sha(cfg.read_bytes())=='5d3cace4c247e74e5bca0c10f18effba0b5472cad6cca0effb36145badc6c601'\nassert sha(Path(mod.__file__).read_bytes())=='24a7f59fbe7c97e006b06bc9fc3628c3197c30abc2073fdbf076d0435680c897'\nassert not torch.npu.matmul.allow_hf32\ncalls=Counter()\nfrom contextlib import ExitStack\nfrom first_layer import input_projection_only\nfrom torch.utils.data import BatchSampler, RandomSampler\n\nassert sha(Path('first_layer.py').read_bytes())=='36de0397a4bcc0c418626f508eb05af73776164066e5760bd7a27a4ab22748fe'\nprint('SOURCE',sha(Path(__file__).read_bytes()),sha(Path(npu_rnn.__file__).read_bytes()),flush=True)\nstack=ExitStack()\nlinear=F.linear\nsampler_iter=BatchSampler.__iter__\ndef audited_order(sampler):\n    observe=isinstance(sampler.sampler,RandomSampler) and len(sampler)==614\n    if not observe:\n        yield from sampler_iter(sampler)\n        return\n    import numpy as np\n    h=hashlib.sha256()\n    for batch in sampler_iter(sampler):\n        h.update(np.asarray(batch,dtype='<i8').tobytes())\n        yield batch\n    print('TRAIN_ORDER',h.hexdigest(),flush=True)\nBatchSampler.__iter__=audited_order\norig=mod.ALSTM.train_epoch\ndef first(m,loader):\n    net=m.ALSTM_model\n    parts={k:{n:[str(v.dtype),list(v.shape),sha(v.detach().cpu().contiguous().numpy().tobytes())] for n,v in seq} for k,seq in [('parameters',net.named_parameters()),('buffers',net.named_buffers())]}\n    assert sha(json.dumps(parts,sort_keys=True).encode())=='2f5d7fa4f1522821ee8280d14c333038ae90bcb6137431a961d1726cb926a4c3'\n    assert m.seed==20261123 and type(m.train_optimizer) is torch.optim.Adam and not m.train_optimizer.state\n    assert isinstance(net.rnn,torch.nn.GRU) and net.rnn.num_layers==2 and m.pred_batch_size==16000\n    assert all(p.requires_grad for p in net.parameters())\n    names={id(getattr(net.rnn,f'weight_{kind}_l{i}')):f'L{i}.{kind}' for kind in ('ih','hh') for i in range(2)}\n    def observed(x,w,b=None):\n        name=names.get(id(w),'other')\n        assert bool(torch.npu.matmul.allow_hf32)==(name=='L0.ih'), name\n        calls[(name,torch.is_grad_enabled(),len(x))]+=1\n        return linear(x,w,b)\n    F.linear=observed\n    stack.callback(setattr,F,'linear',linear)\n    stack.enter_context(input_projection_only(npu_rnn,net.rnn,torch.npu.matmul))\n    def backward_flag(grad):\n        assert not torch.npu.matmul.allow_hf32\n    handles=[p.register_hook(backward_flag) for p in net.parameters()]\n    for handle in handles: stack.callback(handle.remove)\n    def batches():\n        for i,b in enumerate(loader):\n            if i==0:\n                assert [sha(v.contiguous().numpy().tobytes()) for v in b]==['4f017d79509eebe650c60dc35d298c77011071359d4a8903520184f8ae107400','e6b8b8a54e4eff0e6eac5d5ba655608355c51ab266ca8247c9c31f27b5a08c5c']\n            yield b\n            if i==0:\n                assert len(m.train_optimizer.state)==15 and calls[('L0.ih',True,800)]==1 and not torch.npu.matmul.allow_hf32\n                print('FIRST_UPDATE_VERIFIED',flush=True)\n    mod.ALSTM.train_epoch=orig\n    return orig(m,batches())\nmod.ALSTM.train_epoch=first\nsys.argv=['qrun',str(cfg)]\npublish=npu_rnn.gru_layer_forward\nwith stack:\n    cli.run()\nassert npu_rnn.gru_layer_forward is publish and F.linear is linear and not torch.npu.matmul.allow_hf32\nfor name,per in [('L0.ih',1),('L0.hh',20),('L1.ih',1),('L1.hh',20),('other',4)]:\n    assert calls[(name,False,16000)]==16*per and calls[(name,False,5207)]==per\nprint('COVERAGE',calls,'PEAK_BYTES',torch.npu.max_memory_allocated(),flush=True)\n"
+      }
+    },
+    {
+      "source": "remote_archive_bounded_text.log",
+      "record": {
+        "existing_text": "/workspace/alstm_phase2/MSPEC07_full/launch.sh",
+        "sha256": "ba5b413e8a5efa21aefc665b8974325d3c3041b24a074f68f8f754d5683c4854",
+        "text": "set -eo pipefail\nsource /usr/local/Ascend/cann-9.1.0/set_env.sh >/dev/null\nexport PYTHONPATH=/workspace/qlib_alstm_github_1902eb3 PYTHONHASHSEED=0 PYTHONDONTWRITEBYTECODE=1\npy=/usr/local/python3.12.13/bin/python3.12\nwhile ! npu-smi info | grep -q 'No running processes found in NPU 0'; do sleep 10; done\nmkdir once\n(while true; do date +%s; npu-smi info; sleep 3; done) >device.txt 2>&1 &\nmonitor=$!\ntrap 'kill \"$monitor\" 2>/dev/null || true' EXIT\n/usr/bin/time -f '%e' -o seconds timeout -k 2 838 \"$py\" -u run.py >qrun.log 2>&1\n"
+      }
+    },
+    {
+      "source": "remote_archive_bounded_text.log",
+      "record": {
+        "existing_text": "/workspace/alstm_phase2/MSPEC07_full/qrun.log",
+        "sha256": "0832bd7e77013d843d94373cfa0d214376472a6163534b7e1679332755660d8d",
+        "text": "[3715647:MainThread](2026-11-27 03:21:31,941) INFO - qlib.Initialization - [config.py:478] - default_conf: client.\n[3715647:MainThread](2026-11-27 03:21:31,943) INFO - qlib.Initialization - [__init__.py:82] - qlib successfully initialized based on client settings.\n[3715647:MainThread](2026-11-27 03:21:31,943) INFO - qlib.Initialization - [__init__.py:84] - data_path={'__DEFAULT_FREQ': PosixPath('/root/.qlib/qlib_data/cn_data')}\nn_epochs : 200\ndevice : npu:0\n[3715647:MainThread](2026-11-27 03:21:48,212) INFO - qlib.timer - [log.py:127] - Time cost: 12.313s | Loading data Done\n[3715647:MainThread](2026-11-27 03:21:50,217) INFO - qlib.ALSTM - [pytorch_alstm_ts.py:269] - Epoch0:\n  if self.device.type != 'cpu':\n[3715647:MainThread](2026-11-27 03:22:12,912) INFO - qlib.ALSTM - [pytorch_alstm_ts.py:269] - Epoch1:\n[3715647:MainThread](2026-11-27 03:22:35,076) INFO - qlib.ALSTM - [pytorch_alstm_ts.py:269] - Epoch2:\n[3715647:MainThread](2026-11-27 03:22:57,684) INFO - qlib.ALSTM - [pytorch_alstm_ts.py:269] - Epoch3:\n[3715647:MainThread](2026-11-27 03:23:19,366) INFO - qlib.ALSTM - [pytorch_alstm_ts.py:269] - Epoch4:\n[3715647:MainThread](2026-11-27 03:23:40,394) INFO - qlib.ALSTM - [pytorch_alstm_ts.py:269] - Epoch5:\n[3715647:MainThread](2026-11-27 03:24:01,905) INFO - qlib.ALSTM - [pytorch_alstm_ts.py:269] - Epoch6:\n[3715647:MainThread](2026-11-27 03:24:23,237) INFO - qlib.ALSTM - [pytorch_alstm_ts.py:269] - Epoch7:\n[3715647:MainThread](2026-11-27 03:24:45,093) INFO - qlib.ALSTM - [pytorch_alstm_ts.py:269] - Epoch8:\n[3715647:MainThread](2026-11-27 03:25:06,865) INFO - qlib.ALSTM - [pytorch_alstm_ts.py:269] - Epoch9:\n[3715647:MainThread](2026-11-27 03:25:28,377) INFO - qlib.ALSTM - [pytorch_alstm_ts.py:269] - Epoch10:\n[3715647:MainThread](2026-11-27 03:25:50,686) INFO - qlib.ALSTM - [pytorch_alstm_ts.py:269] - Epoch11:\n[3715647:MainThread](2026-11-27 03:26:14,103) INFO - qlib.ALSTM - [pytorch_alstm_ts.py:269] - Epoch12:\n[3715647:MainThread](2026-11-27 03:26:37,116) INFO - qlib.ALSTM - [pytorch_alstm_ts.py:290] - best score: -0.993116 @ 2\n('Warning: torch.save with \"_use_new_zipfile_serialization = False\" is not recommended for npu tensor, which may bring unexpected errors and hopefully set \"_use_new_zipfile_serialization = True\"', 'if it is necessary to use this, please convert the npu tensor to cpu tensor for saving')\n[3715647:MainThread](2026-11-27 03:26:37,143) INFO - qlib.fill_placeholder - [__init__.py:857] - <PRED> lookes like a placeholder, but it can't match to any given values\n[3715647:MainThread](2026-11-27 03:26:38,127) INFO - qlib.workflow - [record_temp.py:204] - Signal record 'pred.pkl' has been saved as the artifact of the Experiment 331364249529155648\n'The following are prediction results of the ALSTM model.'\nDownloading artifacts:   0%|          | 0/1 [00:00<?, ?it/s]\nDownloading artifacts:   0%|          | 0/1 [00:00<?, ?it/s]\nDownloading artifacts:   0%|          | 0/1 [00:00<?, ?it/s]\nDownloading artifacts: 100%|██████████| 1/1 [00:00<00:00, 1214.68it/s]\nDownloading artifacts: 100%|██████████| 1/1 [00:00<00:00, 1118.48it/s]\nDownloading artifacts:   0%|          | 0/1 [00:00<?, ?it/s]\nDownloading artifacts:   0%|          | 0/1 [00:00<?, ?it/s]\nDownloading artifacts:   0%|          | 0/1 [00:00<?, ?it/s]\nDownloading artifacts: 100%|██████████| 1/1 [00:00<00:00, 1232.17it/s]\nDownloading artifacts: 100%|██████████| 1/1 [00:00<00:00, 1145.05it/s]\nDownloading artifacts:   0%|          | 0/1 [00:00<?, ?it/s]\nDownloading artifacts:   0%|          | 0/1 [00:00<?, ?it/s]\nDownloading artifacts:   0%|          | 0/1 [00:00<?, ?it/s]\nDownloading artifacts: 100%|██████████| 1/1 [00:00<00:00, 1072.71it/s]\nDownloading artifacts: 100%|██████████| 1/1 [00:00<00:00, 1003.66it/s]\n[3715647:MainThread](2026-11-27 03:27:06,280) INFO - qlib.workflow - [record_temp.py:527] - Portfolio analysis record 'port_analysis_1day.pkl' has been saved as the artifact of the Experiment 331364249529155648\n[3715647:MainThread](2026-11-27 03:27:06,286) INFO - qlib.workflow - [record_temp.py:552] - Indicator analysis record 'indicator_analysis_1day.pkl' has been saved as the artifact of the Experiment 331364249529155648"
+      }
+    },
+    {
+      "source": "remote_archive_bounded_text.log",
+      "record": {
+        "root": "/workspace/alstm_nativeact_v2.GvoSwm/fullcompat_v1_qrun_20261202",
+        "top_entries": [
+          "run.py",
+          "launch.sh",
+          "first_layer.py",
+          "identity.py",
+          "linked_layer.py",
+          "mature_l1_dw.py",
+          "l1_input_rna.py",
+          "collect_metrics_cpu.py",
+          "collect.py",
+          "source.sha256",
+          "release",
+          "authorized_submit_once",
+          "supervisor.log",
+          "fifo.log",
+          "once",
+          "qrun.log",
+          "seconds",
+          "mlruns",
+          "workspace",
+          "completed.status"
+        ]
+      }
+    },
+    {
+      "source": "remote_archive_bounded_text.log",
+      "record": {
+        "bounded_file": "/workspace/alstm_nativeact_v2.GvoSwm/fullcompat_v1_qrun_20261202/run.py",
+        "bytes": 7899
+      }
+    },
+    {
+      "source": "remote_archive_bounded_text.log",
+      "record": {
+        "bounded_file": "/workspace/alstm_nativeact_v2.GvoSwm/fullcompat_v1_qrun_20261202/launch.sh",
+        "bytes": 362
+      }
+    },
+    {
+      "source": "remote_archive_bounded_text.log",
+      "record": {
+        "bounded_file": "/workspace/alstm_nativeact_v2.GvoSwm/fullcompat_v1_qrun_20261202/first_layer.py",
+        "bytes": 1177
+      }
+    },
+    {
+      "source": "remote_archive_bounded_text.log",
+      "record": {
+        "bounded_file": "/workspace/alstm_nativeact_v2.GvoSwm/fullcompat_v1_qrun_20261202/identity.py",
+        "bytes": 2018
+      }
+    },
+    {
+      "source": "remote_archive_bounded_text.log",
+      "record": {
+        "bounded_file": "/workspace/alstm_nativeact_v2.GvoSwm/fullcompat_v1_qrun_20261202/linked_layer.py",
+        "bytes": 2787
+      }
+    },
+    {
+      "source": "remote_archive_bounded_text.log",
+      "record": {
+        "bounded_file": "/workspace/alstm_nativeact_v2.GvoSwm/fullcompat_v1_qrun_20261202/mature_l1_dw.py",
+        "bytes": 1632
+      }
+    },
+    {
+      "source": "remote_archive_bounded_text.log",
+      "record": {
+        "bounded_file": "/workspace/alstm_nativeact_v2.GvoSwm/fullcompat_v1_qrun_20261202/l1_input_rna.py",
+        "bytes": 1818
+      }
+    },
+    {
+      "source": "remote_archive_bounded_text.log",
+      "record": {
+        "bounded_file": "/workspace/alstm_nativeact_v2.GvoSwm/fullcompat_v1_qrun_20261202/collect_metrics_cpu.py",
+        "bytes": 974
+      }
+    },
+    {
+      "source": "remote_archive_bounded_text.log",
+      "record": {
+        "bounded_file": "/workspace/alstm_nativeact_v2.GvoSwm/fullcompat_v1_qrun_20261202/collect.py",
+        "bytes": 2548
+      }
+    },
+    {
+      "source": "remote_archive_bounded_text.log",
+      "record": {
+        "bounded_file": "/workspace/alstm_nativeact_v2.GvoSwm/fullcompat_v1_qrun_20261202/source.sha256",
+        "bytes": 720
+      }
+    },
+    {
+      "source": "remote_archive_bounded_text.log",
+      "record": {
+        "bounded_file": "/workspace/alstm_nativeact_v2.GvoSwm/fullcompat_v1_qrun_20261202/supervisor.log",
+        "bytes": 0
+      }
+    },
+    {
+      "source": "remote_archive_bounded_text.log",
+      "record": {
+        "bounded_file": "/workspace/alstm_nativeact_v2.GvoSwm/fullcompat_v1_qrun_20261202/fifo.log",
+        "bytes": 5746
+      }
+    },
+    {
+      "source": "remote_archive_bounded_text.log",
+      "record": {
+        "bounded_file": "/workspace/alstm_nativeact_v2.GvoSwm/fullcompat_v1_qrun_20261202/qrun.log",
+        "bytes": 46755
+      }
+    },
+    {
+      "source": "remote_archive_bounded_text.log",
+      "record": {
+        "bounded_file": "/workspace/alstm_nativeact_v2.GvoSwm/fullcompat_v1_qrun_20261202/seconds",
+        "bytes": 7
+      }
+    },
+    {
+      "source": "remote_archive_bounded_text.log",
+      "record": {
+        "bounded_file": "/workspace/alstm_nativeact_v2.GvoSwm/fullcompat_v1_qrun_20261202/completed.status",
+        "bytes": 2
+      }
+    },
+    {
+      "source": "remote_archive_bounded_text.log",
+      "record": {
+        "existing_text": "/workspace/alstm_nativeact_v2.GvoSwm/fullcompat_v1_qrun_20261202/source.sha256",
+        "sha256": "7dd8cd51eecaa7e369471add02b483952f661ad946b54555aea916ec5eeecac4",
+        "text": "77a40bac10e9a0c448a326a18a3aad8aff9b4b9863baac869e379722fdc065e9  collect.py\n32a6852c910a0419294b509eab5789a5e6dd320eb3fd8056f4aab6e0b66837e2  collect_metrics_cpu.py\n36de0397a4bcc0c418626f508eb05af73776164066e5760bd7a27a4ab22748fe  first_layer.py\n38b6f96b0e6fc2ae65a922715092121839886c6faaf47d6a18029f20daac9072  identity.py\n4e3878997386dce8daa31451c4c26cdd0fd5a284066be7139480bebc94d3b0e5  l1_input_rna.py\n8886c22fecc3483e86b5dc794412470103b08b5b00f4600eb9521c071b4be32b  launch.sh\n7e78cb6c480ec2748a311c2d23092310a556338e3e6c25b5d9cfceb59d2d1521  linked_layer.py\n43e8a386b6723d980d27625ac8f11d6ccc8ce2125a4dc9336ea5eed4215c2b6c  mature_l1_dw.py\n818a1a47c1d776b461f02412c238f7f0fc151431ddcccbc580dbef5ec409a90a  run.py\n"
+      }
+    },
+    {
+      "source": "remote_archive_bounded_text.log",
+      "record": {
+        "existing_text": "/workspace/alstm_nativeact_v2.GvoSwm/fullcompat_v1_qrun_20261202/run.py",
+        "sha256": "818a1a47c1d776b461f02412c238f7f0fc151431ddcccbc580dbef5ec409a90a",
+        "text": "import hashlib,json,sys,time\nfrom collections import Counter\nfrom pathlib import Path\nimport torch,torch_npu\nfrom torch.nn import functional as F\nfrom qlib.cli import run as cli\nfrom qlib.contrib.model import npu_rnn,pytorch_alstm_ts as mod\nfrom qlib.utils import init_instance_by_config\nfrom torch.utils.data import DataLoader\nsha=lambda b:hashlib.sha256(b).hexdigest()\ncfg=Path('/workspace/alstm_B_five_20261125/seeded.yaml')\nassert sha(cfg.read_bytes())=='5d3cace4c247e74e5bca0c10f18effba0b5472cad6cca0effb36145badc6c601'\nassert sha(Path(mod.__file__).read_bytes())=='24a7f59fbe7c97e006b06bc9fc3628c3197c30abc2073fdbf076d0435680c897'\nassert not torch.npu.matmul.allow_hf32\ncalls=Counter()\nphase=\"evaluation\"\nfrom types import FunctionType, SimpleNamespace\nfrom contextlib import ExitStack\nfrom first_layer import input_projection_only\nfrom torch.utils.data import BatchSampler, RandomSampler\nimport os\nimport importlib.util\nfrom identity import read_revision\nfrom linked_layer import run_layer\nfull_roles=[]\nassert os.environ.get('MODEL_DEVICE_QUEUE_OWNER') == 'ALSTM'\nmanifest = Path('release/manifest.json')\nrevision = read_revision(manifest, '73f039b518dcf61f3e7413acb9b70ceea4f3740b66ce470322cb0de9537852ce')\nspec = importlib.util.spec_from_file_location('native_act_v2', manifest.resolve().parent / revision['wrapper'])\ncell = importlib.util.module_from_spec(spec)\nspec.loader.exec_module(cell)\nassert sha(Path(npu_rnn.__file__).read_bytes()) == 'c7ea94b3293ea04b390befa15f86eac1ee13ad0f381879ba021a63c59f4610eb'\nprint('NATIVEACT_MANIFEST',sha(manifest.read_bytes()),flush=True)\n\nassert sha(Path('first_layer.py').read_bytes())=='36de0397a4bcc0c418626f508eb05af73776164066e5760bd7a27a4ab22748fe'\nprint('SOURCE',sha(Path(__file__).read_bytes()),sha(Path(npu_rnn.__file__).read_bytes()),flush=True)\nstack=ExitStack()\nlinear=F.linear\nsampler_iter=BatchSampler.__iter__\ndef audited_order(sampler):\n    observe=isinstance(sampler.sampler,RandomSampler) and len(sampler)==614\n    if not observe:\n        yield from sampler_iter(sampler)\n        return\n    import numpy as np\n    h=hashlib.sha256()\n    for batch in sampler_iter(sampler):\n        h.update(np.asarray(batch,dtype='<i8').tobytes())\n        yield batch\n    print('TRAIN_ORDER',h.hexdigest(),flush=True)\nBatchSampler.__iter__=audited_order\norig=mod.ALSTM.train_epoch\ntest_epoch = mod.ALSTM.test_epoch\neval_count = 0\ndef measure_mse(model, loader):\n    global eval_count\n    started=time.monotonic()\n    loss, score = test_epoch(model,loader)\n    print(\"FULL_PHASE_TIME\",json.dumps(dict(phase=(\"train_eval\",\"valid_eval\")[eval_count%2],epoch=eval_count//2,seconds=time.monotonic()-started)),flush=True)\n    print('NATIVEACT_MSE',json.dumps(dict(epoch=eval_count//2, split=('train','valid')[eval_count%2],\n          loss=repr(float(loss)), mse=repr(-float(score)))),flush=True)\n    eval_count += 1\n    return loss,score\nmod.ALSTM.test_epoch = measure_mse\nstack.callback(setattr,mod.ALSTM,'test_epoch',test_epoch)\ndef train_stage(m,loader):\n    global phase\n    assert phase==\"evaluation\" and not torch.npu.matmul.allow_hf32\n    phase=\"training\"\n    def scoped_batches():\n        for batch in loader:\n            assert not full_roles\n            try:\n                yield batch\n                assert len(full_roles)==2 and all(r.output is not None for r in full_roles)\n            finally:\n                for role in full_roles: role.close()\n                full_roles.clear()\n    started=time.monotonic()\n    try: return orig(m,scoped_batches())\n    finally:\n        print(\"FULL_PHASE_TIME\",json.dumps(dict(phase=\"train\",epoch=eval_count//2,seconds=time.monotonic()-started)),flush=True)\n        phase=\"evaluation\"\n        assert not torch.npu.matmul.allow_hf32\n\ndef first(m,loader):\n    net=m.ALSTM_model\n    parts={k:{n:[str(v.dtype),list(v.shape),sha(v.detach().cpu().contiguous().numpy().tobytes())] for n,v in seq} for k,seq in [('parameters',net.named_parameters()),('buffers',net.named_buffers())]}\n    assert sha(json.dumps(parts,sort_keys=True).encode())=='2f5d7fa4f1522821ee8280d14c333038ae90bcb6137431a961d1726cb926a4c3'\n    assert m.seed==20261123 and type(m.train_optimizer) is torch.optim.Adam and not m.train_optimizer.state\n    assert isinstance(net.rnn,torch.nn.GRU) and net.rnn.num_layers==2 and m.pred_batch_size==16000\n    assert all(p.requires_grad for p in net.parameters())\n    names={id(getattr(net.rnn,f'weight_{kind}_l{i}')):f'L{i}.{kind}' for kind in ('ih','hh') for i in range(2)}\n    def observed(x,w,b=None):\n        name=names.get(id(w),'other')\n        assert bool(torch.npu.matmul.allow_hf32)==(name=='L0.ih'), (name,phase)\n        calls[(name,torch.is_grad_enabled(),len(x))]+=1\n        calls[(phase,name,bool(torch.npu.matmul.allow_hf32))]+=1\n        return linear(x,w,b)\n    F.linear=observed\n    stack.callback(setattr,F,'linear',linear)\n    native=npu_rnn.gru_layer_forward\n    stack.enter_context(input_projection_only(npu_rnn,net.rnn,torch.npu.matmul))\n    l0_dispatch=npu_rnn.gru_layer_forward\n    fused_calls=Counter()\n    def fused(x,wi,wh,bi,bh):\n        assert x.device.type=='npu' and phase=='training' and torch.is_grad_enabled()\n        label=names[id(wi)]\n        assert not torch.npu.matmul.allow_hf32\n        if wi is net.rnn.weight_ih_l1:\n            assert not full_roles\n            calls[('L1.ih',True,len(x))]+=1\n            calls[('training','L1.ih',False)]+=1\n            result=run_layer(x,wi,wh,bi,bh,cell=cell.AlignedGRUCell.apply,roles=full_roles)\n            fused_calls[label]+=1\n            return result\n        assert wi is net.rnn.weight_ih_l0\n        try:\n            torch.npu.matmul.allow_hf32=True\n            projected=F.linear(x,wi)\n        finally: torch.npu.matmul.allow_hf32=False\n        h=x.new_zeros(x.shape[0],wh.shape[1])\n        seq=[]\n        for gates in projected.unbind(1):\n            h=cell.AlignedGRUCell.apply(gates,F.linear(h,wh),h,bi,bh)\n            seq.append(h)\n        fused_calls[label]+=1\n        return torch.stack(seq,dim=1)\n    def stage_dispatch(x,wi,wh,bi,bh):\n        return (fused if phase=='training' else l0_dispatch)(x,wi,wh,bi,bh)\n    npu_rnn.gru_layer_forward=stage_dispatch\n    stack.callback(setattr,npu_rnn,'gru_layer_forward',l0_dispatch)\n    def backward_flag(grad):\n        assert not torch.npu.matmul.allow_hf32\n    handles=[p.register_hook(backward_flag) for p in net.parameters()]\n    for handle in handles: stack.callback(handle.remove)\n    def batches():\n        for i,b in enumerate(loader):\n            if i==0:\n                assert [sha(v.contiguous().numpy().tobytes()) for v in b]==['4f017d79509eebe650c60dc35d298c77011071359d4a8903520184f8ae107400','e6b8b8a54e4eff0e6eac5d5ba655608355c51ab266ca8247c9c31f27b5a08c5c']\n            yield b\n            if i==0:\n                assert len(m.train_optimizer.state)==15 and calls[('L0.ih',True,800)]==1 and calls[('training','L1.ih',False)]==1 and fused_calls=={'L0.ih':1,'L1.ih':1} and not torch.npu.matmul.allow_hf32\n                assert all(v.grad is not None and torch.isfinite(v.grad).all() for v in net.parameters())\n                print('FIRST_UPDATE_VERIFIED FUSED_LAYERS',dict(fused_calls),'PARAMETERS',len(m.train_optimizer.state),flush=True)\n    mod.ALSTM.train_epoch=train_stage\n    return train_stage(m,batches())\nmod.ALSTM.train_epoch=first\nsys.argv=['qrun',str(cfg)]\npublish=npu_rnn.gru_layer_forward\nwith stack:\n    cli.run()\nassert npu_rnn.gru_layer_forward is publish and F.linear is linear and not torch.npu.matmul.allow_hf32\nfor name,per in [('L0.ih',1),('L0.hh',20),('L1.ih',1),('L1.hh',20),('other',4)]:\n    assert calls[(name,False,16000)]==16*per and calls[(name,False,5207)]==per\nassert calls[('training','L1.ih',False)]>0 and calls[('evaluation','L1.ih',False)]>0\nassert not calls[('evaluation','L1.ih',True)] and not calls[('training','L1.ih',True)]\nprint('COVERAGE',calls,'PEAK_BYTES',torch.npu.max_memory_allocated(),flush=True)\n"
+      }
+    },
+    {
+      "source": "remote_archive_bounded_text.log",
+      "record": {
+        "existing_text": "/workspace/alstm_nativeact_v2.GvoSwm/fullcompat_v1_qrun_20261202/launch.sh",
+        "sha256": "8886c22fecc3483e86b5dc794412470103b08b5b00f4600eb9521c071b4be32b",
+        "text": "#!/usr/bin/env bash\nset -eo pipefail\ntest \"${MODEL_DEVICE_QUEUE_OWNER:-}\" = ALSTM\nsource /usr/local/Ascend/cann-9.1.0/set_env.sh >/dev/null\nexport PYTHONPATH=/workspace/qlib_alstm_github_1902eb3 PYTHONHASHSEED=0 PYTHONDONTWRITEBYTECODE=1\npy=/usr/local/python3.12.13/bin/python3.12\nmkdir once\nexec /usr/bin/time -f '%e' -o seconds \"$py\" -u run.py >qrun.log 2>&1\n\n"
+      }
+    },
+    {
+      "source": "remote_archive_bounded_text.log",
+      "record": {
+        "existing_text": "/workspace/alstm_nativeact_v2.GvoSwm/fullcompat_v1_qrun_20261202/qrun.log",
+        "sha256": "2d69ee6e5a07146a2f4a9448d0cb7b380fc74e05890388262571e17d00bf5b3b",
+        "text": "[79917:MainThread](2026-12-02 03:28:15,213) INFO - qlib.Initialization - [config.py:478] - default_conf: client.\n[79917:MainThread](2026-12-02 03:28:15,215) INFO - qlib.Initialization - [__init__.py:82] - qlib successfully initialized based on client settings.\n[79917:MainThread](2026-12-02 03:28:15,215) INFO - qlib.Initialization - [__init__.py:84] - data_path={'__DEFAULT_FREQ': PosixPath('/root/.qlib/qlib_data/cn_data')}\nn_epochs : 200\ndevice : npu:0\n[79917:MainThread](2026-12-02 03:28:28,875) INFO - qlib.timer - [log.py:127] - Time cost: 11.515s | Loading data Done\n[79917:MainThread](2026-12-02 03:28:30,867) INFO - qlib.ALSTM - [pytorch_alstm_ts.py:269] - Epoch0:\nFULL_PHASE_TIME {\"phase\": \"train\", \"epoch\": 0, \"seconds\": 24.830712761729956}\nFULL_PHASE_TIME {\"phase\": \"train_eval\", \"epoch\": 0, \"seconds\": 7.153948632068932}\nNATIVEACT_MSE {\"epoch\": 0, \"split\": \"train\", \"loss\": \"0.992361098002308\", \"mse\": \"0.992361098002308\"}\nFULL_PHASE_TIME {\"phase\": \"valid_eval\", \"epoch\": 0, \"seconds\": 2.6881812643259764}\nNATIVEACT_MSE {\"epoch\": 0, \"split\": \"valid\", \"loss\": \"0.9950129228584108\", \"mse\": \"0.9950129228584108\"}\n  if self.device.type != 'cpu':\n[79917:MainThread](2026-12-02 03:29:05,547) INFO - qlib.ALSTM - [pytorch_alstm_ts.py:269] - Epoch1:\nFULL_PHASE_TIME {\"phase\": \"train\", \"epoch\": 1, \"seconds\": 24.574251207523048}\nFULL_PHASE_TIME {\"phase\": \"train_eval\", \"epoch\": 1, \"seconds\": 7.13729199860245}\nNATIVEACT_MSE {\"epoch\": 1, \"split\": \"train\", \"loss\": \"0.988057781904953\", \"mse\": \"0.988057781904953\"}\nFULL_PHASE_TIME {\"phase\": \"valid_eval\", \"epoch\": 1, \"seconds\": 2.5102646509185433}\nNATIVEACT_MSE {\"epoch\": 1, \"split\": \"valid\", \"loss\": \"0.9943838390672964\", \"mse\": \"0.9943838390672964\"}\n[79917:MainThread](2026-12-02 03:29:39,773) INFO - qlib.ALSTM - [pytorch_alstm_ts.py:269] - Epoch2:\nFULL_PHASE_TIME {\"phase\": \"train\", \"epoch\": 2, \"seconds\": 24.500845621339977}\nFULL_PHASE_TIME {\"phase\": \"train_eval\", \"epoch\": 2, \"seconds\": 7.179820466786623}\nNATIVEACT_MSE {\"epoch\": 2, \"split\": \"train\", \"loss\": \"0.9837097757903096\", \"mse\": \"0.9837097757903096\"}\nFULL_PHASE_TIME {\"phase\": \"valid_eval\", \"epoch\": 2, \"seconds\": 2.497014069929719}\nNATIVEACT_MSE {\"epoch\": 2, \"split\": \"valid\", \"loss\": \"0.9931164877559441\", \"mse\": \"0.9931164877559441\"}\n[79917:MainThread](2026-12-02 03:30:13,955) INFO - qlib.ALSTM - [pytorch_alstm_ts.py:269] - Epoch3:\nFULL_PHASE_TIME {\"phase\": \"train\", \"epoch\": 3, \"seconds\": 24.505577582865953}\nFULL_PHASE_TIME {\"phase\": \"train_eval\", \"epoch\": 3, \"seconds\": 7.256504985503852}\nNATIVEACT_MSE {\"epoch\": 3, \"split\": \"train\", \"loss\": \"0.9802614566227745\", \"mse\": \"0.9802614566227745\"}\nFULL_PHASE_TIME {\"phase\": \"valid_eval\", \"epoch\": 3, \"seconds\": 2.5241968631744385}\nNATIVEACT_MSE {\"epoch\": 3, \"split\": \"valid\", \"loss\": \"0.9983343546336632\", \"mse\": \"0.9983343546336632\"}\n[79917:MainThread](2026-12-02 03:30:48,244) INFO - qlib.ALSTM - [pytorch_alstm_ts.py:269] - Epoch4:\nFULL_PHASE_TIME {\"phase\": \"train\", \"epoch\": 4, \"seconds\": 24.48235929105431}\nFULL_PHASE_TIME {\"phase\": \"train_eval\", \"epoch\": 4, \"seconds\": 7.180803711526096}\nNATIVEACT_MSE {\"epoch\": 4, \"split\": \"train\", \"loss\": \"0.9760124073333808\", \"mse\": \"0.9760124073333808\"}\nFULL_PHASE_TIME {\"phase\": \"valid_eval\", \"epoch\": 4, \"seconds\": 2.697827534750104}\nNATIVEACT_MSE {\"epoch\": 4, \"split\": \"valid\", \"loss\": \"0.9977922663903809\", \"mse\": \"0.9977922663903809\"}\n[79917:MainThread](2026-12-02 03:31:22,608) INFO - qlib.ALSTM - [pytorch_alstm_ts.py:269] - Epoch5:\nFULL_PHASE_TIME {\"phase\": \"train\", \"epoch\": 5, \"seconds\": 24.591284645721316}\nFULL_PHASE_TIME {\"phase\": \"train_eval\", \"epoch\": 5, \"seconds\": 7.269967082887888}\nNATIVEACT_MSE {\"epoch\": 5, \"split\": \"train\", \"loss\": \"0.9700047111204776\", \"mse\": \"0.9700047111204776\"}\nFULL_PHASE_TIME {\"phase\": \"valid_eval\", \"epoch\": 5, \"seconds\": 2.6057225186377764}\nNATIVEACT_MSE {\"epoch\": 5, \"split\": \"valid\", \"loss\": \"1.0003538287952884\", \"mse\": \"1.0003538287952884\"}\n[79917:MainThread](2026-12-02 03:31:57,079) INFO - qlib.ALSTM - [pytorch_alstm_ts.py:269] - Epoch6:\nFULL_PHASE_TIME {\"phase\": \"train\", \"epoch\": 6, \"seconds\": 24.841916751116514}\nFULL_PHASE_TIME {\"phase\": \"train_eval\", \"epoch\": 6, \"seconds\": 7.270556136965752}\nNATIVEACT_MSE {\"epoch\": 6, \"split\": \"train\", \"loss\": \"0.9646568991390182\", \"mse\": \"0.9646568991390182\"}\nFULL_PHASE_TIME {\"phase\": \"valid_eval\", \"epoch\": 6, \"seconds\": 2.66014975681901}\nNATIVEACT_MSE {\"epoch\": 6, \"split\": \"valid\", \"loss\": \"1.005881945366591\", \"mse\": \"1.005881945366591\"}\n[79917:MainThread](2026-12-02 03:32:31,854) INFO - qlib.ALSTM - [pytorch_alstm_ts.py:269] - Epoch7:\nFULL_PHASE_TIME {\"phase\": \"train\", \"epoch\": 7, \"seconds\": 24.716721434146166}\nFULL_PHASE_TIME {\"phase\": \"train_eval\", \"epoch\": 7, \"seconds\": 7.159748015925288}\nNATIVEACT_MSE {\"epoch\": 7, \"split\": \"train\", \"loss\": \"0.9584248696126307\", \"mse\": \"0.9584248696126307\"}\nFULL_PHASE_TIME {\"phase\": \"valid_eval\", \"epoch\": 7, \"seconds\": 2.5192449800670147}\nNATIVEACT_MSE {\"epoch\": 7, \"split\": \"valid\", \"loss\": \"1.0082287452816552\", \"mse\": \"1.0082287452816552\"}\n[79917:MainThread](2026-12-02 03:33:06,253) INFO - qlib.ALSTM - [pytorch_alstm_ts.py:269] - Epoch8:\nFULL_PHASE_TIME {\"phase\": \"train\", \"epoch\": 8, \"seconds\": 24.54669261071831}\nFULL_PHASE_TIME {\"phase\": \"train_eval\", \"epoch\": 8, \"seconds\": 7.286663635633886}\nNATIVEACT_MSE {\"epoch\": 8, \"split\": \"train\", \"loss\": \"0.9500881639247628\", \"mse\": \"0.9500881639247628\"}\nFULL_PHASE_TIME {\"phase\": \"valid_eval\", \"epoch\": 8, \"seconds\": 2.4715719586238265}\nNATIVEACT_MSE {\"epoch\": 8, \"split\": \"valid\", \"loss\": \"1.014869358369738\", \"mse\": \"1.014869358369738\"}\n[79917:MainThread](2026-12-02 03:33:40,561) INFO - qlib.ALSTM - [pytorch_alstm_ts.py:269] - Epoch9:\nFULL_PHASE_TIME {\"phase\": \"train\", \"epoch\": 9, \"seconds\": 24.752905919216573}\nFULL_PHASE_TIME {\"phase\": \"train_eval\", \"epoch\": 9, \"seconds\": 7.175845240242779}\nNATIVEACT_MSE {\"epoch\": 9, \"split\": \"train\", \"loss\": \"0.9434050991956515\", \"mse\": \"0.9434050991956515\"}\nFULL_PHASE_TIME {\"phase\": \"valid_eval\", \"epoch\": 9, \"seconds\": 2.480912160128355}\nNATIVEACT_MSE {\"epoch\": 9, \"split\": \"valid\", \"loss\": \"1.02113426871435\", \"mse\": \"1.02113426871435\"}\n[79917:MainThread](2026-12-02 03:34:14,974) INFO - qlib.ALSTM - [pytorch_alstm_ts.py:269] - Epoch10:\nFULL_PHASE_TIME {\"phase\": \"train\", \"epoch\": 10, \"seconds\": 24.610013448633254}\nFULL_PHASE_TIME {\"phase\": \"train_eval\", \"epoch\": 10, \"seconds\": 7.145385408774018}\nNATIVEACT_MSE {\"epoch\": 10, \"split\": \"train\", \"loss\": \"0.9362180082409067\", \"mse\": \"0.9362180082409067\"}\nFULL_PHASE_TIME {\"phase\": \"valid_eval\", \"epoch\": 10, \"seconds\": 2.522735819220543}\nNATIVEACT_MSE {\"epoch\": 10, \"split\": \"valid\", \"loss\": \"1.030079287913566\", \"mse\": \"1.030079287913566\"}\n[79917:MainThread](2026-12-02 03:34:49,255) INFO - qlib.ALSTM - [pytorch_alstm_ts.py:269] - Epoch11:\nFULL_PHASE_TIME {\"phase\": \"train\", \"epoch\": 11, \"seconds\": 24.660495705902576}\nFULL_PHASE_TIME {\"phase\": \"train_eval\", \"epoch\": 11, \"seconds\": 7.354023115709424}\nNATIVEACT_MSE {\"epoch\": 11, \"split\": \"train\", \"loss\": \"0.9292001906473282\", \"mse\": \"0.9292001906473282\"}\nFULL_PHASE_TIME {\"phase\": \"valid_eval\", \"epoch\": 11, \"seconds\": 2.668357627466321}\nNATIVEACT_MSE {\"epoch\": 11, \"split\": \"valid\", \"loss\": \"1.0303466986043892\", \"mse\": \"1.0303466986043892\"}\n[79917:MainThread](2026-12-02 03:35:23,941) INFO - qlib.ALSTM - [pytorch_alstm_ts.py:269] - Epoch12:\nFULL_PHASE_TIME {\"phase\": \"train\", \"epoch\": 12, \"seconds\": 24.56305275671184}\nFULL_PHASE_TIME {\"phase\": \"train_eval\", \"epoch\": 12, \"seconds\": 7.170552555471659}\nNATIVEACT_MSE {\"epoch\": 12, \"split\": \"train\", \"loss\": \"0.9205835412460571\", \"mse\": \"0.9205835412460571\"}\nFULL_PHASE_TIME {\"phase\": \"valid_eval\", \"epoch\": 12, \"seconds\": 2.6367978947237134}\nNATIVEACT_MSE {\"epoch\": 12, \"split\": \"valid\", \"loss\": \"1.0402174868290954\", \"mse\": \"1.0402174868290954\"}\n[79917:MainThread](2026-12-02 03:35:58,314) INFO - qlib.ALSTM - [pytorch_alstm_ts.py:290] - best score: -0.993116 @ 2\n('Warning: torch.save with \"_use_new_zipfile_serialization = False\" is not recommended for npu tensor, which may bring unexpected errors and hopefully set \"_use_new_zipfile_serialization = True\"', 'if it is necessary to use this, please convert the npu tensor to cpu tensor for saving')\n[79917:MainThread](2026-12-02 03:35:58,340) INFO - qlib.fill_placeholder - [__init__.py:857] - <PRED> lookes like a placeholder, but it can't match to any given values\n[79917:MainThread](2026-12-02 03:35:59,270) INFO - qlib.workflow - [record_temp.py:204] - Signal record 'pred.pkl' has been saved as the artifact of the Experiment 711565139557465041\n'The following are prediction results of the ALSTM model.'\nDownloading artifacts:   0%|          | 0/1 [00:00<?, ?it/s]\nDownloading artifacts:   0%|          | 0/1 [00:00<?, ?it/s]\nDownloading artifacts:   0%|          | 0/1 [00:00<?, ?it/s]\nDownloading artifacts: 100%|██████████| 1/1 [00:00<00:00, 1091.98it/s]\nDownloading artifacts: 100%|██████████| 1/1 [00:00<00:00, 1014.59it/s]\nDownloading artifacts:   0%|          | 0/1 [00:00<?, ?it/s]\nDownloading artifacts:   0%|          | 0/1 [00:00<?, ?it/s]\nDownloading artifacts:   0%|          | 0/1 [00:00<?, ?it/s]\nDownloading artifacts: 100%|██████████| 1/1 [00:00<00:00, 1043.62it/s]\nDownloading artifacts: 100%|██████████| 1/1 [00:00<00:00, 975.42it/s] \nDownloading artifacts:   0%|          | 0/1 [00:00<?, ?it/s]\nDownloading artifacts:   0%|          | 0/1 [00:00<?, ?it/s]\nDownloading artifacts:   0%|          | 0/1 [00:00<?, ?it/s]\nDownloading artifacts: 100%|██████████| 1/1 [00:00<00:00, 1707.78it/s]\nDownloading artifacts: 100%|██████████| 1/1 [00:00<00:00, 1545.43it/s]\n[79917:MainThread](2026-12-02 03:36:26,739) INFO - qlib.workflow - [record_temp.py:527] - Portfolio analysis record 'port_analysis_1day.pkl' has been saved as the artifact of the Experiment 711565139557465041\n[79917:MainThread](2026-12-02 03:36:26,744) INFO - qlib.workflow - [record_temp.py:552] - Indicator analysis record 'indicator_analysis_1day.pkl' has been saved as the artifact of the Experiment 711565139557465041"
+      }
+    }
+  ]
+}

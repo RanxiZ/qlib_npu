@@ -1,0 +1,49 @@
+{
+  "date": "2026-12-10",
+  "role": "model-train-precision-reviewer-agent",
+  "version": "1.0.0",
+  "review_section": "not-applicable",
+  "role_sha256": "56e6e579d1a64f0657a04057a1a74d4e9308838cbd6c8a99d5b07573b311f15c",
+  "task": "/root/cannbot_evidence_primary/mspec07_delivery_reviewer",
+  "verdict": "PASS_FOR_DELIVERY_VALIDATION",
+  "actual_test": "python3 tools/delivery_validation/check_mspec07_adapter.py",
+  "test_result": "12 interface/mock checks PASS; no Torch/device validation",
+  "source_checks": {
+    "qlib/contrib/model/alstm_mspec07.py": {
+      "sha256": "eb0c3ca6b6ddc1e56d8f36dd1d5ea86a2c6861c007c9977e29adbc7a3b6a6dc5",
+      "bytes": 1337
+    },
+    "qlib/contrib/model/alstm_mspec07_projection.py": {
+      "sha256": "36de0397a4bcc0c418626f508eb05af73776164066e5760bd7a27a4ab22748fe",
+      "bytes": 1177
+    },
+    "qlib/contrib/model/pytorch_alstm_ts.py": {
+      "sha256": "24a7f59fbe7c97e006b06bc9fc3628c3197c30abc2073fdbf076d0435680c897",
+      "bytes": 12427
+    },
+    "qlib/contrib/model/npu_rnn.py": {
+      "sha256": "c7ea94b3293ea04b390befa15f86eac1ee13ad0f381879ba021a63c59f4610eb",
+      "bytes": 4157
+    },
+    "examples/benchmarks/ALSTM/workflow_config_alstm_Alpha158.yaml": {
+      "sha256": "ed91e2421e49e2575a59c0d30b10f815aab98ce0d6b1a73b725a9579d4edf1fc",
+      "bytes": 2244
+    },
+    "tools/delivery_validation/check_mspec07_adapter.py": {
+      "sha256": "382e28bfb64c65c2597840d5d574687a6bd746e6d959417c68f88f1e27d7e1bf",
+      "bytes": 3567
+    },
+    "tools/verify_standard_entry.py": {
+      "sha256": "58a8c97c2e90285a693dab31174749360c3c1c1f86eab2645be5177d73543275",
+      "bytes": 1478
+    }
+  },
+  "device_runs": 0,
+  "source_edits": 0,
+  "limits": [
+    "single-threaded model operation",
+    "real installed identity and once-only qrun pending",
+    "private repository publication gate pending",
+    "no new numerical acceptance"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "source_commit": "1902eb308103d27426fe475b7464ec0e86d1813a",
+  "files": {
+    "pytorch_alstm_ts.py": "24a7f59fbe7c97e006b06bc9fc3628c3197c30abc2073fdbf076d0435680c897",
+    "npu_rnn.py": "c7ea94b3293ea04b390befa15f86eac1ee13ad0f381879ba021a63c59f4610eb"
+  },
+  "provenance": "Exact current source hashes match historical Protocol B guards; historical runtime and A0 numeric semantics kept distinct"
+}

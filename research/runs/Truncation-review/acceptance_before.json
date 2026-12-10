@@ -1,0 +1,102 @@
+{
+  "status": "A100 fixed-seed reference frozen",
+  "groups": {
+    "signal": [
+      "IC",
+      "ICIR",
+      "Rank IC",
+      "Rank ICIR"
+    ],
+    "model_backtest": [
+      "1day.excess_return_without_cost.mean",
+      "1day.excess_return_without_cost.std",
+      "1day.excess_return_without_cost.annualized_return",
+      "1day.excess_return_without_cost.information_ratio",
+      "1day.excess_return_without_cost.max_drawdown",
+      "1day.excess_return_with_cost.mean",
+      "1day.excess_return_with_cost.std",
+      "1day.excess_return_with_cost.annualized_return",
+      "1day.excess_return_with_cost.information_ratio",
+      "1day.excess_return_with_cost.max_drawdown"
+    ],
+    "benchmark_derived": [
+      "1day.benchmark.mean",
+      "1day.benchmark.std",
+      "1day.benchmark.annualized_return",
+      "1day.benchmark.information_ratio",
+      "1day.benchmark.max_drawdown"
+    ],
+    "trade": [
+      "1day.ffr",
+      "1day.pa",
+      "1day.pos"
+    ]
+  },
+  "model_groups": [
+    "signal",
+    "model_backtest"
+  ],
+  "rounding": "Decimal ROUND_HALF_EVEN",
+  "digits": [
+    6,
+    7,
+    8
+  ],
+  "independent_processes": {
+    "final_NPU": 5
+  },
+  "within_min": 7,
+  "cross_min": 6,
+  "goal": 8,
+  "all_valid_runs": true,
+  "performance": {
+    "native_seconds": 348.34,
+    "preferred_seconds": 383.174,
+    "hard_seconds": 418.008
+  },
+  "formal_protocol": "native A100 qrun seed 20261123",
+  "reference_policy": "First valid native seeded run, frozen only after all ten pairs of five independent qrun runs pass 22/22 at seven places",
+  "formal_reference_id": "6a6385578a6b46b69c3ddfed80dcbd58",
+  "eligible_optimization_side": "NPU",
+  "full_training_authorized": false,
+  "stability": {
+    "both_sides_min_decimals": 7,
+    "preferred": 8,
+    "A100_reference_selection": "single authenticated run; use other native runs for stability only"
+  },
+  "research_only": [
+    "B-A100",
+    "C-A100",
+    "FP64-A100"
+  ],
+  "supersedes": "../alstm/acceptance.json",
+  "effective_reference_policy": "ALSTM native seeded reference under runs/native_seed_20261123",
+  "effective_formal_recorder": "6a6385578a6b46b69c3ddfed80dcbd58",
+  "effective_formal_counts": null,
+  "effective_score_scope": "pending fixed-seed native A100",
+  "native_scorecard": "../native_reference_audit/recovered_scorecard.md",
+  "native_raw_reference": "../native_reference_audit/reference_values.json",
+  "archived_unseeded_reference": "d098173cd2e34ceab49c7e5ebe213a9c",
+  "seed": 20261123,
+  "qualification": {
+    "seed": 20261123,
+    "metrics": 22,
+    "min_digits": 6,
+    "hard_seconds": 418.008,
+    "gates": {
+      "G0": "UNKNOWN",
+      "G1": "UNKNOWN",
+      "G2": "FAIL",
+      "G3": "PASS",
+      "G4": "UNKNOWN",
+      "G5": "FAIL"
+    },
+    "prospective_reference": null,
+    "qualified_reference": null,
+    "optimization_authorized": false,
+    "new_training_authorized": false,
+    "a100_native_seeded_runs_authorized": 5,
+    "npu_training_authorized": false
+  },
+  "qualification_audit": "runs/native_seed_20261123/npu_reuse.json"
+}

@@ -1,0 +1,13 @@
+{
+  "qlib/qlib/cli/run.py": "101e1c11b518b943b8d7cab1b7bf6d5fb7d62e060581ce76601204a9b5d8a569",
+  "qlib/qlib/contrib/model/pytorch_gru_ts.py": "d92bdbaceb46d8e7311b3a50abd122ee931b84f8a9f457ffd99afbacd6d57d2c",
+  "pytorch_release/tools/autograd/derivatives.yaml": "a1da16a212d85af1d0474f727040fdb190d32f6296bfd7029338f27cc7f9b28e",
+  "pytorch_release/torch/nn/modules/rnn.py": "548a86b2ad4138162a5db13bb2a66dc7297595a4fb4b245e057145fcd3f16a35",
+  "pytorch_release/torch/optim/adam.py": "691246e104a54c3ff985922a4f551aea088c06c3358a18861e59c34a920d21e1",
+  "pytorch_release/aten/src/ATen/native/RNN.cpp": "52c89ddb9ebc5410a8e9805e6e5c2ecce2aaf6a0f0820246b150b2a61bac5d71",
+  "pytorch_release/aten/src/ATen/native/cuda/RNN.cu": "419ab674ee599d2d06911e917573795521eabfcc96585aaed5adc03e7dcc312f",
+  "pytorch_release/aten/src/ATen/native/cudnn/RNN.cpp": "1c2e193c9ae449ed69d4837406ff6eb497ff528ef322ba436cb7bee333e42404",
+  "torch_npu_release/torch_npu/csrc/core/npu/NPUStream.cpp": "d7dfc2514608c4d962daad143aa1692d8a7b55ffe2cbad5427a1078951484988",
+  "torch_npu_release/torch_npu/csrc/framework/OpParamMaker.cpp": "d3122a47aad53b9411e777b21261e42accf71a2074e9c692602462b24b956e08",
+  "torch_npu_release/torch_npu/csrc/framework/OpCommand.cpp": "570b1dbe19ce6a039cf768ddc1f89bf4e24f4d2ced8a19ab098acbe015272255"
+}

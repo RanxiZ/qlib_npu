@@ -1,0 +1,58 @@
+{
+  "event": "ALSTM-SharedRevisionEntry-948502a89b07",
+  "report": "runs/Compatibility-system/revision/README.md",
+  "versioned_entry": "ready_offline",
+  "device_tested": true,
+  "aten_new_candidate": "closed_MSPEC17_equivalent",
+  "shared_revision": "NativeAct-V2 ALSTM pair and two-step passed; independent qrun requested",
+  "full_training_candidate": "MSPEC07-SharedCell-TrainOnly conditional",
+  "frozen_reference": "6a6385578a6b46b69c3ddfed80dcbd58",
+  "a100_budget_remaining": 0,
+  "train_base": "MSPEC-07",
+  "stage1": "7/8",
+  "preserved_mspec16_mse4": [
+    13,
+    13
+  ],
+  "new_a100": 0,
+  "new_npu": 2,
+  "new_full_qruns": 0,
+  "formal_wall_seconds": null,
+  "verification": "existing receipts fixture replay and rejection, shell/Python syntax, 8 allowed host staging files",
+  "latest_gru_evidence": {
+    "events": [
+      "GRU-CANNBot-NativeActV2-P0-20261130",
+      "GRU-NativeActV2-SM80-SASS-20261130",
+      "GRU-NativeActV2-TanhReplay-20261130",
+      "GRU-NativeActV2-SmallTanh-NPU-20261130"
+    ],
+    "sm80": "EX2/RCP and FMA, no MUFU.TANH",
+    "small_tanh_implementation": "manual Ascend C",
+    "small_tanh_matches": "16/16",
+    "gru_cell_y_rms_32points": {
+      "old": 3.301e-08,
+      "small": 2.266e-08,
+      "mature": 2.063e-08
+    },
+    "full_tanh": {
+      "ticket": 24,
+      "last_event": "queue_check",
+      "receipt": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/AlignedGRUCell/cannbot_native/native_act_v2/full_tanh/npu_receipt.log",
+      "observed_at": "2026-11-30T20:59:26.499707+08:00"
+    },
+    "scope": "GRU component and matched synthetic CUDA ATen single cell; no ALSTM hardware result"
+  },
+  "precision_then_performance": {
+    "priority": "stage 1 8/8 and all 22 metrics at 6–8 places",
+    "performance_optimization": "after complete precision version freeze",
+    "a100_over_950pr_target": 1.3,
+    "final_performance_does_not_gate_reasonable_precision_validation": true
+  },
+  "release_manifest_sha": "73f039b518dcf61f3e7413acb9b70ceea4f3740b66ce470322cb0de9537852ce",
+  "pair_ticket": 45,
+  "pair_log": "runs/Compatibility-system/revision/NativeAct-V2/pair.log",
+  "system_ticket": 48,
+  "prior_precision_phase_wall_reference_seconds": 418.008,
+  "qrun_request": "runs/Compatibility-system/revision/NativeAct-V2/qrun_request.json",
+  "verified_event": "ALSTM-NativeActV2-Verified-20261201"
+}

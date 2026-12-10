@@ -1,0 +1,11 @@
+[
+  "GRU-GSPEC16-L0-MmBias-20261130",
+  "GRU-GSPEC16-paired-trade-witness-20261130",
+  "GRU-GSPEC16-trade-witness-20261130",
+  "TCN-AlignedMatmulV1-paired-training-20261130",
+  "TCN-AlignedConvWgradV2-mode3-conversion-20261130",
+  "TCN-AlignedMatmulV1-arch35-source-20261130",
+  "TCN-Conv1HF32Forward-20261130",
+  "TF-TSPEC22-feature-mm0-20261130",
+  "TF-TSPEC21-feature-mm4-20261130"
+]

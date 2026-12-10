@@ -1,0 +1,8 @@
+{
+  "qlib/qlib/contrib/model/pytorch_alstm_ts.py": "74b554a66203dfb81110b71556ace92d73d8102892ce85bb0fabfc2bf3256362",
+  "qlib/examples/benchmarks/ALSTM/workflow_config_alstm_Alpha158.yaml": "c3f1bb33dde95bc5e62e61d8ca37574ba75fdaa2900b8ab1b1690275abb81764",
+  "pytorch_release/torch/_tensor.py": "f7174051fbc2b67c534ec74ecb1ec3ca469f6c2d821393e2809c60ff35a4b80c",
+  "pytorch_release/torch/nn/utils/clip_grad.py": "56e8e0d4edc7c0532262d069a48557523ba69176fdab70afe1aeae87baa7cf8d",
+  "pytorch_release/aten/src/ATen/native/Linear.cpp": "f6e02f5601928e3268a302a6b444712d84fae8b23b8858a66a2212033fdca260",
+  "pytorch_release/aten/src/ATen/native/cuda/Blas.cpp": "c9d4a39b81bf67910f475f707d91325d88729faa25cde364245edfcc507e6159"
+}

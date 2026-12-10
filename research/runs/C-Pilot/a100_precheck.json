@@ -1,0 +1,61 @@
+{
+  "gpu": "GPU-1029bed5-0a3f-71b4-67b1-a54ceb563202",
+  "torch": "2.10.0a0+b4e4ee81d3.nv25.12",
+  "resume": {
+    "step": 3,
+    "parameter_tensors": 15,
+    "passed": true
+  },
+  "dispatch": {
+    "both": [
+      "aten::_cudnn_rnn",
+      "aten::_cudnn_rnn_backward",
+      "aten::_softmax",
+      "aten::_softmax_backward_data",
+      "aten::_foreach_addcdiv_"
+    ],
+    "additional_comp": [
+      "aten::_foreach_add",
+      "aten::_foreach_copy_",
+      "aten::_foreach_sub",
+      "aten::_foreach_zero_"
+    ]
+  },
+  "columns": [
+    "weight_rms",
+    "prediction_rms",
+    "prediction_change_rms",
+    "validation_score",
+    "score_minus_oracle"
+  ],
+  "window": {
+    "oracle": [
+      0,
+      0,
+      0,
+      -0.9906897824314794,
+      0
+    ],
+    "native": [
+      8.796993190108325e-08,
+      1.8092954462880738e-07,
+      2.6055960502656094e-07,
+      -0.990689771582532,
+      1.0848947407104959e-08
+    ],
+    "plain": [
+      8.788319481798629e-08,
+      1.8181461318335017e-07,
+      2.610183186927249e-07,
+      -0.9906897703510261,
+      1.2080453304363914e-08
+    ],
+    "comp": [
+      8.784760039796329e-08,
+      1.7991539009596875e-07,
+      2.5945583969001317e-07,
+      -0.9906897710261118,
+      1.1405367650318965e-08
+    ]
+  }
+}

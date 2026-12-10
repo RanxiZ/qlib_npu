@@ -1,0 +1,1302 @@
+{
+  "candidate": "MSPEC16-AlignedLinear-Mm0Infer",
+  "samples": 261207,
+  "parameter_fingerprint": "01ae0ab3ae04b236035da3bffa77ac28811e79dc28fe71725bd5cbee2ce095f0",
+  "checks": {
+    "parameter_identity": true,
+    "ordered_index": true,
+    "finite": true,
+    "batch_count_and_shape": true,
+    "labels_unique": true,
+    "executed_fp32_mm0": true,
+    "scope_restored": true,
+    "days": true
+  },
+  "batches": [
+    {
+      "batch": [
+        16000,
+        20,
+        20
+      ],
+      "dtype": "torch.float32",
+      "device": "npu:0",
+      "input": {
+        "shape": [
+          16000,
+          20,
+          20
+        ],
+        "storage_shape": [
+          104482800
+        ],
+        "stride": [
+          400,
+          20,
+          1
+        ],
+        "offset": 0
+      },
+      "left": {
+        "shape": [
+          320000,
+          20
+        ],
+        "storage_shape": [
+          320000,
+          20
+        ],
+        "stride": [
+          20,
+          1
+        ],
+        "offset": 0
+      },
+      "right": {
+        "shape": [
+          20,
+          64
+        ],
+        "storage_shape": [
+          64,
+          20
+        ],
+        "stride": [
+          1,
+          20
+        ],
+        "offset": 0
+      },
+      "output": {
+        "shape": [
+          320000,
+          64
+        ],
+        "storage_shape": [
+          320000,
+          64
+        ],
+        "stride": [
+          64,
+          1
+        ],
+        "offset": 0
+      },
+      "mode": 0,
+      "layout": "transpose",
+      "workspace_rc": 0,
+      "workspace_bytes": 20972032,
+      "execute_rc": 0
+    },
+    {
+      "batch": [
+        16000,
+        20,
+        20
+      ],
+      "dtype": "torch.float32",
+      "device": "npu:0",
+      "input": {
+        "shape": [
+          16000,
+          20,
+          20
+        ],
+        "storage_shape": [
+          104482800
+        ],
+        "stride": [
+          400,
+          20,
+          1
+        ],
+        "offset": 6400000
+      },
+      "left": {
+        "shape": [
+          320000,
+          20
+        ],
+        "storage_shape": [
+          320000,
+          20
+        ],
+        "stride": [
+          20,
+          1
+        ],
+        "offset": 0
+      },
+      "right": {
+        "shape": [
+          20,
+          64
+        ],
+        "storage_shape": [
+          64,
+          20
+        ],
+        "stride": [
+          1,
+          20
+        ],
+        "offset": 0
+      },
+      "output": {
+        "shape": [
+          320000,
+          64
+        ],
+        "storage_shape": [
+          320000,
+          64
+        ],
+        "stride": [
+          64,
+          1
+        ],
+        "offset": 0
+      },
+      "mode": 0,
+      "layout": "transpose",
+      "workspace_rc": 0,
+      "workspace_bytes": 20972032,
+      "execute_rc": 0
+    },
+    {
+      "batch": [
+        16000,
+        20,
+        20
+      ],
+      "dtype": "torch.float32",
+      "device": "npu:0",
+      "input": {
+        "shape": [
+          16000,
+          20,
+          20
+        ],
+        "storage_shape": [
+          104482800
+        ],
+        "stride": [
+          400,
+          20,
+          1
+        ],
+        "offset": 12800000
+      },
+      "left": {
+        "shape": [
+          320000,
+          20
+        ],
+        "storage_shape": [
+          320000,
+          20
+        ],
+        "stride": [
+          20,
+          1
+        ],
+        "offset": 0
+      },
+      "right": {
+        "shape": [
+          20,
+          64
+        ],
+        "storage_shape": [
+          64,
+          20
+        ],
+        "stride": [
+          1,
+          20
+        ],
+        "offset": 0
+      },
+      "output": {
+        "shape": [
+          320000,
+          64
+        ],
+        "storage_shape": [
+          320000,
+          64
+        ],
+        "stride": [
+          64,
+          1
+        ],
+        "offset": 0
+      },
+      "mode": 0,
+      "layout": "transpose",
+      "workspace_rc": 0,
+      "workspace_bytes": 20972032,
+      "execute_rc": 0
+    },
+    {
+      "batch": [
+        16000,
+        20,
+        20
+      ],
+      "dtype": "torch.float32",
+      "device": "npu:0",
+      "input": {
+        "shape": [
+          16000,
+          20,
+          20
+        ],
+        "storage_shape": [
+          104482800
+        ],
+        "stride": [
+          400,
+          20,
+          1
+        ],
+        "offset": 19200000
+      },
+      "left": {
+        "shape": [
+          320000,
+          20
+        ],
+        "storage_shape": [
+          320000,
+          20
+        ],
+        "stride": [
+          20,
+          1
+        ],
+        "offset": 0
+      },
+      "right": {
+        "shape": [
+          20,
+          64
+        ],
+        "storage_shape": [
+          64,
+          20
+        ],
+        "stride": [
+          1,
+          20
+        ],
+        "offset": 0
+      },
+      "output": {
+        "shape": [
+          320000,
+          64
+        ],
+        "storage_shape": [
+          320000,
+          64
+        ],
+        "stride": [
+          64,
+          1
+        ],
+        "offset": 0
+      },
+      "mode": 0,
+      "layout": "transpose",
+      "workspace_rc": 0,
+      "workspace_bytes": 20972032,
+      "execute_rc": 0
+    },
+    {
+      "batch": [
+        16000,
+        20,
+        20
+      ],
+      "dtype": "torch.float32",
+      "device": "npu:0",
+      "input": {
+        "shape": [
+          16000,
+          20,
+          20
+        ],
+        "storage_shape": [
+          104482800
+        ],
+        "stride": [
+          400,
+          20,
+          1
+        ],
+        "offset": 25600000
+      },
+      "left": {
+        "shape": [
+          320000,
+          20
+        ],
+        "storage_shape": [
+          320000,
+          20
+        ],
+        "stride": [
+          20,
+          1
+        ],
+        "offset": 0
+      },
+      "right": {
+        "shape": [
+          20,
+          64
+        ],
+        "storage_shape": [
+          64,
+          20
+        ],
+        "stride": [
+          1,
+          20
+        ],
+        "offset": 0
+      },
+      "output": {
+        "shape": [
+          320000,
+          64
+        ],
+        "storage_shape": [
+          320000,
+          64
+        ],
+        "stride": [
+          64,
+          1
+        ],
+        "offset": 0
+      },
+      "mode": 0,
+      "layout": "transpose",
+      "workspace_rc": 0,
+      "workspace_bytes": 20972032,
+      "execute_rc": 0
+    },
+    {
+      "batch": [
+        16000,
+        20,
+        20
+      ],
+      "dtype": "torch.float32",
+      "device": "npu:0",
+      "input": {
+        "shape": [
+          16000,
+          20,
+          20
+        ],
+        "storage_shape": [
+          104482800
+        ],
+        "stride": [
+          400,
+          20,
+          1
+        ],
+        "offset": 32000000
+      },
+      "left": {
+        "shape": [
+          320000,
+          20
+        ],
+        "storage_shape": [
+          320000,
+          20
+        ],
+        "stride": [
+          20,
+          1
+        ],
+        "offset": 0
+      },
+      "right": {
+        "shape": [
+          20,
+          64
+        ],
+        "storage_shape": [
+          64,
+          20
+        ],
+        "stride": [
+          1,
+          20
+        ],
+        "offset": 0
+      },
+      "output": {
+        "shape": [
+          320000,
+          64
+        ],
+        "storage_shape": [
+          320000,
+          64
+        ],
+        "stride": [
+          64,
+          1
+        ],
+        "offset": 0
+      },
+      "mode": 0,
+      "layout": "transpose",
+      "workspace_rc": 0,
+      "workspace_bytes": 20972032,
+      "execute_rc": 0
+    },
+    {
+      "batch": [
+        16000,
+        20,
+        20
+      ],
+      "dtype": "torch.float32",
+      "device": "npu:0",
+      "input": {
+        "shape": [
+          16000,
+          20,
+          20
+        ],
+        "storage_shape": [
+          104482800
+        ],
+        "stride": [
+          400,
+          20,
+          1
+        ],
+        "offset": 38400000
+      },
+      "left": {
+        "shape": [
+          320000,
+          20
+        ],
+        "storage_shape": [
+          320000,
+          20
+        ],
+        "stride": [
+          20,
+          1
+        ],
+        "offset": 0
+      },
+      "right": {
+        "shape": [
+          20,
+          64
+        ],
+        "storage_shape": [
+          64,
+          20
+        ],
+        "stride": [
+          1,
+          20
+        ],
+        "offset": 0
+      },
+      "output": {
+        "shape": [
+          320000,
+          64
+        ],
+        "storage_shape": [
+          320000,
+          64
+        ],
+        "stride": [
+          64,
+          1
+        ],
+        "offset": 0
+      },
+      "mode": 0,
+      "layout": "transpose",
+      "workspace_rc": 0,
+      "workspace_bytes": 20972032,
+      "execute_rc": 0
+    },
+    {
+      "batch": [
+        16000,
+        20,
+        20
+      ],
+      "dtype": "torch.float32",
+      "device": "npu:0",
+      "input": {
+        "shape": [
+          16000,
+          20,
+          20
+        ],
+        "storage_shape": [
+          104482800
+        ],
+        "stride": [
+          400,
+          20,
+          1
+        ],
+        "offset": 44800000
+      },
+      "left": {
+        "shape": [
+          320000,
+          20
+        ],
+        "storage_shape": [
+          320000,
+          20
+        ],
+        "stride": [
+          20,
+          1
+        ],
+        "offset": 0
+      },
+      "right": {
+        "shape": [
+          20,
+          64
+        ],
+        "storage_shape": [
+          64,
+          20
+        ],
+        "stride": [
+          1,
+          20
+        ],
+        "offset": 0
+      },
+      "output": {
+        "shape": [
+          320000,
+          64
+        ],
+        "storage_shape": [
+          320000,
+          64
+        ],
+        "stride": [
+          64,
+          1
+        ],
+        "offset": 0
+      },
+      "mode": 0,
+      "layout": "transpose",
+      "workspace_rc": 0,
+      "workspace_bytes": 20972032,
+      "execute_rc": 0
+    },
+    {
+      "batch": [
+        16000,
+        20,
+        20
+      ],
+      "dtype": "torch.float32",
+      "device": "npu:0",
+      "input": {
+        "shape": [
+          16000,
+          20,
+          20
+        ],
+        "storage_shape": [
+          104482800
+        ],
+        "stride": [
+          400,
+          20,
+          1
+        ],
+        "offset": 51200000
+      },
+      "left": {
+        "shape": [
+          320000,
+          20
+        ],
+        "storage_shape": [
+          320000,
+          20
+        ],
+        "stride": [
+          20,
+          1
+        ],
+        "offset": 0
+      },
+      "right": {
+        "shape": [
+          20,
+          64
+        ],
+        "storage_shape": [
+          64,
+          20
+        ],
+        "stride": [
+          1,
+          20
+        ],
+        "offset": 0
+      },
+      "output": {
+        "shape": [
+          320000,
+          64
+        ],
+        "storage_shape": [
+          320000,
+          64
+        ],
+        "stride": [
+          64,
+          1
+        ],
+        "offset": 0
+      },
+      "mode": 0,
+      "layout": "transpose",
+      "workspace_rc": 0,
+      "workspace_bytes": 20972032,
+      "execute_rc": 0
+    },
+    {
+      "batch": [
+        16000,
+        20,
+        20
+      ],
+      "dtype": "torch.float32",
+      "device": "npu:0",
+      "input": {
+        "shape": [
+          16000,
+          20,
+          20
+        ],
+        "storage_shape": [
+          104482800
+        ],
+        "stride": [
+          400,
+          20,
+          1
+        ],
+        "offset": 57600000
+      },
+      "left": {
+        "shape": [
+          320000,
+          20
+        ],
+        "storage_shape": [
+          320000,
+          20
+        ],
+        "stride": [
+          20,
+          1
+        ],
+        "offset": 0
+      },
+      "right": {
+        "shape": [
+          20,
+          64
+        ],
+        "storage_shape": [
+          64,
+          20
+        ],
+        "stride": [
+          1,
+          20
+        ],
+        "offset": 0
+      },
+      "output": {
+        "shape": [
+          320000,
+          64
+        ],
+        "storage_shape": [
+          320000,
+          64
+        ],
+        "stride": [
+          64,
+          1
+        ],
+        "offset": 0
+      },
+      "mode": 0,
+      "layout": "transpose",
+      "workspace_rc": 0,
+      "workspace_bytes": 20972032,
+      "execute_rc": 0
+    },
+    {
+      "batch": [
+        16000,
+        20,
+        20
+      ],
+      "dtype": "torch.float32",
+      "device": "npu:0",
+      "input": {
+        "shape": [
+          16000,
+          20,
+          20
+        ],
+        "storage_shape": [
+          104482800
+        ],
+        "stride": [
+          400,
+          20,
+          1
+        ],
+        "offset": 64000000
+      },
+      "left": {
+        "shape": [
+          320000,
+          20
+        ],
+        "storage_shape": [
+          320000,
+          20
+        ],
+        "stride": [
+          20,
+          1
+        ],
+        "offset": 0
+      },
+      "right": {
+        "shape": [
+          20,
+          64
+        ],
+        "storage_shape": [
+          64,
+          20
+        ],
+        "stride": [
+          1,
+          20
+        ],
+        "offset": 0
+      },
+      "output": {
+        "shape": [
+          320000,
+          64
+        ],
+        "storage_shape": [
+          320000,
+          64
+        ],
+        "stride": [
+          64,
+          1
+        ],
+        "offset": 0
+      },
+      "mode": 0,
+      "layout": "transpose",
+      "workspace_rc": 0,
+      "workspace_bytes": 20972032,
+      "execute_rc": 0
+    },
+    {
+      "batch": [
+        16000,
+        20,
+        20
+      ],
+      "dtype": "torch.float32",
+      "device": "npu:0",
+      "input": {
+        "shape": [
+          16000,
+          20,
+          20
+        ],
+        "storage_shape": [
+          104482800
+        ],
+        "stride": [
+          400,
+          20,
+          1
+        ],
+        "offset": 70400000
+      },
+      "left": {
+        "shape": [
+          320000,
+          20
+        ],
+        "storage_shape": [
+          320000,
+          20
+        ],
+        "stride": [
+          20,
+          1
+        ],
+        "offset": 0
+      },
+      "right": {
+        "shape": [
+          20,
+          64
+        ],
+        "storage_shape": [
+          64,
+          20
+        ],
+        "stride": [
+          1,
+          20
+        ],
+        "offset": 0
+      },
+      "output": {
+        "shape": [
+          320000,
+          64
+        ],
+        "storage_shape": [
+          320000,
+          64
+        ],
+        "stride": [
+          64,
+          1
+        ],
+        "offset": 0
+      },
+      "mode": 0,
+      "layout": "transpose",
+      "workspace_rc": 0,
+      "workspace_bytes": 20972032,
+      "execute_rc": 0
+    },
+    {
+      "batch": [
+        16000,
+        20,
+        20
+      ],
+      "dtype": "torch.float32",
+      "device": "npu:0",
+      "input": {
+        "shape": [
+          16000,
+          20,
+          20
+        ],
+        "storage_shape": [
+          104482800
+        ],
+        "stride": [
+          400,
+          20,
+          1
+        ],
+        "offset": 76800000
+      },
+      "left": {
+        "shape": [
+          320000,
+          20
+        ],
+        "storage_shape": [
+          320000,
+          20
+        ],
+        "stride": [
+          20,
+          1
+        ],
+        "offset": 0
+      },
+      "right": {
+        "shape": [
+          20,
+          64
+        ],
+        "storage_shape": [
+          64,
+          20
+        ],
+        "stride": [
+          1,
+          20
+        ],
+        "offset": 0
+      },
+      "output": {
+        "shape": [
+          320000,
+          64
+        ],
+        "storage_shape": [
+          320000,
+          64
+        ],
+        "stride": [
+          64,
+          1
+        ],
+        "offset": 0
+      },
+      "mode": 0,
+      "layout": "transpose",
+      "workspace_rc": 0,
+      "workspace_bytes": 20972032,
+      "execute_rc": 0
+    },
+    {
+      "batch": [
+        16000,
+        20,
+        20
+      ],
+      "dtype": "torch.float32",
+      "device": "npu:0",
+      "input": {
+        "shape": [
+          16000,
+          20,
+          20
+        ],
+        "storage_shape": [
+          104482800
+        ],
+        "stride": [
+          400,
+          20,
+          1
+        ],
+        "offset": 83200000
+      },
+      "left": {
+        "shape": [
+          320000,
+          20
+        ],
+        "storage_shape": [
+          320000,
+          20
+        ],
+        "stride": [
+          20,
+          1
+        ],
+        "offset": 0
+      },
+      "right": {
+        "shape": [
+          20,
+          64
+        ],
+        "storage_shape": [
+          64,
+          20
+        ],
+        "stride": [
+          1,
+          20
+        ],
+        "offset": 0
+      },
+      "output": {
+        "shape": [
+          320000,
+          64
+        ],
+        "storage_shape": [
+          320000,
+          64
+        ],
+        "stride": [
+          64,
+          1
+        ],
+        "offset": 0
+      },
+      "mode": 0,
+      "layout": "transpose",
+      "workspace_rc": 0,
+      "workspace_bytes": 20972032,
+      "execute_rc": 0
+    },
+    {
+      "batch": [
+        16000,
+        20,
+        20
+      ],
+      "dtype": "torch.float32",
+      "device": "npu:0",
+      "input": {
+        "shape": [
+          16000,
+          20,
+          20
+        ],
+        "storage_shape": [
+          104482800
+        ],
+        "stride": [
+          400,
+          20,
+          1
+        ],
+        "offset": 89600000
+      },
+      "left": {
+        "shape": [
+          320000,
+          20
+        ],
+        "storage_shape": [
+          320000,
+          20
+        ],
+        "stride": [
+          20,
+          1
+        ],
+        "offset": 0
+      },
+      "right": {
+        "shape": [
+          20,
+          64
+        ],
+        "storage_shape": [
+          64,
+          20
+        ],
+        "stride": [
+          1,
+          20
+        ],
+        "offset": 0
+      },
+      "output": {
+        "shape": [
+          320000,
+          64
+        ],
+        "storage_shape": [
+          320000,
+          64
+        ],
+        "stride": [
+          64,
+          1
+        ],
+        "offset": 0
+      },
+      "mode": 0,
+      "layout": "transpose",
+      "workspace_rc": 0,
+      "workspace_bytes": 20972032,
+      "execute_rc": 0
+    },
+    {
+      "batch": [
+        16000,
+        20,
+        20
+      ],
+      "dtype": "torch.float32",
+      "device": "npu:0",
+      "input": {
+        "shape": [
+          16000,
+          20,
+          20
+        ],
+        "storage_shape": [
+          104482800
+        ],
+        "stride": [
+          400,
+          20,
+          1
+        ],
+        "offset": 96000000
+      },
+      "left": {
+        "shape": [
+          320000,
+          20
+        ],
+        "storage_shape": [
+          320000,
+          20
+        ],
+        "stride": [
+          20,
+          1
+        ],
+        "offset": 0
+      },
+      "right": {
+        "shape": [
+          20,
+          64
+        ],
+        "storage_shape": [
+          64,
+          20
+        ],
+        "stride": [
+          1,
+          20
+        ],
+        "offset": 0
+      },
+      "output": {
+        "shape": [
+          320000,
+          64
+        ],
+        "storage_shape": [
+          320000,
+          64
+        ],
+        "stride": [
+          64,
+          1
+        ],
+        "offset": 0
+      },
+      "mode": 0,
+      "layout": "transpose",
+      "workspace_rc": 0,
+      "workspace_bytes": 20972032,
+      "execute_rc": 0
+    },
+    {
+      "batch": [
+        5207,
+        20,
+        20
+      ],
+      "dtype": "torch.float32",
+      "device": "npu:0",
+      "input": {
+        "shape": [
+          5207,
+          20,
+          20
+        ],
+        "storage_shape": [
+          104482800
+        ],
+        "stride": [
+          400,
+          20,
+          1
+        ],
+        "offset": 102400000
+      },
+      "left": {
+        "shape": [
+          104140,
+          20
+        ],
+        "storage_shape": [
+          104140,
+          20
+        ],
+        "stride": [
+          20,
+          1
+        ],
+        "offset": 0
+      },
+      "right": {
+        "shape": [
+          20,
+          64
+        ],
+        "storage_shape": [
+          64,
+          20
+        ],
+        "stride": [
+          1,
+          20
+        ],
+        "offset": 0
+      },
+      "output": {
+        "shape": [
+          104140,
+          64
+        ],
+        "storage_shape": [
+          104140,
+          64
+        ],
+        "stride": [
+          64,
+          1
+        ],
+        "offset": 0
+      },
+      "mode": 0,
+      "layout": "transpose",
+      "workspace_rc": 0,
+      "workspace_bytes": 20972032,
+      "execute_rc": 0
+    }
+  ],
+  "prediction_seconds": 0.1884397491812706,
+  "total_seconds": 20.374934910796583,
+  "peak_bytes": 1032941568,
+  "metrics": {
+    "IC": "0.041810259707778206",
+    "ICIR": "0.3227779794458518",
+    "Rank IC": "0.051100446712659536",
+    "Rank ICIR": "0.41719803656408777"
+  },
+  "days": 871
+}

@@ -1,0 +1,22 @@
+{
+  "time": "2026-12-02T16:30:54.407827+08:00",
+  "source": "User latest: 批准; refers to final EXECUTION_APPLICATION.md",
+  "scope": {
+    "upload_NPU_files": 3,
+    "upload_bytes": 8657,
+    "A100_seconds": 180,
+    "NPU_FIFO_seconds": 120,
+    "queue_separate": true,
+    "updates": 0,
+    "core_compile": 0,
+    "qrun": 0
+  },
+  "file_sha": {
+    "capture.py": "a702ad53b4b464a6b355917046077b7e0abec328093915cc4f1480d99ce1101f",
+    "normal_loss_observer.py": "1ab7bf26a87a60b6f05781f6568aa285343d4e9d0d1f41226b298a19031d4658",
+    "a100_paste.sh": "1170e8545937948bd8f5c8da2d9bbaa5f42887be182a92c731d0456ed04827c2",
+    "npu_task.sh": "d7a38d5ee30b73f9c310519d83646ca3e1a5da3e739c2effe39911d1b45c8c3b"
+  },
+  "A100_mode": "approved console paste; no verified directA100SSH entry",
+  "NPU_mode": "existing openlibing-DevEnv-446572 SSH; professional symptom role starts FIFO task once"
+}

@@ -1,0 +1,11 @@
+{
+  "received": [
+    "GRU-P04-Q1-CANNBot-Reviewed-SecondStepRequest-20261202",
+    "GRU-R1-LimitedSharedComponents-Release-20261202",
+    "GRU-P04-Q1-FIFO144-FullPrecisionRegression-20261202",
+    "TF-P01-FIFO145-CLI-Error-CleanExact-20261202",
+    "TF-Evolution-FIFOCompat-CPU22-IndependentReview-20261202",
+    "TF-P02-OfflineDiagnosis-P03G-v2-PREBase-20261202"
+  ],
+  "other_model_acknowledgements": "not yet observed"
+}

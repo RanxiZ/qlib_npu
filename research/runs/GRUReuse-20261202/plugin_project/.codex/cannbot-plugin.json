@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 2,
+  "plugins": [
+    {
+      "plugin": "model-train-precision-diagnose",
+      "pluginVersion": "1.0.0",
+      "sourcePackage": "@cannbot-plugin/cannbot@1.10.1",
+      "source": {
+        "kind": "repository",
+        "revisions": {
+          "cannbot": "8f85393b0a1d3ffc547c28caa35a46a0298715f4",
+          "cannbot-skills": {
+            "selection": "local-path",
+            "requested": "/Users/zranxi/Projects/qlib-npu/z30084427/Transformer_remigration/toolchain/upstream/cannbot/vendor/cannbot-skills",
+            "commit": "ac7e9c906b5b30a969f54e51f840ad94720864e6",
+            "dirty": false,
+            "path": "/Users/zranxi/Projects/qlib-npu/z30084427/Transformer_remigration/toolchain/upstream/cannbot/vendor/cannbot-skills"
+          }
+        }
+      },
+      "tool": "codex",
+      "skillInstallMode": "symlink",
+      "skills": [
+        ".agents/skills/model-train-precision-numerical-mismatch",
+        ".agents/skills/model-train-precision-nonfinite",
+        ".agents/skills/model-train-precision-determinism",
+        ".agents/skills/model-train-log-visualization"
+      ],
+      "agents": [
+        ".codex/agents/model-train-precision-scope-reducer-agent.toml",
+        ".codex/agents/model-train-precision-numerical-mismatch-agent.toml",
+        ".codex/agents/model-train-precision-nonfinite-agent.toml",
+        ".codex/agents/model-train-precision-determinism-agent.toml",
+        ".codex/agents/model-train-precision-reviewer-agent.toml"
+      ],
+      "instructions": "AGENTS.md",
+      "assets": ".cannbot/plugins/model-train-precision-diagnose",
+      "permissions": null,
+      "settings": null,
+      "hookSettings": null,
+      "dependencies": [],
+      "dependencyAssets": [],
+      "nativePlugin": {
+        "initializer": null,
+        "discovery": ".agents/skills"
+      },
+      "unsupported": [],
+      "knowledgeIndex": "pending"
+    }
+  ]
+}

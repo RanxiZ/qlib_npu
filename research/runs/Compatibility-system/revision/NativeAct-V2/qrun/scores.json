@@ -1,0 +1,2325 @@
+{
+  "recorder": "43e7eccac3c04efc986f3a843ebaaf1a",
+  "receipt": {
+    "fingerprint": "df5398a1f089cadb7fd2d0f5c87576048933a4b401cd9bfca97c58bb1423b8c3",
+    "checkpoint": "cae6577088a275d1c5a9dc6bffbdbafcd8c76369df8c909e1eff88d3e7f13d06",
+    "id": "43e7eccac3c04efc986f3a843ebaaf1a",
+    "seconds": "279.15",
+    "series": {
+      "IC": [
+        "0.04180926428465784"
+      ],
+      "ICIR": [
+        "0.32277248789779245"
+      ],
+      "Rank IC": [
+        "0.05109867377425056"
+      ],
+      "Rank ICIR": [
+        "0.41718185714356"
+      ],
+      "1day.excess_return_without_cost.mean": [
+        "0.00033833658472406366"
+      ],
+      "1day.excess_return_without_cost.std": [
+        "0.004072277070621571"
+      ],
+      "1day.excess_return_without_cost.annualized_return": [
+        "0.08052410716432715"
+      ],
+      "1day.excess_return_without_cost.information_ratio": [
+        "1.2817405396156762"
+      ],
+      "1day.excess_return_without_cost.max_drawdown": [
+        "-0.06233098574987889"
+      ],
+      "1day.excess_return_with_cost.mean": [
+        "0.00016102446800557685"
+      ],
+      "1day.excess_return_with_cost.std": [
+        "0.0040719611521740345"
+      ],
+      "1day.excess_return_with_cost.annualized_return": [
+        "0.03832382338532729"
+      ],
+      "1day.excess_return_with_cost.information_ratio": [
+        "0.6100658648440597"
+      ],
+      "1day.excess_return_with_cost.max_drawdown": [
+        "-0.081519532500624"
+      ],
+      "1day.ffr": [
+        "1.0"
+      ],
+      "1day.pa": [
+        "0.0"
+      ],
+      "1day.pos": [
+        "0.0"
+      ],
+      "1day.benchmark.mean": [
+        "0.000477148947538808"
+      ],
+      "1day.benchmark.std": [
+        "0.012295153923332691"
+      ],
+      "1day.benchmark.annualized_return": [
+        "0.11356145143508911"
+      ],
+      "1day.benchmark.information_ratio": [
+        "0.598698930195947"
+      ],
+      "1day.benchmark.max_drawdown": [
+        "-0.37047892808914185"
+      ]
+    },
+    "pred_changed": 261176,
+    "pred_mae": 1.7705279988538377e-05,
+    "pred_max": 0.0001550614833831787,
+    "rank_changed": 6880,
+    "rank_days": 849,
+    "rank_max": 6.0,
+    "business": {
+      "positions": [
+        114,
+        871
+      ],
+      "orders": [
+        113,
+        871
+      ],
+      "fills": [
+        113,
+        871
+      ]
+    }
+  },
+  "epochs": 13,
+  "best_epoch": 2,
+  "counts": {
+    "signal": [
+      4,
+      2,
+      0,
+      0,
+      0
+    ],
+    "model_backtest": [
+      4,
+      2,
+      0,
+      0,
+      0
+    ],
+    "benchmark_derived": [
+      5,
+      5,
+      5,
+      5,
+      5
+    ],
+    "trade": [
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    "model": [
+      8,
+      4,
+      0,
+      0,
+      0
+    ],
+    "all": [
+      16,
+      12,
+      8,
+      8,
+      8
+    ]
+  },
+  "reference": "6a6385578a6b46b69c3ddfed80dcbd58",
+  "metrics": {
+    "1day.excess_return_without_cost.std": {
+      "raw": "0.004072277070621571",
+      "reference": "0.004052842041045352",
+      "status": "VALID",
+      "signed": "0.000019435029576219",
+      "absolute": "0.000019435029576219",
+      "relative": "0.004795407612581444467392260337",
+      "passes": {
+        "4": true,
+        "5": false,
+        "6": false,
+        "7": false,
+        "8": false
+      },
+      "targets": {
+        "4": {
+          "lower": "0.0040",
+          "upper": "0.0041",
+          "lower_closed": true,
+          "upper_closed": false,
+          "negative": false,
+          "token": "0.0040",
+          "distance": "0",
+          "sign_match": true,
+          "at_excluded_boundary": false,
+          "margin": "0.000027722929378429"
+        },
+        "5": {
+          "lower": "0.00405",
+          "upper": "0.00406",
+          "lower_closed": true,
+          "upper_closed": false,
+          "negative": false,
+          "token": "0.00405",
+          "distance": "0.000012277070621571",
+          "sign_match": true,
+          "at_excluded_boundary": false,
+          "margin": null
+        },
+        "6": {
+          "lower": "0.004052",
+          "upper": "0.004053",
+          "lower_closed": true,
+          "upper_closed": false,
+          "negative": false,
+          "token": "0.004052",
+          "distance": "0.000019277070621571",
+          "sign_match": true,
+          "at_excluded_boundary": false,
+          "margin": null
+        },
+        "7": {
+          "lower": "0.0040528",
+          "upper": "0.0040529",
+          "lower_closed": true,
+          "upper_closed": false,
+          "negative": false,
+          "token": "0.0040528",
+          "distance": "0.000019377070621571",
+          "sign_match": true,
+          "at_excluded_boundary": false,
+          "margin": null
+        },
+        "8": {
+          "lower": "0.00405284",
+          "upper": "0.00405285",
+          "lower_closed": true,
+          "upper_closed": false,
+          "negative": false,
+          "token": "0.00405284",
+          "distance": "0.000019427070621571",
+          "sign_match": true,
+          "at_excluded_boundary": false,
+          "margin": null
+        }
+      }
+    },
+    "1day.excess_return_with_cost.std": {
+      "raw": "0.0040719611521740345",
+      "reference": "0.00405235967719563",
+      "status": "VALID",
+      "signed": "0.0000196014749784045",
+      "absolute": "0.0000196014749784045",
+      "relative": "0.004837052122670755588322847702",
+      "passes": {
+        "4": true,
+        "5": false,
+        "6": false,
+        "7": false,
+        "8": false
+      },
+      "targets": {
+        "4": {
+          "lower": "0.0040",
+          "upper": "0.0041",
+          "lower_closed": true,
+          "upper_closed": false,
+          "negative": false,
+          "token": "0.0040",
+          "distance": "0",
+          "sign_match": true,
+          "at_excluded_boundary": false,
+          "margin": "0.0000280388478259655"
+        },
+        "5": {
+          "lower": "0.00405",
+          "upper": "0.00406",
+          "lower_closed": true,
+          "upper_closed": false,
+          "negative": false,
+          "token": "0.00405",
+          "distance": "0.0000119611521740345",
+          "sign_match": true,
+          "at_excluded_boundary": false,
+          "margin": null
+        },
+        "6": {
+          "lower": "0.004052",
+          "upper": "0.004053",
+          "lower_closed": true,
+          "upper_closed": false,
+          "negative": false,
+          "token": "0.004052",
+          "distance": "0.0000189611521740345",
+          "sign_match": true,
+          "at_excluded_boundary": false,
+          "margin": null
+        },
+        "7": {
+          "lower": "0.0040523",
+          "upper": "0.0040524",
+          "lower_closed": true,
+          "upper_closed": false,
+          "negative": false,
+          "token": "0.0040523",
+          "distance": "0.0000195611521740345",
+          "sign_match": true,
+          "at_excluded_boundary": false,
+          "margin": null
+        },
+        "8": {
+          "lower": "0.00405235",
+          "upper": "0.00405236",
+          "lower_closed": true,
+          "upper_closed": false,
+          "negative": false,
+          "token": "0.00405235",
+          "distance": "0.0000196011521740345",
+          "sign_match": true,
+          "at_excluded_boundary": false,
+          "margin": null
+        }
+      }
+    },
+    "1day.ffr": {
+      "raw": "1.0",
+      "reference": "1.0",
+      "status": "VALID",
+      "signed": "0.0",
+      "absolute": "0.0",
+      "relative": "0",
+      "passes": {
+        "4": true,
+        "5": true,
+        "6": true,
+        "7": true,
+        "8": true
+      },
+      "targets": {
+        "4": {
+          "lower": "1.0000",
+          "upper": "1.0001",
+          "lower_closed": true,
+          "upper_closed": false,
+          "negative": false,
+          "token": "1.0000",
+          "distance": "0",
+          "sign_match": true,
+          "at_excluded_boundary": false,
+          "margin": "0.0000"
+        },
+        "5": {
+          "lower": "1.00000",
+          "upper": "1.00001",
+          "lower_closed": true,
+          "upper_closed": false,
+          "negative": false,
+          "token": "1.00000",
+          "distance": "0",
+          "sign_match": true,
+          "at_excluded_boundary": false,
+          "margin": "0.00000"
+        },
+        "6": {
+          "lower": "1.000000",
+          "upper": "1.000001",
+          "lower_closed": true,
+          "upper_closed": false,
+          "negative": false,
+          "token": "1.000000",
+          "distance": "0",
+          "sign_match": true,
+          "at_excluded_boundary": false,
+          "margin": "0.000000"
+        },
+        "7": {
+          "lower": "1.0000000",
+          "upper": "1.0000001",
+          "lower_closed": true,
+          "upper_closed": false,
+          "negative": false,
+          "token": "1.0000000",
+          "distance": "0",
+          "sign_match": true,
+          "at_excluded_boundary": false,
+          "margin": "0E-7"
+        },
+        "8": {
+          "lower": "1.00000000",
+          "upper": "1.00000001",
+          "lower_closed": true,
+          "upper_closed": false,
+          "negative": false,
+          "token": "1.00000000",
+          "distance": "0",
+          "sign_match": true,
+          "at_excluded_boundary": false,
+          "margin": "0E-8"
+        }
+      }
+    },
+    "1day.pos": {
+      "raw": "0.0",
+      "reference": "0.0",
+      "status": "VALID",
+      "signed": "0.0",
+      "absolute": "0.0",
+      "relative": null,
+      "passes": {
+        "4": true,
+        "5": true,
+        "6": true,
+        "7": true,
+        "8": true
+      },
+      "targets": {
+        "4": {
+          "lower": "0.0000",
+          "upper": "0.0001",
+          "lower_closed": true,
+          "upper_closed": false,
+          "negative": false,
+          "token": "0.0000",
+          "distance": "0",
+          "sign_match": true,
+          "at_excluded_boundary": false,
+          "margin": "0.0000"
+        },
+        "5": {
+          "lower": "0.00000",
+          "upper": "0.00001",
+          "lower_closed": true,
+          "upper_closed": false,
+          "negative": false,
+          "token": "0.00000",
+          "distance": "0",
+          "sign_match": true,
+          "at_excluded_boundary": false,
+          "margin": "0.00000"
+        },
+        "6": {
+          "lower": "0.000000",
+          "upper": "0.000001",
+          "lower_closed": true,
+          "upper_closed": false,
+          "negative": false,
+          "token": "0.000000",
+          "distance": "0",
+          "sign_match": true,
+          "at_excluded_boundary": false,
+          "margin": "0.000000"
+        },
+        "7": {
+          "lower": "0E-7",
+          "upper": "1E-7",
+          "lower_closed": true,
+          "upper_closed": false,
+          "negative": false,
+          "token": "0.0000000",
+          "distance": "0",
+          "sign_match": true,
+          "at_excluded_boundary": false,
+          "margin": "0E-7"
+        },
+        "8": {
+          "lower": "0E-8",
+          "upper": "1E-8",
+          "lower_closed": true,
+          "upper_closed": false,
+          "negative": false,
+          "token": "0.00000000",
+          "distance": "0",
+          "sign_match": true,
+          "at_excluded_boundary": false,
+          "margin": "0E-8"
+        }
+      }
+    },
+    "1day.excess_return_with_cost.information_ratio": {
+      "raw": "0.6100658648440597",
+      "reference": "0.6113864404021587",
+      "status": "VALID",
+      "signed": "-0.0013205755580990",
+      "absolute": "0.0013205755580990",
+      "relative": "0.002159968672563869435182416870",
+      "passes": {
+        "4": false,
+        "5": false,
+        "6": false,
+        "7": false,
+        "8": false
+      },
+      "targets": {
+        "4": {
+          "lower": "0.6113",
+          "upper": "0.6114",
+          "lower_closed": true,
+          "upper_closed": false,
+          "negative": false,
+          "token": "0.6113",
+          "distance": "0.0012341351559403",
+          "sign_match": true,
+          "at_excluded_boundary": false,
+          "margin": null
+        },
+        "5": {
+          "lower": "0.61138",
+          "upper": "0.61139",
+          "lower_closed": true,
+          "upper_closed": false,
+          "negative": false,
+          "token": "0.61138",
+          "distance": "0.0013141351559403",
+          "sign_match": true,
+          "at_excluded_boundary": false,
+          "margin": null
+        },
+        "6": {
+          "lower": "0.611386",
+          "upper": "0.611387",
+          "lower_closed": true,
+          "upper_closed": false,
+          "negative": false,
+          "token": "0.611386",
+          "distance": "0.0013201351559403",
+          "sign_match": true,
+          "at_excluded_boundary": false,
+          "margin": null
+        },
+        "7": {
+          "lower": "0.6113864",
+          "upper": "0.6113865",
+          "lower_closed": true,
+          "upper_closed": false,
+          "negative": false,
+          "token": "0.6113864",
+          "distance": "0.0013205351559403",
+          "sign_match": true,
+          "at_excluded_boundary": false,
+          "margin": null
+        },
+        "8": {
+          "lower": "0.61138644",
+          "upper": "0.61138645",
+          "lower_closed": true,
+          "upper_closed": false,
+          "negative": false,
+          "token": "0.61138644",
+          "distance": "0.0013205751559403",
+          "sign_match": true,
+          "at_excluded_boundary": false,
+          "margin": null
+        }
+      }
+    },
+    "1day.excess_return_without_cost.max_drawdown": {
+      "raw": "-0.06233098574987889",
+      "reference": "-0.062419967634753715",
+      "status": "VALID",
+      "signed": "0.000088981884874825",
+      "absolute": "0.000088981884874825",
+      "relative": "0.001425535581746798962926929598",
+      "passes": {
+        "4": false,
+        "5": false,
+        "6": false,
+        "7": false,
+        "8": false
+      },
+      "targets": {
+        "4": {
+          "lower": "-0.0625",
+          "upper": "-0.0624",
+          "lower_closed": false,
+          "upper_closed": true,
+          "negative": true,
+          "token": "-0.0624",
+          "distance": "0.00006901425012111",
+          "sign_match": true,
+          "at_excluded_boundary": false,
+          "margin": null
+        },
+        "5": {
+          "lower": "-0.06242",
+          "upper": "-0.06241",
+          "lower_closed": false,
+          "upper_closed": true,
+          "negative": true,
+          "token": "-0.06241",
+          "distance": "0.00007901425012111",
+          "sign_match": true,
+          "at_excluded_boundary": false,
+          "margin": null
+        },
+        "6": {
+          "lower": "-0.062420",
+          "upper": "-0.062419",
+          "lower_closed": false,
+          "upper_closed": true,
+          "negative": true,
+          "token": "-0.062419",
+          "distance": "0.00008801425012111",
+          "sign_match": true,
+          "at_excluded_boundary": false,
+          "margin": null
+        },
+        "7": {
+          "lower": "-0.0624200",
+          "upper": "-0.0624199",
+          "lower_closed": false,
+          "upper_closed": true,
+          "negative": true,
+          "token": "-0.0624199",
+          "distance": "0.00008891425012111",
+          "sign_match": true,
+          "at_excluded_boundary": false,
+          "margin": null
+        },
+        "8": {
+          "lower": "-0.06241997",
+          "upper": "-0.06241996",
+          "lower_closed": false,
+          "upper_closed": true,
+          "negative": true,
+          "token": "-0.06241996",
+          "distance": "0.00008897425012111",
+          "sign_match": true,
+          "at_excluded_boundary": false,
+          "margin": null
+        }
+      }
+    },
+    "Rank IC": {
+      "raw": "0.05109867377425056",
+      "reference": "0.05109123076346863",
+      "status": "VALID",
+      "signed": "0.00000744301078193",
+      "absolute": "0.00000744301078193",
+      "relative": "0.0001456807884779303219639603872",
+      "passes": {
+        "4": true,
+        "5": true,
+        "6": false,
+        "7": false,
+        "8": false
+      },
+      "targets": {
+        "4": {
+          "lower": "0.0510",
+          "upper": "0.0511",
+          "lower_closed": true,
+          "upper_closed": false,
+          "negative": false,
+          "token": "0.0510",
+          "distance": "0",
+          "sign_match": true,
+          "at_excluded_boundary": false,
+          "margin": "0.00000132622574944"
+        },
+        "5": {
+          "lower": "0.05109",
+          "upper": "0.05110",
+          "lower_closed": true,
+          "upper_closed": false,
+          "negative": false,
+          "token": "0.05109",
+          "distance": "0",
+          "sign_match": true,
+          "at_excluded_boundary": false,
+          "margin": "0.00000132622574944"
+        },
+        "6": {
+          "lower": "0.051091",
+          "upper": "0.051092",
+          "lower_closed": true,
+          "upper_closed": false,
+          "negative": false,
+          "token": "0.051091",
+          "distance": "0.00000667377425056",
+          "sign_match": true,
+          "at_excluded_boundary": false,
+          "margin": null
+        },
+        "7": {
+          "lower": "0.0510912",
+          "upper": "0.0510913",
+          "lower_closed": true,
+          "upper_closed": false,
+          "negative": false,
+          "token": "0.0510912",
+          "distance": "0.00000737377425056",
+          "sign_match": true,
+          "at_excluded_boundary": false,
+          "margin": null
+        },
+        "8": {
+          "lower": "0.05109123",
+          "upper": "0.05109124",
+          "lower_closed": true,
+          "upper_closed": false,
+          "negative": false,
+          "token": "0.05109123",
+          "distance": "0.00000743377425056",
+          "sign_match": true,
+          "at_excluded_boundary": false,
+          "margin": null
+        }
+      }
+    },
+    "1day.excess_return_without_cost.mean": {
+      "raw": "0.00033833658472406366",
+      "reference": "0.0003379922442083021",
+      "status": "VALID",
+      "signed": "3.4434051576156E-7",
+      "absolute": "3.4434051576156E-7",
+      "relative": "0.001018782299481835173635241232",
+      "passes": {
+        "4": true,
+        "5": true,
+        "6": false,
+        "7": false,
+        "8": false
+      },
+      "targets": {
+        "4": {
+          "lower": "0.0003",
+          "upper": "0.0004",
+          "lower_closed": true,
+          "upper_closed": false,
+          "negative": false,
+          "token": "0.0003",
+          "distance": "0",
+          "sign_match": true,
+          "at_excluded_boundary": false,
+          "margin": "0.00003833658472406366"
+        },
+        "5": {
+          "lower": "0.00033",
+          "upper": "0.00034",
+          "lower_closed": true,
+          "upper_closed": false,
+          "negative": false,
+          "token": "0.00033",
+          "distance": "0",
+          "sign_match": true,
+          "at_excluded_boundary": false,
+          "margin": "0.00000166341527593634"
+        },
+        "6": {
+          "lower": "0.000337",
+          "upper": "0.000338",
+          "lower_closed": true,
+          "upper_closed": false,
+          "negative": false,
+          "token": "0.000337",
+          "distance": "3.3658472406366E-7",
+          "sign_match": true,
+          "at_excluded_boundary": false,
+          "margin": null
+        },
+        "7": {
+          "lower": "0.0003379",
+          "upper": "0.0003380",
+          "lower_closed": true,
+          "upper_closed": false,
+          "negative": false,
+          "token": "0.0003379",
+          "distance": "3.3658472406366E-7",
+          "sign_match": true,
+          "at_excluded_boundary": false,
+          "margin": null
+        },
+        "8": {
+          "lower": "0.00033799",
+          "upper": "0.00033800",
+          "lower_closed": true,
+          "upper_closed": false,
+          "negative": false,
+          "token": "0.00033799",
+          "distance": "3.3658472406366E-7",
+          "sign_match": true,
+          "at_excluded_boundary": false,
+          "margin": null
+        }
+      }
+    },
+    "1day.excess_return_with_cost.max_drawdown": {
+      "raw": "-0.081519532500624",
+      "reference": "-0.08369247274485625",
+      "status": "VALID",
+      "signed": "0.00217294024423225",
+      "absolute": "0.00217294024423225",
+      "relative": "0.02596338921490163741486716077",
+      "passes": {
+        "4": false,
+        "5": false,
+        "6": false,
+        "7": false,
+        "8": false
+      },
+      "targets": {
+        "4": {
+          "lower": "-0.0837",
+          "upper": "-0.0836",
+          "lower_closed": false,
+          "upper_closed": true,
+          "negative": true,
+          "token": "-0.0836",
+          "distance": "0.002080467499376",
+          "sign_match": true,
+          "at_excluded_boundary": false,
+          "margin": null
+        },
+        "5": {
+          "lower": "-0.08370",
+          "upper": "-0.08369",
+          "lower_closed": false,
+          "upper_closed": true,
+          "negative": true,
+          "token": "-0.08369",
+          "distance": "0.002170467499376",
+          "sign_match": true,
+          "at_excluded_boundary": false,
+          "margin": null
+        },
+        "6": {
+          "lower": "-0.083693",
+          "upper": "-0.083692",
+          "lower_closed": false,
+          "upper_closed": true,
+          "negative": true,
+          "token": "-0.083692",
+          "distance": "0.002172467499376",
+          "sign_match": true,
+          "at_excluded_boundary": false,
+          "margin": null
+        },
+        "7": {
+          "lower": "-0.0836925",
+          "upper": "-0.0836924",
+          "lower_closed": false,
+          "upper_closed": true,
+          "negative": true,
+          "token": "-0.0836924",
+          "distance": "0.002172867499376",
+          "sign_match": true,
+          "at_excluded_boundary": false,
+          "margin": null
+        },
+        "8": {
+          "lower": "-0.08369248",
+          "upper": "-0.08369247",
+          "lower_closed": false,
+          "upper_closed": true,
+          "negative": true,
+          "token": "-0.08369247",
+          "distance": "0.002172937499376",
+          "sign_match": true,
+          "at_excluded_boundary": false,
+          "margin": null
+        }
+      }
+    },
+    "1day.excess_return_with_cost.mean": {
+      "raw": "0.00016102446800557685",
+      "reference": "0.00016059621642260875",
+      "status": "VALID",
+      "signed": "4.2825158296810E-7",
+      "absolute": "4.2825158296810E-7",
+      "relative": "0.002666635569054481803334312455",
+      "passes": {
+        "4": true,
+        "5": true,
+        "6": false,
+        "7": false,
+        "8": false
+      },
+      "targets": {
+        "4": {
+          "lower": "0.0001",
+          "upper": "0.0002",
+          "lower_closed": true,
+          "upper_closed": false,
+          "negative": false,
+          "token": "0.0001",
+          "distance": "0",
+          "sign_match": true,
+          "at_excluded_boundary": false,
+          "margin": "0.00003897553199442315"
+        },
+        "5": {
+          "lower": "0.00016",
+          "upper": "0.00017",
+          "lower_closed": true,
+          "upper_closed": false,
+          "negative": false,
+          "token": "0.00016",
+          "distance": "0",
+          "sign_match": true,
+          "at_excluded_boundary": false,
+          "margin": "0.00000102446800557685"
+        },
+        "6": {
+          "lower": "0.000160",
+          "upper": "0.000161",
+          "lower_closed": true,
+          "upper_closed": false,
+          "negative": false,
+          "token": "0.000160",
+          "distance": "2.446800557685E-8",
+          "sign_match": true,
+          "at_excluded_boundary": false,
+          "margin": null
+        },
+        "7": {
+          "lower": "0.0001605",
+          "upper": "0.0001606",
+          "lower_closed": true,
+          "upper_closed": false,
+          "negative": false,
+          "token": "0.0001605",
+          "distance": "4.2446800557685E-7",
+          "sign_match": true,
+          "at_excluded_boundary": false,
+          "margin": null
+        },
+        "8": {
+          "lower": "0.00016059",
+          "upper": "0.00016060",
+          "lower_closed": true,
+          "upper_closed": false,
+          "negative": false,
+          "token": "0.00016059",
+          "distance": "4.2446800557685E-7",
+          "sign_match": true,
+          "at_excluded_boundary": false,
+          "margin": null
+        }
+      }
+    },
+    "1day.excess_return_with_cost.annualized_return": {
+      "raw": "0.03832382338532729",
+      "reference": "0.03822189950858088",
+      "status": "VALID",
+      "signed": "0.00010192387674641",
+      "absolute": "0.00010192387674641",
+      "relative": "0.002666635569054539536377863240",
+      "passes": {
+        "4": false,
+        "5": false,
+        "6": false,
+        "7": false,
+        "8": false
+      },
+      "targets": {
+        "4": {
+          "lower": "0.0382",
+          "upper": "0.0383",
+          "lower_closed": true,
+          "upper_closed": false,
+          "negative": false,
+          "token": "0.0382",
+          "distance": "0.00002382338532729",
+          "sign_match": true,
+          "at_excluded_boundary": false,
+          "margin": null
+        },
+        "5": {
+          "lower": "0.03822",
+          "upper": "0.03823",
+          "lower_closed": true,
+          "upper_closed": false,
+          "negative": false,
+          "token": "0.03822",
+          "distance": "0.00009382338532729",
+          "sign_match": true,
+          "at_excluded_boundary": false,
+          "margin": null
+        },
+        "6": {
+          "lower": "0.038221",
+          "upper": "0.038222",
+          "lower_closed": true,
+          "upper_closed": false,
+          "negative": false,
+          "token": "0.038221",
+          "distance": "0.00010182338532729",
+          "sign_match": true,
+          "at_excluded_boundary": false,
+          "margin": null
+        },
+        "7": {
+          "lower": "0.0382218",
+          "upper": "0.0382219",
+          "lower_closed": true,
+          "upper_closed": false,
+          "negative": false,
+          "token": "0.0382218",
+          "distance": "0.00010192338532729",
+          "sign_match": true,
+          "at_excluded_boundary": false,
+          "margin": null
+        },
+        "8": {
+          "lower": "0.03822189",
+          "upper": "0.03822190",
+          "lower_closed": true,
+          "upper_closed": false,
+          "negative": false,
+          "token": "0.03822189",
+          "distance": "0.00010192338532729",
+          "sign_match": true,
+          "at_excluded_boundary": false,
+          "margin": null
+        }
+      }
+    },
+    "1day.pa": {
+      "raw": "0.0",
+      "reference": "0.0",
+      "status": "VALID",
+      "signed": "0.0",
+      "absolute": "0.0",
+      "relative": null,
+      "passes": {
+        "4": true,
+        "5": true,
+        "6": true,
+        "7": true,
+        "8": true
+      },
+      "targets": {
+        "4": {
+          "lower": "0.0000",
+          "upper": "0.0001",
+          "lower_closed": true,
+          "upper_closed": false,
+          "negative": false,
+          "token": "0.0000",
+          "distance": "0",
+          "sign_match": true,
+          "at_excluded_boundary": false,
+          "margin": "0.0000"
+        },
+        "5": {
+          "lower": "0.00000",
+          "upper": "0.00001",
+          "lower_closed": true,
+          "upper_closed": false,
+          "negative": false,
+          "token": "0.00000",
+          "distance": "0",
+          "sign_match": true,
+          "at_excluded_boundary": false,
+          "margin": "0.00000"
+        },
+        "6": {
+          "lower": "0.000000",
+          "upper": "0.000001",
+          "lower_closed": true,
+          "upper_closed": false,
+          "negative": false,
+          "token": "0.000000",
+          "distance": "0",
+          "sign_match": true,
+          "at_excluded_boundary": false,
+          "margin": "0.000000"
+        },
+        "7": {
+          "lower": "0E-7",
+          "upper": "1E-7",
+          "lower_closed": true,
+          "upper_closed": false,
+          "negative": false,
+          "token": "0.0000000",
+          "distance": "0",
+          "sign_match": true,
+          "at_excluded_boundary": false,
+          "margin": "0E-7"
+        },
+        "8": {
+          "lower": "0E-8",
+          "upper": "1E-8",
+          "lower_closed": true,
+          "upper_closed": false,
+          "negative": false,
+          "token": "0.00000000",
+          "distance": "0",
+          "sign_match": true,
+          "at_excluded_boundary": false,
+          "margin": "0E-8"
+        }
+      }
+    },
+    "ICIR": {
+      "raw": "0.32277248789779245",
+      "reference": "0.3227357231726083",
+      "status": "VALID",
+      "signed": "0.00003676472518415",
+      "absolute": "0.00003676472518415",
+      "relative": "0.0001139158839397743798264261001",
+      "passes": {
+        "4": true,
+        "5": false,
+        "6": false,
+        "7": false,
+        "8": false
+      },
+      "targets": {
+        "4": {
+          "lower": "0.3227",
+          "upper": "0.3228",
+          "lower_closed": true,
+          "upper_closed": false,
+          "negative": false,
+          "token": "0.3227",
+          "distance": "0",
+          "sign_match": true,
+          "at_excluded_boundary": false,
+          "margin": "0.00002751210220755"
+        },
+        "5": {
+          "lower": "0.32273",
+          "upper": "0.32274",
+          "lower_closed": true,
+          "upper_closed": false,
+          "negative": false,
+          "token": "0.32273",
+          "distance": "0.00003248789779245",
+          "sign_match": true,
+          "at_excluded_boundary": false,
+          "margin": null
+        },
+        "6": {
+          "lower": "0.322735",
+          "upper": "0.322736",
+          "lower_closed": true,
+          "upper_closed": false,
+          "negative": false,
+          "token": "0.322735",
+          "distance": "0.00003648789779245",
+          "sign_match": true,
+          "at_excluded_boundary": false,
+          "margin": null
+        },
+        "7": {
+          "lower": "0.3227357",
+          "upper": "0.3227358",
+          "lower_closed": true,
+          "upper_closed": false,
+          "negative": false,
+          "token": "0.3227357",
+          "distance": "0.00003668789779245",
+          "sign_match": true,
+          "at_excluded_boundary": false,
+          "margin": null
+        },
+        "8": {
+          "lower": "0.32273572",
+          "upper": "0.32273573",
+          "lower_closed": true,
+          "upper_closed": false,
+          "negative": false,
+          "token": "0.32273572",
+          "distance": "0.00003675789779245",
+          "sign_match": true,
+          "at_excluded_boundary": false,
+          "margin": null
+        }
+      }
+    },
+    "Rank ICIR": {
+      "raw": "0.41718185714356",
+      "reference": "0.4171107223356375",
+      "status": "VALID",
+      "signed": "0.0000711348079225",
+      "absolute": "0.0000711348079225",
+      "relative": "0.0001705417869005529447866019157",
+      "passes": {
+        "4": true,
+        "5": false,
+        "6": false,
+        "7": false,
+        "8": false
+      },
+      "targets": {
+        "4": {
+          "lower": "0.4171",
+          "upper": "0.4172",
+          "lower_closed": true,
+          "upper_closed": false,
+          "negative": false,
+          "token": "0.4171",
+          "distance": "0",
+          "sign_match": true,
+          "at_excluded_boundary": false,
+          "margin": "0.00001814285644"
+        },
+        "5": {
+          "lower": "0.41711",
+          "upper": "0.41712",
+          "lower_closed": true,
+          "upper_closed": false,
+          "negative": false,
+          "token": "0.41711",
+          "distance": "0.00006185714356",
+          "sign_match": true,
+          "at_excluded_boundary": false,
+          "margin": null
+        },
+        "6": {
+          "lower": "0.417110",
+          "upper": "0.417111",
+          "lower_closed": true,
+          "upper_closed": false,
+          "negative": false,
+          "token": "0.417110",
+          "distance": "0.00007085714356",
+          "sign_match": true,
+          "at_excluded_boundary": false,
+          "margin": null
+        },
+        "7": {
+          "lower": "0.4171107",
+          "upper": "0.4171108",
+          "lower_closed": true,
+          "upper_closed": false,
+          "negative": false,
+          "token": "0.4171107",
+          "distance": "0.00007105714356",
+          "sign_match": true,
+          "at_excluded_boundary": false,
+          "margin": null
+        },
+        "8": {
+          "lower": "0.41711072",
+          "upper": "0.41711073",
+          "lower_closed": true,
+          "upper_closed": false,
+          "negative": false,
+          "token": "0.41711072",
+          "distance": "0.00007112714356",
+          "sign_match": true,
+          "at_excluded_boundary": false,
+          "margin": null
+        }
+      }
+    },
+    "1day.excess_return_without_cost.annualized_return": {
+      "raw": "0.08052410716432715",
+      "reference": "0.08044215412157589",
+      "status": "VALID",
+      "signed": "0.00008195304275126",
+      "absolute": "0.00008195304275126",
+      "relative": "0.001018782299481943698626421116",
+      "passes": {
+        "4": false,
+        "5": false,
+        "6": false,
+        "7": false,
+        "8": false
+      },
+      "targets": {
+        "4": {
+          "lower": "0.0804",
+          "upper": "0.0805",
+          "lower_closed": true,
+          "upper_closed": false,
+          "negative": false,
+          "token": "0.0804",
+          "distance": "0.00002410716432715",
+          "sign_match": true,
+          "at_excluded_boundary": false,
+          "margin": null
+        },
+        "5": {
+          "lower": "0.08044",
+          "upper": "0.08045",
+          "lower_closed": true,
+          "upper_closed": false,
+          "negative": false,
+          "token": "0.08044",
+          "distance": "0.00007410716432715",
+          "sign_match": true,
+          "at_excluded_boundary": false,
+          "margin": null
+        },
+        "6": {
+          "lower": "0.080442",
+          "upper": "0.080443",
+          "lower_closed": true,
+          "upper_closed": false,
+          "negative": false,
+          "token": "0.080442",
+          "distance": "0.00008110716432715",
+          "sign_match": true,
+          "at_excluded_boundary": false,
+          "margin": null
+        },
+        "7": {
+          "lower": "0.0804421",
+          "upper": "0.0804422",
+          "lower_closed": true,
+          "upper_closed": false,
+          "negative": false,
+          "token": "0.0804421",
+          "distance": "0.00008190716432715",
+          "sign_match": true,
+          "at_excluded_boundary": false,
+          "margin": null
+        },
+        "8": {
+          "lower": "0.08044215",
+          "upper": "0.08044216",
+          "lower_closed": true,
+          "upper_closed": false,
+          "negative": false,
+          "token": "0.08044215",
+          "distance": "0.00008194716432715",
+          "sign_match": true,
+          "at_excluded_boundary": false,
+          "margin": null
+        }
+      }
+    },
+    "1day.excess_return_without_cost.information_ratio": {
+      "raw": "1.2817405396156762",
+      "reference": "1.2865762668291245",
+      "status": "VALID",
+      "signed": "-0.0048357272134483",
+      "absolute": "0.0048357272134483",
+      "relative": "0.003758601287871069422086279572",
+      "passes": {
+        "4": false,
+        "5": false,
+        "6": false,
+        "7": false,
+        "8": false
+      },
+      "targets": {
+        "4": {
+          "lower": "1.2865",
+          "upper": "1.2866",
+          "lower_closed": true,
+          "upper_closed": false,
+          "negative": false,
+          "token": "1.2865",
+          "distance": "0.0047594603843238",
+          "sign_match": true,
+          "at_excluded_boundary": false,
+          "margin": null
+        },
+        "5": {
+          "lower": "1.28657",
+          "upper": "1.28658",
+          "lower_closed": true,
+          "upper_closed": false,
+          "negative": false,
+          "token": "1.28657",
+          "distance": "0.0048294603843238",
+          "sign_match": true,
+          "at_excluded_boundary": false,
+          "margin": null
+        },
+        "6": {
+          "lower": "1.286576",
+          "upper": "1.286577",
+          "lower_closed": true,
+          "upper_closed": false,
+          "negative": false,
+          "token": "1.286576",
+          "distance": "0.0048354603843238",
+          "sign_match": true,
+          "at_excluded_boundary": false,
+          "margin": null
+        },
+        "7": {
+          "lower": "1.2865762",
+          "upper": "1.2865763",
+          "lower_closed": true,
+          "upper_closed": false,
+          "negative": false,
+          "token": "1.2865762",
+          "distance": "0.0048356603843238",
+          "sign_match": true,
+          "at_excluded_boundary": false,
+          "margin": null
+        },
+        "8": {
+          "lower": "1.28657626",
+          "upper": "1.28657627",
+          "lower_closed": true,
+          "upper_closed": false,
+          "negative": false,
+          "token": "1.28657626",
+          "distance": "0.0048357203843238",
+          "sign_match": true,
+          "at_excluded_boundary": false,
+          "margin": null
+        }
+      }
+    },
+    "IC": {
+      "raw": "0.04180926428465784",
+      "reference": "0.04180606584538365",
+      "status": "VALID",
+      "signed": "0.00000319843927419",
+      "absolute": "0.00000319843927419",
+      "relative": "0.00007650658366226491430284384526",
+      "passes": {
+        "4": true,
+        "5": true,
+        "6": false,
+        "7": false,
+        "8": false
+      },
+      "targets": {
+        "4": {
+          "lower": "0.0418",
+          "upper": "0.0419",
+          "lower_closed": true,
+          "upper_closed": false,
+          "negative": false,
+          "token": "0.0418",
+          "distance": "0",
+          "sign_match": true,
+          "at_excluded_boundary": false,
+          "margin": "0.00000926428465784"
+        },
+        "5": {
+          "lower": "0.04180",
+          "upper": "0.04181",
+          "lower_closed": true,
+          "upper_closed": false,
+          "negative": false,
+          "token": "0.04180",
+          "distance": "0",
+          "sign_match": true,
+          "at_excluded_boundary": false,
+          "margin": "7.3571534216E-7"
+        },
+        "6": {
+          "lower": "0.041806",
+          "upper": "0.041807",
+          "lower_closed": true,
+          "upper_closed": false,
+          "negative": false,
+          "token": "0.041806",
+          "distance": "0.00000226428465784",
+          "sign_match": true,
+          "at_excluded_boundary": false,
+          "margin": null
+        },
+        "7": {
+          "lower": "0.0418060",
+          "upper": "0.0418061",
+          "lower_closed": true,
+          "upper_closed": false,
+          "negative": false,
+          "token": "0.0418060",
+          "distance": "0.00000316428465784",
+          "sign_match": true,
+          "at_excluded_boundary": false,
+          "margin": null
+        },
+        "8": {
+          "lower": "0.04180606",
+          "upper": "0.04180607",
+          "lower_closed": true,
+          "upper_closed": false,
+          "negative": false,
+          "token": "0.04180606",
+          "distance": "0.00000319428465784",
+          "sign_match": true,
+          "at_excluded_boundary": false,
+          "margin": null
+        }
+      }
+    },
+    "1day.benchmark.mean": {
+      "raw": "0.000477148947538808",
+      "reference": "0.000477148947538808",
+      "status": "VALID",
+      "signed": "0E-18",
+      "absolute": "0E-18",
+      "relative": "0",
+      "passes": {
+        "4": true,
+        "5": true,
+        "6": true,
+        "7": true,
+        "8": true
+      },
+      "targets": {
+        "4": {
+          "lower": "0.0004",
+          "upper": "0.0005",
+          "lower_closed": true,
+          "upper_closed": false,
+          "negative": false,
+          "token": "0.0004",
+          "distance": "0",
+          "sign_match": true,
+          "at_excluded_boundary": false,
+          "margin": "0.000022851052461192"
+        },
+        "5": {
+          "lower": "0.00047",
+          "upper": "0.00048",
+          "lower_closed": true,
+          "upper_closed": false,
+          "negative": false,
+          "token": "0.00047",
+          "distance": "0",
+          "sign_match": true,
+          "at_excluded_boundary": false,
+          "margin": "0.000002851052461192"
+        },
+        "6": {
+          "lower": "0.000477",
+          "upper": "0.000478",
+          "lower_closed": true,
+          "upper_closed": false,
+          "negative": false,
+          "token": "0.000477",
+          "distance": "0",
+          "sign_match": true,
+          "at_excluded_boundary": false,
+          "margin": "1.48947538808E-7"
+        },
+        "7": {
+          "lower": "0.0004771",
+          "upper": "0.0004772",
+          "lower_closed": true,
+          "upper_closed": false,
+          "negative": false,
+          "token": "0.0004771",
+          "distance": "0",
+          "sign_match": true,
+          "at_excluded_boundary": false,
+          "margin": "4.8947538808E-8"
+        },
+        "8": {
+          "lower": "0.00047714",
+          "upper": "0.00047715",
+          "lower_closed": true,
+          "upper_closed": false,
+          "negative": false,
+          "token": "0.00047714",
+          "distance": "0",
+          "sign_match": true,
+          "at_excluded_boundary": false,
+          "margin": "1.052461192E-9"
+        }
+      }
+    },
+    "1day.benchmark.std": {
+      "raw": "0.012295153923332691",
+      "reference": "0.012295153923332691",
+      "status": "VALID",
+      "signed": "0E-18",
+      "absolute": "0E-18",
+      "relative": "0",
+      "passes": {
+        "4": true,
+        "5": true,
+        "6": true,
+        "7": true,
+        "8": true
+      },
+      "targets": {
+        "4": {
+          "lower": "0.0122",
+          "upper": "0.0123",
+          "lower_closed": true,
+          "upper_closed": false,
+          "negative": false,
+          "token": "0.0122",
+          "distance": "0",
+          "sign_match": true,
+          "at_excluded_boundary": false,
+          "margin": "0.000004846076667309"
+        },
+        "5": {
+          "lower": "0.01229",
+          "upper": "0.01230",
+          "lower_closed": true,
+          "upper_closed": false,
+          "negative": false,
+          "token": "0.01229",
+          "distance": "0",
+          "sign_match": true,
+          "at_excluded_boundary": false,
+          "margin": "0.000004846076667309"
+        },
+        "6": {
+          "lower": "0.012295",
+          "upper": "0.012296",
+          "lower_closed": true,
+          "upper_closed": false,
+          "negative": false,
+          "token": "0.012295",
+          "distance": "0",
+          "sign_match": true,
+          "at_excluded_boundary": false,
+          "margin": "1.53923332691E-7"
+        },
+        "7": {
+          "lower": "0.0122951",
+          "upper": "0.0122952",
+          "lower_closed": true,
+          "upper_closed": false,
+          "negative": false,
+          "token": "0.0122951",
+          "distance": "0",
+          "sign_match": true,
+          "at_excluded_boundary": false,
+          "margin": "4.6076667309E-8"
+        },
+        "8": {
+          "lower": "0.01229515",
+          "upper": "0.01229516",
+          "lower_closed": true,
+          "upper_closed": false,
+          "negative": false,
+          "token": "0.01229515",
+          "distance": "0",
+          "sign_match": true,
+          "at_excluded_boundary": false,
+          "margin": "3.923332691E-9"
+        }
+      }
+    },
+    "1day.benchmark.annualized_return": {
+      "raw": "0.11356145143508911",
+      "reference": "0.11356145143508911",
+      "status": "VALID",
+      "signed": "0E-17",
+      "absolute": "0E-17",
+      "relative": "0",
+      "passes": {
+        "4": true,
+        "5": true,
+        "6": true,
+        "7": true,
+        "8": true
+      },
+      "targets": {
+        "4": {
+          "lower": "0.1135",
+          "upper": "0.1136",
+          "lower_closed": true,
+          "upper_closed": false,
+          "negative": false,
+          "token": "0.1135",
+          "distance": "0",
+          "sign_match": true,
+          "at_excluded_boundary": false,
+          "margin": "0.00003854856491089"
+        },
+        "5": {
+          "lower": "0.11356",
+          "upper": "0.11357",
+          "lower_closed": true,
+          "upper_closed": false,
+          "negative": false,
+          "token": "0.11356",
+          "distance": "0",
+          "sign_match": true,
+          "at_excluded_boundary": false,
+          "margin": "0.00000145143508911"
+        },
+        "6": {
+          "lower": "0.113561",
+          "upper": "0.113562",
+          "lower_closed": true,
+          "upper_closed": false,
+          "negative": false,
+          "token": "0.113561",
+          "distance": "0",
+          "sign_match": true,
+          "at_excluded_boundary": false,
+          "margin": "4.5143508911E-7"
+        },
+        "7": {
+          "lower": "0.1135614",
+          "upper": "0.1135615",
+          "lower_closed": true,
+          "upper_closed": false,
+          "negative": false,
+          "token": "0.1135614",
+          "distance": "0",
+          "sign_match": true,
+          "at_excluded_boundary": false,
+          "margin": "4.856491089E-8"
+        },
+        "8": {
+          "lower": "0.11356145",
+          "upper": "0.11356146",
+          "lower_closed": true,
+          "upper_closed": false,
+          "negative": false,
+          "token": "0.11356145",
+          "distance": "0",
+          "sign_match": true,
+          "at_excluded_boundary": false,
+          "margin": "1.43508911E-9"
+        }
+      }
+    },
+    "1day.benchmark.information_ratio": {
+      "raw": "0.598698930195947",
+      "reference": "0.598698930195947",
+      "status": "VALID",
+      "signed": "0E-15",
+      "absolute": "0E-15",
+      "relative": "0",
+      "passes": {
+        "4": true,
+        "5": true,
+        "6": true,
+        "7": true,
+        "8": true
+      },
+      "targets": {
+        "4": {
+          "lower": "0.5986",
+          "upper": "0.5987",
+          "lower_closed": true,
+          "upper_closed": false,
+          "negative": false,
+          "token": "0.5986",
+          "distance": "0",
+          "sign_match": true,
+          "at_excluded_boundary": false,
+          "margin": "0.000001069804053"
+        },
+        "5": {
+          "lower": "0.59869",
+          "upper": "0.59870",
+          "lower_closed": true,
+          "upper_closed": false,
+          "negative": false,
+          "token": "0.59869",
+          "distance": "0",
+          "sign_match": true,
+          "at_excluded_boundary": false,
+          "margin": "0.000001069804053"
+        },
+        "6": {
+          "lower": "0.598698",
+          "upper": "0.598699",
+          "lower_closed": true,
+          "upper_closed": false,
+          "negative": false,
+          "token": "0.598698",
+          "distance": "0",
+          "sign_match": true,
+          "at_excluded_boundary": false,
+          "margin": "6.9804053E-8"
+        },
+        "7": {
+          "lower": "0.5986989",
+          "upper": "0.5986990",
+          "lower_closed": true,
+          "upper_closed": false,
+          "negative": false,
+          "token": "0.5986989",
+          "distance": "0",
+          "sign_match": true,
+          "at_excluded_boundary": false,
+          "margin": "3.0195947E-8"
+        },
+        "8": {
+          "lower": "0.59869893",
+          "upper": "0.59869894",
+          "lower_closed": true,
+          "upper_closed": false,
+          "negative": false,
+          "token": "0.59869893",
+          "distance": "0",
+          "sign_match": true,
+          "at_excluded_boundary": false,
+          "margin": "1.95947E-10"
+        }
+      }
+    },
+    "1day.benchmark.max_drawdown": {
+      "raw": "-0.37047892808914185",
+      "reference": "-0.37047892808914185",
+      "status": "VALID",
+      "signed": "0E-17",
+      "absolute": "0E-17",
+      "relative": "0",
+      "passes": {
+        "4": true,
+        "5": true,
+        "6": true,
+        "7": true,
+        "8": true
+      },
+      "targets": {
+        "4": {
+          "lower": "-0.3705",
+          "upper": "-0.3704",
+          "lower_closed": false,
+          "upper_closed": true,
+          "negative": true,
+          "token": "-0.3704",
+          "distance": "0",
+          "sign_match": true,
+          "at_excluded_boundary": false,
+          "margin": "0.00002107191085815"
+        },
+        "5": {
+          "lower": "-0.37048",
+          "upper": "-0.37047",
+          "lower_closed": false,
+          "upper_closed": true,
+          "negative": true,
+          "token": "-0.37047",
+          "distance": "0",
+          "sign_match": true,
+          "at_excluded_boundary": false,
+          "margin": "0.00000107191085815"
+        },
+        "6": {
+          "lower": "-0.370479",
+          "upper": "-0.370478",
+          "lower_closed": false,
+          "upper_closed": true,
+          "negative": true,
+          "token": "-0.370478",
+          "distance": "0",
+          "sign_match": true,
+          "at_excluded_boundary": false,
+          "margin": "7.191085815E-8"
+        },
+        "7": {
+          "lower": "-0.3704790",
+          "upper": "-0.3704789",
+          "lower_closed": false,
+          "upper_closed": true,
+          "negative": true,
+          "token": "-0.3704789",
+          "distance": "0",
+          "sign_match": true,
+          "at_excluded_boundary": false,
+          "margin": "2.808914185E-8"
+        },
+        "8": {
+          "lower": "-0.37047893",
+          "upper": "-0.37047892",
+          "lower_closed": false,
+          "upper_closed": true,
+          "negative": true,
+          "token": "-0.37047892",
+          "distance": "0",
+          "sign_match": true,
+          "at_excluded_boundary": false,
+          "margin": "1.91085815E-9"
+        }
+      }
+    }
+  },
+  "trajectory": [
+    {
+      "epoch": 0,
+      "split": "train",
+      "loss": "0.9923607499829636",
+      "mse": "0.9923607499829636",
+      "a0_rounded": "0.992361",
+      "a0_interval": [
+        "0.9923605",
+        "0.9923615"
+      ],
+      "verdict": {
+        "4": "PASS",
+        "5": "PASS",
+        "6": "UNKNOWN",
+        "7": "UNKNOWN",
+        "8": "UNKNOWN"
+      }
+    },
+    {
+      "epoch": 0,
+      "split": "valid",
+      "loss": "0.9950129979597738",
+      "mse": "0.9950129979597738",
+      "a0_rounded": "0.995014",
+      "a0_interval": [
+        "0.9950135",
+        "0.9950145"
+      ],
+      "verdict": {
+        "4": "PASS",
+        "5": "PASS",
+        "6": "FAIL",
+        "7": "UNKNOWN",
+        "8": "UNKNOWN"
+      }
+    },
+    {
+      "epoch": 1,
+      "split": "train",
+      "loss": "0.9880575154207693",
+      "mse": "0.9880575154207693",
+      "a0_rounded": "0.988058",
+      "a0_interval": [
+        "0.9880575",
+        "0.9880585"
+      ],
+      "verdict": {
+        "4": "PASS",
+        "5": "PASS",
+        "6": "UNKNOWN",
+        "7": "UNKNOWN",
+        "8": "UNKNOWN"
+      }
+    },
+    {
+      "epoch": 1,
+      "split": "valid",
+      "loss": "0.9943835656007816",
+      "mse": "0.9943835656007816",
+      "a0_rounded": "0.994384",
+      "a0_interval": [
+        "0.9943835",
+        "0.9943845"
+      ],
+      "verdict": {
+        "4": "PASS",
+        "5": "PASS",
+        "6": "UNKNOWN",
+        "7": "UNKNOWN",
+        "8": "UNKNOWN"
+      }
+    },
+    {
+      "epoch": 2,
+      "split": "train",
+      "loss": "0.9837097029860806",
+      "mse": "0.9837097029860806",
+      "a0_rounded": "0.983710",
+      "a0_interval": [
+        "0.9837095",
+        "0.9837105"
+      ],
+      "verdict": {
+        "4": "PASS",
+        "5": "UNKNOWN",
+        "6": "UNKNOWN",
+        "7": "UNKNOWN",
+        "8": "UNKNOWN"
+      }
+    },
+    {
+      "epoch": 2,
+      "split": "valid",
+      "loss": "0.9931161354681595",
+      "mse": "0.9931161354681595",
+      "a0_rounded": "0.993116",
+      "a0_interval": [
+        "0.9931155",
+        "0.9931165"
+      ],
+      "verdict": {
+        "4": "PASS",
+        "5": "PASS",
+        "6": "UNKNOWN",
+        "7": "UNKNOWN",
+        "8": "UNKNOWN"
+      }
+    },
+    {
+      "epoch": 3,
+      "split": "train",
+      "loss": "0.9802621938067085",
+      "mse": "0.9802621938067085",
+      "a0_rounded": "0.980261",
+      "a0_interval": [
+        "0.9802605",
+        "0.9802615"
+      ],
+      "verdict": {
+        "4": "PASS",
+        "5": "PASS",
+        "6": "FAIL",
+        "7": "UNKNOWN",
+        "8": "UNKNOWN"
+      }
+    },
+    {
+      "epoch": 3,
+      "split": "valid",
+      "loss": "0.9983350975279432",
+      "mse": "0.9983350975279432",
+      "a0_rounded": "0.998334",
+      "a0_interval": [
+        "0.9983335",
+        "0.9983345"
+      ],
+      "verdict": {
+        "4": "PASS",
+        "5": "PASS",
+        "6": "FAIL",
+        "7": "UNKNOWN",
+        "8": "UNKNOWN"
+      }
+    },
+    {
+      "epoch": 4,
+      "split": "train",
+      "loss": "0.9760130906615938",
+      "mse": "0.9760130906615938",
+      "a0_rounded": "0.976013",
+      "a0_interval": [
+        "0.9760125",
+        "0.9760135"
+      ],
+      "verdict": {
+        "4": "PASS",
+        "5": "PASS",
+        "6": "UNKNOWN",
+        "7": "UNKNOWN",
+        "8": "UNKNOWN"
+      }
+    },
+    {
+      "epoch": 4,
+      "split": "valid",
+      "loss": "0.9977912404620437",
+      "mse": "0.9977912404620437",
+      "a0_rounded": "0.997789",
+      "a0_interval": [
+        "0.9977885",
+        "0.9977895"
+      ],
+      "verdict": {
+        "4": "PASS",
+        "5": "FAIL",
+        "6": "FAIL",
+        "7": "UNKNOWN",
+        "8": "UNKNOWN"
+      }
+    },
+    {
+      "epoch": 5,
+      "split": "train",
+      "loss": "0.9700054286719605",
+      "mse": "0.9700054286719605",
+      "a0_rounded": "0.970005",
+      "a0_interval": [
+        "0.9700045",
+        "0.9700055"
+      ],
+      "verdict": {
+        "4": "PASS",
+        "5": "PASS",
+        "6": "UNKNOWN",
+        "7": "UNKNOWN",
+        "8": "UNKNOWN"
+      }
+    },
+    {
+      "epoch": 5,
+      "split": "valid",
+      "loss": "1.0003535136327615",
+      "mse": "1.0003535136327615",
+      "a0_rounded": "1.000354",
+      "a0_interval": [
+        "1.0003535",
+        "1.0003545"
+      ],
+      "verdict": {
+        "4": "PASS",
+        "5": "PASS",
+        "6": "UNKNOWN",
+        "7": "UNKNOWN",
+        "8": "UNKNOWN"
+      }
+    },
+    {
+      "epoch": 6,
+      "split": "train",
+      "loss": "0.9646583813339317",
+      "mse": "0.9646583813339317",
+      "a0_rounded": "0.964658",
+      "a0_interval": [
+        "0.9646575",
+        "0.9646585"
+      ],
+      "verdict": {
+        "4": "PASS",
+        "5": "PASS",
+        "6": "UNKNOWN",
+        "7": "UNKNOWN",
+        "8": "UNKNOWN"
+      }
+    },
+    {
+      "epoch": 6,
+      "split": "valid",
+      "loss": "1.005878572515086",
+      "mse": "1.005878572515086",
+      "a0_rounded": "1.005881",
+      "a0_interval": [
+        "1.0058805",
+        "1.0058815"
+      ],
+      "verdict": {
+        "4": "PASS",
+        "5": "FAIL",
+        "6": "FAIL",
+        "7": "UNKNOWN",
+        "8": "UNKNOWN"
+      }
+    },
+    {
+      "epoch": 7,
+      "split": "train",
+      "loss": "0.9584262455827735",
+      "mse": "0.9584262455827735",
+      "a0_rounded": "0.958428",
+      "a0_interval": [
+        "0.9584275",
+        "0.9584285"
+      ],
+      "verdict": {
+        "4": "PASS",
+        "5": "PASS",
+        "6": "FAIL",
+        "7": "UNKNOWN",
+        "8": "UNKNOWN"
+      }
+    },
+    {
+      "epoch": 7,
+      "split": "valid",
+      "loss": "1.008226133532212",
+      "mse": "1.008226133532212",
+      "a0_rounded": "1.008226",
+      "a0_interval": [
+        "1.0082255",
+        "1.0082265"
+      ],
+      "verdict": {
+        "4": "PASS",
+        "5": "PASS",
+        "6": "UNKNOWN",
+        "7": "UNKNOWN",
+        "8": "UNKNOWN"
+      }
+    },
+    {
+      "epoch": 8,
+      "split": "train",
+      "loss": "0.9500889621992334",
+      "mse": "0.9500889621992334",
+      "a0_rounded": "0.950094",
+      "a0_interval": [
+        "0.9500935",
+        "0.9500945"
+      ],
+      "verdict": {
+        "4": "PASS",
+        "5": "FAIL",
+        "6": "FAIL",
+        "7": "UNKNOWN",
+        "8": "UNKNOWN"
+      }
+    },
+    {
+      "epoch": 8,
+      "split": "valid",
+      "loss": "1.014862800596593",
+      "mse": "1.014862800596593",
+      "a0_rounded": "1.014862",
+      "a0_interval": [
+        "1.0148615",
+        "1.0148625"
+      ],
+      "verdict": {
+        "4": "PASS",
+        "5": "PASS",
+        "6": "UNKNOWN",
+        "7": "UNKNOWN",
+        "8": "UNKNOWN"
+      }
+    },
+    {
+      "epoch": 9,
+      "split": "train",
+      "loss": "0.9434031464568817",
+      "mse": "0.9434031464568817",
+      "a0_rounded": "0.943410",
+      "a0_interval": [
+        "0.9434095",
+        "0.9434105"
+      ],
+      "verdict": {
+        "4": "PASS",
+        "5": "UNKNOWN",
+        "6": "FAIL",
+        "7": "UNKNOWN",
+        "8": "UNKNOWN"
+      }
+    },
+    {
+      "epoch": 9,
+      "split": "valid",
+      "loss": "1.0211273150244444",
+      "mse": "1.0211273150244444",
+      "a0_rounded": "1.021126",
+      "a0_interval": [
+        "1.0211255",
+        "1.0211265"
+      ],
+      "verdict": {
+        "4": "PASS",
+        "5": "PASS",
+        "6": "FAIL",
+        "7": "UNKNOWN",
+        "8": "UNKNOWN"
+      }
+    },
+    {
+      "epoch": 10,
+      "split": "train",
+      "loss": "0.9362173711669992",
+      "mse": "0.9362173711669992",
+      "a0_rounded": "0.936226",
+      "a0_interval": [
+        "0.9362255",
+        "0.9362265"
+      ],
+      "verdict": {
+        "4": "PASS",
+        "5": "FAIL",
+        "6": "FAIL",
+        "7": "UNKNOWN",
+        "8": "UNKNOWN"
+      }
+    },
+    {
+      "epoch": 10,
+      "split": "valid",
+      "loss": "1.0300664313961552",
+      "mse": "1.0300664313961552",
+      "a0_rounded": "1.030049",
+      "a0_interval": [
+        "1.0300485",
+        "1.0300495"
+      ],
+      "verdict": {
+        "4": "PASS",
+        "5": "FAIL",
+        "6": "FAIL",
+        "7": "UNKNOWN",
+        "8": "UNKNOWN"
+      }
+    },
+    {
+      "epoch": 11,
+      "split": "train",
+      "loss": "0.9292064304108876",
+      "mse": "0.9292064304108876",
+      "a0_rounded": "0.929214",
+      "a0_interval": [
+        "0.9292135",
+        "0.9292145"
+      ],
+      "verdict": {
+        "4": "PASS",
+        "5": "FAIL",
+        "6": "FAIL",
+        "7": "UNKNOWN",
+        "8": "UNKNOWN"
+      }
+    },
+    {
+      "epoch": 11,
+      "split": "valid",
+      "loss": "1.0303451188749486",
+      "mse": "1.0303451188749486",
+      "a0_rounded": "1.030344",
+      "a0_interval": [
+        "1.0303435",
+        "1.0303445"
+      ],
+      "verdict": {
+        "4": "PASS",
+        "5": "PASS",
+        "6": "FAIL",
+        "7": "UNKNOWN",
+        "8": "UNKNOWN"
+      }
+    },
+    {
+      "epoch": 12,
+      "split": "train",
+      "loss": "0.9205952459211054",
+      "mse": "0.9205952459211054",
+      "a0_rounded": "0.920596",
+      "a0_interval": [
+        "0.9205955",
+        "0.9205965"
+      ],
+      "verdict": {
+        "4": "PASS",
+        "5": "PASS",
+        "6": "UNKNOWN",
+        "7": "UNKNOWN",
+        "8": "UNKNOWN"
+      }
+    },
+    {
+      "epoch": 12,
+      "split": "valid",
+      "loss": "1.0401931122226562",
+      "mse": "1.0401931122226562",
+      "a0_rounded": "1.040233",
+      "a0_interval": [
+        "1.0402325",
+        "1.0402335"
+      ],
+      "verdict": {
+        "4": "FAIL",
+        "5": "FAIL",
+        "6": "FAIL",
+        "7": "UNKNOWN",
+        "8": "UNKNOWN"
+      }
+    }
+  ],
+  "phase1": {
+    "train_mse": true,
+    "valid_mse": false,
+    "natural_epochs": true,
+    "natural_best": true,
+    "IC": true,
+    "ICIR": true,
+    "Rank IC": true,
+    "Rank ICIR": true
+  },
+  "phase1_count": 7,
+  "queue_wait_seconds": 62.74811473488808,
+  "qrun_seconds": "279.15",
+  "leased_task_seconds": 286.9673247123137,
+  "fifo_ticket": 55
+}

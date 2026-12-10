@@ -1,0 +1,954 @@
+{
+  "excluded_local_files": [
+    {
+      "source": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/candidate_decisions.jsonl",
+      "bytes": 32417,
+      "sha256": "fdae4be578ef597f1ad80d2d6c710c83513418b17b8fe94fb5fcfdf57b4dddd4",
+      "reason": "restricted/raw/large/redundant or non-source format; stays on original host"
+    },
+    {
+      "source": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/tasks.jsonl",
+      "bytes": 5399,
+      "sha256": "323ec13063dbefdee5431852f9bb3fd4ee3234cdcf851e52e593423e2be25a62",
+      "reason": "restricted/raw/large/redundant or non-source format; stays on original host"
+    },
+    {
+      "source": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/tools/panel_ranks.py",
+      "bytes": 1042,
+      "sha256": "0f7dbae616263a259e2411fb288f1bee87385f5118bcc44b896b64262738a1ee",
+      "reason": "restricted/raw/large/redundant or non-source format; stays on original host"
+    },
+    {
+      "source": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/tools/panel_identity.py",
+      "bytes": 998,
+      "sha256": "ec3b11c4a3ba6bb7cad7be88f11ff0c78ae9b120e08dae8f0fcf70af29848cbf",
+      "reason": "restricted/raw/large/redundant or non-source format; stays on original host"
+    },
+    {
+      "source": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/tools/cpilot_representation.py",
+      "bytes": 3359,
+      "sha256": "7f7756d94a606a7676721c25e9c01b98b83f10adeaf6e2dfc4226c2216c049e8",
+      "reason": "restricted/raw/large/redundant or non-source format; stays on original host"
+    },
+    {
+      "source": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/tools/representation.py",
+      "bytes": 3223,
+      "sha256": "0a0f4f1ac74108d8d750077a56d3971389942e4c28dc5682f0147571c9c7d54f",
+      "reason": "restricted/raw/large/redundant or non-source format; stays on original host"
+    },
+    {
+      "source": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/best_1.npz",
+      "bytes": 1666968,
+      "sha256": "aca1c00dc31a6282371d7d2712728a9168d245184bab8ed88b8947d5bb83add0",
+      "reason": "restricted/raw/large/redundant or non-source format; stays on original host"
+    },
+    {
+      "source": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/best_0.npz",
+      "bytes": 1666968,
+      "sha256": "cee436121597b8f8fe1bc7aeda4937955a222e83eec7103df0791d49eb298b1e",
+      "reason": "restricted/raw/large/redundant or non-source format; stays on original host"
+    },
+    {
+      "source": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/gru_head_screen.log",
+      "bytes": 1868,
+      "sha256": "3a9e05e2073b84e5bb414411a149faf493148794481587268d0509b5643f5aec",
+      "reason": "restricted/raw/large/redundant or non-source format; stays on original host"
+    },
+    {
+      "source": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/probe.log",
+      "bytes": 26667,
+      "sha256": "873d7bbf9033853ca25e1e24c44223f9372fe59b7577e377b9b1f3bb457510c1",
+      "reason": "restricted/raw/large/redundant or non-source format; stays on original host"
+    },
+    {
+      "source": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/npu_panels.log",
+      "bytes": 602,
+      "sha256": "00b7b2c958256b8eda8b7cd9e115c1069b37d4339fe84ccae0609478d4ac9ee7",
+      "reason": "restricted/raw/large/redundant or non-source format; stays on original host"
+    },
+    {
+      "source": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/best_2.npz",
+      "bytes": 1666968,
+      "sha256": "02403de248dafe9f8d045581b03dd90a17eb23c0027206e3692ec4650c71c64f",
+      "reason": "restricted/raw/large/redundant or non-source format; stays on original host"
+    },
+    {
+      "source": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/common_npu.exit",
+      "bytes": 2,
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+      "reason": "restricted/raw/large/redundant or non-source format; stays on original host"
+    },
+    {
+      "source": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/common_npu.log",
+      "bytes": 7028,
+      "sha256": "8c81a512d449d24108556a2b68c94b70ed706a7d34979144fc4996ddebf5aaca",
+      "reason": "restricted/raw/large/redundant or non-source format; stays on original host"
+    },
+    {
+      "source": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/common_npu_device.log",
+      "bytes": 5199,
+      "sha256": "a48ba072a0cbf06d1ae18a7389e214e10c4ce331adadbfb9b4eae19e1b552e39",
+      "reason": "restricted/raw/large/redundant or non-source format; stays on original host"
+    },
+    {
+      "source": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/lower_full.json",
+      "bytes": 24946,
+      "sha256": "d6113d9efc84f76935f7fa2f05d547efd4cda7ae068c8ca7848c619e0ab4009c",
+      "reason": "restricted/raw/large/redundant or non-source format; stays on original host"
+    },
+    {
+      "source": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/representation.jsonl",
+      "bytes": 19164,
+      "sha256": "c387e23c04a56491a07db3f3f9c581e20ca30b2de1a32d28bcd860a58c048931",
+      "reason": "restricted/raw/large/redundant or non-source format; stays on original host"
+    },
+    {
+      "source": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/candidate01_frozen.tar.gz",
+      "bytes": 4492744,
+      "sha256": "83d1026bea271613e48af6ca61f12a6bcb0795f554e87e13a33b01dffe47c082",
+      "reason": "restricted/raw/large/redundant or non-source format; stays on original host"
+    },
+    {
+      "source": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/pair_rows.json",
+      "bytes": 2585,
+      "sha256": "d0285ffe6b52dfea17811f6ba794d60214690bf22eb45a87d2aacc8ddbc59d22",
+      "reason": "restricted/raw/large/redundant or non-source format; stays on original host"
+    },
+    {
+      "source": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/pair_margins.json",
+      "bytes": 1939,
+      "sha256": "0c16e6355d58099a3b02bf2c31a0e49d9008d61fd6066b42f01f46a286dd4d67",
+      "reason": "restricted/raw/large/redundant or non-source format; stays on original host"
+    },
+    {
+      "source": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/candidate01_post.log",
+      "bytes": 6043,
+      "sha256": "fa0a6be95dd7945744f59617f02a59abf7e1f37cb89643177efd5dd266ada5e8",
+      "reason": "restricted/raw/large/redundant or non-source format; stays on original host"
+    },
+    {
+      "source": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/CD_stocks.jsonl",
+      "bytes": 1915,
+      "sha256": "e30422af38b802ca1adc8c86b5ea2d076f4476bd97d8d65fbcd66268b426c178",
+      "reason": "restricted/raw/large/redundant or non-source format; stays on original host"
+    },
+    {
+      "source": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/candidate_daily.json",
+      "bytes": 32557,
+      "sha256": "b52e029e0718df19b744005b141276152d2a6ca5b13f4254dd3bf24e18d35afb",
+      "reason": "restricted/raw/large/redundant or non-source format; stays on original host"
+    },
+    {
+      "source": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/pair_counterfactual.json",
+      "bytes": 1724,
+      "sha256": "488c16161704229db678ac8804288bc1b94eb3b68079fe0c76e70be16d56fa75",
+      "reason": "restricted/raw/large/redundant or non-source format; stays on original host"
+    },
+    {
+      "source": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/initial_2.npz",
+      "bytes": 1666968,
+      "sha256": "665c1f62058df6518f18e89a458a1e61694a8f30206f4a63349bedf1bb4cd3c2",
+      "reason": "restricted/raw/large/redundant or non-source format; stays on original host"
+    },
+    {
+      "source": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/head.ok",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "reason": "restricted/raw/large/redundant or non-source format; stays on original host"
+    },
+    {
+      "source": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/initial_0.npz",
+      "bytes": 1666968,
+      "sha256": "661bc2d481c8fd38034dfc3fb3deba2cfed2a0cad6ac43c7ff38057452767515",
+      "reason": "restricted/raw/large/redundant or non-source format; stays on original host"
+    },
+    {
+      "source": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/initial_1.npz",
+      "bytes": 1666968,
+      "sha256": "3d065e494413b01c67358bed0a512500c5fb1a47f577a2dc2df164e7eeda5fd4",
+      "reason": "restricted/raw/large/redundant or non-source format; stays on original host"
+    },
+    {
+      "source": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/ALSTM-FullCompatibility-V1/restore_cpu_check.log",
+      "bytes": 681,
+      "sha256": "62358413e3c0423ea38db83e47262a3e2b29855a460c5d0ecafde3c8f3c34dc3",
+      "reason": "restricted/raw/large/redundant or non-source format; stays on original host"
+    },
+    {
+      "source": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/ALSTM-FullCompatibility-V1/fifo_readonly.log",
+      "bytes": 2237,
+      "sha256": "4d928eecebdf12afadb6436e93bb2a5d9c679fee2aac347cbb06cf773f2a3643",
+      "reason": "restricted/raw/large/redundant or non-source format; stays on original host"
+    },
+    {
+      "source": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/ALSTM-FullCompatibility-V1/integration/board_preflight.log",
+      "bytes": 506,
+      "sha256": "2650ac4a06e191b0aad875207d5407843594521fe82b49fc076470bd2a005bd6",
+      "reason": "restricted/raw/large/redundant or non-source format; stays on original host"
+    },
+    {
+      "source": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/ALSTM-FullCompatibility-V1/integration/cpu_route_check.log",
+      "bytes": 2162,
+      "sha256": "1ea717d2f3432d4a3f3cb347c5e308926d99980049f34795d1df213134402e69",
+      "reason": "restricted/raw/large/redundant or non-source format; stays on original host"
+    },
+    {
+      "source": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/ALSTM-FullCompatibility-V1/integration/cpu_check.log",
+      "bytes": 2040,
+      "sha256": "f4f2a2973fa651dd63bf2cf929b8ce2aa75e99f6fcdc5078be1ea1646f795c45",
+      "reason": "restricted/raw/large/redundant or non-source format; stays on original host"
+    },
+    {
+      "source": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/ALSTM-FullCompatibility-V1/integration/board_receipt.log",
+      "bytes": 24227,
+      "sha256": "a2eec874d1057bd160d4be3fccaf54e2b52313a4b991efc02a92a44debd4b3fd",
+      "reason": "restricted/raw/large/redundant or non-source format; stays on original host"
+    },
+    {
+      "source": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/ALSTM-FullCompatibility-V1/qrun/fifo.log",
+      "bytes": 5746,
+      "sha256": "d8877e9b1e265de8d9e1aebd3d5eef60909cd76732691b99f57eda1446cd4b7d",
+      "reason": "restricted/raw/large/redundant or non-source format; stays on original host"
+    },
+    {
+      "source": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/ALSTM-FullCompatibility-V1/qrun/preflight.log",
+      "bytes": 444,
+      "sha256": "b9964f17ba3864deee2c3fe2a238e6f6bfeb7e9d855012bec7ff8e6e600fb255",
+      "reason": "restricted/raw/large/redundant or non-source format; stays on original host"
+    },
+    {
+      "source": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/ALSTM-FullCompatibility-V1/qrun/qrun.log",
+      "bytes": 46755,
+      "sha256": "2d69ee6e5a07146a2f4a9448d0cb7b380fc74e05890388262571e17d00bf5b3b",
+      "reason": "restricted/raw/large/redundant or non-source format; stays on original host"
+    },
+    {
+      "source": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/ALSTM-FullCompatibility-V1/native_discriminator/result/receipt.log",
+      "bytes": 86777,
+      "sha256": "af4ddb2ba0175bd2a279941cdcdffd1f2efcb117bf5944d190e7905da44b815e",
+      "reason": "restricted/raw/large/redundant or non-source format; stays on original host"
+    },
+    {
+      "source": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/MSPEC-14/npu.log",
+      "bytes": 27443,
+      "sha256": "bfd758e47bd990f0e19dde236c6fd5d38daa3b417d016276e6a9b9e9e1bb4558",
+      "reason": "restricted/raw/large/redundant or non-source format; stays on original host"
+    },
+    {
+      "source": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/MSPEC-13/npu.log",
+      "bytes": 25221,
+      "sha256": "6dc53fd48848b8de88912bf61588d46d76c48fe26036c961887ebe46d6bf600f",
+      "reason": "restricted/raw/large/redundant or non-source format; stays on original host"
+    },
+    {
+      "source": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/MSPEC-15/remote.log",
+      "bytes": 169,
+      "sha256": "99cda6f73fe507cb29141f367dbea97ebfe98ef2c41c5d44298b11b2ea4b8598",
+      "reason": "restricted/raw/large/redundant or non-source format; stays on original host"
+    },
+    {
+      "source": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/MSPEC-15/a100_receipt.log",
+      "bytes": 5067,
+      "sha256": "f42566183e11fe6c027ee373ea2a7b5591c2c322e51caba36e60fc67077acd47",
+      "reason": "restricted/raw/large/redundant or non-source format; stays on original host"
+    },
+    {
+      "source": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/MSPEC-15/receipt.json",
+      "bytes": 183532,
+      "sha256": "35f825e0ec6ddc617d1eea54932defcc54a5293479f4484b730f095f717ae9e2",
+      "reason": "restricted/raw/large/redundant or non-source format; stays on original host"
+    },
+    {
+      "source": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/C-Pilot/representation.md",
+      "bytes": 2345,
+      "sha256": "d2280f16b51eeb7ce27cf428e50d780579dd8c62452d75afba3a9d4e32555cf9",
+      "reason": "restricted/raw/large/redundant or non-source format; stays on original host"
+    },
+    {
+      "source": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/C-Pilot/representation_npu.json",
+      "bytes": 2890,
+      "sha256": "9f281c23633d6b972b555bf040a8040dca22a475bff14a3387ba9a20a45b0c2a",
+      "reason": "restricted/raw/large/redundant or non-source format; stays on original host"
+    },
+    {
+      "source": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/ISPEC/C.json",
+      "bytes": 86205,
+      "sha256": "c3a5262fe7e19d08591e10c5646dbb85df7b03586ef70f0d86fe18b908c8635b",
+      "reason": "restricted/raw/large/redundant or non-source format; stays on original host"
+    },
+    {
+      "source": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/ISPEC/B.json",
+      "bytes": 28494,
+      "sha256": "9c135f4a9287b3dbba0ec28dbd0e02271a4907f2130bad51ccc0ca64d56c17b0",
+      "reason": "restricted/raw/large/redundant or non-source format; stays on original host"
+    },
+    {
+      "source": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/Compatibility-system/device_receipt.log",
+      "bytes": 225906,
+      "sha256": "7838ea115fcbba6f35d013bcced9f58703878cf8c94f327ba0025d98fcafc7e4",
+      "reason": "restricted/raw/large/redundant or non-source format; stays on original host"
+    },
+    {
+      "source": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/Compatibility-system/legacy_patch_paths.log",
+      "bytes": 1091,
+      "sha256": "6de627f15bc3177ff291feff3c165ceda1beb48ebce290a338993c8919585bbe",
+      "reason": "restricted/raw/large/redundant or non-source format; stays on original host"
+    },
+    {
+      "source": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/Compatibility-system/native_pair_npu.log",
+      "bytes": 23665,
+      "sha256": "cb3cb245afd8b117fa2ddffa8340d3a9597e25baea88d74b7fd08468f3b1c730",
+      "reason": "restricted/raw/large/redundant or non-source format; stays on original host"
+    },
+    {
+      "source": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/Compatibility-system/legacy_patch_scope.log",
+      "bytes": 5453,
+      "sha256": "1c7414d69f20af061c36e28efa8224f3516f95d31da35b75f7d0089b7cf056bf",
+      "reason": "restricted/raw/large/redundant or non-source format; stays on original host"
+    },
+    {
+      "source": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/Compatibility-system/historical_paths.log",
+      "bytes": 3669,
+      "sha256": "f426168a372c03328899f425d63395ff832c947d4909c088e9cd2522de31c7c4",
+      "reason": "restricted/raw/large/redundant or non-source format; stays on original host"
+    },
+    {
+      "source": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/Compatibility-system/historical_1104_receipt.log",
+      "bytes": 10353,
+      "sha256": "42bb153e992e38f8c3580750dd0354e4eb35ee56f6aa6e4ab57de80df89d8dc6",
+      "reason": "restricted/raw/large/redundant or non-source format; stays on original host"
+    },
+    {
+      "source": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/Compatibility-system/historical_legacy_source.log",
+      "bytes": 1464,
+      "sha256": "3b3979002033f8b96fcd287dffa3f8d8700fb0ded0131c2c88e5c2fc5437f631",
+      "reason": "restricted/raw/large/redundant or non-source format; stays on original host"
+    },
+    {
+      "source": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/Compatibility-system/pair_v2/npu.log",
+      "bytes": 46285,
+      "sha256": "f4a30fd00629aa59e83e5b832127247a8eb106a8bbf429acaec57256da7fc40e",
+      "reason": "restricted/raw/large/redundant or non-source format; stays on original host"
+    },
+    {
+      "source": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/Compatibility-system/pair_v2/a100_receipt.log",
+      "bytes": 8817,
+      "sha256": "4a308f75252b8561d762b879a988b9d9021897e9a84a1e9970d85e1579449e85",
+      "reason": "restricted/raw/large/redundant or non-source format; stays on original host"
+    },
+    {
+      "source": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/Compatibility-system/pair_v2/a100_blocked_receipt.log",
+      "bytes": 114,
+      "sha256": "bb03a6c2254efbf83820be7e30cd7b303e93f2f3d175cb98690c85d84b02ddd3",
+      "reason": "restricted/raw/large/redundant or non-source format; stays on original host"
+    },
+    {
+      "source": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/Compatibility-system/revision/NativeAct-V2/system_preflight.log",
+      "bytes": 240,
+      "sha256": "9ec877e49275a03642e8722196285cbf8a021ff6cffe4c631bea3ec4eedfd80d",
+      "reason": "restricted/raw/large/redundant or non-source format; stays on original host"
+    },
+    {
+      "source": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/Compatibility-system/revision/NativeAct-V2/pair_host_exact.log",
+      "bytes": 44811,
+      "sha256": "c567bc1a428b02fd01fbf7642c10cccc8188d084b4388bf20c76ad223f1bda39",
+      "reason": "restricted/raw/large/redundant or non-source format; stays on original host"
+    },
+    {
+      "source": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/Compatibility-system/revision/NativeAct-V2/system.log",
+      "bytes": 249645,
+      "sha256": "6296311479ca140945f1dc91642705b4925d6589a7b2b8bc7f9ec7371ab15c13",
+      "reason": "restricted/raw/large/redundant or non-source format; stays on original host"
+    },
+    {
+      "source": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/Compatibility-system/revision/NativeAct-V2/pair.log",
+      "bytes": 45882,
+      "sha256": "82e2c6ad42a1ec992702b6a1d206485f25300b3b3c704c861d3d2654a9fea3af",
+      "reason": "restricted/raw/large/redundant or non-source format; stays on original host"
+    },
+    {
+      "source": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/Compatibility-system/revision/NativeAct-V2/qrun/fifo.log",
+      "bytes": 12543,
+      "sha256": "442d4904e78b17b3f47107c164abe9dfb33fd0396f7e545aa8bc080fce60c8b4",
+      "reason": "restricted/raw/large/redundant or non-source format; stays on original host"
+    },
+    {
+      "source": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/Compatibility-system/revision/NativeAct-V2/release/libaligned_gru.so",
+      "bytes": 581440,
+      "sha256": "e2effbf4ac7f79fa17160e92e002c4f322d4562eef20325b3e2ce3e14e8ba5ed",
+      "reason": "restricted/raw/large/redundant or non-source format; stays on original host"
+    },
+    {
+      "source": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/Compatibility-system/revision/NativeAct-V2/sequence_abc/layered/result/receipt.log",
+      "bytes": 25663,
+      "sha256": "1ccdb8006f286d963678555836124c7d7a929f9ed527d301f6d389a4dd83b3ff",
+      "reason": "restricted/raw/large/redundant or non-source format; stays on original host"
+    },
+    {
+      "source": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/Compatibility-system/revision/NativeAct-V2/sequence_abc/layered/rna_npu_result/fifo.log",
+      "bytes": 3620,
+      "sha256": "ea11008e5316be51c6fba62319681f539e82d0a7826f0c3cb7ee76449a848ce5",
+      "reason": "restricted/raw/large/redundant or non-source format; stays on original host"
+    },
+    {
+      "source": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/Compatibility-system/revision/NativeAct-V2/sequence_abc/layered/rna_npu_result/fifo_retry.log",
+      "bytes": 246744,
+      "sha256": "35de7cbbf74e783391f31da2e156e6106f580ba0271db50af110c14dc68ad7fb",
+      "reason": "restricted/raw/large/redundant or non-source format; stays on original host"
+    },
+    {
+      "source": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/Compatibility-system/revision/NativeAct-V2/sequence_abc/layered/rna_full_validation/fifo.log",
+      "bytes": 5727,
+      "sha256": "08ebf685e1bda5c118d8a9751f0e1d93871b49f1c2605229f1e8d7d592dcfe8c",
+      "reason": "restricted/raw/large/redundant or non-source format; stays on original host"
+    },
+    {
+      "source": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/Compatibility-system/revision/NativeAct-V2/sequence_abc/layered/rna_full_validation/qrun.log",
+      "bytes": 46825,
+      "sha256": "db558bebda077480b503af8368fa64aec0c6b914b2144233f080f4085c1ff57b",
+      "reason": "restricted/raw/large/redundant or non-source format; stays on original host"
+    },
+    {
+      "source": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/Compatibility-system/revision/NativeAct-V2/sequence_abc/ticket03/receipt.log",
+      "bytes": 5786,
+      "sha256": "232851922f9f7e23cddd38051e0db3d7ce6d8b962a4850f8861bb087adab6b9d",
+      "reason": "restricted/raw/large/redundant or non-source format; stays on original host"
+    },
+    {
+      "source": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/Compatibility-system/revision/NativeAct-V2/sequence_abc/step0/result/receipt.log",
+      "bytes": 13306,
+      "sha256": "63785bd7833b60e0a44dcd02b4dc2a58070f8389d0d8c2dec5b9dfb16d8441bb",
+      "reason": "restricted/raw/large/redundant or non-source format; stays on original host"
+    },
+    {
+      "source": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/Compatibility-system/revision/NativeAct-V2/sequence_abc/direct_result/receipt.log",
+      "bytes": 10698,
+      "sha256": "45b68f607ee6ef0e25c58bf690c9ec23fd4853a0b16e07d281403bdec434de1d",
+      "reason": "restricted/raw/large/redundant or non-source format; stays on original host"
+    },
+    {
+      "source": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/MSPEC-12C/identity.log",
+      "bytes": 21002,
+      "sha256": "bcbcee02dcc068717e24a27eeb59911fd54ddc5358379d2761fc1b2b9c0de249",
+      "reason": "restricted/raw/large/redundant or non-source format; stays on original host"
+    },
+    {
+      "source": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/SSPEC-01/backend.log",
+      "bytes": 1850,
+      "sha256": "7c9e259d827dabcc2d6a43c8fdac400c55acd6dbc59729602ee6b5056f6d17e5",
+      "reason": "restricted/raw/large/redundant or non-source format; stays on original host"
+    },
+    {
+      "source": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/SSPEC-01/compiled.log",
+      "bytes": 17831,
+      "sha256": "2ff23d00e97a6877492c94c64c7390ae58b248a63fb0f05f15c6810134b7ca51",
+      "reason": "restricted/raw/large/redundant or non-source format; stays on original host"
+    },
+    {
+      "source": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/SSPEC-01/dump_format.log",
+      "bytes": 2432,
+      "sha256": "f7b89dbd654d5b2a336f24d39a6019d6e3efd4cb793a773c8f02bc9ae5f4cbbb",
+      "reason": "restricted/raw/large/redundant or non-source format; stays on original host"
+    },
+    {
+      "source": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/SSPEC-01/verified.log",
+      "bytes": 4113,
+      "sha256": "b0c9305dc99cd88e76ed0904e52c083ba862e2c88e85b955c4f8a4c977269a5e",
+      "reason": "restricted/raw/large/redundant or non-source format; stays on original host"
+    },
+    {
+      "source": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/ExternalLinearMm4/preflight.log",
+      "bytes": 25003,
+      "sha256": "afa9cb05125721e83b441710d4121f07dc82102d33efc49b7cc4325dbab595a4",
+      "reason": "restricted/raw/large/redundant or non-source format; stays on original host"
+    },
+    {
+      "source": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/Production-mechanism/probe.log",
+      "bytes": 5525,
+      "sha256": "967645e24cb0089d2c3d619b9543739f8c2f181c4c341e2fb203eab75cedbdaa",
+      "reason": "restricted/raw/large/redundant or non-source format; stays on original host"
+    },
+    {
+      "source": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/Production-mechanism/seconds",
+      "bytes": 6,
+      "sha256": "5c4090dfb54f9907095a1823a97cd6f43421e8ec63b8ad455cc4f1543202ea5d",
+      "reason": "restricted/raw/large/redundant or non-source format; stays on original host"
+    },
+    {
+      "source": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/Production-mechanism/failed_entry/probe.log",
+      "bytes": 4392,
+      "sha256": "5648d4df95dd4508ca08e1938f61b69fd86ca527cce0d5458b233ed4a1c34bac",
+      "reason": "restricted/raw/large/redundant or non-source format; stays on original host"
+    },
+    {
+      "source": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/MSPEC-08/remote.log",
+      "bytes": 188,
+      "sha256": "b4512e6adcf1ab86af2a669f52bd26691537a0de220164cf01c0d016bbb522c9",
+      "reason": "restricted/raw/large/redundant or non-source format; stays on original host"
+    },
+    {
+      "source": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/MSPEC-08/receipt.json",
+      "bytes": 121342,
+      "sha256": "d28067accfe92e3fff7c3150baaf08cc96f3c7ed2a5a26db4b39388cd0ca1a5a",
+      "reason": "restricted/raw/large/redundant or non-source format; stays on original host"
+    },
+    {
+      "source": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/Stage1-last-gap/seconds",
+      "bytes": 6,
+      "sha256": "5a9ada20db94863913fef29e3d1ffacdcea40088a3d7d37b9c31190335f285d6",
+      "reason": "restricted/raw/large/redundant or non-source format; stays on original host"
+    },
+    {
+      "source": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/Stage1-last-gap/signal.log",
+      "bytes": 4101,
+      "sha256": "36bceb819f5a7a88a88cacabc7cdbc57d7715bf737bdced7a450afa3348680e4",
+      "reason": "restricted/raw/large/redundant or non-source format; stays on original host"
+    },
+    {
+      "source": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/Stage1-last-gap/outer.log",
+      "bytes": 63,
+      "sha256": "81d231c113cee6e81c9c8212a8e792d1b517f726caf41bea1c9f4dd6e4a8340d",
+      "reason": "restricted/raw/large/redundant or non-source format; stays on original host"
+    },
+    {
+      "source": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/MSPEC-06/device06b.log",
+      "bytes": 8081,
+      "sha256": "61943e4946561eef4b543422f0d95ba0a4bfa3854453714c3d38685f4b723b21",
+      "reason": "restricted/raw/large/redundant or non-source format; stays on original host"
+    },
+    {
+      "source": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/MSPEC-06/full_receipt.json",
+      "bytes": 131382,
+      "sha256": "a030a8ca02e3fe0717d8599d5a0b46e80afd8c5116d0a19d888f117413377d2b",
+      "reason": "restricted/raw/large/redundant or non-source format; stays on original host"
+    },
+    {
+      "source": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/MSPEC-06/dispatch.log",
+      "bytes": 108393,
+      "sha256": "185996e455ce79b9f9f672f2744f40df5c2a313dfe5df79d4c0a4ef7eeb9329d",
+      "reason": "restricted/raw/large/redundant or non-source format; stays on original host"
+    },
+    {
+      "source": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/MSPEC-06/preflight_label.log",
+      "bytes": 1702,
+      "sha256": "8b18d8220805daf2c4ae7267dd55db4087b03f67e0c199ef13ce791aad57a945",
+      "reason": "restricted/raw/large/redundant or non-source format; stays on original host"
+    },
+    {
+      "source": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/MSPEC-06/full_remote.log",
+      "bytes": 169,
+      "sha256": "99cda6f73fe507cb29141f367dbea97ebfe98ef2c41c5d44298b11b2ea4b8598",
+      "reason": "restricted/raw/large/redundant or non-source format; stays on original host"
+    },
+    {
+      "source": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/GRUReuse-20261202/plugin_install.log",
+      "bytes": 620,
+      "sha256": "ce1d457e90c8eaac08ccd1b2b6290524f891c09b3fa153998eb0795224a9641e",
+      "reason": "restricted/raw/large/redundant or non-source format; stays on original host"
+    },
+    {
+      "source": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/GRUReuse-20261202/plugin_project/.codex/agents/model-train-precision-numerical-mismatch-agent.toml",
+      "bytes": 2147,
+      "sha256": "7dd4be1ef8d7b87cf94f2e8a8a7f270f3e4eedc24e2730280cd843d46d595bd3",
+      "reason": "restricted/raw/large/redundant or non-source format; stays on original host"
+    },
+    {
+      "source": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/GRUReuse-20261202/plugin_project/.codex/agents/model-train-precision-nonfinite-agent.toml",
+      "bytes": 2296,
+      "sha256": "9ebc077005186d83bc97f7f7a3e79bd0e5e2211c7f5ea6f4d97c0c9ea72b2dfb",
+      "reason": "restricted/raw/large/redundant or non-source format; stays on original host"
+    },
+    {
+      "source": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/GRUReuse-20261202/plugin_project/.codex/agents/model-train-precision-reviewer-agent.toml",
+      "bytes": 2889,
+      "sha256": "6b29b0f67a4e9786a3a3b6fa16317e744788fd0266fb344166eab58e2e342322",
+      "reason": "restricted/raw/large/redundant or non-source format; stays on original host"
+    },
+    {
+      "source": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/GRUReuse-20261202/plugin_project/.codex/agents/model-train-precision-scope-reducer-agent.toml",
+      "bytes": 2759,
+      "sha256": "db6570a3b5eb9406db9898972da0114cf3d6e6a4d478c42e858f649d3751f216",
+      "reason": "restricted/raw/large/redundant or non-source format; stays on original host"
+    },
+    {
+      "source": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/GRUReuse-20261202/plugin_project/.codex/agents/model-train-precision-determinism-agent.toml",
+      "bytes": 2402,
+      "sha256": "7f301c84551ed102d71ce80e41db81d479da46b0feb560c2e5c718f3333dc2d6",
+      "reason": "restricted/raw/large/redundant or non-source format; stays on original host"
+    },
+    {
+      "source": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/GRUReuse-20261202/plugin_project/.cannbot/plugins/model-train-precision-diagnose/LICENSE",
+      "bytes": 5262,
+      "sha256": "89b1c114df62cfd183004f38d18d07f186436c3b37203dd69c3e84becf9d2282",
+      "reason": "restricted/raw/large/redundant or non-source format; stays on original host"
+    },
+    {
+      "source": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/GRUReuse-20261202/plugin_project/.cannbot/plugins/model-train-precision-diagnose/SKILLS_LICENSE",
+      "bytes": 5278,
+      "sha256": "cb282ac2b66d7d6734c3fb354db792b28cf23ab29fbc16d5cfd8bd542bedeb1e",
+      "reason": "restricted/raw/large/redundant or non-source format; stays on original host"
+    },
+    {
+      "source": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/GRUReuse-20261202/plugin_project/precision_diagnosis/ALSTM-Independent-20261202/attempts/PairedCapture-Ready-20261202/remote_archive_first.log",
+      "bytes": 16605,
+      "sha256": "a62f4bfe988cf4c4fc109f1c940253c8f536cc1819957d7e52ca4ff097009c0e",
+      "reason": "restricted/raw/large/redundant or non-source format; stays on original host"
+    },
+    {
+      "source": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/GRUReuse-20261202/plugin_project/precision_diagnosis/ALSTM-Independent-20261202/attempts/PairedCapture-Ready-20261202/remote_archive_targeted.log",
+      "bytes": 49159,
+      "sha256": "af2799f7875c18d5dd5b618c990a13e775ad8810f261e6c20131d59949333a3b",
+      "reason": "restricted/raw/large/redundant or non-source format; stays on original host"
+    },
+    {
+      "source": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/GRUReuse-20261202/plugin_project/precision_diagnosis/ALSTM-Independent-20261202/attempts/PairedCapture-Ready-20261202/current_fifo_entry_readonly.log",
+      "bytes": 10042,
+      "sha256": "0734e46ba7976bea13344fa3d722316823c2874969bb4c76002258ecd6abf1a1",
+      "reason": "restricted/raw/large/redundant or non-source format; stays on original host"
+    },
+    {
+      "source": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/GRUReuse-20261202/plugin_project/precision_diagnosis/ALSTM-Independent-20261202/attempts/PairedCapture-Ready-20261202/execution_guard_readonly.log",
+      "bytes": 10205,
+      "sha256": "0424abb3669013125f87d35244bc9586f0a2b9185db0e6c8d92e563d4687e319",
+      "reason": "restricted/raw/large/redundant or non-source format; stays on original host"
+    },
+    {
+      "source": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/GRUReuse-20261202/plugin_project/precision_diagnosis/ALSTM-Independent-20261202/attempts/PairedCapture-Ready-20261202/execution_receipt.log",
+      "bytes": 10253,
+      "sha256": "1c5f1fa6f5ed832708d3e498332b6fecc5c7d001416b1b47aa529d64cb3fcefa",
+      "reason": "restricted/raw/large/redundant or non-source format; stays on original host"
+    },
+    {
+      "source": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/GRUReuse-20261202/plugin_project/precision_diagnosis/ALSTM-Independent-20261202/attempts/PairedCapture-Ready-20261202/deployment_verified.log",
+      "bytes": 1051,
+      "sha256": "fd15e0f3a8dcb9bba5a6f692ab8d45f193ae0e2afb7acacfa41b57062246465b",
+      "reason": "restricted/raw/large/redundant or non-source format; stays on original host"
+    },
+    {
+      "source": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/GRUReuse-20261202/plugin_project/precision_diagnosis/ALSTM-Independent-20261202/attempts/PairedCapture-Ready-20261202/remote_archive_bounded_text.log",
+      "bytes": 33972,
+      "sha256": "d8585aeee06ef0349a7230d7d456593e43efd7004f1a8cf938f4a3c935b37749",
+      "reason": "restricted/raw/large/redundant or non-source format; stays on original host"
+    },
+    {
+      "source": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/GRUReuse-20261202/plugin_project/precision_diagnosis/ALSTM-Independent-20261202/attempts/PairedCapture-Ready-20261202/deployment_preflight.log",
+      "bytes": 311,
+      "sha256": "482f1e6b98056129ff23da16619b551f0e40b8392570c3e118ddbd01792a2b22",
+      "reason": "restricted/raw/large/redundant or non-source format; stays on original host"
+    },
+    {
+      "source": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/MSPEC-07/seconds",
+      "bytes": 7,
+      "sha256": "9b65d41404aedf00db977e2ed832d09cc561529366bfb74b2fb47b57d87b1010",
+      "reason": "restricted/raw/large/redundant or non-source format; stays on original host"
+    },
+    {
+      "source": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/MSPEC-07/collect_stdout.log",
+      "bytes": 2132,
+      "sha256": "efd076ffe765331f049f2651b893a494a05fa77b369d3e516f6a1757d13eda91",
+      "reason": "restricted/raw/large/redundant or non-source format; stays on original host"
+    },
+    {
+      "source": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/MSPEC-07/qrun.log",
+      "bytes": 40209,
+      "sha256": "0832bd7e77013d843d94373cfa0d214376472a6163534b7e1679332755660d8d",
+      "reason": "restricted/raw/large/redundant or non-source format; stays on original host"
+    },
+    {
+      "source": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/MSPEC-07/collect.log",
+      "bytes": 669,
+      "sha256": "2e9f3d3f37210288e3d3984471dd24450cea3db2d3a9d09c0165053a4de4e05f",
+      "reason": "restricted/raw/large/redundant or non-source format; stays on original host"
+    },
+    {
+      "source": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/MSPEC-09/seconds",
+      "bytes": 7,
+      "sha256": "bc8d63677ea189a1d22e9dd373911f6cd596744b96706763441b4687d30d698d",
+      "reason": "restricted/raw/large/redundant or non-source format; stays on original host"
+    },
+    {
+      "source": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/MSPEC-09/collect_stdout.log",
+      "bytes": 3016,
+      "sha256": "9f863c040dc1ca7e46b7e726050cbc41f8fde04e98850d193d8492599bb9c506",
+      "reason": "restricted/raw/large/redundant or non-source format; stays on original host"
+    },
+    {
+      "source": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/MSPEC-09/qrun.log",
+      "bytes": 40044,
+      "sha256": "307c539a0ec06b1d1125f913a5bf7a99dba865962241c14849994d9a2904016d",
+      "reason": "restricted/raw/large/redundant or non-source format; stays on original host"
+    },
+    {
+      "source": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/MSPEC-09/collect.log",
+      "bytes": 669,
+      "sha256": "2e9f3d3f37210288e3d3984471dd24450cea3db2d3a9d09c0165053a4de4e05f",
+      "reason": "restricted/raw/large/redundant or non-source format; stays on original host"
+    },
+    {
+      "source": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/TSPEC-02/preflight.log",
+      "bytes": 1416,
+      "sha256": "da2251f90985cec43b2bd240dbe3c51a3c5dc2a82f180035b424ecccb1f81567",
+      "reason": "restricted/raw/large/redundant or non-source format; stays on original host"
+    },
+    {
+      "source": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/TSPEC-02/seconds",
+      "bytes": 7,
+      "sha256": "0d53a3f895c287502b04ee81c735c1625057fa5442a1be34442e5356f3896eb4",
+      "reason": "restricted/raw/large/redundant or non-source format; stays on original host"
+    },
+    {
+      "source": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/TSPEC-02/device.log",
+      "bytes": 5738,
+      "sha256": "8eaad81e9518d63bf86cd4674d6b8a2ab5782f4c9f1c83c45714ee14861578e8",
+      "reason": "restricted/raw/large/redundant or non-source format; stays on original host"
+    },
+    {
+      "source": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/TSPEC-02/qrun.log",
+      "bytes": 37714,
+      "sha256": "8210b97f96f7aeac2752124ee8c45dbbce538ee56ec3fee7f190954cb7715e83",
+      "reason": "restricted/raw/large/redundant or non-source format; stays on original host"
+    },
+    {
+      "source": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/MSPEC-10/trace_readback.log",
+      "bytes": 5512,
+      "sha256": "c01fa4188b6626d6eabf22a7be7b25af8fbf1f65da7853d78732065f2089f867",
+      "reason": "restricted/raw/large/redundant or non-source format; stays on original host"
+    },
+    {
+      "source": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/MSPEC-17/seconds",
+      "bytes": 7,
+      "sha256": "294b7dea07180fb1bdb4086c367aaf6d66448651cadef26aa2e7efe42b9aad83",
+      "reason": "restricted/raw/large/redundant or non-source format; stays on original host"
+    },
+    {
+      "source": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/MSPEC-17/collect_stdout.log",
+      "bytes": 3931,
+      "sha256": "5073d985c73a967e4fd35ca009a33712e38c1304b3e0e4ce3099edfd38c42dbf",
+      "reason": "restricted/raw/large/redundant or non-source format; stays on original host"
+    },
+    {
+      "source": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/MSPEC-17/qrun.log",
+      "bytes": 40773,
+      "sha256": "2e7a18a3f85968e7e3ce6ffc7cb2d6fe1107e8aa588aa987aaf38c007cafdc9b",
+      "reason": "restricted/raw/large/redundant or non-source format; stays on original host"
+    },
+    {
+      "source": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/MSPEC-17/collect.log",
+      "bytes": 669,
+      "sha256": "2e9f3d3f37210288e3d3984471dd24450cea3db2d3a9d09c0165053a4de4e05f",
+      "reason": "restricted/raw/large/redundant or non-source format; stays on original host"
+    },
+    {
+      "source": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/common/optimizer_identity.log",
+      "bytes": 970,
+      "sha256": "a679b2102a7d5bbc4696676dd546be3c9fbdfe6ff989adc0119ac52a2efd7775",
+      "reason": "restricted/raw/large/redundant or non-source format; stays on original host"
+    },
+    {
+      "source": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/common/cpu_window.log",
+      "bytes": 3178,
+      "sha256": "022e930d967619757f30b2a7af3c528802fe4d5feee7b814e079a8b556883f98",
+      "reason": "restricted/raw/large/redundant or non-source format; stays on original host"
+    },
+    {
+      "source": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/AlignedLinear-01/seconds",
+      "bytes": 6,
+      "sha256": "505f54724682c46ea6057db0040ec40b0a0feb4400848eeb29619a69ef4506b6",
+      "reason": "restricted/raw/large/redundant or non-source format; stays on original host"
+    },
+    {
+      "source": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/AlignedLinear-01/signal.log",
+      "bytes": 3025,
+      "sha256": "5d55d25fa4e4141fe5b9dc38cfc86a297151ebe02f777868655fa1cf161dfa27",
+      "reason": "restricted/raw/large/redundant or non-source format; stays on original host"
+    },
+    {
+      "source": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/MSPEC-16/seconds",
+      "bytes": 7,
+      "sha256": "bdb1cf95eb85e71d99f76ecc237764de4c7ff5fb15c28a48899929668c9e7ee4",
+      "reason": "restricted/raw/large/redundant or non-source format; stays on original host"
+    },
+    {
+      "source": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/MSPEC-16/collect_stdout.log",
+      "bytes": 3928,
+      "sha256": "93a5608313c853839a2640584d267097dcaf87d985b8db3f2d3f842c72b84af6",
+      "reason": "restricted/raw/large/redundant or non-source format; stays on original host"
+    },
+    {
+      "source": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/MSPEC-16/qrun.log",
+      "bytes": 40500,
+      "sha256": "8147d5187bb19adf7f2bed36b738d4f218655645ebd0f75793acfd48d3549ed6",
+      "reason": "restricted/raw/large/redundant or non-source format; stays on original host"
+    },
+    {
+      "source": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/MSPEC-16/collect.log",
+      "bytes": 669,
+      "sha256": "2e9f3d3f37210288e3d3984471dd24450cea3db2d3a9d09c0165053a4de4e05f",
+      "reason": "restricted/raw/large/redundant or non-source format; stays on original host"
+    },
+    {
+      "source": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/MSPEC-11/business_readback.log",
+      "bytes": 4346,
+      "sha256": "2551fe9975b76747cd8cc12d6e60386dd2ecc5f15f9ca54f7fcce20ed0a39bef",
+      "reason": "restricted/raw/large/redundant or non-source format; stays on original host"
+    },
+    {
+      "source": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/Truncation-review/scores.json",
+      "bytes": 2779674,
+      "sha256": "3a21c66b2f320999f4d463d24b96f734c8ef32e229dae56ed031cf76613a85a0",
+      "reason": "restricted/raw/large/redundant or non-source format; stays on original host"
+    },
+    {
+      "source": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/CANNBot-recovery/device_receipt.log",
+      "bytes": 10118,
+      "sha256": "e7ded038e39c60126b3f6daeccf4cd9cc8f297552ed8ff481d4eb79219b15feb",
+      "reason": "restricted/raw/large/redundant or non-source format; stays on original host"
+    },
+    {
+      "source": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/CANNBot-recovery/protocol_b_training.log",
+      "bytes": 2174,
+      "sha256": "25197536ba3cabdddbd67add8eadd4fefd5c2d69644630f4ad8a67b553978b1f",
+      "reason": "restricted/raw/large/redundant or non-source format; stays on original host"
+    },
+    {
+      "source": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/CANNBot-recovery/device_receipt.initial.log",
+      "bytes": 2710,
+      "sha256": "0e13c344ea548d71b7e388d5651662d4fe8945ead897f12cc1e6315cd50d95a4",
+      "reason": "restricted/raw/large/redundant or non-source format; stays on original host"
+    },
+    {
+      "source": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/CANNBot-recovery/aligned_device_receipt.log",
+      "bytes": 10975,
+      "sha256": "1d33a83f2fbab4bcafba394a6298252640f94965544a67351aae0e36c3726c47",
+      "reason": "restricted/raw/large/redundant or non-source format; stays on original host"
+    },
+    {
+      "source": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/native_seed_20261123/npu_entry.log",
+      "bytes": 21227,
+      "sha256": "284f12000229e63d12fc8336df766a6a161b8664cd4a645f40799c722f164149",
+      "reason": "restricted/raw/large/redundant or non-source format; stays on original host"
+    },
+    {
+      "source": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/native_seed_20261123/npu_inputs.log",
+      "bytes": 50753,
+      "sha256": "0dc04f97265f4a521f4ab2922fe050937f6f02d35f5fe695c998fe8bdd813875",
+      "reason": "restricted/raw/large/redundant or non-source format; stays on original host"
+    },
+    {
+      "source": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/native_seed_20261123/npu_business.log",
+      "bytes": 8174,
+      "sha256": "469d7e2f4ec72039883ccb0ca8fe158c726edfa80be4a8fd0fbc30556fd61b63",
+      "reason": "restricted/raw/large/redundant or non-source format; stays on original host"
+    },
+    {
+      "source": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/CubeMathType/default_off_cube_last.log",
+      "bytes": 3154,
+      "sha256": "21121260f68d7f9613bb690d9620a35c58ccca6459f74871a96161dd4bba3595",
+      "reason": "restricted/raw/large/redundant or non-source format; stays on original host"
+    },
+    {
+      "source": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/CubeMathType/default_on_cube_last.log",
+      "bytes": 3152,
+      "sha256": "16b4370245f282d27f13861b9b24a22bd64f337a15e35c98f1dde7c9b6092afb",
+      "reason": "restricted/raw/large/redundant or non-source format; stays on original host"
+    },
+    {
+      "source": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/CubeMathType/operands.log",
+      "bytes": 20841,
+      "sha256": "b698f775c03a0fbed8b9328a871b860102de760083c614876b03eb777fd2e84b",
+      "reason": "restricted/raw/large/redundant or non-source format; stays on original host"
+    },
+    {
+      "source": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/CubeMathType/4_on_hf_last.log",
+      "bytes": 3141,
+      "sha256": "fe97a8c8bbd8235526f335689d5667d516b39576dc0718910660d359503ea761",
+      "reason": "restricted/raw/large/redundant or non-source format; stays on original host"
+    },
+    {
+      "source": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/CubeMathType/3_off_cube_last.log",
+      "bytes": 3145,
+      "sha256": "bd53880dd4a9d054c92fa7807f596638369c7d4990c68484d454a0e707b4076a",
+      "reason": "restricted/raw/large/redundant or non-source format; stays on original host"
+    },
+    {
+      "source": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/CubeMathType/4_on_cube_last.log",
+      "bytes": 3145,
+      "sha256": "6dc3d4b6d365079e113133f600a582aeeaaa45134ad8c950c2784784a260d988",
+      "reason": "restricted/raw/large/redundant or non-source format; stays on original host"
+    },
+    {
+      "source": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/CubeMathType/0_on_cube_last.log",
+      "bytes": 3143,
+      "sha256": "89b2b4a1ceec2bc3c2c41048513145d0f0d6c53de1e2f0c66391399429ef7ef5",
+      "reason": "restricted/raw/large/redundant or non-source format; stays on original host"
+    },
+    {
+      "source": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/CubeMathType/outer.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "reason": "restricted/raw/large/redundant or non-source format; stays on original host"
+    },
+    {
+      "source": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/CubeMathType/4_off_cube_last.log",
+      "bytes": 3145,
+      "sha256": "b91e515e422fa5cc8835ade7972ee0c97e8a6259b1bc9acaa887975d20a696b7",
+      "reason": "restricted/raw/large/redundant or non-source format; stays on original host"
+    },
+    {
+      "source": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/CubeMathType/0_off_cube_last.log",
+      "bytes": 3145,
+      "sha256": "56fac17aaaf6ac6b23372c441034e53e4e1e9448edd6cc2b573aa6d97f0b9ba3",
+      "reason": "restricted/raw/large/redundant or non-source format; stays on original host"
+    },
+    {
+      "source": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/stock_pairs/a100.json",
+      "bytes": 8568,
+      "sha256": "37f9b6a8482efba682d7345a7c0d985192fd48531b14336856046cd6843db704",
+      "reason": "restricted/raw/large/redundant or non-source format; stays on original host"
+    },
+    {
+      "source": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/stock_pairs/bd_pairs.json",
+      "bytes": 354,
+      "sha256": "9a3fd4f0dc287da03999cacc82ee579ae3e0a015d6615f54ebb0562df6f6c939",
+      "reason": "restricted/raw/large/redundant or non-source format; stays on original host"
+    },
+    {
+      "source": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/stock_pairs/indices.json",
+      "bytes": 955,
+      "sha256": "3542b63ea6759329706ddc0111f3a1701ca2cbb43af3e00954af8b22e4650ddb",
+      "reason": "restricted/raw/large/redundant or non-source format; stays on original host"
+    },
+    {
+      "source": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/stock_pairs/npu_ranks.jsonl",
+      "bytes": 7969,
+      "sha256": "3dea40d5449275f464e976b5969224010b41f156269578b9f8de0c09265d341b",
+      "reason": "restricted/raw/large/redundant or non-source format; stays on original host"
+    },
+    {
+      "source": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/stock_pairs/a100_mechanism.json",
+      "bytes": 5767,
+      "sha256": "102be65d2fb148e98bbad461b24cab70e38d36d0b263a0dc00da67814e7de114",
+      "reason": "restricted/raw/large/redundant or non-source format; stays on original host"
+    },
+    {
+      "source": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/MSPEC-05/a100_panel.sh",
+      "bytes": 5251,
+      "sha256": "1a50fc4b04bafb4e3683b0a635374b93c2a6dcec28f1f55cdbcbfe89cdb52353",
+      "reason": "restricted/raw/large/redundant or non-source format; stays on original host"
+    },
+    {
+      "source": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/MSPEC-05/panel_results.json",
+      "bytes": 1705,
+      "sha256": "0b77966dd2ef011ea41ba420c8375e8ef7af0ffb734688c17cb29c71abad4c24",
+      "reason": "restricted/raw/large/redundant or non-source format; stays on original host"
+    },
+    {
+      "source": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/MSPEC-05/a100_gate_receipt.log",
+      "bytes": 571,
+      "sha256": "db974e51b4386ff5e987802ee416ddef0dbdaba02d181a7c41895e96dc61555c",
+      "reason": "restricted/raw/large/redundant or non-source format; stays on original host"
+    }
+  ],
+  "policy": "Never fetch via GitHub: weights,data,optimizer,tensors,binary libraries,raw profiler. Recover only from authorized original host; no A100/HiDeV cross-transfer.",
+  "build_recipe_source": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/AlignedGRUCell/cannbot_native/native_act_v2/native_bias/build.sh"
+}

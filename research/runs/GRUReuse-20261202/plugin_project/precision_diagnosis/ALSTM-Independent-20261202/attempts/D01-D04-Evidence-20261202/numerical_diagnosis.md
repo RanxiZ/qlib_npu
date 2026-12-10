@@ -1,0 +1,17 @@
+# Official Numerical Mismatch E01 continuation
+Executed frozen official role and model-train-precision-numerical-mismatch Skill as approved Codex bridge; no native hooks claim. Source/math/archived native observations/new CPU archive parser kept separate. No msProbe compare or new device work.
+
+## D01: concrete new archive qualification
+Actual six runs/initial_0..2.npz,best_0..2.npz read through safe ZIP/NPY parser. Exact member headers/payloadSHA/fileSHA in archive_qualification.json. They contain pred64 and twelve head-output/difference terms, NOT parameter names/state_dict or checkpoint weights. tools/head.py lines44-49 bind historical ProtocolB checkpoint A100 f83ed174bff7472e940e4a321b2b05ae/NPU a4138b480c914bb08f14e380b2124d23; line68 writes these arrays. They cannot fill formalA0/141 best2 or actual loaded production identity. Generator side for these local copies not independently bound by a manifest; do not assign to a platform by filenames. No full A0 vs141 fixed-weight prediction causal pair newly found. Source bestload and logbest2 prove logic/selection only. Train-vs-eval path switches exist in candidate scope; numerical business causality UNKNOWN.
+
+## D02: actual pairing qualification
+layered/result/summary.json unsupported explicitly says no strictly paired real950PR X; archived X differs. P-before-Tanh difference cannot isolate Matmul/bias/Tanh. Need actual logical input/weight/bias identity and dtype/stride/reshape mapping, then same-P and real upstream comparison; identical physical storage not required. No additional tensor MAE/RMS inferred from SHA. Input mechanism UNKNOWN, no new kernel target justified.
+
+## D03: normal and diagnostic paths
+probe_review.md retires old selective-VJP draft as normal-path evidence; new normal_loss_observer.py actually written to take actualLoss.backward once and15 actualgrad groups. Its four-U interface explicitly reports two branch vectors UNKNOWN: no fake complete solution. No CPU model or native data available for validated full caller;3 fail-closed interface tests plus six real archived NPZ parser runs completed. Returned raw grads do not prove clip/Adam/update. Saved hooks/clones alter lifetime, so observed normal backward is not unobserved async correctness.
+
+## D04: head sensitivity
+Existing native fixed-H A100 original-vs-strict wholehead predictionRMS6.188359946201489e-8/U RMS6.690027988204497e-11 retained; shared realH and native replay assertion cover that scope only. RealLoss derivative responds to changed prediction, so “same loss function/labels” is not identical numerical upstream. No individual primitive or NPU defect isolated. Existing time-major weighted sum experiment no change; do not repeat. No evidence for direct Attention core repair or businesscause.
+
+## Professional decision
+Highest causal level insufficient evidence. No verified ALSTM-specific mechanism ready for core repair. Immediate useful work completed: eliminate misleading checkpoint candidates and retire invalid use of old probe; prepare correctly labelled normal-backward observer. Further steps first require original-host read-only archive inventory and bound caller; do not submit180/120s devices blindly. Request NOT_READY, no device task authorized. Public GRU R1 only, source6SHA and publishedlibrary identity retained; no deployment or R2 maturity; ALSTM L0input64 independent fromGRU20. Fullcandidate needs actualvaluable new repair and full effective validation, no repeat141.

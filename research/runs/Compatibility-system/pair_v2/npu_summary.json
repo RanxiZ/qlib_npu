@@ -1,0 +1,563 @@
+{
+  "status": "COMPLETE",
+  "contention_observed": false,
+  "monitor_scope": "device inventory at start/end and queue sampling in between",
+  "queue_wait_seconds": 768.1689032735303,
+  "task_seconds": 25.06390630081296,
+  "performance_scope": "paired cell forward+VJP including wrapper; excludes preparation and projections",
+  "queue": {
+    "enqueued": [
+      {
+        "event": "enqueued",
+        "utc": "2026-11-30T11:55:12.166353+00:00",
+        "ticket": 2,
+        "root": "/workspace/.model_device_queue/v1/npu-0000_91_00.0",
+        "pid": 185772,
+        "started_proc": "495859373",
+        "model": "ALSTM",
+        "task": "ALSTM-3arm-cell-pair"
+      }
+    ],
+    "lease_acquired": [
+      {
+        "event": "lease_acquired",
+        "utc": "2026-11-30T12:08:00.334769+00:00",
+        "ticket": 2,
+        "queue_wait_seconds": 768.1689032735303,
+        "pid": 185772,
+        "started_proc": "495859373",
+        "model": "ALSTM",
+        "task": "ALSTM-3arm-cell-pair"
+      }
+    ],
+    "device_start": [
+      {
+        "event": "device_start",
+        "utc": "2026-11-30T12:08:01.037225+00:00",
+        "inventory": {
+          "physical": "0000:91:00.0",
+          "health": "OK",
+          "util_percent": 0,
+          "used_mib": 5242,
+          "total_mib": 131072,
+          "pids": []
+        },
+        "command_name": "bash"
+      }
+    ],
+    "device_in_run": [],
+    "task_exit": [
+      {
+        "event": "task_exit",
+        "utc": "2026-11-30T12:08:26.101170+00:00",
+        "code": 0,
+        "task_seconds": 25.06390630081296,
+        "tainted": false,
+        "timed_out": false
+      }
+    ],
+    "release_check": [
+      {
+        "event": "release_check",
+        "utc": "2026-11-30T12:08:26.702204+00:00",
+        "inventory": {
+          "physical": "0000:91:00.0",
+          "health": "OK",
+          "util_percent": 0,
+          "used_mib": 5275,
+          "total_mib": 131072,
+          "pids": []
+        }
+      }
+    ],
+    "lease_released": [
+      {
+        "event": "lease_released",
+        "utc": "2026-11-30T12:08:26.702504+00:00",
+        "ticket": 2
+      }
+    ]
+  },
+  "cases": [
+    {
+      "layer": 0,
+      "step": 1,
+      "inputs": [
+        "68bc5b16b272ce0446b44ee6d75099f1ff2c69fc2610396d185c0fa97ed9d8c1",
+        "4ef3de745914ea6a6704bce1880d4dc2b2d617f0bde0589d6f9a545d5c55026e",
+        "5160c6a35ef5b61b8567643c8a02a3c4a8c54bfc84de4334edc8305aa0976648",
+        "ae314071173a79dd06d758c17ce86ed103227da045782ee7f77b5b29178c384b",
+        "1e2dc12c3fa9f68d6b585fcbaa208c4f5013899f3f23c4720cf63b153613dc7d",
+        "e3263803d899424050318bf0f40c8f037d8771074f1f98d127fea02376ff9d0a"
+      ],
+      "layout": [
+        {
+          "dtype": "torch.float32",
+          "shape": [
+            800,
+            192
+          ],
+          "stride": [
+            192,
+            1
+          ]
+        },
+        {
+          "dtype": "torch.float32",
+          "shape": [
+            800,
+            192
+          ],
+          "stride": [
+            192,
+            1
+          ]
+        },
+        {
+          "dtype": "torch.float32",
+          "shape": [
+            800,
+            64
+          ],
+          "stride": [
+            64,
+            1
+          ]
+        },
+        {
+          "dtype": "torch.float32",
+          "shape": [
+            192
+          ],
+          "stride": [
+            1
+          ]
+        },
+        {
+          "dtype": "torch.float32",
+          "shape": [
+            192
+          ],
+          "stride": [
+            1
+          ]
+        },
+        {
+          "dtype": "torch.float32",
+          "shape": [
+            800,
+            64
+          ],
+          "stride": [
+            64,
+            1
+          ]
+        }
+      ],
+      "medians_us": {
+        "mspec07": 463.6356607079506,
+        "mature": 355.44391721487045,
+        "aligned": 241.27215147018433
+      },
+      "samples_us": {
+        "mspec07": [
+          463.6356607079506,
+          469.26550567150116,
+          480.4702475667,
+          453.33150774240494,
+          454.2423412203789
+        ],
+        "mature": [
+          377.0962357521057,
+          347.56213426589966,
+          352.04924643039703,
+          355.6031733751297,
+          355.44391721487045
+        ],
+        "aligned": [
+          241.27215147018433,
+          259.97962802648544,
+          230.8972179889679,
+          237.23579943180084,
+          242.72501468658447
+        ]
+      },
+      "shared_vs_mature": {
+        "Y": {
+          "status": "COORDINATES_ONLY",
+          "full_stats": "UNKNOWN",
+          "max": 5.960464477539063e-08,
+          "mae": 1.928128767758608e-08,
+          "rms": 2.646919379436614e-08,
+          "relative_rms": 1.77905488222871e-07,
+          "p99": 5.960464477539063e-08,
+          "reference_sha": "323e30880b738974b93bc5b50b29fb287bfe6a105395116fa6e50e7df514542f",
+          "candidate_sha": "06b6c2a0d1644716dd0416e67cd5d92b1516d565d5d192a0fd13287fcb271b56"
+        },
+        "dI": {
+          "status": "COORDINATES_ONLY",
+          "full_stats": "UNKNOWN",
+          "max": 4.547473508864641e-13,
+          "mae": 2.725250580759564e-14,
+          "rms": 8.540294775315221e-14,
+          "relative_rms": 3.323059404770862e-08,
+          "p99": 3.490185918053612e-13,
+          "reference_sha": "09226c3801647eb6e8044792dbb60f880704e41925770a39283a416089123084",
+          "candidate_sha": "287ac71fe208555b2fab856e5481004e151cfdc05d4ef94eb092325d36e4567c"
+        },
+        "dG": {
+          "status": "COORDINATES_ONLY",
+          "full_stats": "UNKNOWN",
+          "max": 2.2737367544323206e-13,
+          "mae": 1.9925033845069606e-14,
+          "rms": 4.9418305493191725e-14,
+          "relative_rms": 3.737266307199259e-08,
+          "p99": 1.9213075574953108e-13,
+          "reference_sha": "91ca519d3f03f77febd0e8315f86bdfe0f8e4001fa68e7828bb3c57b8fdc3a74",
+          "candidate_sha": "798c5e4d0545356857aecad4c281f4ddbee91b35b2a8866b0fae6240ba99616a"
+        },
+        "dHprev": {
+          "status": "COORDINATES_ONLY",
+          "full_stats": "UNKNOWN",
+          "max": 2.2737367544323206e-13,
+          "mae": 7.105427357601002e-15,
+          "rms": 4.0194366942304644e-14,
+          "relative_rms": 8.451391249414984e-09,
+          "p99": 1.568878360558301e-13,
+          "reference_sha": "51c8daa5748cb9a40e6b3b6ef30573f6fdebf3b1576857fb95172ff667abb7e1",
+          "candidate_sha": "ecbe98d14eefe4e8443cae0421d0c4833a921d72caaf16e7a97da3db9e87c825"
+        },
+        "db_input": {
+          "status": "COORDINATES_ONLY",
+          "full_stats": "UNKNOWN",
+          "max": 2.9103830456733704e-11,
+          "mae": 3.425260075573533e-12,
+          "rms": 6.770216310174669e-12,
+          "relative_rms": 2.4693184552745183e-07,
+          "p99": 2.5156623451039195e-11,
+          "reference_sha": "905495494872aeef2347dc04082dfec983b6abfe86cd897dba48815722139e21",
+          "candidate_sha": "d93948dcd7c0089c9c7af64ff365765ad03ab3f80ce926588919c51b051a643d"
+        },
+        "db_recurrent": {
+          "status": "COORDINATES_ONLY",
+          "full_stats": "UNKNOWN",
+          "max": 1.4551915228366852e-11,
+          "mae": 2.5726087926614127e-12,
+          "rms": 4.418274057786809e-12,
+          "relative_rms": 2.9535039610294025e-07,
+          "p99": 1.3142198440618812e-11,
+          "reference_sha": "5a1ec00cf0ecf703178cc49fb92147ae2af6c4601bc85e1aacaff8bf01ef0c56",
+          "candidate_sha": "f2c7e71b24ecbd7ff4b209fd11a97e579ea913e3015f7ac5a0a0ee1de74da954"
+        }
+      },
+      "shared_vs_mspec07": {
+        "Y": {
+          "status": "COORDINATES_ONLY",
+          "full_stats": "UNKNOWN",
+          "max": 5.960464477539063e-08,
+          "mae": 1.9172148313373327e-08,
+          "rms": 2.6165525188862964e-08,
+          "relative_rms": 1.7586446248539445e-07,
+          "p99": 5.960464477539063e-08,
+          "reference_sha": "5e6a83e83d9177fc84a5dbafd2d0f28a826bb706c9f65f7749f0ae71e7d48022",
+          "candidate_sha": "06b6c2a0d1644716dd0416e67cd5d92b1516d565d5d192a0fd13287fcb271b56"
+        },
+        "dI": {
+          "status": "COORDINATES_ONLY",
+          "full_stats": "UNKNOWN",
+          "max": 5.684341886080802e-14,
+          "mae": 8.031769693772617e-15,
+          "rms": 1.79434268767412e-14,
+          "relative_rms": 6.981851999480674e-09,
+          "p99": 5.684341886080802e-14,
+          "reference_sha": "562b088c700f14e0b657814d229b5287dfd5729d9168e3b93192d7e94b326e4d",
+          "candidate_sha": "287ac71fe208555b2fab856e5481004e151cfdc05d4ef94eb092325d36e4567c"
+        },
+        "dG": {
+          "status": "COORDINATES_ONLY",
+          "full_stats": "UNKNOWN",
+          "max": 5.684341886080802e-14,
+          "mae": 8.031769693772617e-15,
+          "rms": 1.79434268767412e-14,
+          "relative_rms": 1.3569741954273491e-08,
+          "p99": 5.684341886080802e-14,
+          "reference_sha": "e7fb86ad27d9ab96631168338c0d4d63f5a490f3e4b658751f309b32ad6a2ec7",
+          "candidate_sha": "798c5e4d0545356857aecad4c281f4ddbee91b35b2a8866b0fae6240ba99616a"
+        },
+        "dHprev": {
+          "status": "COORDINATES_ONLY",
+          "full_stats": "UNKNOWN",
+          "max": 2.2737367544323206e-13,
+          "mae": 7.105427357601002e-15,
+          "rms": 4.0194366942304644e-14,
+          "relative_rms": 8.451391249414984e-09,
+          "p99": 1.568878360558301e-13,
+          "reference_sha": "51c8daa5748cb9a40e6b3b6ef30573f6fdebf3b1576857fb95172ff667abb7e1",
+          "candidate_sha": "ecbe98d14eefe4e8443cae0421d0c4833a921d72caaf16e7a97da3db9e87c825"
+        },
+        "db_input": {
+          "status": "COORDINATES_ONLY",
+          "full_stats": "UNKNOWN",
+          "max": 2.1827872842550278e-11,
+          "mae": 3.296918293926865e-12,
+          "rms": 6.2614902995804e-12,
+          "relative_rms": 2.2837694543705968e-07,
+          "p99": 2.0136212697252632e-11,
+          "reference_sha": "0464ad55d7d41b4785eb593c630ba381b3f44cbc67775435d7619659c21ca700",
+          "candidate_sha": "d93948dcd7c0089c9c7af64ff365765ad03ab3f80ce926588919c51b051a643d"
+        },
+        "db_recurrent": {
+          "status": "COORDINATES_ONLY",
+          "full_stats": "UNKNOWN",
+          "max": 2.9103830456733704e-11,
+          "mae": 2.8279600883251987e-12,
+          "rms": 6.0797883046942085e-12,
+          "relative_rms": 4.0641840417878165e-07,
+          "p99": 2.3464963305741546e-11,
+          "reference_sha": "306448985a5b6f3fe2644a688ab07b4ee837d16e28d2248be8e3a01d70c98e02",
+          "candidate_sha": "f2c7e71b24ecbd7ff4b209fd11a97e579ea913e3015f7ac5a0a0ee1de74da954"
+        }
+      }
+    },
+    {
+      "layer": 1,
+      "step": 19,
+      "inputs": [
+        "da79d9b200406df808e2bc9a5d1e9576707595b1a8c01f034f059804838ec6d8",
+        "dee7bdd786973ab1c594c9c4f1c55b1d8882c4da945aabd228766ab45ffcf579",
+        "b040efa953910a8c8f94cbcbfc9ca3328648a624f2f8e13092139b0e8ad18f29",
+        "a152365f31fb35fc1355c0f9f38301af9c3387b8cf2d9a417b42146990c90405",
+        "e0cf85ba09f4782062f199b66a380047bf57d3b2c6eadd7ea04140ae8068c0a7",
+        "830371fdc9c6cd0cde3eb674dde4e0003761306648a07d2f548447afa51049cc"
+      ],
+      "layout": [
+        {
+          "dtype": "torch.float32",
+          "shape": [
+            800,
+            192
+          ],
+          "stride": [
+            192,
+            1
+          ]
+        },
+        {
+          "dtype": "torch.float32",
+          "shape": [
+            800,
+            192
+          ],
+          "stride": [
+            192,
+            1
+          ]
+        },
+        {
+          "dtype": "torch.float32",
+          "shape": [
+            800,
+            64
+          ],
+          "stride": [
+            64,
+            1
+          ]
+        },
+        {
+          "dtype": "torch.float32",
+          "shape": [
+            192
+          ],
+          "stride": [
+            1
+          ]
+        },
+        {
+          "dtype": "torch.float32",
+          "shape": [
+            192
+          ],
+          "stride": [
+            1
+          ]
+        },
+        {
+          "dtype": "torch.float32",
+          "shape": [
+            800,
+            64
+          ],
+          "stride": [
+            64,
+            1
+          ]
+        }
+      ],
+      "medians_us": {
+        "mspec07": 467.0107737183571,
+        "mature": 353.01968455314636,
+        "aligned": 241.78344756364822
+      },
+      "samples_us": {
+        "mspec07": [
+          473.3595997095108,
+          449.6648907661438,
+          476.8865182995796,
+          467.0107737183571,
+          461.98349446058273
+        ],
+        "mature": [
+          368.1723028421402,
+          353.01968455314636,
+          346.379354596138,
+          353.4415736794472,
+          337.32689917087555
+        ],
+        "aligned": [
+          241.78344756364822,
+          244.87823247909546,
+          245.94925343990326,
+          227.57239639759064,
+          238.31799626350403
+        ]
+      },
+      "shared_vs_mature": {
+        "Y": {
+          "status": "COORDINATES_ONLY",
+          "full_stats": "UNKNOWN",
+          "max": 4.470348358154297e-08,
+          "mae": 1.622538547962904e-08,
+          "rms": 2.0693949099701588e-08,
+          "relative_rms": 1.6741676029908829e-07,
+          "p99": 4.470348358154297e-08,
+          "reference_sha": "94e1e01c11b2c2f6a066a2bd83837bf645c42e6d2521bdf231a0e7059dde5aba",
+          "candidate_sha": "8b4103de180e3e1e5d1c4d22024fc1a7dceda151a51863cc5c4faf8ec5c568d1"
+        },
+        "dI": {
+          "status": "COORDINATES_ONLY",
+          "full_stats": "UNKNOWN",
+          "max": 2.1827872842550278e-11,
+          "mae": 1.2313761121873767e-12,
+          "rms": 4.111764081296097e-12,
+          "relative_rms": 1.3210912164744877e-07,
+          "p99": 1.7316779121756553e-11,
+          "reference_sha": "84fa1471c9434835dc3505091d6afd8c698feada7ffa3d20ad87a8e25743c8b7",
+          "candidate_sha": "81ef4c07ad8584723cbf603877384f81d22191dc8f0609a42621da5891c58adc"
+        },
+        "dG": {
+          "status": "COORDINATES_ONLY",
+          "full_stats": "UNKNOWN",
+          "max": 7.275957614183426e-12,
+          "mae": 5.989930773608876e-13,
+          "rms": 1.5069837471928429e-12,
+          "relative_rms": 1.0169279869348454e-07,
+          "p99": 6.148184183984995e-12,
+          "reference_sha": "59852dff1c462938e436ab5ea2dbb742e0877682d2847ca59f9b5562ceb046c9",
+          "candidate_sha": "27eeba5cfd462e2e34d7538191a41a46916bf2745481c5eac6aa7860c96d6e1e"
+        },
+        "dHprev": {
+          "status": "COORDINATES_ONLY",
+          "full_stats": "UNKNOWN",
+          "max": 1.4551915228366852e-11,
+          "mae": 4.547473508864641e-13,
+          "rms": 2.5724394843074972e-12,
+          "relative_rms": 4.2622770403267956e-08,
+          "p99": 1.0040821507573127e-11,
+          "reference_sha": "2cf1053965a5ecf33584224ccd0fa6a0634f2e42820fdc760b578915cb88682a",
+          "candidate_sha": "303197471ad32d7a003006dc66121277bd2a75052c280c8fe36c7144da66f569"
+        },
+        "db_input": {
+          "status": "COORDINATES_ONLY",
+          "full_stats": "UNKNOWN",
+          "max": 3.4924596548080444e-10,
+          "mae": 4.828493160857761e-11,
+          "rms": 9.360042863630251e-11,
+          "relative_rms": 1.5111701912858993e-07,
+          "p99": 3.1315721571445464e-10,
+          "reference_sha": "223e2aa6517f45be6b0b4290f84974d8978929b157915cad998f7030bda99cb7",
+          "candidate_sha": "b5b8962f0a6b424e945fe3b321d3358520d560f9f7246d00224f06e0371f89f3"
+        },
+        "db_recurrent": {
+          "status": "COORDINATES_ONLY",
+          "full_stats": "UNKNOWN",
+          "max": 2.6193447411060333e-10,
+          "mae": 2.8617108682738035e-11,
+          "rms": 6.324715191493298e-11,
+          "relative_rms": 1.9976683161448655e-07,
+          "p99": 2.34867911785841e-10,
+          "reference_sha": "c32cf7c3c6c95c4339d4208b066aa176fee0a3bcc28cc67c7e794241ec0b2cb9",
+          "candidate_sha": "8c3cf75fed0640f68bbc5ce71be8cc22f063e5bb159f917d4ecb9d2587e058ac"
+        }
+      },
+      "shared_vs_mspec07": {
+        "Y": {
+          "status": "COORDINATES_ONLY",
+          "full_stats": "UNKNOWN",
+          "max": 4.470348358154297e-08,
+          "mae": 1.5817931853234768e-08,
+          "rms": 1.9423749051978132e-08,
+          "relative_rms": 1.5714067808402306e-07,
+          "p99": 4.297122359275818e-08,
+          "reference_sha": "e4b4cb61943deeaae2a4ee642aa1aead482f9ca9a5e8943e6520f3c1358d2be1",
+          "candidate_sha": "8b4103de180e3e1e5d1c4d22024fc1a7dceda151a51863cc5c4faf8ec5c568d1"
+        },
+        "dI": {
+          "status": "COORDINATES_ONLY",
+          "full_stats": "UNKNOWN",
+          "max": 1.4551915228366852e-11,
+          "mae": 6.200040481019187e-13,
+          "rms": 2.5992489668620587e-12,
+          "relative_rms": 8.351269856217573e-08,
+          "p99": 1.0428493624203837e-11,
+          "reference_sha": "5760b522752991df958af485fd9315d70dfe6f6cad341fecaf9f03ff8791e211",
+          "candidate_sha": "81ef4c07ad8584723cbf603877384f81d22191dc8f0609a42621da5891c58adc"
+        },
+        "dG": {
+          "status": "COORDINATES_ONLY",
+          "full_stats": "UNKNOWN",
+          "max": 3.637978807091713e-12,
+          "mae": 2.789435349370706e-13,
+          "rms": 7.431289239329687e-13,
+          "relative_rms": 5.0147099309876026e-08,
+          "p99": 2.8978774935239924e-12,
+          "reference_sha": "7ef4dfa972088d4e091d804cf4063773a63ea0124c3f2296dbec84828709c40b",
+          "candidate_sha": "27eeba5cfd462e2e34d7538191a41a46916bf2745481c5eac6aa7860c96d6e1e"
+        },
+        "dHprev": {
+          "status": "COORDINATES_ONLY",
+          "full_stats": "UNKNOWN",
+          "max": 1.4551915228366852e-11,
+          "mae": 4.547473508864641e-13,
+          "rms": 2.5724394843074972e-12,
+          "relative_rms": 4.2622770403267956e-08,
+          "p99": 1.0040821507573127e-11,
+          "reference_sha": "2cf1053965a5ecf33584224ccd0fa6a0634f2e42820fdc760b578915cb88682a",
+          "candidate_sha": "303197471ad32d7a003006dc66121277bd2a75052c280c8fe36c7144da66f569"
+        },
+        "db_input": {
+          "status": "COORDINATES_ONLY",
+          "full_stats": "UNKNOWN",
+          "max": 3.4924596548080444e-10,
+          "mae": 4.781597340297594e-11,
+          "rms": 1.0318915048030198e-10,
+          "relative_rms": 1.6659792337078945e-07,
+          "p99": 3.4924596548080444e-10,
+          "reference_sha": "6b6aea0e67a16c1357e9945df6f0c36bc86bffacc3e57539bf2aa90793cb29e4",
+          "candidate_sha": "b5b8962f0a6b424e945fe3b321d3358520d560f9f7246d00224f06e0371f89f3"
+        },
+        "db_recurrent": {
+          "status": "COORDINATES_ONLY",
+          "full_stats": "UNKNOWN",
+          "max": 2.0372681319713593e-10,
+          "mae": 3.440092655182525e-11,
+          "rms": 6.349968690983674e-11,
+          "relative_rms": 2.005644593424746e-07,
+          "p99": 1.9470462575554846e-10,
+          "reference_sha": "aa0d7d059a1660d5e0ad13b43deb646250adf35d3d2b85d5d0fa48d94090517a",
+          "candidate_sha": "8c3cf75fed0640f68bbc5ce71be8cc22f063e5bb159f917d4ecb9d2587e058ac"
+        }
+      }
+    }
+  ]
+}

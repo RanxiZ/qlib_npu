@@ -1,0 +1,16 @@
+[
+  "GRU-AlignedGRUCell-AscendC-20261130",
+  "TCN-AlignedConvWgradV2-RNA-residual-20261130",
+  "TCN-AlignedConvWgradV2-accum-replay-20261130",
+  "TCN-AlignedConvWgradV2-native-accum-adjudication-20261130",
+  "TCN-V102-deep28-step-20261130",
+  "TCN-V102-finalperf-qrun-ready-20261130",
+  "TCN-V102-recovered-K7-wgrad-20261130",
+  "TCN-V102-research-init-guard-20261130",
+  "TCN-V102-system-step-20261130",
+  "TF-CANNBot01-ffn-dx-simt-20261130",
+  "TF-CANNBot02-ffn-dx-two-rounds-20261130",
+  "TF-CANNBot03-exact-ffn-dx-full-close-20261130",
+  "TF-CANNBot03-exact-ffn-dx-preflight-20261130",
+  "TF-CANNBot04-v119-system-step-20261130"
+]

@@ -1,0 +1,1153 @@
+{
+  "status": 0,
+  "updates": 0,
+  "raw_sha256": "1ccdb8006f286d963678555836124c7d7a929f9ed527d301f6d389a4dd83b3ff",
+  "records": {
+    "upstream": [
+      {
+        "operands": [
+          "2372338429881d7c585841ef221ee89276c38c2591346cf9a8adaa22cd78bd56",
+          "d0b945d72ab226df78b3b05dc12373e1545c3d3907726184855b0a8d456303bd",
+          "4cb7990eb5ac67ff8ed5d8b7c74e081501de032e25e8d4e78200e809339e2d9f"
+        ],
+        "P_sha": "7ebf1e1fe3416c9c2600f1298fe6ac3a9e24ca65784d04df832e92b3518bfcde",
+        "X_sha": "393acc0061203d83267541bcebd40700c0c97dedf03052553e5532b40126aa1a",
+        "U_sha": "949f58a93fc17da3cb8d04ae029403cbba53b1b3ab7375330728008bc4966c11",
+        "loss": 1.0192515843997432,
+        "samples": {
+          "P": [
+            0.473598837852478,
+            0.3886381983757019,
+            0.08161269128322601,
+            -0.33668044209480286,
+            0.06676596403121948,
+            0.4128211438655853,
+            0.02844993770122528,
+            -0.1724449098110199,
+            0.16533201932907104,
+            0.11204573512077332,
+            -0.10820738971233368,
+            0.2778506577014923,
+            0.3487222194671631,
+            -0.011764690279960632,
+            -0.18848982453346252,
+            -0.6080372929573059,
+            -0.20915892720222473,
+            0.578911304473877,
+            0.41286206245422363,
+            -0.3219054937362671,
+            -0.6616417765617371,
+            1.0563201904296875,
+            0.20433035492897034,
+            -0.2469833642244339,
+            -0.22978226840496063,
+            0.03016287088394165,
+            -0.17094272375106812,
+            -0.45185503363609314,
+            0.20583614706993103,
+            -0.01656995713710785,
+            -0.6238221526145935,
+            0.7140312194824219
+          ],
+          "X": [
+            0.4411025643348694,
+            0.37018561363220215,
+            0.08143197745084763,
+            -0.3245105743408203,
+            0.06666693836450577,
+            0.3908654451370239,
+            0.02844226360321045,
+            -0.17075566947460175,
+            0.16384188830852509,
+            0.11157920211553574,
+            -0.10778703540563583,
+            0.27091464400291443,
+            0.33524182438850403,
+            -0.011764147318899632,
+            -0.18628886342048645,
+            -0.5427440404891968,
+            -0.20616132020950317,
+            0.5218736529350281,
+            0.3909001052379608,
+            -0.31122884154319763,
+            -0.5794550180435181,
+            0.7842513918876648,
+            0.20153340697288513,
+            -0.24208088219165802,
+            -0.22582173347473145,
+            0.030153727158904076,
+            -0.16929690539836884,
+            -0.4234226644039154,
+            0.20297759771347046,
+            -0.016568440943956375,
+            -0.553783655166626,
+            0.6131985187530518
+          ]
+        }
+      }
+    ],
+    "vjp_dispatch": [
+      [
+        "dual",
+        [
+          [
+            "aten::_cudnn_rnn",
+            [
+              [
+                800,
+                20,
+                64
+              ],
+              [],
+              [],
+              [
+                49920
+              ],
+              [
+                2,
+                800,
+                64
+              ],
+              [],
+              [],
+              [],
+              [],
+              [],
+              [],
+              [],
+              [],
+              [],
+              [],
+              []
+            ],
+            [
+              "void cutlass::Kernel2<cutlass_80_tensorop_s1688gemm_64x256_16x4_tn_align4>(cutlass_80_tensorop_s1688gemm_64x256_16x4_tn_align4::Params)",
+              "void persistRNN_addBias<float, float>(cudnnRNNMode_t, int, int, float*, float*)",
+              "void RNN_blockPersist_fp_GRU<float, float, float, 64>(float const*, float*, float const*, float*, float const*, float const*, float*, int, int, int, int, int, int)",
+              "void cutlass::Kernel2<cutlass_80_tensorop_s1688gemm_64x256_16x4_tn_align4>(cutlass_80_tensorop_s1688gemm_64x256_16x4_tn_align4::Params)",
+              "void persistRNN_addBias<float, float>(cudnnRNNMode_t, int, int, float*, float*)",
+              "void RNN_blockPersist_fp_GRU<float, float, float, 64>(float const*, float*, float const*, float*, float const*, float const*, float*, int, int, int, int, int, int)"
+            ]
+          ],
+          [
+            "aten::_cudnn_rnn_backward",
+            [
+              [
+                800,
+                20,
+                64
+              ],
+              [],
+              [],
+              [
+                49920
+              ],
+              [
+                2,
+                800,
+                64
+              ],
+              [],
+              [
+                800,
+                20,
+                64
+              ],
+              [
+                800,
+                20,
+                64
+              ],
+              [],
+              [],
+              [],
+              [],
+              [],
+              [],
+              [],
+              [],
+              [],
+              [],
+              [],
+              [],
+              [
+                53248256
+              ],
+              []
+            ],
+            [
+              "Memset (Device)",
+              "Memset (Device)",
+              "void GRU_elementWise_bp1<float, float, float>(int, int, float*, float*, float*, float*, float*, float*, float*, int, int)",
+              "void RNN_blockPersist_bp_GRU_FMA<float, float, float, 64>(block_bp_args_gru<float, float>)",
+              "void cutlass::Kernel2<cutlass_80_tensorop_s1688gemm_64x64_16x6_nn_align4>(cutlass_80_tensorop_s1688gemm_64x64_16x6_nn_align4::Params)",
+              "void GRU_elementWise_bp1<float, float, float>(int, int, float*, float*, float*, float*, float*, float*, float*, int, int)",
+              "void RNN_blockPersist_bp_GRU_FMA<float, float, float, 64>(block_bp_args_gru<float, float>)",
+              "void cutlass::Kernel2<cutlass_80_tensorop_s1688gemm_64x64_16x6_nn_align4>(cutlass_80_tensorop_s1688gemm_64x64_16x6_nn_align4::Params)",
+              "void GRU_elementWise_bp2<float, float, float, 3, (cudnnRNNBiasMode_t)2>(int, int, float*, float*, cudnn::reduced_divisor, float*)",
+              "void GRU_elementWise_bp2<float, float, float, 3, (cudnnRNNBiasMode_t)2>(int, int, float*, float*, cudnn::reduced_divisor, float*)",
+              "void cutlass::Kernel2<cutlass_80_tensorop_s1688gemm_64x64_32x6_nt_align4>(cutlass_80_tensorop_s1688gemm_64x64_32x6_nt_align4::Params)",
+              "void cutlass::Kernel2<cutlass_80_tensorop_s1688gemm_64x64_32x6_nt_align4>(cutlass_80_tensorop_s1688gemm_64x64_32x6_nt_align4::Params)",
+              "void cutlass::Kernel2<cutlass_80_tensorop_s1688gemm_64x64_32x6_nt_align4>(cutlass_80_tensorop_s1688gemm_64x64_32x6_nt_align4::Params)",
+              "void cutlass::Kernel2<cutlass_80_tensorop_s1688gemm_64x64_32x6_nt_align4>(cutlass_80_tensorop_s1688gemm_64x64_32x6_nt_align4::Params)",
+              "void cutlass::Kernel2<cutlass_80_tensorop_s1688gemm_64x64_32x6_nt_align4>(cutlass_80_tensorop_s1688gemm_64x64_32x6_nt_align4::Params)",
+              "void cutlass::Kernel2<cutlass_80_tensorop_s1688gemm_64x64_32x6_nt_align4>(cutlass_80_tensorop_s1688gemm_64x64_32x6_nt_align4::Params)"
+            ]
+          ]
+        ]
+      ],
+      [
+        "split",
+        [
+          [
+            "aten::_cudnn_rnn",
+            [
+              [
+                800,
+                20,
+                64
+              ],
+              [],
+              [],
+              [
+                24960
+              ],
+              [
+                1,
+                800,
+                64
+              ],
+              [],
+              [],
+              [],
+              [],
+              [],
+              [],
+              [],
+              [],
+              [],
+              [],
+              []
+            ],
+            [
+              "void cutlass::Kernel2<cutlass_80_tensorop_s1688gemm_64x256_16x4_tn_align4>(cutlass_80_tensorop_s1688gemm_64x256_16x4_tn_align4::Params)",
+              "void persistRNN_addBias<float, float>(cudnnRNNMode_t, int, int, float*, float*)",
+              "void RNN_blockPersist_fp_GRU<float, float, float, 64>(float const*, float*, float const*, float*, float const*, float const*, float*, int, int, int, int, int, int)"
+            ]
+          ],
+          [
+            "aten::_cudnn_rnn",
+            [
+              [
+                800,
+                20,
+                64
+              ],
+              [],
+              [],
+              [
+                24960
+              ],
+              [
+                1,
+                800,
+                64
+              ],
+              [],
+              [],
+              [],
+              [],
+              [],
+              [],
+              [],
+              [],
+              [],
+              [],
+              []
+            ],
+            [
+              "void cutlass::Kernel2<cutlass_80_tensorop_s1688gemm_64x256_16x4_tn_align4>(cutlass_80_tensorop_s1688gemm_64x256_16x4_tn_align4::Params)",
+              "void persistRNN_addBias<float, float>(cudnnRNNMode_t, int, int, float*, float*)",
+              "void RNN_blockPersist_fp_GRU<float, float, float, 64>(float const*, float*, float const*, float*, float const*, float const*, float*, int, int, int, int, int, int)"
+            ]
+          ],
+          [
+            "aten::_cudnn_rnn_backward",
+            [
+              [
+                800,
+                20,
+                64
+              ],
+              [],
+              [],
+              [
+                24960
+              ],
+              [
+                1,
+                800,
+                64
+              ],
+              [],
+              [
+                800,
+                20,
+                64
+              ],
+              [
+                800,
+                20,
+                64
+              ],
+              [],
+              [],
+              [],
+              [],
+              [],
+              [],
+              [],
+              [],
+              [],
+              [],
+              [],
+              [],
+              [
+                24576256
+              ],
+              []
+            ],
+            [
+              "void GRU_elementWise_bp1<float, float, float>(int, int, float*, float*, float*, float*, float*, float*, float*, int, int)",
+              "void RNN_blockPersist_bp_GRU_FMA<float, float, float, 64>(block_bp_args_gru<float, float>)",
+              "void cutlass::Kernel2<cutlass_80_tensorop_s1688gemm_64x64_16x6_nn_align4>(cutlass_80_tensorop_s1688gemm_64x64_16x6_nn_align4::Params)",
+              "void GRU_elementWise_bp2<float, float, float, 3, (cudnnRNNBiasMode_t)2>(int, int, float*, float*, cudnn::reduced_divisor, float*)",
+              "void cutlass::Kernel2<cutlass_80_tensorop_s1688gemm_64x64_16x6_nt_align4>(cutlass_80_tensorop_s1688gemm_64x64_16x6_nt_align4::Params)",
+              "void cublasLt::splitKreduce_kernel<32, 16, int, float, float, float, float, false, float, float, float, true, false, false, false>(cublasLt::cublasSplitKParams<float>, float const*, float const*, float*, float*, float const*, float const*, float const*, float const*, float*, void*, long, float*, int*, float*, float*, float const*, float const*, float const*, float const*, float const*)",
+              "void cutlass::Kernel2<cutlass_80_tensorop_s1688gemm_128x128_32x5_nt_align4>(cutlass_80_tensorop_s1688gemm_128x128_32x5_nt_align4::Params)",
+              "void cutlass::Kernel2<cutlass_80_tensorop_s1688gemm_128x128_32x5_nt_align4>(cutlass_80_tensorop_s1688gemm_128x128_32x5_nt_align4::Params)",
+              "void cublasLt::splitKreduce_kernel<32, 16, int, float, float, float, float, false, float, float, float, true, false, false, false>(cublasLt::cublasSplitKParams<float>, float const*, float const*, float*, float*, float const*, float const*, float const*, float const*, float*, void*, long, float*, int*, float*, float*, float const*, float const*, float const*, float const*, float const*)",
+              "void cublasLt::splitKreduce_kernel<32, 16, int, float, float, float, float, false, float, float, float, true, false, false, false>(cublasLt::cublasSplitKParams<float>, float const*, float const*, float*, float*, float const*, float const*, float const*, float const*, float*, void*, long, float*, int*, float*, float*, float const*, float const*, float const*, float const*, float const*)"
+            ]
+          ],
+          [
+            "aten::_cudnn_rnn_backward",
+            [
+              [
+                800,
+                20,
+                64
+              ],
+              [],
+              [],
+              [
+                24960
+              ],
+              [
+                1,
+                800,
+                64
+              ],
+              [],
+              [
+                800,
+                20,
+                64
+              ],
+              [
+                800,
+                20,
+                64
+              ],
+              [],
+              [],
+              [],
+              [],
+              [],
+              [],
+              [],
+              [],
+              [],
+              [],
+              [],
+              [],
+              [
+                24576256
+              ],
+              []
+            ],
+            [
+              "void GRU_elementWise_bp1<float, float, float>(int, int, float*, float*, float*, float*, float*, float*, float*, int, int)",
+              "void RNN_blockPersist_bp_GRU_FMA<float, float, float, 64>(block_bp_args_gru<float, float>)",
+              "void cutlass::Kernel2<cutlass_80_tensorop_s1688gemm_64x64_16x6_nn_align4>(cutlass_80_tensorop_s1688gemm_64x64_16x6_nn_align4::Params)",
+              "void GRU_elementWise_bp2<float, float, float, 3, (cudnnRNNBiasMode_t)2>(int, int, float*, float*, cudnn::reduced_divisor, float*)",
+              "void cutlass::Kernel2<cutlass_80_tensorop_s1688gemm_64x64_16x6_nt_align4>(cutlass_80_tensorop_s1688gemm_64x64_16x6_nt_align4::Params)",
+              "void cublasLt::splitKreduce_kernel<32, 16, int, float, float, float, float, false, float, float, float, true, false, false, false>(cublasLt::cublasSplitKParams<float>, float const*, float const*, float*, float*, float const*, float const*, float const*, float const*, float*, void*, long, float*, int*, float*, float*, float const*, float const*, float const*, float const*, float const*)",
+              "void cutlass::Kernel2<cutlass_80_tensorop_s1688gemm_128x128_32x5_nt_align4>(cutlass_80_tensorop_s1688gemm_128x128_32x5_nt_align4::Params)",
+              "void cutlass::Kernel2<cutlass_80_tensorop_s1688gemm_128x128_32x5_nt_align4>(cutlass_80_tensorop_s1688gemm_128x128_32x5_nt_align4::Params)",
+              "void cublasLt::splitKreduce_kernel<32, 16, int, float, float, float, float, false, float, float, float, true, false, false, false>(cublasLt::cublasSplitKParams<float>, float const*, float const*, float*, float*, float const*, float const*, float const*, float const*, float*, void*, long, float*, int*, float*, float*, float const*, float const*, float const*, float const*, float const*)",
+              "void cublasLt::splitKreduce_kernel<32, 16, int, float, float, float, float, false, float, float, float, true, false, false, false>(cublasLt::cublasSplitKParams<float>, float const*, float const*, float*, float*, float const*, float const*, float const*, float const*, float*, void*, long, float*, int*, float*, float*, float const*, float const*, float const*, float const*, float const*)"
+            ]
+          ]
+        ]
+      ]
+    ],
+    "vjp_fingerprints": [
+      [
+        "dual",
+        {
+          "H": "bbfb6695cb666d0f0582c8f92d025642fda4b1c5af7e809c38d4d8e4993cce1f",
+          "h_n": "13b2f9675a3c0df31face7c951531227dd769c8ba5fb0da80c969f865174bcfe",
+          "dX": "bbb9132a0f4a11ff4a64f7162a08469b906ea040682d051725e908f03c080663",
+          "dh0": "5f6ce0146c356503bc90c171eafb8faef3fd13a819b90d4fab8d4e80d9f46150",
+          "d_external_weight": "b60ee717906b3200ef08e409ec57476ce4a4239cf168d19c5acce16c417f414f",
+          "d_external_bias": "ef27642058967d64d242319f61523a7f686175e5fffb396edd2d5ebcbdb37533",
+          "d_weight_ih_l0": "1dc5705bae9b3d7b4661bc4b288650a6cc66412a2ef7d881c3442bceac247e0c",
+          "d_weight_hh_l0": "54a17bfeee5ef66222186764dbb0906856264860715c95d3fd2d468440052f8c",
+          "d_bias_ih_l0": "8512e197c2aa1bd8c865be428a53be90e38f8440959bc5f4bd137e25b603ec1c",
+          "d_bias_hh_l0": "8f58e17408c4e003d8a5c892e7a69d53637b310d15f45bbe5d930922ca19635b",
+          "d_weight_ih_l1": "416d99fe396276d19ef8eec0c32159625625fc62408de32113010c6ed260f87e",
+          "d_weight_hh_l1": "4a18533e00c5b582eda468feace844cdd3876421a853033b6f28b5670adb4e4d",
+          "d_bias_ih_l1": "2b8bad16f84f6a825de7bddf75d2d05e4e9ae5c17710a726703bd03c5655182c",
+          "d_bias_hh_l1": "6332f3522220eddad7485dc60753af4caf2999eb17fe758543cc7d4307731a72"
+        }
+      ],
+      [
+        "split",
+        {
+          "H": "bbfb6695cb666d0f0582c8f92d025642fda4b1c5af7e809c38d4d8e4993cce1f",
+          "h_n": "13b2f9675a3c0df31face7c951531227dd769c8ba5fb0da80c969f865174bcfe",
+          "dX": "bbb9132a0f4a11ff4a64f7162a08469b906ea040682d051725e908f03c080663",
+          "dh0": "5f6ce0146c356503bc90c171eafb8faef3fd13a819b90d4fab8d4e80d9f46150",
+          "d_external_weight": "b60ee717906b3200ef08e409ec57476ce4a4239cf168d19c5acce16c417f414f",
+          "d_external_bias": "ef27642058967d64d242319f61523a7f686175e5fffb396edd2d5ebcbdb37533",
+          "d_weight_ih_l0": "8033492886debd2a2b661669292cd670bd74c02ae4f1a2d68bf69485da3a3518",
+          "d_weight_hh_l0": "ab97ead1fc4a7bbf728d6dabe7f88c593239c052d934dc477433925c1fe2e09a",
+          "d_bias_ih_l0": "8512e197c2aa1bd8c865be428a53be90e38f8440959bc5f4bd137e25b603ec1c",
+          "d_bias_hh_l0": "8f58e17408c4e003d8a5c892e7a69d53637b310d15f45bbe5d930922ca19635b",
+          "d_weight_ih_l1": "e28d71a829f879fc9570c2131e051acdd7958d475d65fcfaaf36ca40d9d189a3",
+          "d_weight_hh_l1": "8a141169a2b43005fcbe6d3a4b69cce44009f24a99c666fa45e988ac0905b724",
+          "d_bias_ih_l1": "2b8bad16f84f6a825de7bddf75d2d05e4e9ae5c17710a726703bd03c5655182c",
+          "d_bias_hh_l1": "6332f3522220eddad7485dc60753af4caf2999eb17fe758543cc7d4307731a72"
+        }
+      ]
+    ],
+    "split_boundary": [
+      {
+        "layer0": "1c89d40c9aaecd27c29d100f50117a2cf8c4307c17b5c309e9f2a6a6fd6698dc",
+        "l1_input": "1c89d40c9aaecd27c29d100f50117a2cf8c4307c17b5c309e9f2a6a6fd6698dc",
+        "shape": [
+          800,
+          20,
+          64
+        ],
+        "stride": [
+          64,
+          51200,
+          1
+        ],
+        "matches_archived_l0": true
+      }
+    ],
+    "vjp_error": [
+      {
+        "H": {
+          "a100_dual_first": -0.012240026146173477,
+          "a100_split_first": -0.012240026146173477,
+          "mean_signed": 0.0,
+          "mae": 0.0,
+          "rms": 0.0,
+          "p99": 0.0,
+          "maximum": 0.0
+        },
+        "h_n": {
+          "a100_dual_first": 0.14267414808273315,
+          "a100_split_first": 0.14267414808273315,
+          "mean_signed": 0.0,
+          "mae": 0.0,
+          "rms": 0.0,
+          "p99": 0.0,
+          "maximum": 0.0
+        },
+        "dX": {
+          "a100_dual_first": -5.098418114357628e-06,
+          "a100_split_first": -5.098418114357628e-06,
+          "mean_signed": 0.0,
+          "mae": 0.0,
+          "rms": 0.0,
+          "p99": 0.0,
+          "maximum": 0.0
+        },
+        "dh0": {
+          "a100_dual_first": -8.472064791931189e-07,
+          "a100_split_first": -8.472064791931189e-07,
+          "mean_signed": 0.0,
+          "mae": 0.0,
+          "rms": 0.0,
+          "p99": 0.0,
+          "maximum": 0.0
+        },
+        "d_external_weight": {
+          "a100_dual_first": -0.0011693801498040557,
+          "a100_split_first": -0.0011693801498040557,
+          "mean_signed": 0.0,
+          "mae": 0.0,
+          "rms": 0.0,
+          "p99": 0.0,
+          "maximum": 0.0
+        },
+        "d_external_bias": {
+          "a100_dual_first": 0.001576381386257708,
+          "a100_split_first": 0.001576381386257708,
+          "mean_signed": 0.0,
+          "mae": 0.0,
+          "rms": 0.0,
+          "p99": 0.0,
+          "maximum": 0.0
+        },
+        "d_weight_ih_l0": {
+          "a100_dual_first": 1.7471521118750388e-08,
+          "a100_split_first": 1.7477873370808084e-08,
+          "mean_signed": -1.7347116798571705e-11,
+          "mae": 1.2185863074396877e-08,
+          "rms": 3.018300805641818e-08,
+          "p99": 1.3597309589385986e-07,
+          "maximum": 3.5855919122695923e-07
+        },
+        "d_weight_hh_l0": {
+          "a100_dual_first": -3.3655983315838967e-06,
+          "a100_split_first": -3.3657670428510755e-06,
+          "mean_signed": -7.283836945051747e-12,
+          "mae": 3.021940055324713e-09,
+          "rms": 7.427882187641257e-09,
+          "p99": 3.3585820347070694e-08,
+          "maximum": 8.381903171539307e-08
+        },
+        "d_bias_ih_l0": {
+          "a100_dual_first": -1.7699809177429415e-05,
+          "a100_split_first": -1.7699809177429415e-05,
+          "mean_signed": 0.0,
+          "mae": 0.0,
+          "rms": 0.0,
+          "p99": 0.0,
+          "maximum": 0.0
+        },
+        "d_bias_hh_l0": {
+          "a100_dual_first": -1.7699809177429415e-05,
+          "a100_split_first": -1.7699809177429415e-05,
+          "mean_signed": 0.0,
+          "mae": 0.0,
+          "rms": 0.0,
+          "p99": 0.0,
+          "maximum": 0.0
+        },
+        "d_weight_ih_l1": {
+          "a100_dual_first": -4.179097231826745e-05,
+          "a100_split_first": -4.179331153864041e-05,
+          "mean_signed": -2.543849513270598e-11,
+          "mae": 1.1463925807412545e-08,
+          "rms": 2.724900516499959e-08,
+          "p99": 1.2433156371116638e-07,
+          "maximum": 2.766028046607971e-07
+        },
+        "d_weight_hh_l1": {
+          "a100_dual_first": 2.0628047423087992e-05,
+          "a100_split_first": 2.0627870981115848e-05,
+          "mean_signed": 1.521685976370891e-10,
+          "mae": 2.9805754238057653e-09,
+          "rms": 7.120734702170436e-09,
+          "p99": 3.271270543336868e-08,
+          "maximum": 6.530899554491043e-08
+        },
+        "d_bias_ih_l1": {
+          "a100_dual_first": -0.000141318014357239,
+          "a100_split_first": -0.000141318014357239,
+          "mean_signed": 0.0,
+          "mae": 0.0,
+          "rms": 0.0,
+          "p99": 0.0,
+          "maximum": 0.0
+        },
+        "d_bias_hh_l1": {
+          "a100_dual_first": -0.000141318014357239,
+          "a100_split_first": -0.000141318014357239,
+          "mean_signed": 0.0,
+          "mae": 0.0,
+          "rms": 0.0,
+          "p99": 0.0,
+          "maximum": 0.0
+        }
+      }
+    ],
+    "descriptor": [
+      "UNKNOWN"
+    ],
+    "build": [
+      {
+        "torch": "2.10.0a0+b4e4ee81d3.nv25.12",
+        "cudnn": 91700,
+        "libraries": {
+          "libcudnn.so.9.17.0": "e1ab8db55c916b652c7092b2edf4d31bf4572806",
+          "libcudnn_adv.so.9.17.0": "79289d09992a485b999ea8eaac3e442b95508032",
+          "libcudnn_graph.so.9.17.0": "4d1fb4d1b6d17db9bf199e97f98b8ee83326dcbe",
+          "libcudnn_ops.so.9.17.0": "160c101cc094b316626083f2ee6eb0df10ffa58d"
+        }
+      }
+    ],
+    "dispatch": [
+      {
+        "case": "l0_stimulus",
+        "same_as_reference": true,
+        "operand_shapes": [
+          [
+            800,
+            20,
+            64
+          ],
+          [],
+          [],
+          [
+            24960
+          ],
+          [
+            1,
+            800,
+            64
+          ],
+          [],
+          [],
+          [],
+          [],
+          [],
+          [],
+          [],
+          [],
+          [],
+          [],
+          []
+        ],
+        "kernels": [
+          "void cutlass::Kernel2<cutlass_80_tensorop_s1688gemm_64x256_16x4_tn_align4>(cutlass_80_tensorop_s1688gemm_64x256_16x4_tn_align4::Params)",
+          "void persistRNN_addBias<float, float>(cudnnRNNMode_t, int, int, float*, float*)",
+          "void RNN_blockPersist_fp_GRU<float, float, float, 64>(float const*, float*, float const*, float*, float const*, float const*, float*, int, int, int, int, int, int)"
+        ]
+      },
+      {
+        "case": "l0_anchors",
+        "same_as_reference": true,
+        "operand_shapes": [
+          [
+            800,
+            20,
+            64
+          ],
+          [],
+          [],
+          [
+            24960
+          ],
+          [
+            1,
+            800,
+            64
+          ],
+          [],
+          [],
+          [],
+          [],
+          [],
+          [],
+          [],
+          [],
+          [],
+          [],
+          []
+        ],
+        "kernels": [
+          "void cutlass::Kernel2<cutlass_80_tensorop_s1688gemm_64x256_16x4_tn_align4>(cutlass_80_tensorop_s1688gemm_64x256_16x4_tn_align4::Params)",
+          "void persistRNN_addBias<float, float>(cudnnRNNMode_t, int, int, float*, float*)",
+          "void RNN_blockPersist_fp_GRU<float, float, float, 64>(float const*, float*, float const*, float*, float const*, float const*, float*, int, int, int, int, int, int)"
+        ]
+      },
+      {
+        "case": "l1_stimulus",
+        "same_as_reference": true,
+        "operand_shapes": [
+          [
+            800,
+            20,
+            64
+          ],
+          [],
+          [],
+          [
+            24960
+          ],
+          [
+            1,
+            800,
+            64
+          ],
+          [],
+          [],
+          [],
+          [],
+          [],
+          [],
+          [],
+          [],
+          [],
+          [],
+          []
+        ],
+        "kernels": [
+          "void cutlass::Kernel2<cutlass_80_tensorop_s1688gemm_64x256_16x4_tn_align4>(cutlass_80_tensorop_s1688gemm_64x256_16x4_tn_align4::Params)",
+          "void persistRNN_addBias<float, float>(cudnnRNNMode_t, int, int, float*, float*)",
+          "void RNN_blockPersist_fp_GRU<float, float, float, 64>(float const*, float*, float const*, float*, float const*, float const*, float*, int, int, int, int, int, int)"
+        ]
+      },
+      {
+        "case": "l1_anchors",
+        "same_as_reference": true,
+        "operand_shapes": [
+          [
+            800,
+            20,
+            64
+          ],
+          [],
+          [],
+          [
+            24960
+          ],
+          [
+            1,
+            800,
+            64
+          ],
+          [],
+          [],
+          [],
+          [],
+          [],
+          [],
+          [],
+          [],
+          [],
+          [],
+          []
+        ],
+        "kernels": [
+          "void cutlass::Kernel2<cutlass_80_tensorop_s1688gemm_64x256_16x4_tn_align4>(cutlass_80_tensorop_s1688gemm_64x256_16x4_tn_align4::Params)",
+          "void persistRNN_addBias<float, float>(cudnnRNNMode_t, int, int, float*, float*)",
+          "void RNN_blockPersist_fp_GRU<float, float, float, 64>(float const*, float*, float const*, float*, float const*, float const*, float*, int, int, int, int, int, int)"
+        ]
+      }
+    ],
+    "panel": [
+      {
+        "layer": 0,
+        "matrix_bits_sha256": "2143e43314e6b727859addf46d9f4da621d0acaf5e0af570136d5518fbb21b70",
+        "same_dispatch": true,
+        "rows": [
+          {
+            "row": 0,
+            "kind": "halfway",
+            "actual": 0.06223662570118904,
+            "native_anchors": {
+              "RNA": 0.06223662570118904,
+              "RNE": 0.062176525592803955,
+              "RTZ": 0.062176525592803955,
+              "full_fp32": 0.06220657378435135
+            },
+            "signed_differences": {
+              "RNA": 0.0,
+              "RNE": 6.010010838508606e-05,
+              "RTZ": 6.010010838508606e-05,
+              "full_fp32": 3.005191683769226e-05
+            }
+          },
+          {
+            "row": 1,
+            "kind": "halfway",
+            "actual": 0.06229671835899353,
+            "native_anchors": {
+              "RNA": 0.06229671835899353,
+              "RNE": 0.06229671835899353,
+              "RTZ": 0.06223662570118904,
+              "full_fp32": 0.062266673892736435
+            },
+            "signed_differences": {
+              "RNA": 0.0,
+              "RNE": 0.0,
+              "RTZ": 6.0092657804489136e-05,
+              "full_fp32": 3.0044466257095337e-05
+            }
+          },
+          {
+            "row": 2,
+            "kind": "halfway",
+            "actual": -0.06223662570118904,
+            "native_anchors": {
+              "RNA": -0.06223662570118904,
+              "RNE": -0.062176525592803955,
+              "RTZ": -0.062176525592803955,
+              "full_fp32": -0.06220657378435135
+            },
+            "signed_differences": {
+              "RNA": 0.0,
+              "RNE": -6.010010838508606e-05,
+              "RTZ": -6.010010838508606e-05,
+              "full_fp32": -3.005191683769226e-05
+            }
+          },
+          {
+            "row": 3,
+            "kind": "halfway",
+            "actual": -0.06229671835899353,
+            "native_anchors": {
+              "RNA": -0.06229671835899353,
+              "RNE": -0.06229671835899353,
+              "RTZ": -0.06223662570118904,
+              "full_fp32": -0.062266673892736435
+            },
+            "signed_differences": {
+              "RNA": 0.0,
+              "RNE": 0.0,
+              "RTZ": -6.0092657804489136e-05,
+              "full_fp32": -3.0044466257095337e-05
+            }
+          },
+          {
+            "row": 4,
+            "kind": "halfway",
+            "actual": 0.06223662570118904,
+            "native_anchors": {
+              "RNA": 0.06223662570118904,
+              "RNE": 0.062176525592803955,
+              "RTZ": 0.062176525592803955,
+              "full_fp32": 0.06220657378435135
+            },
+            "signed_differences": {
+              "RNA": 0.0,
+              "RNE": 6.010010838508606e-05,
+              "RTZ": 6.010010838508606e-05,
+              "full_fp32": 3.005191683769226e-05
+            }
+          },
+          {
+            "row": 5,
+            "kind": "halfway",
+            "actual": 0.06229671835899353,
+            "native_anchors": {
+              "RNA": 0.06229671835899353,
+              "RNE": 0.06229671835899353,
+              "RTZ": 0.06223662570118904,
+              "full_fp32": 0.062266673892736435
+            },
+            "signed_differences": {
+              "RNA": 0.0,
+              "RNE": 0.0,
+              "RTZ": 6.0092657804489136e-05,
+              "full_fp32": 3.0044466257095337e-05
+            }
+          },
+          {
+            "row": 6,
+            "kind": "halfway",
+            "actual": -0.06223662570118904,
+            "native_anchors": {
+              "RNA": -0.06223662570118904,
+              "RNE": -0.062176525592803955,
+              "RTZ": -0.062176525592803955,
+              "full_fp32": -0.06220657378435135
+            },
+            "signed_differences": {
+              "RNA": 0.0,
+              "RNE": -6.010010838508606e-05,
+              "RTZ": -6.010010838508606e-05,
+              "full_fp32": -3.005191683769226e-05
+            }
+          },
+          {
+            "row": 7,
+            "kind": "halfway",
+            "actual": -0.06229671835899353,
+            "native_anchors": {
+              "RNA": -0.06229671835899353,
+              "RNE": -0.06229671835899353,
+              "RTZ": -0.06223662570118904,
+              "full_fp32": -0.062266673892736435
+            },
+            "signed_differences": {
+              "RNA": 0.0,
+              "RNE": 0.0,
+              "RTZ": -6.0092657804489136e-05,
+              "full_fp32": -3.0044466257095337e-05
+            }
+          },
+          {
+            "row": 8,
+            "kind": "dot_group",
+            "actual": 2.9802322387695312e-08,
+            "native_anchors": {
+              "serial_fp32": 0.0,
+              "exact_then_fp32": 2.9802322387695312e-08
+            },
+            "signed_differences": {
+              "serial_fp32": 2.9802322387695312e-08,
+              "exact_then_fp32": 0.0
+            }
+          },
+          {
+            "row": 9,
+            "kind": "dot_group",
+            "actual": 0.0,
+            "native_anchors": {
+              "serial_fp32": 0.0,
+              "exact_then_fp32": 2.9802322387695312e-08
+            },
+            "signed_differences": {
+              "serial_fp32": 0.0,
+              "exact_then_fp32": -2.9802322387695312e-08
+            }
+          },
+          {
+            "row": 10,
+            "kind": "dot_group",
+            "actual": 0.0,
+            "native_anchors": {
+              "serial_fp32": 0.0,
+              "exact_then_fp32": 2.9802322387695312e-08
+            },
+            "signed_differences": {
+              "serial_fp32": 0.0,
+              "exact_then_fp32": -2.9802322387695312e-08
+            }
+          },
+          {
+            "row": 11,
+            "kind": "projection_writeback_before_bias",
+            "actual": 0.0,
+            "native_anchors": {
+              "fp32_projection_then_bias": 0.0,
+              "sum_retained_through_bias": 2.9802322387695312e-08
+            },
+            "signed_differences": {
+              "fp32_projection_then_bias": 0.0,
+              "sum_retained_through_bias": -2.9802322387695312e-08
+            }
+          }
+        ],
+        "stimulus_sha": "3de510273c73cf424570366b4e449213be37d0c7b40f0ac7ce9ef44b67e1bfd7",
+        "anchors_sha": "dab25cdf758bdb7e032e41baec9609bfb6adfd01c298a02095ed041b8ba66432"
+      },
+      {
+        "layer": 1,
+        "matrix_bits_sha256": "2143e43314e6b727859addf46d9f4da621d0acaf5e0af570136d5518fbb21b70",
+        "same_dispatch": true,
+        "rows": [
+          {
+            "row": 0,
+            "kind": "halfway",
+            "actual": 0.06223662570118904,
+            "native_anchors": {
+              "RNA": 0.06223662570118904,
+              "RNE": 0.062176525592803955,
+              "RTZ": 0.062176525592803955,
+              "full_fp32": 0.06220657378435135
+            },
+            "signed_differences": {
+              "RNA": 0.0,
+              "RNE": 6.010010838508606e-05,
+              "RTZ": 6.010010838508606e-05,
+              "full_fp32": 3.005191683769226e-05
+            }
+          },
+          {
+            "row": 1,
+            "kind": "halfway",
+            "actual": 0.06229671835899353,
+            "native_anchors": {
+              "RNA": 0.06229671835899353,
+              "RNE": 0.06229671835899353,
+              "RTZ": 0.06223662570118904,
+              "full_fp32": 0.062266673892736435
+            },
+            "signed_differences": {
+              "RNA": 0.0,
+              "RNE": 0.0,
+              "RTZ": 6.0092657804489136e-05,
+              "full_fp32": 3.0044466257095337e-05
+            }
+          },
+          {
+            "row": 2,
+            "kind": "halfway",
+            "actual": -0.06223662570118904,
+            "native_anchors": {
+              "RNA": -0.06223662570118904,
+              "RNE": -0.062176525592803955,
+              "RTZ": -0.062176525592803955,
+              "full_fp32": -0.06220657378435135
+            },
+            "signed_differences": {
+              "RNA": 0.0,
+              "RNE": -6.010010838508606e-05,
+              "RTZ": -6.010010838508606e-05,
+              "full_fp32": -3.005191683769226e-05
+            }
+          },
+          {
+            "row": 3,
+            "kind": "halfway",
+            "actual": -0.06229671835899353,
+            "native_anchors": {
+              "RNA": -0.06229671835899353,
+              "RNE": -0.06229671835899353,
+              "RTZ": -0.06223662570118904,
+              "full_fp32": -0.062266673892736435
+            },
+            "signed_differences": {
+              "RNA": 0.0,
+              "RNE": 0.0,
+              "RTZ": -6.0092657804489136e-05,
+              "full_fp32": -3.0044466257095337e-05
+            }
+          },
+          {
+            "row": 4,
+            "kind": "halfway",
+            "actual": 0.06223662570118904,
+            "native_anchors": {
+              "RNA": 0.06223662570118904,
+              "RNE": 0.062176525592803955,
+              "RTZ": 0.062176525592803955,
+              "full_fp32": 0.06220657378435135
+            },
+            "signed_differences": {
+              "RNA": 0.0,
+              "RNE": 6.010010838508606e-05,
+              "RTZ": 6.010010838508606e-05,
+              "full_fp32": 3.005191683769226e-05
+            }
+          },
+          {
+            "row": 5,
+            "kind": "halfway",
+            "actual": 0.06229671835899353,
+            "native_anchors": {
+              "RNA": 0.06229671835899353,
+              "RNE": 0.06229671835899353,
+              "RTZ": 0.06223662570118904,
+              "full_fp32": 0.062266673892736435
+            },
+            "signed_differences": {
+              "RNA": 0.0,
+              "RNE": 0.0,
+              "RTZ": 6.0092657804489136e-05,
+              "full_fp32": 3.0044466257095337e-05
+            }
+          },
+          {
+            "row": 6,
+            "kind": "halfway",
+            "actual": -0.06223662570118904,
+            "native_anchors": {
+              "RNA": -0.06223662570118904,
+              "RNE": -0.062176525592803955,
+              "RTZ": -0.062176525592803955,
+              "full_fp32": -0.06220657378435135
+            },
+            "signed_differences": {
+              "RNA": 0.0,
+              "RNE": -6.010010838508606e-05,
+              "RTZ": -6.010010838508606e-05,
+              "full_fp32": -3.005191683769226e-05
+            }
+          },
+          {
+            "row": 7,
+            "kind": "halfway",
+            "actual": -0.06229671835899353,
+            "native_anchors": {
+              "RNA": -0.06229671835899353,
+              "RNE": -0.06229671835899353,
+              "RTZ": -0.06223662570118904,
+              "full_fp32": -0.062266673892736435
+            },
+            "signed_differences": {
+              "RNA": 0.0,
+              "RNE": 0.0,
+              "RTZ": -6.0092657804489136e-05,
+              "full_fp32": -3.0044466257095337e-05
+            }
+          },
+          {
+            "row": 8,
+            "kind": "dot_group",
+            "actual": 2.9802322387695312e-08,
+            "native_anchors": {
+              "serial_fp32": 0.0,
+              "exact_then_fp32": 2.9802322387695312e-08
+            },
+            "signed_differences": {
+              "serial_fp32": 2.9802322387695312e-08,
+              "exact_then_fp32": 0.0
+            }
+          },
+          {
+            "row": 9,
+            "kind": "dot_group",
+            "actual": 0.0,
+            "native_anchors": {
+              "serial_fp32": 0.0,
+              "exact_then_fp32": 2.9802322387695312e-08
+            },
+            "signed_differences": {
+              "serial_fp32": 0.0,
+              "exact_then_fp32": -2.9802322387695312e-08
+            }
+          },
+          {
+            "row": 10,
+            "kind": "dot_group",
+            "actual": 0.0,
+            "native_anchors": {
+              "serial_fp32": 0.0,
+              "exact_then_fp32": 2.9802322387695312e-08
+            },
+            "signed_differences": {
+              "serial_fp32": 0.0,
+              "exact_then_fp32": -2.9802322387695312e-08
+            }
+          },
+          {
+            "row": 11,
+            "kind": "projection_writeback_before_bias",
+            "actual": 0.0,
+            "native_anchors": {
+              "fp32_projection_then_bias": 0.0,
+              "sum_retained_through_bias": 2.9802322387695312e-08
+            },
+            "signed_differences": {
+              "fp32_projection_then_bias": 0.0,
+              "sum_retained_through_bias": -2.9802322387695312e-08
+            }
+          }
+        ],
+        "stimulus_sha": "3de510273c73cf424570366b4e449213be37d0c7b40f0ac7ce9ef44b67e1bfd7",
+        "anchors_sha": "dab25cdf758bdb7e032e41baec9609bfb6adfd01c298a02095ed041b8ba66432"
+      }
+    ],
+    "complete": [
+      {
+        "updates": 0,
+        "cross_device_strict_real_input": "UNKNOWN: archived X differs"
+      }
+    ]
+  },
+  "dual_matches_previous_A": "14/14",
+  "controlled_unique_midpoint_model": "RNA for both L0 and L1",
+  "unsupported": "No strictly paired real 950PR X, complete accumulation inference, or new NPU results"
+}

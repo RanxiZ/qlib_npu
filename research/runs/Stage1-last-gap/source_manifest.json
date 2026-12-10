@@ -1,0 +1,12 @@
+[
+  {
+    "source": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/Stage1-last-gap/signals.py",
+    "target": "/workspace/alstm_phase2/Stage1_last_gap_native16/signals.py",
+    "sha256": "8fd89e65880d933299f1f529af7628de660b20e99b205381dda2e815415d59a8"
+  },
+  {
+    "source": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/Stage1-last-gap/launch.sh",
+    "target": "/workspace/alstm_phase2/Stage1_last_gap_native16/launch.sh",
+    "sha256": "e75bb9c922ffef8619b23fcdb9f86f2a56814bfc65712ea6985d22e5a74abf81"
+  }
+]

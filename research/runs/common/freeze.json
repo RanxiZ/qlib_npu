@@ -1,0 +1,21 @@
+{
+  "files": {
+    "runs/lower_full.json": "d6113d9efc84f76935f7fa2f05d547efd4cda7ae068c8ca7848c619e0ab4009c",
+    "runs/common/lower_full_executed_kernel.py": "f6c430d1cdc9a287014a437f6d208ba68ee1b21d4ab4eea7cf4a6cbb1852b02a",
+    "../alstm/tools/rank_b.py": "ac4054523cc26940054f62b253e7e65b12caabfa5b21422a86c64211c3cc8801",
+    "../gru_phase2/runs/P2-hidden/terminal_full.json": "b322a61e6dff4ad491b0fa1da69290345a550dccf2741aee1287497d3447b6fc",
+    "../gru_phase2/runs/P2-common/review.md": "e1232613fed86d1e3f68a269cfca54f6b125cccfaaf30142114b159b9bb858aa"
+  },
+  "a100_dir": "/home/h60072769/alstm_phase2_evidence/lower_full_v1",
+  "remote_products": [
+    "pred.pkl",
+    "daily.pkl",
+    "backtest.pkl",
+    "result.json",
+    "full.log"
+  ],
+  "remote_products_last_verified": "successful result after writes; remote checksums not returned",
+  "gpu": "GPU-8a71c819-bcf2-74d2-dcd0-d82dc1707877",
+  "production": "B",
+  "decision": "closed for production promotion"
+}

@@ -1,0 +1,11 @@
+--- approved_observed_dad5
++++ current_afb11
+@@ -145,7 +145,7 @@
+     cli = argparse.ArgumentParser()
+     cli.add_argument("--kind", choices=("npu", "gpu"), required=True)
+     cli.add_argument("--index", type=int, required=True)
+-    cli.add_argument("--model", choices=("GRU", "ALSTM", "Transformer", "TCN", "LightGBM"))
++    cli.add_argument("--model", choices=("GRU", "ALSTM", "Transformer", "TCN", "LightGBM", "XGBoost"))
+     cli.add_argument("--task", default="")
+     cli.add_argument("--task-seconds", type=float)
+     cli.add_argument("--inspect", action="store_true")

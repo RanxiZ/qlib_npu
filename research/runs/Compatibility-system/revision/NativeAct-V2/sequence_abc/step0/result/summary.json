@@ -1,0 +1,680 @@
+{
+  "mode": "direct_gpu2",
+  "exit_status": 0,
+  "updates": 0,
+  "receipt_sha256": "63785bd7833b60e0a44dcd02b4dc2a58070f8389d0d8c2dec5b9dfb16d8441bb",
+  "results": {
+    "dispatch": [
+      {
+        "case": "baseline",
+        "same_as_reference": null,
+        "operand_shapes": [
+          [
+            800,
+            20,
+            64
+          ],
+          [],
+          [],
+          [
+            49920
+          ],
+          [
+            2,
+            800,
+            64
+          ],
+          [],
+          [],
+          [],
+          [],
+          [],
+          [],
+          [],
+          [],
+          [],
+          [],
+          []
+        ],
+        "kernels": [
+          "void cutlass::Kernel2<cutlass_80_tensorop_s1688gemm_64x256_16x4_tn_align4>(cutlass_80_tensorop_s1688gemm_64x256_16x4_tn_align4::Params)",
+          "void persistRNN_addBias<float, float>(cudnnRNNMode_t, int, int, float*, float*)",
+          "void RNN_blockPersist_fp_GRU<float, float, float, 64>(float const*, float*, float const*, float*, float const*, float const*, float*, int, int, int, int, int, int)",
+          "void cutlass::Kernel2<cutlass_80_tensorop_s1688gemm_64x256_16x4_tn_align4>(cutlass_80_tensorop_s1688gemm_64x256_16x4_tn_align4::Params)",
+          "void persistRNN_addBias<float, float>(cudnnRNNMode_t, int, int, float*, float*)",
+          "void RNN_blockPersist_fp_GRU<float, float, float, 64>(float const*, float*, float const*, float*, float const*, float const*, float*, int, int, int, int, int, int)"
+        ]
+      },
+      {
+        "case": "dual_l1_decouple_control",
+        "same_as_reference": true,
+        "operand_shapes": [
+          [
+            800,
+            20,
+            64
+          ],
+          [],
+          [],
+          [
+            49920
+          ],
+          [
+            2,
+            800,
+            64
+          ],
+          [],
+          [],
+          [],
+          [],
+          [],
+          [],
+          [],
+          [],
+          [],
+          [],
+          []
+        ],
+        "kernels": [
+          "void cutlass::Kernel2<cutlass_80_tensorop_s1688gemm_64x256_16x4_tn_align4>(cutlass_80_tensorop_s1688gemm_64x256_16x4_tn_align4::Params)",
+          "void persistRNN_addBias<float, float>(cudnnRNNMode_t, int, int, float*, float*)",
+          "void RNN_blockPersist_fp_GRU<float, float, float, 64>(float const*, float*, float const*, float*, float const*, float const*, float*, int, int, int, int, int, int)",
+          "void cutlass::Kernel2<cutlass_80_tensorop_s1688gemm_64x256_16x4_tn_align4>(cutlass_80_tensorop_s1688gemm_64x256_16x4_tn_align4::Params)",
+          "void persistRNN_addBias<float, float>(cudnnRNNMode_t, int, int, float*, float*)",
+          "void RNN_blockPersist_fp_GRU<float, float, float, 64>(float const*, float*, float const*, float*, float const*, float const*, float*, int, int, int, int, int, int)"
+        ]
+      },
+      {
+        "case": "dual_l1_decouple_perturbed",
+        "same_as_reference": true,
+        "operand_shapes": [
+          [
+            800,
+            20,
+            64
+          ],
+          [],
+          [],
+          [
+            49920
+          ],
+          [
+            2,
+            800,
+            64
+          ],
+          [],
+          [],
+          [],
+          [],
+          [],
+          [],
+          [],
+          [],
+          [],
+          [],
+          []
+        ],
+        "kernels": [
+          "void cutlass::Kernel2<cutlass_80_tensorop_s1688gemm_64x256_16x4_tn_align4>(cutlass_80_tensorop_s1688gemm_64x256_16x4_tn_align4::Params)",
+          "void persistRNN_addBias<float, float>(cudnnRNNMode_t, int, int, float*, float*)",
+          "void RNN_blockPersist_fp_GRU<float, float, float, 64>(float const*, float*, float const*, float*, float const*, float const*, float*, int, int, int, int, int, int)",
+          "void cutlass::Kernel2<cutlass_80_tensorop_s1688gemm_64x256_16x4_tn_align4>(cutlass_80_tensorop_s1688gemm_64x256_16x4_tn_align4::Params)",
+          "void persistRNN_addBias<float, float>(cudnnRNNMode_t, int, int, float*, float*)",
+          "void RNN_blockPersist_fp_GRU<float, float, float, 64>(float const*, float*, float const*, float*, float const*, float const*, float*, int, int, int, int, int, int)"
+        ]
+      },
+      {
+        "case": "dual_relay_witness_control",
+        "same_as_reference": true,
+        "operand_shapes": [
+          [
+            800,
+            20,
+            64
+          ],
+          [],
+          [],
+          [
+            49920
+          ],
+          [
+            2,
+            800,
+            64
+          ],
+          [],
+          [],
+          [],
+          [],
+          [],
+          [],
+          [],
+          [],
+          [],
+          [],
+          []
+        ],
+        "kernels": [
+          "void cutlass::Kernel2<cutlass_80_tensorop_s1688gemm_64x256_16x4_tn_align4>(cutlass_80_tensorop_s1688gemm_64x256_16x4_tn_align4::Params)",
+          "void persistRNN_addBias<float, float>(cudnnRNNMode_t, int, int, float*, float*)",
+          "void RNN_blockPersist_fp_GRU<float, float, float, 64>(float const*, float*, float const*, float*, float const*, float const*, float*, int, int, int, int, int, int)",
+          "void cutlass::Kernel2<cutlass_80_tensorop_s1688gemm_64x256_16x4_tn_align4>(cutlass_80_tensorop_s1688gemm_64x256_16x4_tn_align4::Params)",
+          "void persistRNN_addBias<float, float>(cudnnRNNMode_t, int, int, float*, float*)",
+          "void RNN_blockPersist_fp_GRU<float, float, float, 64>(float const*, float*, float const*, float*, float const*, float const*, float*, int, int, int, int, int, int)"
+        ]
+      },
+      {
+        "case": "dual_relay_witness_perturbed",
+        "same_as_reference": true,
+        "operand_shapes": [
+          [
+            800,
+            20,
+            64
+          ],
+          [],
+          [],
+          [
+            49920
+          ],
+          [
+            2,
+            800,
+            64
+          ],
+          [],
+          [],
+          [],
+          [],
+          [],
+          [],
+          [],
+          [],
+          [],
+          [],
+          []
+        ],
+        "kernels": [
+          "void cutlass::Kernel2<cutlass_80_tensorop_s1688gemm_64x256_16x4_tn_align4>(cutlass_80_tensorop_s1688gemm_64x256_16x4_tn_align4::Params)",
+          "void persistRNN_addBias<float, float>(cudnnRNNMode_t, int, int, float*, float*)",
+          "void RNN_blockPersist_fp_GRU<float, float, float, 64>(float const*, float*, float const*, float*, float const*, float const*, float*, int, int, int, int, int, int)",
+          "void cutlass::Kernel2<cutlass_80_tensorop_s1688gemm_64x256_16x4_tn_align4>(cutlass_80_tensorop_s1688gemm_64x256_16x4_tn_align4::Params)",
+          "void persistRNN_addBias<float, float>(cudnnRNNMode_t, int, int, float*, float*)",
+          "void RNN_blockPersist_fp_GRU<float, float, float, 64>(float const*, float*, float const*, float*, float const*, float const*, float*, int, int, int, int, int, int)"
+        ]
+      },
+      {
+        "case": "dual_relay_round_w",
+        "same_as_reference": true,
+        "operand_shapes": [
+          [
+            800,
+            20,
+            64
+          ],
+          [],
+          [],
+          [
+            49920
+          ],
+          [
+            2,
+            800,
+            64
+          ],
+          [],
+          [],
+          [],
+          [],
+          [],
+          [],
+          [],
+          [],
+          [],
+          [],
+          []
+        ],
+        "kernels": [
+          "void cutlass::Kernel2<cutlass_80_tensorop_s1688gemm_64x256_16x4_tn_align4>(cutlass_80_tensorop_s1688gemm_64x256_16x4_tn_align4::Params)",
+          "void persistRNN_addBias<float, float>(cudnnRNNMode_t, int, int, float*, float*)",
+          "void RNN_blockPersist_fp_GRU<float, float, float, 64>(float const*, float*, float const*, float*, float const*, float const*, float*, int, int, int, int, int, int)",
+          "void cutlass::Kernel2<cutlass_80_tensorop_s1688gemm_64x256_16x4_tn_align4>(cutlass_80_tensorop_s1688gemm_64x256_16x4_tn_align4::Params)",
+          "void persistRNN_addBias<float, float>(cudnnRNNMode_t, int, int, float*, float*)",
+          "void RNN_blockPersist_fp_GRU<float, float, float, 64>(float const*, float*, float const*, float*, float const*, float const*, float*, int, int, int, int, int, int)"
+        ]
+      },
+      {
+        "case": "split_l0",
+        "same_as_reference": null,
+        "operand_shapes": [
+          [
+            800,
+            20,
+            64
+          ],
+          [],
+          [],
+          [
+            24960
+          ],
+          [
+            1,
+            800,
+            64
+          ],
+          [],
+          [],
+          [],
+          [],
+          [],
+          [],
+          [],
+          [],
+          [],
+          [],
+          []
+        ],
+        "kernels": [
+          "void cutlass::Kernel2<cutlass_80_tensorop_s1688gemm_64x256_16x4_tn_align4>(cutlass_80_tensorop_s1688gemm_64x256_16x4_tn_align4::Params)",
+          "void persistRNN_addBias<float, float>(cudnnRNNMode_t, int, int, float*, float*)",
+          "void RNN_blockPersist_fp_GRU<float, float, float, 64>(float const*, float*, float const*, float*, float const*, float const*, float*, int, int, int, int, int, int)"
+        ]
+      },
+      {
+        "case": "split_l1",
+        "same_as_reference": null,
+        "operand_shapes": [
+          [
+            800,
+            20,
+            64
+          ],
+          [],
+          [],
+          [
+            24960
+          ],
+          [
+            1,
+            800,
+            64
+          ],
+          [],
+          [],
+          [],
+          [],
+          [],
+          [],
+          [],
+          [],
+          [],
+          [],
+          []
+        ],
+        "kernels": [
+          "void cutlass::Kernel2<cutlass_80_tensorop_s1688gemm_64x256_16x4_tn_align4>(cutlass_80_tensorop_s1688gemm_64x256_16x4_tn_align4::Params)",
+          "void persistRNN_addBias<float, float>(cudnnRNNMode_t, int, int, float*, float*)",
+          "void RNN_blockPersist_fp_GRU<float, float, float, 64>(float const*, float*, float const*, float*, float const*, float const*, float*, int, int, int, int, int, int)"
+        ]
+      },
+      {
+        "case": "split_l0_auxiliary_witness_control",
+        "same_as_reference": true,
+        "operand_shapes": [
+          [
+            800,
+            20,
+            64
+          ],
+          [],
+          [],
+          [
+            24960
+          ],
+          [
+            1,
+            800,
+            64
+          ],
+          [],
+          [],
+          [],
+          [],
+          [],
+          [],
+          [],
+          [],
+          [],
+          [],
+          []
+        ],
+        "kernels": [
+          "void cutlass::Kernel2<cutlass_80_tensorop_s1688gemm_64x256_16x4_tn_align4>(cutlass_80_tensorop_s1688gemm_64x256_16x4_tn_align4::Params)",
+          "void persistRNN_addBias<float, float>(cudnnRNNMode_t, int, int, float*, float*)",
+          "void RNN_blockPersist_fp_GRU<float, float, float, 64>(float const*, float*, float const*, float*, float const*, float const*, float*, int, int, int, int, int, int)"
+        ]
+      },
+      {
+        "case": "split_l0_auxiliary_witness_perturbed",
+        "same_as_reference": true,
+        "operand_shapes": [
+          [
+            800,
+            20,
+            64
+          ],
+          [],
+          [],
+          [
+            24960
+          ],
+          [
+            1,
+            800,
+            64
+          ],
+          [],
+          [],
+          [],
+          [],
+          [],
+          [],
+          [],
+          [],
+          [],
+          [],
+          []
+        ],
+        "kernels": [
+          "void cutlass::Kernel2<cutlass_80_tensorop_s1688gemm_64x256_16x4_tn_align4>(cutlass_80_tensorop_s1688gemm_64x256_16x4_tn_align4::Params)",
+          "void persistRNN_addBias<float, float>(cudnnRNNMode_t, int, int, float*, float*)",
+          "void RNN_blockPersist_fp_GRU<float, float, float, 64>(float const*, float*, float const*, float*, float const*, float const*, float*, int, int, int, int, int, int)"
+        ]
+      },
+      {
+        "case": "split_l0_auxiliary_round_w",
+        "same_as_reference": true,
+        "operand_shapes": [
+          [
+            800,
+            20,
+            64
+          ],
+          [],
+          [],
+          [
+            24960
+          ],
+          [
+            1,
+            800,
+            64
+          ],
+          [],
+          [],
+          [],
+          [],
+          [],
+          [],
+          [],
+          [],
+          [],
+          [],
+          []
+        ],
+        "kernels": [
+          "void cutlass::Kernel2<cutlass_80_tensorop_s1688gemm_64x256_16x4_tn_align4>(cutlass_80_tensorop_s1688gemm_64x256_16x4_tn_align4::Params)",
+          "void persistRNN_addBias<float, float>(cudnnRNNMode_t, int, int, float*, float*)",
+          "void RNN_blockPersist_fp_GRU<float, float, float, 64>(float const*, float*, float const*, float*, float const*, float const*, float*, int, int, int, int, int, int)"
+        ]
+      }
+    ],
+    "baseline": [
+      {
+        "sha": "bbfb6695cb666d0f0582c8f92d025642fda4b1c5af7e809c38d4d8e4993cce1f",
+        "state": "2f5d7fa4f1522821ee8280d14c333038ae90bcb6137431a961d1726cb926a4c3",
+        "h0_nonzero": 0
+      }
+    ],
+    "descriptor": [
+      "UNKNOWN"
+    ],
+    "build": [
+      {
+        "torch": "2.10.0a0+b4e4ee81d3.nv25.12",
+        "cudnn": 91700,
+        "libraries": {
+          "libcudnn.so.9.17.0": "e1ab8db55c916b652c7092b2edf4d31bf4572806",
+          "libcudnn_adv.so.9.17.0": "79289d09992a485b999ea8eaac3e442b95508032",
+          "libcudnn_graph.so.9.17.0": "4d1fb4d1b6d17db9bf199e97f98b8ee83326dcbe",
+          "libcudnn_ops.so.9.17.0": "160c101cc094b316626083f2ee6eb0df10ffa58d"
+        }
+      }
+    ],
+    "pair": [
+      {
+        "case": "dual_l1_decouple",
+        "both_same_dispatch": true,
+        "samples": [
+          [
+            [
+              0.09633369743824005,
+              0.1325477510690689
+            ],
+            [
+              0.14559736847877502,
+              0.2058212012052536
+            ]
+          ],
+          [
+            [
+              0.09633369743824005,
+              0.1325477510690689
+            ],
+            [
+              0.14559736847877502,
+              0.2058212012052536
+            ]
+          ]
+        ],
+        "sha": [
+          "fa690251d0e143b89b24bf5ded42ab0067fb95c10488069c67b2bef5fb4c1203",
+          "fa690251d0e143b89b24bf5ded42ab0067fb95c10488069c67b2bef5fb4c1203"
+        ]
+      },
+      {
+        "case": "dual_relay_witness",
+        "both_same_dispatch": true,
+        "samples": [
+          [
+            [
+              0.031042203307151794,
+              0.031042203307151794,
+              0.0,
+              0.0,
+              0.06091412529349327,
+              0.06091412529349327
+            ],
+            [
+              0.03105713427066803,
+              0.03105713427066803,
+              0.0,
+              0.0,
+              0.121295265853405,
+              0.121295265853405
+            ]
+          ],
+          [
+            [
+              0.031042203307151794,
+              0.031042203307151794,
+              0.0,
+              0.0,
+              0.06091412529349327,
+              0.06091412529349327
+            ],
+            [
+              0.03105713427066803,
+              0.03105713427066803,
+              0.0,
+              0.0,
+              0.121295265853405,
+              0.121295265853405
+            ]
+          ]
+        ],
+        "sha": [
+          "296eae268b7cb7521f4d3cf00b17e09d5f2219c8f7004a2d0d22b73986a3da60",
+          "296eae268b7cb7521f4d3cf00b17e09d5f2219c8f7004a2d0d22b73986a3da60"
+        ]
+      },
+      {
+        "case": "split_l0_auxiliary_witness",
+        "both_same_dispatch": true,
+        "samples": [
+          [
+            [
+              0.062176525592803955,
+              0.062176525592803955,
+              0.0,
+              0.0,
+              0.12245893478393555,
+              0.12245893478393555
+            ],
+            [
+              0.031088262796401978,
+              0.031088262796401978,
+              0.0,
+              0.0,
+              0.18368840217590332,
+              0.18368840217590332
+            ]
+          ],
+          [
+            [
+              0.062176525592803955,
+              0.062176525592803955,
+              0.0,
+              0.0,
+              0.12245893478393555,
+              0.12245893478393555
+            ],
+            [
+              0.031088262796401978,
+              0.031088262796401978,
+              0.0,
+              0.0,
+              0.18368840217590332,
+              0.18368840217590332
+            ]
+          ]
+        ],
+        "sha": [
+          "8ffb85152e8749e2b20e1e50f1c918707a08d3c3c95c05e7238e23659cd7ac0a",
+          "8ffb85152e8749e2b20e1e50f1c918707a08d3c3c95c05e7238e23659cd7ac0a"
+        ]
+      }
+    ],
+    "decouple": [
+      {
+        "exact": true
+      }
+    ],
+    "witness": [
+      {
+        "expected": {
+          "candidate_dot": {
+            "left_to_right": 0.0,
+            "small_term_retained": 2.9802322387695312e-08
+          },
+          "bias_only_candidates": {
+            "input_bias_n_quarter": 0.12245932966470718,
+            "recurrent_bias_n_half_reset_half": 0.12245932966470718,
+            "recurrent_bias_n_half_reset_omitted": 0.23105858266353607
+          },
+          "dual_relay_note": "The second layer applies another candidate nonlinear transform and may round the relay input. Use this arm for propagation controls, not to read the split reference values directly.",
+          "candidate_bias_order": {
+            "input_then_recurrent": 0.0,
+            "combine_biases_first": 2.9802322387695312e-08
+          },
+          "candidate_projection": {
+            "x_only_fp32_then_tf32_rne": [
+              0.06219152361154556,
+              0.062176499515771866
+            ],
+            "w_only_fp32_then_tf32_rne": [
+              0.06219152361154556,
+              0.062176499515771866
+            ]
+          }
+        },
+        "actual": [
+          0.031042203307151794,
+          0.031042203307151794,
+          0.0,
+          0.0
+        ],
+        "x_control": 0.031042203307151794,
+        "w_control": 0.031042203307151794,
+        "w_control_same_dispatch": true,
+        "provenance": "dual_relay"
+      },
+      {
+        "expected": {
+          "candidate_dot": {
+            "left_to_right": 0.0,
+            "small_term_retained": 2.9802322387695312e-08
+          },
+          "bias_only_candidates": {
+            "input_bias_n_quarter": 0.12245932966470718,
+            "recurrent_bias_n_half_reset_half": 0.12245932966470718,
+            "recurrent_bias_n_half_reset_omitted": 0.23105858266353607
+          },
+          "dual_relay_note": "The second layer applies another candidate nonlinear transform and may round the relay input. Use this arm for propagation controls, not to read the split reference values directly.",
+          "candidate_bias_order": {
+            "input_then_recurrent": 0.0,
+            "combine_biases_first": 2.9802322387695312e-08
+          },
+          "candidate_projection": {
+            "x_only_fp32_then_tf32_rne": [
+              0.06219152361154556,
+              0.062176499515771866
+            ],
+            "w_only_fp32_then_tf32_rne": [
+              0.06219152361154556,
+              0.062176499515771866
+            ]
+          }
+        },
+        "actual": [
+          0.062176525592803955,
+          0.062176525592803955,
+          0.0,
+          0.0
+        ],
+        "x_control": 0.062176525592803955,
+        "w_control": 0.062176525592803955,
+        "w_control_same_dispatch": true,
+        "provenance": "split_l0_auxiliary"
+      }
+    ],
+    "split": [
+      {
+        "exact": true,
+        "layer0_sha": "1c89d40c9aaecd27c29d100f50117a2cf8c4307c17b5c309e9f2a6a6fd6698dc",
+        "top_sha": "bbfb6695cb666d0f0582c8f92d025642fda4b1c5af7e809c38d4d8e4993cce1f",
+        "rms": 0.0,
+        "max": 0.0
+      }
+    ],
+    "complete": [
+      {
+        "updates": 0,
+        "native_layer0_internal": "UNKNOWN",
+        "production_attribution": "requires actual matching descriptors and numeric witness"
+      }
+    ]
+  }
+}

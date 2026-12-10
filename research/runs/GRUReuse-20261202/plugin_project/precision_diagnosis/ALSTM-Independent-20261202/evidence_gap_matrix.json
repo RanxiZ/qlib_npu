@@ -1,0 +1,85 @@
+{
+  "A": {
+    "deliverable": "official workflow/reviewer",
+    "status": "numerical stage complete offline; reviewer pending; E01 scoped, full stability/Preflight not closed"
+  },
+  "B": {
+    "deliverable": "issue states",
+    "confirmed": [
+      "141 business failure",
+      "140 engineering correctness",
+      "same-H native head sensitivity",
+      "controlledL1 dualRNA"
+    ],
+    "unknown": [
+      "input strict pairing",
+      "independent Tanh",
+      "jointU numericmerge",
+      "best2 causal split"
+    ],
+    "fixed_this_round": [
+      "diagnostic head 5parameter coverage only"
+    ],
+    "closed": [
+      "promote unchanged141",
+      "isolated RNA retraining"
+    ],
+    "rootcause": "NONE VERIFIED"
+  },
+  "C": {
+    "deliverable": "inputLinear/Tanh mechanism/repair",
+    "specs": [
+      "C1",
+      "C2"
+    ],
+    "missing": "strict operand/layout pair; native same-P Tanh and actual dX/dP"
+  },
+  "D": {
+    "deliverable": "Attention and joint gradient",
+    "specs": [
+      "D1",
+      "D2",
+      "D3"
+    ],
+    "priority": "D2 highest",
+    "missing": "samegraph actual Uattention,Ulast,Utotal and native paired15grads"
+  },
+  "E": {
+    "deliverable": "training vs inference cause",
+    "specs": [
+      "E1"
+    ],
+    "missing": "exactbest2 saved/loaded identity and samecheckpoint crosspath fullscores"
+  },
+  "F": {
+    "deliverable": "GRU reception",
+    "status": "R1 limited source/host lifecycle/uniqueedges/methods reviewed by Primary; not R2/R3",
+    "continue": "versioned receipt andALSTM64input contract review",
+    "pause": "RNA主体/Hostqueue/GRUgate/BPTT/dW duplicate development",
+    "await": "new public numerical component with ALSTM actualshape/nativecontract"
+  },
+  "G": {
+    "deliverable": "CANNBot substantive repair route",
+    "status": "no ALSTM-specific new kernel currently justified",
+    "routes": {
+      "matrix": "catlass-op-generator with matureMatmul first",
+      "activation/reduction": "ops-direct-invoke-flash/ops-direct-invoke",
+      "backward": "ascendc-backward-gen only after localcause established",
+      "wiring": "framework fix first",
+      "sharedGRU": "public owner"
+    }
+  },
+  "H": {
+    "deliverable": "minimum additional evidence/resources",
+    "status": "NOT EXECUTED; approval required for any remote/device",
+    "first": "original-host archive inventory without assuming artifact absence",
+    "if_missing": "one initial truebatch zero-update D2 plus targeted sameH head/input operands only; no blanketdump",
+    "budget": "Primary must size after inventory; no compile/upload/device requested as alreadyauthorized"
+  },
+  "I": {
+    "deliverable": "next candidate composition/gates",
+    "composition": "restoredcompleteorganization+currentNativeActV2+verifiedL1RNAforward/dualRNA dW+originalLoss/clip/Adam+only evidence-selected ALSTMfix or acceptedpublicGRUcomponent",
+    "gate": "at least one new numerically useful change; actualtrueforward/effectivebackward/integration before newqrun",
+    "prohibited": "repeat140/141 unchanged; globalfulltreeunknown not blocker once usefulfix validated"
+  }
+}

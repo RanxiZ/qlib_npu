@@ -1,0 +1,45 @@
+{
+  "run": "run01",
+  "id": "727046af371f4e70a35a406b1ed54058",
+  "seconds": 508.9930982037913,
+  "foreign": [],
+  "monitor_errors": [
+    "pid vanished 2827462"
+  ],
+  "epochs": 13,
+  "best": [
+    "2"
+  ],
+  "metrics": {
+    "IC": "0.041810463722488395",
+    "ICIR": "0.3227797141260374",
+    "Rank IC": "0.051097000566603906",
+    "Rank ICIR": "0.417180221983383",
+    "1day.excess_return_without_cost.mean": "0.0003389130013086991",
+    "1day.excess_return_without_cost.std": "0.00406881846063108",
+    "1day.excess_return_without_cost.annualized_return": "0.08066129431147039",
+    "1day.excess_return_without_cost.information_ratio": "1.2850155843798112",
+    "1day.excess_return_without_cost.max_drawdown": "-0.0623309857498788",
+    "1day.excess_return_with_cost.mean": "0.00016156702218885058",
+    "1day.excess_return_with_cost.std": "0.004068426937619168",
+    "1day.excess_return_with_cost.annualized_return": "0.03845295128094644",
+    "1day.excess_return_with_cost.information_ratio": "0.6126531601539756",
+    "1day.excess_return_with_cost.max_drawdown": "-0.08151953250062394",
+    "1day.benchmark.mean": "0.000477148947538808",
+    "1day.benchmark.std": "0.012295153923332691",
+    "1day.benchmark.annualized_return": "0.11356145143508911",
+    "1day.benchmark.information_ratio": "0.598698930195947",
+    "1day.benchmark.max_drawdown": "-0.37047892808914185",
+    "1day.ffr": "1.0",
+    "1day.pa": "0.0",
+    "1day.pos": "0.0"
+  },
+  "rank_sd": 0.12248183848140141,
+  "business": [
+    "1510f9dac46439e7c73d3b777ef52124808aba09fb174426dedd8571d5e243ce",
+    "1abc1bfc173f086293f30699e95d23b16cc18af682a939393ce788ba4ff03e8d",
+    "d0f8fa676c28a08067ab75a5a6d60d9711cc6b9290edf348272772010e378b0b"
+  ],
+  "rank_sha": "ef1ca0207c4259a788e512a11a1670edba1a4255a0f84c4ff139ea887858d475",
+  "performance_valid": false
+}

@@ -1,0 +1,165 @@
+{
+  "pairs": {
+    "0:1": {
+      "inputs": [
+        "68bc5b16b272ce0446b44ee6d75099f1ff2c69fc2610396d185c0fa97ed9d8c1",
+        "4ef3de745914ea6a6704bce1880d4dc2b2d617f0bde0589d6f9a545d5c55026e",
+        "5160c6a35ef5b61b8567643c8a02a3c4a8c54bfc84de4334edc8305aa0976648",
+        "ae314071173a79dd06d758c17ce86ed103227da045782ee7f77b5b29178c384b",
+        "1e2dc12c3fa9f68d6b585fcbaa208c4f5013899f3f23c4720cf63b153613dc7d",
+        "e3263803d899424050318bf0f40c8f037d8771074f1f98d127fea02376ff9d0a"
+      ],
+      "layout": [
+        {
+          "dtype": "torch.float32",
+          "shape": [
+            800,
+            192
+          ],
+          "stride": [
+            192,
+            1
+          ]
+        },
+        {
+          "dtype": "torch.float32",
+          "shape": [
+            800,
+            192
+          ],
+          "stride": [
+            192,
+            1
+          ]
+        },
+        {
+          "dtype": "torch.float32",
+          "shape": [
+            800,
+            64
+          ],
+          "stride": [
+            64,
+            1
+          ]
+        },
+        {
+          "dtype": "torch.float32",
+          "shape": [
+            192
+          ],
+          "stride": [
+            1
+          ]
+        },
+        {
+          "dtype": "torch.float32",
+          "shape": [
+            192
+          ],
+          "stride": [
+            1
+          ]
+        },
+        {
+          "dtype": "torch.float32",
+          "shape": [
+            800,
+            64
+          ],
+          "stride": [
+            64,
+            1
+          ]
+        }
+      ]
+    },
+    "1:19": {
+      "inputs": [
+        "da79d9b200406df808e2bc9a5d1e9576707595b1a8c01f034f059804838ec6d8",
+        "dee7bdd786973ab1c594c9c4f1c55b1d8882c4da945aabd228766ab45ffcf579",
+        "b040efa953910a8c8f94cbcbfc9ca3328648a624f2f8e13092139b0e8ad18f29",
+        "a152365f31fb35fc1355c0f9f38301af9c3387b8cf2d9a417b42146990c90405",
+        "e0cf85ba09f4782062f199b66a380047bf57d3b2c6eadd7ea04140ae8068c0a7",
+        "830371fdc9c6cd0cde3eb674dde4e0003761306648a07d2f548447afa51049cc"
+      ],
+      "layout": [
+        {
+          "dtype": "torch.float32",
+          "shape": [
+            800,
+            192
+          ],
+          "stride": [
+            192,
+            1
+          ]
+        },
+        {
+          "dtype": "torch.float32",
+          "shape": [
+            800,
+            192
+          ],
+          "stride": [
+            192,
+            1
+          ]
+        },
+        {
+          "dtype": "torch.float32",
+          "shape": [
+            800,
+            64
+          ],
+          "stride": [
+            64,
+            1
+          ]
+        },
+        {
+          "dtype": "torch.float32",
+          "shape": [
+            192
+          ],
+          "stride": [
+            1
+          ]
+        },
+        {
+          "dtype": "torch.float32",
+          "shape": [
+            192
+          ],
+          "stride": [
+            1
+          ]
+        },
+        {
+          "dtype": "torch.float32",
+          "shape": [
+            800,
+            64
+          ],
+          "stride": [
+            64,
+            1
+          ]
+        }
+      ]
+    }
+  },
+  "system": {
+    "init": "2f5d7fa4f1522821ee8280d14c333038ae90bcb6137431a961d1726cb926a4c3",
+    "batch_sha": [
+      [
+        "4f017d79509eebe650c60dc35d298c77011071359d4a8903520184f8ae107400",
+        "e6b8b8a54e4eff0e6eac5d5ba655608355c51ab266ca8247c9c31f27b5a08c5c"
+      ],
+      [
+        "896ebaaeb8f7652fb78559989ebe41fd2646cec7d23db0ec40795a26741b5608",
+        "e6b8b8a54e4eff0e6eac5d5ba655608355c51ab266ca8247c9c31f27b5a08c5c"
+      ]
+    ]
+  }
+}

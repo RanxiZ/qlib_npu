@@ -1,0 +1,210 @@
+{
+  "parameter_manifest": {
+    "net.fc_in.weight": [
+      "torch.float32",
+      [
+        64,
+        20
+      ],
+      "95a6a39e3d2349bab95ddbc9fc297a94fb8b663705fe0a09df1303ca97bfedc9"
+    ],
+    "net.fc_in.bias": [
+      "torch.float32",
+      [
+        64
+      ],
+      "7f8fb45feb02ff789122b012a2cf4d0cfa226d3eb5061dcb5ef305fb25881354"
+    ],
+    "rnn.weight_ih_l0": [
+      "torch.float32",
+      [
+        192,
+        64
+      ],
+      "049a55b7f3156c96a18a0d794262588075f37a334e358804f03011122079be02"
+    ],
+    "rnn.weight_hh_l0": [
+      "torch.float32",
+      [
+        192,
+        64
+      ],
+      "16e8410625adc734032b62b0f0faf60d508106e08df1bdf0ee31043633f68750"
+    ],
+    "rnn.bias_ih_l0": [
+      "torch.float32",
+      [
+        192
+      ],
+      "af9c9bb0fdf2abc396654301cfab065b52cc92976c99a34c3ba951e96993ed61"
+    ],
+    "rnn.bias_hh_l0": [
+      "torch.float32",
+      [
+        192
+      ],
+      "74cf0ff6145c4b0f28c65d0dd4553e49d19c0bb7b1f00f01d4ac5b30f8f06ea9"
+    ],
+    "rnn.weight_ih_l1": [
+      "torch.float32",
+      [
+        192,
+        64
+      ],
+      "9a52b8dc7f0b85cfc239cb44cddcbe881ae66305cc5e4bb639dd6976d8ecf641"
+    ],
+    "rnn.weight_hh_l1": [
+      "torch.float32",
+      [
+        192,
+        64
+      ],
+      "daeb92672fc191196dc49cd250f825a3a17e419ceb05e0f20e19e537a36a02ee"
+    ],
+    "rnn.bias_ih_l1": [
+      "torch.float32",
+      [
+        192
+      ],
+      "8dbde74df79ba87b959bf2012df1f2c89fb9720eefdf82b276963b64e567ef29"
+    ],
+    "rnn.bias_hh_l1": [
+      "torch.float32",
+      [
+        192
+      ],
+      "2c3014445087265839115e07d7d694493e42bff879de614edabb1d0bfc3892a0"
+    ],
+    "fc_out.weight": [
+      "torch.float32",
+      [
+        1,
+        128
+      ],
+      "c4c23d2bdb9b54feb0894d1f6885b094e7ee0c6c507508c4d684fa27cae233c3"
+    ],
+    "fc_out.bias": [
+      "torch.float32",
+      [
+        1
+      ],
+      "aea0ef073a27164c4c73d5531862521d3a190927a25b2b671e24e00a25f10180"
+    ],
+    "att_net.att_fc_in.weight": [
+      "torch.float32",
+      [
+        32,
+        64
+      ],
+      "afe46468bd141d0eb498fe6c249a06278ef3e0138267f02cc4591aa191bec3cd"
+    ],
+    "att_net.att_fc_in.bias": [
+      "torch.float32",
+      [
+        32
+      ],
+      "690b75b032bc37b498d663de567cb75a7012ab35abb0e74780b58b807b8be973"
+    ],
+    "att_net.att_fc_out.weight": [
+      "torch.float32",
+      [
+        1,
+        32
+      ],
+      "bf6cd41bcb92b1045735bb8a2c2ef974083d63caaf440426fa625036964ebd4e"
+    ]
+  },
+  "fingerprint": "cd003f3637d6b8a7e351b9c6564698279da2fb0eb755c60b4dbbb6d4607f26cf",
+  "checkpoint": "b1996af67a345a266b9ae0c484db9bd59e83d44c5f756d0ae5146db8c640975e",
+  "id": "faea432e855a486fa991156a6f62f0af",
+  "seconds": "413.74",
+  "series": {
+    "IC": [
+      "0.041810317141903565"
+    ],
+    "ICIR": [
+      "0.3227831871067816"
+    ],
+    "Rank IC": [
+      "0.05109926538735294"
+    ],
+    "Rank ICIR": [
+      "0.41718125926094624"
+    ],
+    "1day.excess_return_without_cost.mean": [
+      "0.00033833658472406366"
+    ],
+    "1day.excess_return_without_cost.std": [
+      "0.004072277070621571"
+    ],
+    "1day.excess_return_without_cost.annualized_return": [
+      "0.08052410716432715"
+    ],
+    "1day.excess_return_without_cost.information_ratio": [
+      "1.2817405396156762"
+    ],
+    "1day.excess_return_without_cost.max_drawdown": [
+      "-0.06233098574987889"
+    ],
+    "1day.excess_return_with_cost.mean": [
+      "0.00016102446800557685"
+    ],
+    "1day.excess_return_with_cost.std": [
+      "0.0040719611521740345"
+    ],
+    "1day.excess_return_with_cost.annualized_return": [
+      "0.03832382338532729"
+    ],
+    "1day.excess_return_with_cost.information_ratio": [
+      "0.6100658648440597"
+    ],
+    "1day.excess_return_with_cost.max_drawdown": [
+      "-0.081519532500624"
+    ],
+    "1day.ffr": [
+      "1.0"
+    ],
+    "1day.pa": [
+      "0.0"
+    ],
+    "1day.pos": [
+      "0.0"
+    ],
+    "1day.benchmark.mean": [
+      "0.000477148947538808"
+    ],
+    "1day.benchmark.std": [
+      "0.012295153923332691"
+    ],
+    "1day.benchmark.annualized_return": [
+      "0.11356145143508911"
+    ],
+    "1day.benchmark.information_ratio": [
+      "0.598698930195947"
+    ],
+    "1day.benchmark.max_drawdown": [
+      "-0.37047892808914185"
+    ]
+  },
+  "pred_changed": 261179,
+  "pred_mae": 1.735408064178068e-05,
+  "pred_rms": 2.2497493597825405e-05,
+  "pred_max": 0.00014770030975341797,
+  "rank_changed": 6857,
+  "rank_days": 852,
+  "rank_max": 6.0,
+  "business": {
+    "positions": [
+      114,
+      871
+    ],
+    "orders": [
+      113,
+      871
+    ],
+    "fills": [
+      113,
+      871
+    ]
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "recorder": "6a6385578a6b46b69c3ddfed80dcbd58",
+  "uuid": "GPU-1029bed5-0a3f-71b4-67b1-a54ceb563202",
+  "named_parameters": "b584dc693d233f1832fe420e0d2f112988629f89d2aefeaf6f79a66e045adf4a",
+  "input_sha": "46392aace7ded29b7ee9058239eb3453595f4111d33ace544593e2d7c814c093",
+  "l0_sha": "109a715e59af19909047cdca5bb1e137b4c7905a0352e3fd1b195c55366f9e1a",
+  "kernels": [
+    "FillFunctor<float>",
+    "direct_copy",
+    "cutlass_80_tensorop_s1688gemm_64x256_16x4_tn_align4",
+    "persistRNN_addBias<float,float>",
+    "RNN_blockPersist_fp_GRU<float,float,float,64>"
+  ],
+  "counts": [
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "batch": 72800,
+  "ids": [
+    0,
+    488
+  ],
+  "outer_status": null
+}

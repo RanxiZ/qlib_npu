@@ -1,0 +1,18 @@
+{
+  "status": "PASS",
+  "scope": "dependency-free interface/flag/restoration/config tests; no Torch/model/device validation",
+  "checks": [
+    "fit+eval context",
+    "production context",
+    "only own L0 input flag",
+    "recurrent+L1 FP32",
+    "exception restoration",
+    "separate instances",
+    "no persistent context",
+    "baseline false guard",
+    "NPU required",
+    "YAML only module_path change",
+    "frozen helper exact SHA",
+    "base model+rnn byte preservation"
+  ]
+}

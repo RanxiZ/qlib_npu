@@ -1,0 +1,968 @@
+[
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/initial_0.npz",
+    "file_sha256": "661bc2d481c8fd38034dfc3fb3deba2cfed2a0cad6ac43c7ff38057452767515",
+    "bytes": 1666968,
+    "arrays": {
+      "pred64.npy": {
+        "header": {
+          "descr": "<f8",
+          "fortran_order": false,
+          "shape": [
+            800
+          ]
+        },
+        "payload_sha256": "2a0c2d88b4f0b48e86b0688d48d314917385f0b26637256ec8141ac9ab3c7d61",
+        "bytes": 6528
+      },
+      "last.npy": {
+        "header": {
+          "descr": "<f8",
+          "fortran_order": false,
+          "shape": [
+            800,
+            64
+          ]
+        },
+        "payload_sha256": "a2868eae5a82b6b7295f4f7e40cf0c277c30e787706bd8e3003c78a9f351dc67",
+        "bytes": 409728
+      },
+      "attention.npy": {
+        "header": {
+          "descr": "<f8",
+          "fortran_order": false,
+          "shape": [
+            800,
+            64
+          ]
+        },
+        "payload_sha256": "2325c23815051edf782a94278ac507ed7e2b1816f82384a24d467be9124b1877",
+        "bytes": 409728
+      },
+      "output.npy": {
+        "header": {
+          "descr": "<f8",
+          "fortran_order": false,
+          "shape": [
+            800
+          ]
+        },
+        "payload_sha256": "4a37c65588be1ef1d40b301c5aea4eb3dc13b46b15bcbd924bed8f3c46ebc70e",
+        "bytes": 6528
+      },
+      "linear.npy": {
+        "header": {
+          "descr": "<f8",
+          "fortran_order": false,
+          "shape": [
+            800,
+            1
+          ]
+        },
+        "payload_sha256": "072abb50fd1c5de1ccd4d33cd312ae5e1d95206856f767ea27a841b77aea77d2",
+        "bytes": 6528
+      },
+      "hidden.npy": {
+        "header": {
+          "descr": "<f8",
+          "fortran_order": false,
+          "shape": [
+            1,
+            128
+          ]
+        },
+        "payload_sha256": "61b48389367a4ad80d787070b062fe43b75c3f83d3dd80f1d83299cb9ab831a0",
+        "bytes": 1152
+      },
+      "upstream.npy": {
+        "header": {
+          "descr": "<f8",
+          "fortran_order": false,
+          "shape": [
+            1,
+            128
+          ]
+        },
+        "payload_sha256": "4930950e5f587231295ad555dbfdafbb27718626cb9fa31d20e10913e1ff30ab",
+        "bytes": 1152
+      },
+      "reduction.npy": {
+        "header": {
+          "descr": "<f8",
+          "fortran_order": false,
+          "shape": [
+            1,
+            128
+          ]
+        },
+        "payload_sha256": "0f7ff8b144640c08332a0a8100482c3227ec6086dfd785035b7356fdf7f669ca",
+        "bytes": 1152
+      },
+      "candidate.npy": {
+        "header": {
+          "descr": "<f8",
+          "fortran_order": false,
+          "shape": [
+            1,
+            128
+          ]
+        },
+        "payload_sha256": "9dd83326328e56090560f9ceabb42eed4979754a546682023c9dc5b2062ff067",
+        "bytes": 1152
+      },
+      "total.npy": {
+        "header": {
+          "descr": "<f8",
+          "fortran_order": false,
+          "shape": [
+            1,
+            128
+          ]
+        },
+        "payload_sha256": "2513db8761d439942c740ee451b4d3a85d1ea3041cc5842ad08e1e8f20a4b782",
+        "bytes": 1152
+      },
+      "closure.npy": {
+        "header": {
+          "descr": "<f8",
+          "fortran_order": false,
+          "shape": [
+            1,
+            128
+          ]
+        },
+        "payload_sha256": "313835565a01d870d2aedb64f035e2e3c786c08b68cd339450e8e42bd1019490",
+        "bytes": 1152
+      },
+      "input_grad.npy": {
+        "header": {
+          "descr": "<f8",
+          "fortran_order": false,
+          "shape": [
+            800,
+            128
+          ]
+        },
+        "payload_sha256": "7837112cc5dcadabb51cd9a292262916f62dc2c8a133caeeea4106dcf0602297",
+        "bytes": 819328
+      },
+      "bias.npy": {
+        "header": {
+          "descr": "<f8",
+          "fortran_order": false,
+          "shape": [
+            1
+          ]
+        },
+        "payload_sha256": "31b5ca10a53129993b920c247d668245bedebff4f92d357e9428a86ce1109070",
+        "bytes": 136
+      }
+    },
+    "qualification": "head diagnostic output/deltas, NOT a checkpoint"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/initial_1.npz",
+    "file_sha256": "3d065e494413b01c67358bed0a512500c5fb1a47f577a2dc2df164e7eeda5fd4",
+    "bytes": 1666968,
+    "arrays": {
+      "pred64.npy": {
+        "header": {
+          "descr": "<f8",
+          "fortran_order": false,
+          "shape": [
+            800
+          ]
+        },
+        "payload_sha256": "f7a6f414798e0db389e38474a9a14452fe155cc624604648186eb4d3484b40f7",
+        "bytes": 6528
+      },
+      "last.npy": {
+        "header": {
+          "descr": "<f8",
+          "fortran_order": false,
+          "shape": [
+            800,
+            64
+          ]
+        },
+        "payload_sha256": "51939d78efdf813c1f7c8da78744e34ff1e7ed703fe2b2921345e878b84cebc5",
+        "bytes": 409728
+      },
+      "attention.npy": {
+        "header": {
+          "descr": "<f8",
+          "fortran_order": false,
+          "shape": [
+            800,
+            64
+          ]
+        },
+        "payload_sha256": "571555f4101a6aaa573ee94c21e0db8b82438e003119794bb3781c6bd697e3b8",
+        "bytes": 409728
+      },
+      "output.npy": {
+        "header": {
+          "descr": "<f8",
+          "fortran_order": false,
+          "shape": [
+            800
+          ]
+        },
+        "payload_sha256": "a577780bdc0b165b24bf7b72dc1386550cd6cca331192408b97f49ea2a5b6252",
+        "bytes": 6528
+      },
+      "linear.npy": {
+        "header": {
+          "descr": "<f8",
+          "fortran_order": false,
+          "shape": [
+            800,
+            1
+          ]
+        },
+        "payload_sha256": "913f17e968d43e1f49bb7f46e81f4604942fbb195b75d48f2e85cc1920ebf315",
+        "bytes": 6528
+      },
+      "hidden.npy": {
+        "header": {
+          "descr": "<f8",
+          "fortran_order": false,
+          "shape": [
+            1,
+            128
+          ]
+        },
+        "payload_sha256": "a736aa2d5ed69a36ea2531aa6558f21170a61b964754ff499fed9a6ba3016467",
+        "bytes": 1152
+      },
+      "upstream.npy": {
+        "header": {
+          "descr": "<f8",
+          "fortran_order": false,
+          "shape": [
+            1,
+            128
+          ]
+        },
+        "payload_sha256": "91f92072fb3162ccd3fad106a4d98b7b6311b0a952a9a05e2e3dcc1d8d6ea1e4",
+        "bytes": 1152
+      },
+      "reduction.npy": {
+        "header": {
+          "descr": "<f8",
+          "fortran_order": false,
+          "shape": [
+            1,
+            128
+          ]
+        },
+        "payload_sha256": "b24a7167d3139870a3666983cf3582fbd083ae45040c514bd9707814ff82d4bd",
+        "bytes": 1152
+      },
+      "candidate.npy": {
+        "header": {
+          "descr": "<f8",
+          "fortran_order": false,
+          "shape": [
+            1,
+            128
+          ]
+        },
+        "payload_sha256": "fbf6354b1a86ef226d33ae3c1bccce88b0584d7d6a0919501b1c4eb8655d0c2d",
+        "bytes": 1152
+      },
+      "total.npy": {
+        "header": {
+          "descr": "<f8",
+          "fortran_order": false,
+          "shape": [
+            1,
+            128
+          ]
+        },
+        "payload_sha256": "6cedb232095c56d406a5bcad7c50d341efcec076beb66a7515f152cb5f6a7627",
+        "bytes": 1152
+      },
+      "closure.npy": {
+        "header": {
+          "descr": "<f8",
+          "fortran_order": false,
+          "shape": [
+            1,
+            128
+          ]
+        },
+        "payload_sha256": "a611ea68276edb5e6d22db6f6bb1e7644f2cbaabe13ea6a6ffbc5a103205c8d1",
+        "bytes": 1152
+      },
+      "input_grad.npy": {
+        "header": {
+          "descr": "<f8",
+          "fortran_order": false,
+          "shape": [
+            800,
+            128
+          ]
+        },
+        "payload_sha256": "a61cce550f5761aebf6b958838ab07322e8e6416c2783843a9dd439605f11af5",
+        "bytes": 819328
+      },
+      "bias.npy": {
+        "header": {
+          "descr": "<f8",
+          "fortran_order": false,
+          "shape": [
+            1
+          ]
+        },
+        "payload_sha256": "17717d7cfdede83c8e51efbb0143fcb799ca5b712ea87ad7d822a1f3006fb299",
+        "bytes": 136
+      }
+    },
+    "qualification": "head diagnostic output/deltas, NOT a checkpoint"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/initial_2.npz",
+    "file_sha256": "665c1f62058df6518f18e89a458a1e61694a8f30206f4a63349bedf1bb4cd3c2",
+    "bytes": 1666968,
+    "arrays": {
+      "pred64.npy": {
+        "header": {
+          "descr": "<f8",
+          "fortran_order": false,
+          "shape": [
+            800
+          ]
+        },
+        "payload_sha256": "ee3863d66383dac5564dac8cb62d1eca5f87c583f3a8c66aae7d9fdbb5f20156",
+        "bytes": 6528
+      },
+      "last.npy": {
+        "header": {
+          "descr": "<f8",
+          "fortran_order": false,
+          "shape": [
+            800,
+            64
+          ]
+        },
+        "payload_sha256": "a1dc440bd65d1f6da0a06e7c2664416bb3508d343e5c9e4a05c1961251ed0ee9",
+        "bytes": 409728
+      },
+      "attention.npy": {
+        "header": {
+          "descr": "<f8",
+          "fortran_order": false,
+          "shape": [
+            800,
+            64
+          ]
+        },
+        "payload_sha256": "ef826dc7de3f2d0ea68ce84173993bfb9540fb2edc03b4e3769fd71fc363f079",
+        "bytes": 409728
+      },
+      "output.npy": {
+        "header": {
+          "descr": "<f8",
+          "fortran_order": false,
+          "shape": [
+            800
+          ]
+        },
+        "payload_sha256": "b5b31e9956adfce45530ae3ed61d9d3c071bbf534d0a1d33267926aa34b2cb61",
+        "bytes": 6528
+      },
+      "linear.npy": {
+        "header": {
+          "descr": "<f8",
+          "fortran_order": false,
+          "shape": [
+            800,
+            1
+          ]
+        },
+        "payload_sha256": "63a3d8ddec96d9302e59450770730cea66f25163b76c5c70e849185f4865bc0b",
+        "bytes": 6528
+      },
+      "hidden.npy": {
+        "header": {
+          "descr": "<f8",
+          "fortran_order": false,
+          "shape": [
+            1,
+            128
+          ]
+        },
+        "payload_sha256": "8958175d6b4ffa2f920c0f0b8dd408ecd6d30fc6f2aa80f65241e4f87dcfd002",
+        "bytes": 1152
+      },
+      "upstream.npy": {
+        "header": {
+          "descr": "<f8",
+          "fortran_order": false,
+          "shape": [
+            1,
+            128
+          ]
+        },
+        "payload_sha256": "8004a7752ca383145799f2c52b1db0518dc393520b9a52ca6517d381815e2cf9",
+        "bytes": 1152
+      },
+      "reduction.npy": {
+        "header": {
+          "descr": "<f8",
+          "fortran_order": false,
+          "shape": [
+            1,
+            128
+          ]
+        },
+        "payload_sha256": "8abfac7ec88c9c6d6313b2c98bd1e8380f821de414e4f03ef3bb2697b1e76b95",
+        "bytes": 1152
+      },
+      "candidate.npy": {
+        "header": {
+          "descr": "<f8",
+          "fortran_order": false,
+          "shape": [
+            1,
+            128
+          ]
+        },
+        "payload_sha256": "201b11f94a4f287a96d4c897bd403e249609366e8f9f7081187980f99f87d06d",
+        "bytes": 1152
+      },
+      "total.npy": {
+        "header": {
+          "descr": "<f8",
+          "fortran_order": false,
+          "shape": [
+            1,
+            128
+          ]
+        },
+        "payload_sha256": "f91ddfdf7a5089b9815a504a4ebc155d129c88aaff5d3734971f29e86c0223bc",
+        "bytes": 1152
+      },
+      "closure.npy": {
+        "header": {
+          "descr": "<f8",
+          "fortran_order": false,
+          "shape": [
+            1,
+            128
+          ]
+        },
+        "payload_sha256": "118414bccd7fb6a3ef61a4e7427df155ab7b6e0eb8bb8d0c3a0ac7cb3e51cc9a",
+        "bytes": 1152
+      },
+      "input_grad.npy": {
+        "header": {
+          "descr": "<f8",
+          "fortran_order": false,
+          "shape": [
+            800,
+            128
+          ]
+        },
+        "payload_sha256": "0ae70c6a60f952e40286767e67163ad8966829959ffa2e279718afbe0e5d0872",
+        "bytes": 819328
+      },
+      "bias.npy": {
+        "header": {
+          "descr": "<f8",
+          "fortran_order": false,
+          "shape": [
+            1
+          ]
+        },
+        "payload_sha256": "0fe51cbde279591a589eaf8aa5c6d1ad157c0052f6615374343330952ba5b9d2",
+        "bytes": 136
+      }
+    },
+    "qualification": "head diagnostic output/deltas, NOT a checkpoint"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/best_0.npz",
+    "file_sha256": "cee436121597b8f8fe1bc7aeda4937955a222e83eec7103df0791d49eb298b1e",
+    "bytes": 1666968,
+    "arrays": {
+      "pred64.npy": {
+        "header": {
+          "descr": "<f8",
+          "fortran_order": false,
+          "shape": [
+            800
+          ]
+        },
+        "payload_sha256": "4d6703c089cdcf76719db34ce013b68cf5070356eb7f68e8d1f4008d813ebd7d",
+        "bytes": 6528
+      },
+      "last.npy": {
+        "header": {
+          "descr": "<f8",
+          "fortran_order": false,
+          "shape": [
+            800,
+            64
+          ]
+        },
+        "payload_sha256": "cb2bd6e1b0a2535c492bcbef959d69192b0673b397637ecb904c55deecfaf2e7",
+        "bytes": 409728
+      },
+      "attention.npy": {
+        "header": {
+          "descr": "<f8",
+          "fortran_order": false,
+          "shape": [
+            800,
+            64
+          ]
+        },
+        "payload_sha256": "a186ed06f03123e14cc6eb75b44751a8f506ec1de87762b97497c5e7f52447c2",
+        "bytes": 409728
+      },
+      "output.npy": {
+        "header": {
+          "descr": "<f8",
+          "fortran_order": false,
+          "shape": [
+            800
+          ]
+        },
+        "payload_sha256": "b020781732773ce8b5a1e581bac60c81f53119f5b5a1ad11a02e7945328755a0",
+        "bytes": 6528
+      },
+      "linear.npy": {
+        "header": {
+          "descr": "<f8",
+          "fortran_order": false,
+          "shape": [
+            800,
+            1
+          ]
+        },
+        "payload_sha256": "467e9d4d057491a74c9d5583a8f63b4657073daf78af92cfc9d1bf55a50eb834",
+        "bytes": 6528
+      },
+      "hidden.npy": {
+        "header": {
+          "descr": "<f8",
+          "fortran_order": false,
+          "shape": [
+            1,
+            128
+          ]
+        },
+        "payload_sha256": "32a05c7edd089a39e3508f853787cd5f7f2f6e534fcbb10107f284fec5170da9",
+        "bytes": 1152
+      },
+      "upstream.npy": {
+        "header": {
+          "descr": "<f8",
+          "fortran_order": false,
+          "shape": [
+            1,
+            128
+          ]
+        },
+        "payload_sha256": "55fcf58688fae09e167ac681c72682f8e77afac0efe4a906377ce8563595753f",
+        "bytes": 1152
+      },
+      "reduction.npy": {
+        "header": {
+          "descr": "<f8",
+          "fortran_order": false,
+          "shape": [
+            1,
+            128
+          ]
+        },
+        "payload_sha256": "d4966f6bca1c610dc749e573a312caf999d1bcb0c9b63c02fadeebf99b34e527",
+        "bytes": 1152
+      },
+      "candidate.npy": {
+        "header": {
+          "descr": "<f8",
+          "fortran_order": false,
+          "shape": [
+            1,
+            128
+          ]
+        },
+        "payload_sha256": "b1d5bd0fead4e477b52a7f4ea886683b1594ebb839ccac799c33d3c37959442d",
+        "bytes": 1152
+      },
+      "total.npy": {
+        "header": {
+          "descr": "<f8",
+          "fortran_order": false,
+          "shape": [
+            1,
+            128
+          ]
+        },
+        "payload_sha256": "247bd0a23e278b5c328877fa069c1f4839bd9dada631aca66d7a31e5f78ace00",
+        "bytes": 1152
+      },
+      "closure.npy": {
+        "header": {
+          "descr": "<f8",
+          "fortran_order": false,
+          "shape": [
+            1,
+            128
+          ]
+        },
+        "payload_sha256": "0c71cacbc35f66818e1f57bb029cd8973d6f4006603c13af37c45a7f128240b6",
+        "bytes": 1152
+      },
+      "input_grad.npy": {
+        "header": {
+          "descr": "<f8",
+          "fortran_order": false,
+          "shape": [
+            800,
+            128
+          ]
+        },
+        "payload_sha256": "1d8def55f85fd3a14ab4dfe0f646f9658b13727a0958b2ce815f9aa44c545b6c",
+        "bytes": 819328
+      },
+      "bias.npy": {
+        "header": {
+          "descr": "<f8",
+          "fortran_order": false,
+          "shape": [
+            1
+          ]
+        },
+        "payload_sha256": "46516a05d0cdb95c8485f90115d38a4332e4f705a79ec145a4bef7a6132dd710",
+        "bytes": 136
+      }
+    },
+    "qualification": "head diagnostic output/deltas, NOT a checkpoint"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/best_1.npz",
+    "file_sha256": "aca1c00dc31a6282371d7d2712728a9168d245184bab8ed88b8947d5bb83add0",
+    "bytes": 1666968,
+    "arrays": {
+      "pred64.npy": {
+        "header": {
+          "descr": "<f8",
+          "fortran_order": false,
+          "shape": [
+            800
+          ]
+        },
+        "payload_sha256": "997f49ca878df62944daddde8fef78fd265b4392be5e0e592ecdbfff4c6e5890",
+        "bytes": 6528
+      },
+      "last.npy": {
+        "header": {
+          "descr": "<f8",
+          "fortran_order": false,
+          "shape": [
+            800,
+            64
+          ]
+        },
+        "payload_sha256": "0a76d12364db59b4a1047e92c6443c9476a597ecf0f741bb64118ae70a09c8e8",
+        "bytes": 409728
+      },
+      "attention.npy": {
+        "header": {
+          "descr": "<f8",
+          "fortran_order": false,
+          "shape": [
+            800,
+            64
+          ]
+        },
+        "payload_sha256": "c82a14946c391d500264acdf2a5f7783ab931453e1c726033ce021e08d5a475d",
+        "bytes": 409728
+      },
+      "output.npy": {
+        "header": {
+          "descr": "<f8",
+          "fortran_order": false,
+          "shape": [
+            800
+          ]
+        },
+        "payload_sha256": "457efce27ac23ca92fd724f31b9c2ad6073722f16962c30575dce69637d9c3c1",
+        "bytes": 6528
+      },
+      "linear.npy": {
+        "header": {
+          "descr": "<f8",
+          "fortran_order": false,
+          "shape": [
+            800,
+            1
+          ]
+        },
+        "payload_sha256": "33bad261a3589da451192e3e1d276c6ca5a3b2d63ea2837f2338a82a60dc3fba",
+        "bytes": 6528
+      },
+      "hidden.npy": {
+        "header": {
+          "descr": "<f8",
+          "fortran_order": false,
+          "shape": [
+            1,
+            128
+          ]
+        },
+        "payload_sha256": "0c18a27216aa5ef944ace9ad9188485c425d4d6576b89b63b3e78459c6291b8f",
+        "bytes": 1152
+      },
+      "upstream.npy": {
+        "header": {
+          "descr": "<f8",
+          "fortran_order": false,
+          "shape": [
+            1,
+            128
+          ]
+        },
+        "payload_sha256": "8d3fcf073caf90ada189ab72252f6466acea8a11d86770063d05d9901f6105fa",
+        "bytes": 1152
+      },
+      "reduction.npy": {
+        "header": {
+          "descr": "<f8",
+          "fortran_order": false,
+          "shape": [
+            1,
+            128
+          ]
+        },
+        "payload_sha256": "1b4b2721b7a1155f392f081b9f8dd3b13f31ae11a65c5f3a48c981db2316d0a7",
+        "bytes": 1152
+      },
+      "candidate.npy": {
+        "header": {
+          "descr": "<f8",
+          "fortran_order": false,
+          "shape": [
+            1,
+            128
+          ]
+        },
+        "payload_sha256": "cdec5a8db1d79b0e53c2de22e02f1c5857984470e0d5183b3d99dca87735dba8",
+        "bytes": 1152
+      },
+      "total.npy": {
+        "header": {
+          "descr": "<f8",
+          "fortran_order": false,
+          "shape": [
+            1,
+            128
+          ]
+        },
+        "payload_sha256": "a8c89a0dc721a7c300c7a33f79d641d636a3a5b04e9e37242c0d764f93a39ab3",
+        "bytes": 1152
+      },
+      "closure.npy": {
+        "header": {
+          "descr": "<f8",
+          "fortran_order": false,
+          "shape": [
+            1,
+            128
+          ]
+        },
+        "payload_sha256": "ec9718cf02cd2551e0f1b9a20dbd959aa750dcb2393caa04fd28d785a9432d81",
+        "bytes": 1152
+      },
+      "input_grad.npy": {
+        "header": {
+          "descr": "<f8",
+          "fortran_order": false,
+          "shape": [
+            800,
+            128
+          ]
+        },
+        "payload_sha256": "4487a3eb58191e1083aa101e6f6973e0ff6376a8e3c702641e57bac667ea43eb",
+        "bytes": 819328
+      },
+      "bias.npy": {
+        "header": {
+          "descr": "<f8",
+          "fortran_order": false,
+          "shape": [
+            1
+          ]
+        },
+        "payload_sha256": "b3d9b459eb6bb880b35ff3974c3b6a0fd540b902b4470391fb9989a2511468a9",
+        "bytes": 136
+      }
+    },
+    "qualification": "head diagnostic output/deltas, NOT a checkpoint"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/best_2.npz",
+    "file_sha256": "02403de248dafe9f8d045581b03dd90a17eb23c0027206e3692ec4650c71c64f",
+    "bytes": 1666968,
+    "arrays": {
+      "pred64.npy": {
+        "header": {
+          "descr": "<f8",
+          "fortran_order": false,
+          "shape": [
+            800
+          ]
+        },
+        "payload_sha256": "1b4b273ad80ce0886d236a38b5f30a93294746606a2716a9e2de4a90c815b065",
+        "bytes": 6528
+      },
+      "last.npy": {
+        "header": {
+          "descr": "<f8",
+          "fortran_order": false,
+          "shape": [
+            800,
+            64
+          ]
+        },
+        "payload_sha256": "20708f7617e989ce188ba803afc3141bc8cd2789d5a4f74c258dbde26da4cba7",
+        "bytes": 409728
+      },
+      "attention.npy": {
+        "header": {
+          "descr": "<f8",
+          "fortran_order": false,
+          "shape": [
+            800,
+            64
+          ]
+        },
+        "payload_sha256": "aa7c52af7482c3ae94b0e094a6f8e1262e851e4291c7c2af7332263ecbd58fe1",
+        "bytes": 409728
+      },
+      "output.npy": {
+        "header": {
+          "descr": "<f8",
+          "fortran_order": false,
+          "shape": [
+            800
+          ]
+        },
+        "payload_sha256": "6d401e9dbfffcc8314d8f0558247b859907fc8ed586b7ed37c156d59e18802f9",
+        "bytes": 6528
+      },
+      "linear.npy": {
+        "header": {
+          "descr": "<f8",
+          "fortran_order": false,
+          "shape": [
+            800,
+            1
+          ]
+        },
+        "payload_sha256": "c9d029add46bb1cf027968ec9cf1956864fb6f255d219c7f2a8f2c058b1f3286",
+        "bytes": 6528
+      },
+      "hidden.npy": {
+        "header": {
+          "descr": "<f8",
+          "fortran_order": false,
+          "shape": [
+            1,
+            128
+          ]
+        },
+        "payload_sha256": "b8028640305760f584d1f4ae28a294eed12c4f1b646857f27898dabaa4bf01cb",
+        "bytes": 1152
+      },
+      "upstream.npy": {
+        "header": {
+          "descr": "<f8",
+          "fortran_order": false,
+          "shape": [
+            1,
+            128
+          ]
+        },
+        "payload_sha256": "25351532e9b74956ec6df116ccd953a24298b686b76addc128a493716146454f",
+        "bytes": 1152
+      },
+      "reduction.npy": {
+        "header": {
+          "descr": "<f8",
+          "fortran_order": false,
+          "shape": [
+            1,
+            128
+          ]
+        },
+        "payload_sha256": "8ce704150bd7b6fb67ed9260c461ba7772e5877d8862f157d2c0f640f0734c24",
+        "bytes": 1152
+      },
+      "candidate.npy": {
+        "header": {
+          "descr": "<f8",
+          "fortran_order": false,
+          "shape": [
+            1,
+            128
+          ]
+        },
+        "payload_sha256": "8ce00a8d6fb20d3264ee9827321a1f79525cad331e068627a4baf17871e5d891",
+        "bytes": 1152
+      },
+      "total.npy": {
+        "header": {
+          "descr": "<f8",
+          "fortran_order": false,
+          "shape": [
+            1,
+            128
+          ]
+        },
+        "payload_sha256": "3576cf0a21f597d8993e1b8b27ccb51fb81c6245a721b2b52ccd3b8cb1fdf97c",
+        "bytes": 1152
+      },
+      "closure.npy": {
+        "header": {
+          "descr": "<f8",
+          "fortran_order": false,
+          "shape": [
+            1,
+            128
+          ]
+        },
+        "payload_sha256": "14e0bfe722126ba52495d5a6dbd53539ffdf9f6b27f22ab4447168c00d6f8f82",
+        "bytes": 1152
+      },
+      "input_grad.npy": {
+        "header": {
+          "descr": "<f8",
+          "fortran_order": false,
+          "shape": [
+            800,
+            128
+          ]
+        },
+        "payload_sha256": "9191fc171ae17d95fadb8ed1436e5fed79060e4d55721feb05dd4fdd7254fcf6",
+        "bytes": 819328
+      },
+      "bias.npy": {
+        "header": {
+          "descr": "<f8",
+          "fortran_order": false,
+          "shape": [
+            1
+          ]
+        },
+        "payload_sha256": "a777c250b85597d93859041253723d477fe4f16ebb73c16fa8bda3120c7833f2",
+        "bytes": 136
+      }
+    },
+    "qualification": "head diagnostic output/deltas, NOT a checkpoint"
+  }
+]

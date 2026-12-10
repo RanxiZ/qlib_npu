@@ -1,0 +1,15 @@
+{
+  "plugin": "model-train-precision-diagnose",
+  "version": "1.0.0",
+  "installed": true,
+  "live_enabled_skills": [
+    "model-train-precision-determinism",
+    "model-train-precision-nonfinite",
+    "model-train-precision-numerical-mismatch"
+  ],
+  "roles": 5,
+  "client": "Codex project-assets adapter reused from GRU; no native permission hooks",
+  "workflow_executed": false,
+  "compatibility": "Local tool loading verified; does not establish950PR/CANN numerical compatibility. Additional operator plugins catalog-only, not claimed loaded.",
+  "bridge": "GRU frozen project-only installer consumer; no global registration"
+}

@@ -1,0 +1,9 @@
+{
+  "role": "model-train-precision-scope-reducer-agent",
+  "role_sha256": "78f75d368980c12f5275a7d7a14e4a78daa039971c059d50b806df38b59da45c",
+  "task": "/root/cannbot_evidence_primary/scope",
+  "status": "SCOPE_ASSESSMENT_COMPLETE_EXPERIMENTS_SKIPPED",
+  "new_runtime_experiments": 0,
+  "actual_new_finding": "six npz archives outside five-root inventory require provenance qualification",
+  "handoff": "D01 npz provenance; D03 actual normal-vs-selectiveVJP review and real interface preparation; D02 logical pairing; D04 scoped sensitivity"
+}

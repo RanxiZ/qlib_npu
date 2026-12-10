@@ -1,0 +1,56 @@
+{
+  "experiment": "513775598495568807",
+  "host": "node-14-13",
+  "cmd": "/usr/local/bin/qrun benchmarks/ALSTM/workflow_config_alstm_Alpha158.yaml",
+  "candidates": [
+    {
+      "id": "d098173cd2e34ceab49c7e5ebe213a9c",
+      "start_ms": 1791959863207,
+      "diff_bytes": 0,
+      "staged_diff_bytes": 0,
+      "status": 3,
+      "seed_param": null
+    },
+    {
+      "id": "a304fa87bcb5459599c31b8c142dd163",
+      "start_ms": 1793851921001,
+      "diff_bytes": 1251,
+      "staged_diff_bytes": 0,
+      "status": 3,
+      "seed_param": null
+    },
+    {
+      "id": "a055db0d7c664cb8bb756d9c7ec2b45d",
+      "start_ms": 1793875649927,
+      "diff_bytes": 1251,
+      "staged_diff_bytes": 0,
+      "status": 3,
+      "seed_param": null
+    },
+    {
+      "id": "f5e3d8b77f754859b12da3df003c0102",
+      "start_ms": 1793876060417,
+      "diff_bytes": 1251,
+      "staged_diff_bytes": 0,
+      "status": 3,
+      "seed_param": null
+    },
+    {
+      "id": "92247f68c4e5410bbf03bfa308356f09",
+      "start_ms": 1793876478050,
+      "diff_bytes": 1251,
+      "staged_diff_bytes": 0,
+      "status": 3,
+      "seed_param": null
+    }
+  ],
+  "current_flags": [
+    true,
+    true
+  ],
+  "current_cublas_override": "1",
+  "current_nvidia_override": null,
+  "config_match": null,
+  "metrics": null,
+  "issue": "failed restricted config decoder and skipped benchmark; the former false result has no evidentiary value"
+}

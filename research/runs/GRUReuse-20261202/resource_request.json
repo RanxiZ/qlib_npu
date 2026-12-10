@@ -1,0 +1,25 @@
+{
+  "phase": "P02-D official offline evidence diagnosis and P03-S joint-backward specification",
+  "approval_status": "PROPOSED_FOR_REVIEW",
+  "local_scope": [
+    "Installed official Intake/Preflight/ScopeReducer/E01 numerical/Reviewer using existing artifacts",
+    "Source-first input/attention/joint-branch scope assessment",
+    "Versioned GRU R1 receipt validation;R2/R3/R4 watch register"
+  ],
+  "new_remote_uploads": [],
+  "compile": false,
+  "device_seconds": 0,
+  "parameter_updates": 0,
+  "full_qruns": 0,
+  "A100": false,
+  "stop": [
+    "Need newtensor/reference access",
+    "Need upload/compile/device/qrun/A100",
+    "Need shared-component fork or unsupported client"
+  ],
+  "excluded": [
+    "No repeat140/141/ProtocolB/CPU wholemodel/RNA controls",
+    "No publicGRU kernel duplication",
+    "No performance evolution before precision qualification"
+  ]
+}

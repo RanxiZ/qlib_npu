@@ -1,0 +1,17 @@
+{
+  "checks": [
+    "capture.py syntax PASS",
+    "normal_loss_observer.py syntax PASS",
+    "actual argparse help PASS without torch import",
+    "a100_paste.sh shell syntax PASS",
+    "npu_task.sh shell syntax PASS"
+  ],
+  "successful_model_precheck": false,
+  "reason": "local python lacks torch; no installation authorized",
+  "runtime_model_precheck": "must occur on approved actual contexts before device collection; not claimed executed",
+  "reviewer_revisions": [
+    "CPU actual full backward+15gradfinite before native",
+    "P/X CPU/native taps plus input/parameter identities",
+    "A100 outer179+kill1 covers full task;NPU FIFO120 covers task"
+  ]
+}

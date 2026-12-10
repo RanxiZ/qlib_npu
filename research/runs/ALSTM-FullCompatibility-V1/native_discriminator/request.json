@@ -1,0 +1,27 @@
+{
+  "status": "PREPARED_NOT_AUTHORIZED_NOT_EXECUTED",
+  "device": "A100 physical GPU2 GPU-1029bed5-0a3f-71b4-67b1-a54ceb563202",
+  "hard_stop_seconds": 180,
+  "parameter_updates": 0,
+  "full_qruns": 0,
+  "scope": [
+    "One real initial batch: save real first predictions/Loss locally and obtain native H/U anchors, bound full GRU backward dispatch",
+    "Same real H and identical head weights: A0-vs-strict-head forward and U; A0 replay exactness mandatory; actual event/shape binding recorded",
+    "New ALSTM64/64 dual-layer controlled L1 dW:20 two-sided conversion witnesses,4 reduction witnesses; no split-layer or old forward panel"
+  ],
+  "exclusions": [
+    "No epoch0..2 weight-formation conclusion",
+    "No epoch2 saved weights loaded; epoch2 lineage remains UNKNOWN",
+    "No complete native accumulation-tree conclusion",
+    "No GRU conversion rule assumed"
+  ],
+  "return_fields": "Text only: fixed first prediction scalar/Loss, identities,20 controlled ih/hh/db coordinates,4 reduction coordinates,paired whole-tensor error statistics and associated kernel names. Tensors/traces remain on A100. No transfer to HiDeVLab.",
+  "decision_actions": {
+    "RNA controlled pass": "Reuse mature explicit conversion as candidate operand policy only for measured L1 range; require effective full-model two-update validation before promotion",
+    "FP32/RNE controlled pass": "Reject blindly transplanting GRU RNA; reuse appropriate mature matmul only if actual full model tests justify",
+    "reduction signature": "Exclude tested simple order models; custom kernel only if residual mechanism and meaningful impact identified; no full tree inferred",
+    "fixed_H_head_U_effect": "Expose head-generated upstream sensitivity; if zero, exclude only this first-batch paired case; if nonzero prioritize related head+dW mechanisms, not standalone prediction switch"
+  },
+  "next_950pr_request": "Not authorized. At most240s one integrated two-update task after native decisions, with real sequence,attention,prediction,loss,15 gradients,clip,Adam,RNG. Reuse archive baselines.",
+  "cannbot": "No module currently has both confirmed new operator necessity and sufficient ALSTM Golden. Mature RNA conversion and V2 cell are reusable; no duplicate generation."
+}

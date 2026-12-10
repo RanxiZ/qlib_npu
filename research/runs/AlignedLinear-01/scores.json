@@ -1,0 +1,336 @@
+{
+  "candidate": "MSPEC16-AlignedLinear-Mm0Infer",
+  "reference": "6a6385578a6b46b69c3ddfed80dcbd58",
+  "baseline": {
+    "IC": "0.04181025982862541",
+    "ICIR": "0.3227779789111468",
+    "Rank IC": "0.05110057250687882",
+    "Rank ICIR": "0.41719923723076363"
+  },
+  "scores": {
+    "IC": {
+      "raw": "0.041810259707778206",
+      "reference": "0.04180606584538365",
+      "status": "VALID",
+      "signed": "0.000004193862394556",
+      "absolute": "0.000004193862394556",
+      "relative": "0.0001003170786284138895103969334",
+      "passes": {
+        "4": true,
+        "5": false,
+        "6": false,
+        "7": false,
+        "8": false
+      },
+      "targets": {
+        "4": {
+          "lower": "0.0418",
+          "upper": "0.0419",
+          "lower_closed": true,
+          "upper_closed": false,
+          "negative": false,
+          "token": "0.0418",
+          "distance": "0",
+          "sign_match": true,
+          "at_excluded_boundary": false,
+          "margin": "0.000010259707778206"
+        },
+        "5": {
+          "lower": "0.04180",
+          "upper": "0.04181",
+          "lower_closed": true,
+          "upper_closed": false,
+          "negative": false,
+          "token": "0.04180",
+          "distance": "2.59707778206E-7",
+          "sign_match": true,
+          "at_excluded_boundary": false,
+          "margin": null
+        },
+        "6": {
+          "lower": "0.041806",
+          "upper": "0.041807",
+          "lower_closed": true,
+          "upper_closed": false,
+          "negative": false,
+          "token": "0.041806",
+          "distance": "0.000003259707778206",
+          "sign_match": true,
+          "at_excluded_boundary": false,
+          "margin": null
+        },
+        "7": {
+          "lower": "0.0418060",
+          "upper": "0.0418061",
+          "lower_closed": true,
+          "upper_closed": false,
+          "negative": false,
+          "token": "0.0418060",
+          "distance": "0.000004159707778206",
+          "sign_match": true,
+          "at_excluded_boundary": false,
+          "margin": null
+        },
+        "8": {
+          "lower": "0.04180606",
+          "upper": "0.04180607",
+          "lower_closed": true,
+          "upper_closed": false,
+          "negative": false,
+          "token": "0.04180606",
+          "distance": "0.000004189707778206",
+          "sign_match": true,
+          "at_excluded_boundary": false,
+          "margin": null
+        }
+      }
+    },
+    "ICIR": {
+      "raw": "0.3227779794458518",
+      "reference": "0.3227357231726083",
+      "status": "VALID",
+      "signed": "0.0000422562732435",
+      "absolute": "0.0000422562732435",
+      "relative": "0.0001309315028039215103701732912",
+      "passes": {
+        "4": true,
+        "5": false,
+        "6": false,
+        "7": false,
+        "8": false
+      },
+      "targets": {
+        "4": {
+          "lower": "0.3227",
+          "upper": "0.3228",
+          "lower_closed": true,
+          "upper_closed": false,
+          "negative": false,
+          "token": "0.3227",
+          "distance": "0",
+          "sign_match": true,
+          "at_excluded_boundary": false,
+          "margin": "0.0000220205541482"
+        },
+        "5": {
+          "lower": "0.32273",
+          "upper": "0.32274",
+          "lower_closed": true,
+          "upper_closed": false,
+          "negative": false,
+          "token": "0.32273",
+          "distance": "0.0000379794458518",
+          "sign_match": true,
+          "at_excluded_boundary": false,
+          "margin": null
+        },
+        "6": {
+          "lower": "0.322735",
+          "upper": "0.322736",
+          "lower_closed": true,
+          "upper_closed": false,
+          "negative": false,
+          "token": "0.322735",
+          "distance": "0.0000419794458518",
+          "sign_match": true,
+          "at_excluded_boundary": false,
+          "margin": null
+        },
+        "7": {
+          "lower": "0.3227357",
+          "upper": "0.3227358",
+          "lower_closed": true,
+          "upper_closed": false,
+          "negative": false,
+          "token": "0.3227357",
+          "distance": "0.0000421794458518",
+          "sign_match": true,
+          "at_excluded_boundary": false,
+          "margin": null
+        },
+        "8": {
+          "lower": "0.32273572",
+          "upper": "0.32273573",
+          "lower_closed": true,
+          "upper_closed": false,
+          "negative": false,
+          "token": "0.32273572",
+          "distance": "0.0000422494458518",
+          "sign_match": true,
+          "at_excluded_boundary": false,
+          "margin": null
+        }
+      }
+    },
+    "Rank IC": {
+      "raw": "0.051100446712659536",
+      "reference": "0.05109123076346863",
+      "status": "VALID",
+      "signed": "0.000009215949190906",
+      "absolute": "0.000009215949190906",
+      "relative": "0.0001803822114517470052407116212",
+      "passes": {
+        "4": false,
+        "5": false,
+        "6": false,
+        "7": false,
+        "8": false
+      },
+      "targets": {
+        "4": {
+          "lower": "0.0510",
+          "upper": "0.0511",
+          "lower_closed": true,
+          "upper_closed": false,
+          "negative": false,
+          "token": "0.0510",
+          "distance": "4.46712659536E-7",
+          "sign_match": true,
+          "at_excluded_boundary": false,
+          "margin": null
+        },
+        "5": {
+          "lower": "0.05109",
+          "upper": "0.05110",
+          "lower_closed": true,
+          "upper_closed": false,
+          "negative": false,
+          "token": "0.05109",
+          "distance": "4.46712659536E-7",
+          "sign_match": true,
+          "at_excluded_boundary": false,
+          "margin": null
+        },
+        "6": {
+          "lower": "0.051091",
+          "upper": "0.051092",
+          "lower_closed": true,
+          "upper_closed": false,
+          "negative": false,
+          "token": "0.051091",
+          "distance": "0.000008446712659536",
+          "sign_match": true,
+          "at_excluded_boundary": false,
+          "margin": null
+        },
+        "7": {
+          "lower": "0.0510912",
+          "upper": "0.0510913",
+          "lower_closed": true,
+          "upper_closed": false,
+          "negative": false,
+          "token": "0.0510912",
+          "distance": "0.000009146712659536",
+          "sign_match": true,
+          "at_excluded_boundary": false,
+          "margin": null
+        },
+        "8": {
+          "lower": "0.05109123",
+          "upper": "0.05109124",
+          "lower_closed": true,
+          "upper_closed": false,
+          "negative": false,
+          "token": "0.05109123",
+          "distance": "0.000009206712659536",
+          "sign_match": true,
+          "at_excluded_boundary": false,
+          "margin": null
+        }
+      }
+    },
+    "Rank ICIR": {
+      "raw": "0.41719803656408777",
+      "reference": "0.4171107223356375",
+      "status": "VALID",
+      "signed": "0.00008731422845027",
+      "absolute": "0.00008731422845027",
+      "relative": "0.0002093310571383745136854065913",
+      "passes": {
+        "4": true,
+        "5": false,
+        "6": false,
+        "7": false,
+        "8": false
+      },
+      "targets": {
+        "4": {
+          "lower": "0.4171",
+          "upper": "0.4172",
+          "lower_closed": true,
+          "upper_closed": false,
+          "negative": false,
+          "token": "0.4171",
+          "distance": "0",
+          "sign_match": true,
+          "at_excluded_boundary": false,
+          "margin": "0.00000196343591223"
+        },
+        "5": {
+          "lower": "0.41711",
+          "upper": "0.41712",
+          "lower_closed": true,
+          "upper_closed": false,
+          "negative": false,
+          "token": "0.41711",
+          "distance": "0.00007803656408777",
+          "sign_match": true,
+          "at_excluded_boundary": false,
+          "margin": null
+        },
+        "6": {
+          "lower": "0.417110",
+          "upper": "0.417111",
+          "lower_closed": true,
+          "upper_closed": false,
+          "negative": false,
+          "token": "0.417110",
+          "distance": "0.00008703656408777",
+          "sign_match": true,
+          "at_excluded_boundary": false,
+          "margin": null
+        },
+        "7": {
+          "lower": "0.4171107",
+          "upper": "0.4171108",
+          "lower_closed": true,
+          "upper_closed": false,
+          "negative": false,
+          "token": "0.4171107",
+          "distance": "0.00008723656408777",
+          "sign_match": true,
+          "at_excluded_boundary": false,
+          "margin": null
+        },
+        "8": {
+          "lower": "0.41711072",
+          "upper": "0.41711073",
+          "lower_closed": true,
+          "upper_closed": false,
+          "negative": false,
+          "token": "0.41711072",
+          "distance": "0.00008730656408777",
+          "sign_match": true,
+          "at_excluded_boundary": false,
+          "margin": null
+        }
+      }
+    }
+  },
+  "counts": [
+    3,
+    0,
+    0,
+    0,
+    0
+  ],
+  "baseline_counts": [
+    3,
+    0,
+    0,
+    0,
+    0
+  ],
+  "four_signal_gate": false,
+  "seconds": "23.66"
+}

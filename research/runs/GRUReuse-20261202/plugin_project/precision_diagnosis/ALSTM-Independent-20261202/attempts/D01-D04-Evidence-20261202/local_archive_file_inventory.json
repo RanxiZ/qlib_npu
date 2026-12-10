@@ -1,0 +1,624 @@
+{
+  "scope": "Filename/size inventory only, no numerical interpretation or tensor deserialization",
+  "searched_roots": [
+    "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/ALSTM-FullCompatibility-V1",
+    "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/MSPEC-07",
+    "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/native_seed_20261123",
+    "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/Compatibility-system",
+    "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/Production-mechanism"
+  ],
+  "files": [
+    {
+      "path": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/ALSTM-FullCompatibility-V1/restore_cpu_check.log",
+      "bytes": 681
+    },
+    {
+      "path": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/ALSTM-FullCompatibility-V1/restoration_result.md",
+      "bytes": 4900
+    },
+    {
+      "path": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/ALSTM-FullCompatibility-V1/historical_bridge.json",
+      "bytes": 23505
+    },
+    {
+      "path": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/ALSTM-FullCompatibility-V1/fifo_readonly.log",
+      "bytes": 2237
+    },
+    {
+      "path": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/ALSTM-FullCompatibility-V1/inventory_v2.json",
+      "bytes": 5488
+    },
+    {
+      "path": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/ALSTM-FullCompatibility-V1/inventory.json",
+      "bytes": 1448
+    },
+    {
+      "path": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/ALSTM-FullCompatibility-V1/linked_backward/contract.json",
+      "bytes": 1853
+    },
+    {
+      "path": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/ALSTM-FullCompatibility-V1/integration/request.json",
+      "bytes": 2903
+    },
+    {
+      "path": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/ALSTM-FullCompatibility-V1/integration/board_preflight.log",
+      "bytes": 506
+    },
+    {
+      "path": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/ALSTM-FullCompatibility-V1/integration/cpu_route_check.log",
+      "bytes": 2162
+    },
+    {
+      "path": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/ALSTM-FullCompatibility-V1/integration/result.md",
+      "bytes": 4828
+    },
+    {
+      "path": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/ALSTM-FullCompatibility-V1/integration/cpu_check.log",
+      "bytes": 2040
+    },
+    {
+      "path": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/ALSTM-FullCompatibility-V1/integration/board_result.json",
+      "bytes": 7438
+    },
+    {
+      "path": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/ALSTM-FullCompatibility-V1/integration/cpu_result.json",
+      "bytes": 3395
+    },
+    {
+      "path": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/ALSTM-FullCompatibility-V1/integration/board_archive_comparison.json",
+      "bytes": 17908
+    },
+    {
+      "path": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/ALSTM-FullCompatibility-V1/integration/board_receipt.log",
+      "bytes": 24227
+    },
+    {
+      "path": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/ALSTM-FullCompatibility-V1/integration/board_result.md",
+      "bytes": 3291
+    },
+    {
+      "path": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/ALSTM-FullCompatibility-V1/integration/execution.json",
+      "bytes": 489
+    },
+    {
+      "path": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/ALSTM-FullCompatibility-V1/qrun/request.json",
+      "bytes": 1257
+    },
+    {
+      "path": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/ALSTM-FullCompatibility-V1/qrun/fifo.log",
+      "bytes": 5746
+    },
+    {
+      "path": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/ALSTM-FullCompatibility-V1/qrun/result.md",
+      "bytes": 7150
+    },
+    {
+      "path": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/ALSTM-FullCompatibility-V1/qrun/preflight.log",
+      "bytes": 444
+    },
+    {
+      "path": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/ALSTM-FullCompatibility-V1/qrun/receipt_cpu.json",
+      "bytes": 1617
+    },
+    {
+      "path": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/ALSTM-FullCompatibility-V1/qrun/metrics_table.md",
+      "bytes": 3209
+    },
+    {
+      "path": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/ALSTM-FullCompatibility-V1/qrun/complete_review.json",
+      "bytes": 37225
+    },
+    {
+      "path": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/ALSTM-FullCompatibility-V1/qrun/qrun.log",
+      "bytes": 46755
+    },
+    {
+      "path": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/ALSTM-FullCompatibility-V1/qrun/execution.json",
+      "bytes": 664
+    },
+    {
+      "path": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/ALSTM-FullCompatibility-V1/restored/source_manifest.json",
+      "bytes": 405
+    },
+    {
+      "path": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/ALSTM-FullCompatibility-V1/native_discriminator/request.json",
+      "bytes": 2262
+    },
+    {
+      "path": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/ALSTM-FullCompatibility-V1/native_discriminator/expected_models.json",
+      "bytes": 19826
+    },
+    {
+      "path": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/ALSTM-FullCompatibility-V1/native_discriminator/source_manifest.json",
+      "bytes": 614
+    },
+    {
+      "path": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/ALSTM-FullCompatibility-V1/native_discriminator/delivery.md",
+      "bytes": 6804
+    },
+    {
+      "path": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/ALSTM-FullCompatibility-V1/native_discriminator/authorized_payload_manifest.json",
+      "bytes": 501
+    },
+    {
+      "path": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/ALSTM-FullCompatibility-V1/native_discriminator/execution.json",
+      "bytes": 530
+    },
+    {
+      "path": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/ALSTM-FullCompatibility-V1/native_discriminator/result/native_controlled_golden.json",
+      "bytes": 15115
+    },
+    {
+      "path": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/ALSTM-FullCompatibility-V1/native_discriminator/result/parsed.json",
+      "bytes": 115291
+    },
+    {
+      "path": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/ALSTM-FullCompatibility-V1/native_discriminator/result/dispatch_review.json",
+      "bytes": 369
+    },
+    {
+      "path": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/ALSTM-FullCompatibility-V1/native_discriminator/result/frozen_gate_score.json",
+      "bytes": 2165
+    },
+    {
+      "path": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/ALSTM-FullCompatibility-V1/native_discriminator/result/receipt.log",
+      "bytes": 86777
+    },
+    {
+      "path": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/ALSTM-FullCompatibility-V1/native_discriminator/result/review.json",
+      "bytes": 3051
+    },
+    {
+      "path": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/ALSTM-FullCompatibility-V1/native_discriminator/result/decision.md",
+      "bytes": 4509
+    },
+    {
+      "path": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/MSPEC-07/scores.json",
+      "bytes": 33363
+    },
+    {
+      "path": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/MSPEC-07/report.md",
+      "bytes": 6607
+    },
+    {
+      "path": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/MSPEC-07/collect_stdout.log",
+      "bytes": 2132
+    },
+    {
+      "path": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/MSPEC-07/qrun.log",
+      "bytes": 40209
+    },
+    {
+      "path": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/MSPEC-07/collect.log",
+      "bytes": 669
+    },
+    {
+      "path": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/MSPEC-07/receipt.json",
+      "bytes": 1656
+    },
+    {
+      "path": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/native_seed_20261123/scores.json",
+      "bytes": 674728
+    },
+    {
+      "path": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/native_seed_20261123/npu_entry.log",
+      "bytes": 21227
+    },
+    {
+      "path": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/native_seed_20261123/npu_reuse.json",
+      "bytes": 4713
+    },
+    {
+      "path": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/native_seed_20261123/npu_inputs.log",
+      "bytes": 50753
+    },
+    {
+      "path": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/native_seed_20261123/precision_4_8.md",
+      "bytes": 5934
+    },
+    {
+      "path": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/native_seed_20261123/npu_business.log",
+      "bytes": 8174
+    },
+    {
+      "path": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/native_seed_20261123/partial_receipt.json",
+      "bytes": 11478
+    },
+    {
+      "path": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/native_seed_20261123/pairwise.json",
+      "bytes": 1303
+    },
+    {
+      "path": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/native_seed_20261123/frozen_reference.json",
+      "bytes": 5225
+    },
+    {
+      "path": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/native_seed_20261123/a100_runs.json",
+      "bytes": 27023
+    },
+    {
+      "path": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/native_seed_20261123/precision_4_8.json",
+      "bytes": 257935
+    },
+    {
+      "path": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/Compatibility-system/device_receipt.log",
+      "bytes": 225906
+    },
+    {
+      "path": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/Compatibility-system/legacy_patch_paths.log",
+      "bytes": 1091
+    },
+    {
+      "path": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/Compatibility-system/received_events.json",
+      "bytes": 307
+    },
+    {
+      "path": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/Compatibility-system/report.md",
+      "bytes": 7806
+    },
+    {
+      "path": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/Compatibility-system/native_pair_npu.log",
+      "bytes": 23665
+    },
+    {
+      "path": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/Compatibility-system/a100_request.md",
+      "bytes": 1844
+    },
+    {
+      "path": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/Compatibility-system/legacy_patch_scope.log",
+      "bytes": 5453
+    },
+    {
+      "path": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/Compatibility-system/historical_paths.log",
+      "bytes": 3669
+    },
+    {
+      "path": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/Compatibility-system/historical_1104_receipt.log",
+      "bytes": 10353
+    },
+    {
+      "path": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/Compatibility-system/system_step_result.json",
+      "bytes": 282794
+    },
+    {
+      "path": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/Compatibility-system/historical_legacy_source.log",
+      "bytes": 1464
+    },
+    {
+      "path": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/Compatibility-system/native_pair_status.json",
+      "bytes": 172
+    },
+    {
+      "path": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/Compatibility-system/pair_v2/aten_reuse_review.json",
+      "bytes": 5463
+    },
+    {
+      "path": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/Compatibility-system/pair_v2/received_events.json",
+      "bytes": 4747
+    },
+    {
+      "path": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/Compatibility-system/pair_v2/expected_npu.json",
+      "bytes": 3226
+    },
+    {
+      "path": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/Compatibility-system/pair_v2/npu.log",
+      "bytes": 46285
+    },
+    {
+      "path": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/Compatibility-system/pair_v2/aten_reuse_intake.json",
+      "bytes": 3983
+    },
+    {
+      "path": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/Compatibility-system/pair_v2/frozen_pair_manifest.json",
+      "bytes": 25559
+    },
+    {
+      "path": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/Compatibility-system/pair_v2/README.md",
+      "bytes": 3280
+    },
+    {
+      "path": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/Compatibility-system/pair_v2/a100_status.json",
+      "bytes": 25753
+    },
+    {
+      "path": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/Compatibility-system/pair_v2/aten_reuse_review.md",
+      "bytes": 4893
+    },
+    {
+      "path": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/Compatibility-system/pair_v2/a100_receipt.log",
+      "bytes": 8817
+    },
+    {
+      "path": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/Compatibility-system/pair_v2/status.json",
+      "bytes": 1330
+    },
+    {
+      "path": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/Compatibility-system/pair_v2/npu_summary.json",
+      "bytes": 19077
+    },
+    {
+      "path": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/Compatibility-system/pair_v2/a100_blocked_receipt.log",
+      "bytes": 114
+    },
+    {
+      "path": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/Compatibility-system/revision/host_contract.json",
+      "bytes": 3658
+    },
+    {
+      "path": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/Compatibility-system/revision/received_events.json",
+      "bytes": 6939
+    },
+    {
+      "path": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/Compatibility-system/revision/README.md",
+      "bytes": 4534
+    },
+    {
+      "path": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/Compatibility-system/revision/holdout.json",
+      "bytes": 301
+    },
+    {
+      "path": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/Compatibility-system/revision/status.json",
+      "bytes": 2368
+    },
+    {
+      "path": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/Compatibility-system/revision/NativeAct-V2/system_preflight.log",
+      "bytes": 240
+    },
+    {
+      "path": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/Compatibility-system/revision/NativeAct-V2/sequence_followup.md",
+      "bytes": 4461
+    },
+    {
+      "path": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/Compatibility-system/revision/NativeAct-V2/system_result.json",
+      "bytes": 296612
+    },
+    {
+      "path": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/Compatibility-system/revision/NativeAct-V2/four_way.json",
+      "bytes": 46091
+    },
+    {
+      "path": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/Compatibility-system/revision/NativeAct-V2/intake.json",
+      "bytes": 9793
+    },
+    {
+      "path": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/Compatibility-system/revision/NativeAct-V2/pair_host_exact.log",
+      "bytes": 44811
+    },
+    {
+      "path": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/Compatibility-system/revision/NativeAct-V2/system.log",
+      "bytes": 249645
+    },
+    {
+      "path": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/Compatibility-system/revision/NativeAct-V2/pair.log",
+      "bytes": 45882
+    },
+    {
+      "path": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/Compatibility-system/revision/NativeAct-V2/qrun_request.json",
+      "bytes": 2285
+    },
+    {
+      "path": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/Compatibility-system/revision/NativeAct-V2/qrun/fifo.log",
+      "bytes": 12543
+    },
+    {
+      "path": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/Compatibility-system/revision/NativeAct-V2/qrun/scores.json",
+      "bytes": 60367
+    },
+    {
+      "path": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/Compatibility-system/revision/NativeAct-V2/qrun/execution.json",
+      "bytes": 1705
+    },
+    {
+      "path": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/Compatibility-system/revision/NativeAct-V2/qrun/freeze.json",
+      "bytes": 1910
+    },
+    {
+      "path": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/Compatibility-system/revision/NativeAct-V2/release/manifest.json",
+      "bytes": 1622
+    },
+    {
+      "path": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/Compatibility-system/revision/NativeAct-V2/sequence_abc/README.md",
+      "bytes": 4421
+    },
+    {
+      "path": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/Compatibility-system/revision/NativeAct-V2/sequence_abc/ticket02/receipt.json",
+      "bytes": 1219
+    },
+    {
+      "path": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/Compatibility-system/revision/NativeAct-V2/sequence_abc/layered/expected.json",
+      "bytes": 4613
+    },
+    {
+      "path": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/Compatibility-system/revision/NativeAct-V2/sequence_abc/layered/cannbot_intake.md",
+      "bytes": 2822
+    },
+    {
+      "path": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/Compatibility-system/revision/NativeAct-V2/sequence_abc/layered/diagnostic_request.md",
+      "bytes": 6948
+    },
+    {
+      "path": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/Compatibility-system/revision/NativeAct-V2/sequence_abc/layered/mse_interval.json",
+      "bytes": 7616
+    },
+    {
+      "path": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/Compatibility-system/revision/NativeAct-V2/sequence_abc/layered/result/summary.json",
+      "bytes": 40442
+    },
+    {
+      "path": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/Compatibility-system/revision/NativeAct-V2/sequence_abc/layered/result/receipt.log",
+      "bytes": 25663
+    },
+    {
+      "path": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/Compatibility-system/revision/NativeAct-V2/sequence_abc/layered/result/decision.md",
+      "bytes": 2927
+    },
+    {
+      "path": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/Compatibility-system/revision/NativeAct-V2/sequence_abc/layered/rna_backward_audit/summary.json",
+      "bytes": 11734
+    },
+    {
+      "path": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/Compatibility-system/revision/NativeAct-V2/sequence_abc/layered/rna_backward_audit/decision.md",
+      "bytes": 4684
+    },
+    {
+      "path": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/Compatibility-system/revision/NativeAct-V2/sequence_abc/layered/rna_npu_result/summary.json",
+      "bytes": 3824
+    },
+    {
+      "path": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/Compatibility-system/revision/NativeAct-V2/sequence_abc/layered/rna_npu_result/fifo.log",
+      "bytes": 3620
+    },
+    {
+      "path": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/Compatibility-system/revision/NativeAct-V2/sequence_abc/layered/rna_npu_result/fifo_retry.log",
+      "bytes": 246744
+    },
+    {
+      "path": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/Compatibility-system/revision/NativeAct-V2/sequence_abc/layered/rna_npu_result/summary_retry.json",
+      "bytes": 299115
+    },
+    {
+      "path": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/Compatibility-system/revision/NativeAct-V2/sequence_abc/layered/rna_npu_result/decision_retry.md",
+      "bytes": 2856
+    },
+    {
+      "path": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/Compatibility-system/revision/NativeAct-V2/sequence_abc/layered/rna_npu_result/decision.md",
+      "bytes": 1395
+    },
+    {
+      "path": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/Compatibility-system/revision/NativeAct-V2/sequence_abc/layered/rna_npu_result/submission/expected.json",
+      "bytes": 4613
+    },
+    {
+      "path": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/Compatibility-system/revision/NativeAct-V2/sequence_abc/layered/rna_full_validation/request.json",
+      "bytes": 2236
+    },
+    {
+      "path": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/Compatibility-system/revision/NativeAct-V2/sequence_abc/layered/rna_full_validation/endpoints_review.json",
+      "bytes": 8929
+    },
+    {
+      "path": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/Compatibility-system/revision/NativeAct-V2/sequence_abc/layered/rna_full_validation/fifo.log",
+      "bytes": 5727
+    },
+    {
+      "path": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/Compatibility-system/revision/NativeAct-V2/sequence_abc/layered/rna_full_validation/result.md",
+      "bytes": 7455
+    },
+    {
+      "path": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/Compatibility-system/revision/NativeAct-V2/sequence_abc/layered/rna_full_validation/receipt_cpu.json",
+      "bytes": 1615
+    },
+    {
+      "path": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/Compatibility-system/revision/NativeAct-V2/sequence_abc/layered/rna_full_validation/metrics_table.md",
+      "bytes": 3148
+    },
+    {
+      "path": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/Compatibility-system/revision/NativeAct-V2/sequence_abc/layered/rna_full_validation/review.json",
+      "bytes": 1481
+    },
+    {
+      "path": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/Compatibility-system/revision/NativeAct-V2/sequence_abc/layered/rna_full_validation/decision.md",
+      "bytes": 3027
+    },
+    {
+      "path": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/Compatibility-system/revision/NativeAct-V2/sequence_abc/layered/rna_full_validation/complete_review.json",
+      "bytes": 37131
+    },
+    {
+      "path": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/Compatibility-system/revision/NativeAct-V2/sequence_abc/layered/rna_full_validation/qrun.log",
+      "bytes": 46825
+    },
+    {
+      "path": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/Compatibility-system/revision/NativeAct-V2/sequence_abc/layered/rna_full_validation/execution.json",
+      "bytes": 682
+    },
+    {
+      "path": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/Compatibility-system/revision/NativeAct-V2/sequence_abc/ticket03/summary.json",
+      "bytes": 2642
+    },
+    {
+      "path": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/Compatibility-system/revision/NativeAct-V2/sequence_abc/ticket03/receipt.log",
+      "bytes": 5786
+    },
+    {
+      "path": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/Compatibility-system/revision/NativeAct-V2/sequence_abc/step0/expected.json",
+      "bytes": 858
+    },
+    {
+      "path": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/Compatibility-system/revision/NativeAct-V2/sequence_abc/step0/diagnostic_request.md",
+      "bytes": 7792
+    },
+    {
+      "path": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/Compatibility-system/revision/NativeAct-V2/sequence_abc/step0/witness_design.json",
+      "bytes": 344
+    },
+    {
+      "path": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/Compatibility-system/revision/NativeAct-V2/sequence_abc/step0/result/summary.json",
+      "bytes": 20364
+    },
+    {
+      "path": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/Compatibility-system/revision/NativeAct-V2/sequence_abc/step0/result/receipt.log",
+      "bytes": 13306
+    },
+    {
+      "path": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/Compatibility-system/revision/NativeAct-V2/sequence_abc/step0/result/decision.md",
+      "bytes": 2648
+    },
+    {
+      "path": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/Compatibility-system/revision/NativeAct-V2/sequence_abc/direct_result/summary.json",
+      "bytes": 15657
+    },
+    {
+      "path": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/Compatibility-system/revision/NativeAct-V2/sequence_abc/direct_result/receipt.log",
+      "bytes": 10698
+    },
+    {
+      "path": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/Compatibility-system/revision/NativeAct-V2/sequence_abc/direct_result/decision.md",
+      "bytes": 1468
+    },
+    {
+      "path": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/Production-mechanism/summary.json",
+      "bytes": 8049
+    },
+    {
+      "path": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/Production-mechanism/handoff.json",
+      "bytes": 564
+    },
+    {
+      "path": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/Production-mechanism/source_manifest.json",
+      "bytes": 1087
+    },
+    {
+      "path": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/Production-mechanism/report.md",
+      "bytes": 4114
+    },
+    {
+      "path": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/Production-mechanism/probe.log",
+      "bytes": 5525
+    },
+    {
+      "path": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/Production-mechanism/source_manifest_fixed.json",
+      "bytes": 1107
+    },
+    {
+      "path": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/Production-mechanism/probe.json",
+      "bytes": 44474
+    },
+    {
+      "path": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/Production-mechanism/validation.json",
+      "bytes": 265
+    },
+    {
+      "path": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/Production-mechanism/decision.md",
+      "bytes": 448
+    },
+    {
+      "path": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/Production-mechanism/failed_entry/source_manifest.json",
+      "bytes": 1087
+    },
+    {
+      "path": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/Production-mechanism/failed_entry/probe.log",
+      "bytes": 4392
+    }
+  ]
+}

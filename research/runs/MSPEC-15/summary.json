@@ -1,0 +1,20 @@
+{
+  "seconds": 0.07140164729207754,
+  "backtest": 26.592999408952892,
+  "peak": 1033901568,
+  "prediction": {
+    "mae": 1.605128762859654e-05,
+    "rms": 2.025652820622908e-05,
+    "max_abs": 0.00010460615158081055
+  },
+  "rank_days": 847,
+  "rank_rows": 6662,
+  "top_days": 8,
+  "top_replacements": 8,
+  "paths": {
+    "holding_records": 827,
+    "holding_members": 234,
+    "orders": 819,
+    "fills": 819
+  }
+}

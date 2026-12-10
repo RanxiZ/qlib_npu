@@ -1,0 +1,26 @@
+{
+  "source_reference": "../gru_phase2/source/qlib/contrib/model/pytorch_alstm_ts.py",
+  "A100_source_sha": "74b554a66203dfb81110b71556ace92d73d8102892ce85bb0fabfc2bf3256362",
+  "NPU_source_sha": "24a7f59fbe7c97e006b06bc9fc3628c3197c30abc2073fdbf076d0435680c897",
+  "verification": "read-only actual NPU source and artifact inventory; matched original A100 methods from hash-authenticated Mac source",
+  "same_methods": [
+    "mse: mean(weight*(pred-label)**2)",
+    "loss_fn: non-NaN label mask",
+    "metric_fn: finite label mask then negative loss_fn",
+    "test_epoch: no_grad, original per-batch loss/metric, numpy mean across batches"
+  ],
+  "valid_loader": "original 800, shuffle=False, drop_last=True",
+  "checkpoint_policy": "fit only deep-copies improved best state in memory; final torch.save best_param once; model restores best state",
+  "archived": [
+    "params.pkl natural best",
+    "pred.pkl test production",
+    "label.pkl test labels",
+    "task/config/dataset",
+    "signal and business products"
+  ],
+  "missing": [
+    "per-epoch checkpoints",
+    "per-epoch validation predictions"
+  ],
+  "decision": "No concrete new validation mechanism with native basis from existing evidence; do not alter MSE, weighting, selection or target epoch. Proceed to authorized B."
+}

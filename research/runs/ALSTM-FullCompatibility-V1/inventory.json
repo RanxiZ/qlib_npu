@@ -1,0 +1,43 @@
+{
+  "status": "LOCAL_EVIDENCE_INVENTORY_NO_NEW_DEVICE_AUTHORIZATION",
+  "base": "MSPEC-07",
+  "next_task": "Audit existing native dispatch and component coupling before minimal discriminator design; no isolated RNA switches.",
+  "components": [
+    {
+      "name": "external Linear/Tanh",
+      "evidence_scope": "A100 P/X archived; cross-device input identity differs"
+    },
+    {
+      "name": "L0 input",
+      "evidence_scope": "controlled forward RNA confirmed; existing HF32 retained; full accumulation UNKNOWN"
+    },
+    {
+      "name": "L1 input",
+      "evidence_scope": "controlled RNA confirmed; train-only full business regresses; not promoted"
+    },
+    {
+      "name": "recurrent projection",
+      "evidence_scope": "V2 retained; ALSTM conversion and reduction applicability UNKNOWN"
+    },
+    {
+      "name": "cell and bias",
+      "evidence_scope": "mature NativeActV2 retained"
+    },
+    {
+      "name": "attention/output",
+      "evidence_scope": "existing route; business error contribution UNKNOWN"
+    },
+    {
+      "name": "Loss/dX/dW",
+      "evidence_scope": "15 valid gradient groups; proxy retained; native G/conversion/accumulation/reduction UNKNOWN"
+    },
+    {
+      "name": "Adam/clipping",
+      "evidence_scope": "original config; two-update history valid"
+    },
+    {
+      "name": "evaluation/prediction",
+      "evidence_scope": "frozen non-RNA scope verified; unresolved model metrics14/14"
+    }
+  ]
+}

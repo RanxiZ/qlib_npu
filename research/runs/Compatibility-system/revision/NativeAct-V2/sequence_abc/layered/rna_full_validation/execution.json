@@ -1,0 +1,23 @@
+{
+  "status": "FINISHED_TAINTED_NUMERICAL_ONLY_NOT_PROMOTED",
+  "authorized_runs": 1,
+  "used_launches": 1,
+  "task_budget_seconds": 900,
+  "remote": "/workspace/alstm_nativeact_v2.GvoSwm/l1_rna_full_20261201",
+  "user_approval": "同意本次独立完整qrun执行方案",
+  "a100_runs": 0,
+  "extra_tensor_readback": false,
+  "fifo_ticket": 124,
+  "recorder": "241086c4cf8a4616b41f96756a4f291a",
+  "queue_wait_seconds": 63.16382115799934,
+  "qrun_seconds": "275.74",
+  "fifo_exit": {
+    "event": "task_exit",
+    "utc": "2026-12-01T07:40:18.275659+00:00",
+    "code": -15,
+    "task_seconds": 275.81459652166814,
+    "tainted": true,
+    "timed_out": false
+  },
+  "retries": 0
+}

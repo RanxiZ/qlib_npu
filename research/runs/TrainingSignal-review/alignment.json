@@ -1,0 +1,4437 @@
+{
+  "reference": {
+    "id": "6a6385578a6b46b69c3ddfed80dcbd58",
+    "epochs": 13,
+    "best_epoch": 2,
+    "seconds": 412.236644414952,
+    "recorded_mse": [
+      [
+        "0.992361",
+        "0.995014"
+      ],
+      [
+        "0.988058",
+        "0.994384"
+      ],
+      [
+        "0.983710",
+        "0.993116"
+      ],
+      [
+        "0.980261",
+        "0.998334"
+      ],
+      [
+        "0.976013",
+        "0.997789"
+      ],
+      [
+        "0.970005",
+        "1.000354"
+      ],
+      [
+        "0.964658",
+        "1.005881"
+      ],
+      [
+        "0.958428",
+        "1.008226"
+      ],
+      [
+        "0.950094",
+        "1.014862"
+      ],
+      [
+        "0.943410",
+        "1.021126"
+      ],
+      [
+        "0.936226",
+        "1.030049"
+      ],
+      [
+        "0.929214",
+        "1.030344"
+      ],
+      [
+        "0.920596",
+        "1.040233"
+      ]
+    ],
+    "source": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/native_seed_20261123/frozen_reference.json"
+  },
+  "priority": "complete train/valid MSE, natural rounds, four signal metrics; business auxiliary",
+  "log_precision": "six decimal per-epoch scores; 7/8 UNKNOWN; unrounded MSE UNKNOWN",
+  "items": [
+    {
+      "name": "MSPEC-07",
+      "id": "d30f002d168c499494bbe4732576049c",
+      "source": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/MSPEC-07/qrun.log",
+      "scope": "seed20261123 complete candidate; initial-state assertions in execution entry",
+      "epochs": 13,
+      "best_epoch": 2,
+      "epochs_match": true,
+      "best_epoch_match": true,
+      "seconds": "346.14",
+      "recorded_mse": [
+        [
+          "0.992361",
+          "0.995013"
+        ],
+        [
+          "0.988057",
+          "0.994384"
+        ],
+        [
+          "0.983710",
+          "0.993116"
+        ],
+        [
+          "0.980262",
+          "0.998336"
+        ],
+        [
+          "0.976013",
+          "0.997791"
+        ],
+        [
+          "0.970005",
+          "1.000354"
+        ],
+        [
+          "0.964658",
+          "1.005879"
+        ],
+        [
+          "0.958426",
+          "1.008226"
+        ],
+        [
+          "0.950089",
+          "1.014863"
+        ],
+        [
+          "0.943404",
+          "1.021126"
+        ],
+        [
+          "0.936217",
+          "1.030065"
+        ],
+        [
+          "0.929207",
+          "1.030341"
+        ],
+        [
+          "0.920594",
+          "1.040191"
+        ]
+      ],
+      "unrounded_mse": "UNKNOWN: original scalar logs unavailable beyond recorded digits",
+      "signals": {
+        "IC": {
+          "raw": "0.04180972834529634",
+          "reference": "0.04180606584538365",
+          "signed": "0.00000366249991269",
+          "absolute": "0.00000366249991269",
+          "distance4": "0",
+          "passed": {
+            "4": true,
+            "5": true,
+            "6": false,
+            "7": false,
+            "8": false
+          }
+        },
+        "ICIR": {
+          "raw": "0.32277822281099633",
+          "reference": "0.3227357231726083",
+          "signed": "0.00004249963838803",
+          "absolute": "0.00004249963838803",
+          "distance4": "0.00002822281099633",
+          "passed": {
+            "4": false,
+            "5": false,
+            "6": false,
+            "7": false,
+            "8": false
+          }
+        },
+        "Rank IC": {
+          "raw": "0.05109445018442835",
+          "reference": "0.05109123076346863",
+          "signed": "0.00000321942095972",
+          "absolute": "0.00000321942095972",
+          "distance4": "0",
+          "passed": {
+            "4": true,
+            "5": true,
+            "6": false,
+            "7": false,
+            "8": false
+          }
+        },
+        "Rank ICIR": {
+          "raw": "0.4171484176835352",
+          "reference": "0.4171107223356375",
+          "signed": "0.0000376953478977",
+          "absolute": "0.0000376953478977",
+          "distance4": "0",
+          "passed": {
+            "4": true,
+            "5": false,
+            "6": false,
+            "7": false,
+            "8": false
+          }
+        }
+      },
+      "signal_counts": [
+        3,
+        2,
+        0,
+        0,
+        0
+      ],
+      "mse_vs_A0": {
+        "train": {
+          "recorded_pass_counts": {
+            "4": 13,
+            "5": 10,
+            "6": 5,
+            "7": null,
+            "8": null
+          },
+          "signed_errors": [
+            "0.000000",
+            "-0.000001",
+            "0.000000",
+            "0.000001",
+            "0.000000",
+            "0.000000",
+            "0.000000",
+            "-0.000002",
+            "-0.000005",
+            "-0.000006",
+            "-0.000009",
+            "-0.000007",
+            "-0.000002"
+          ],
+          "max_absolute": "0.000009",
+          "scope": "recorded six-decimal values only; seven/eight UNKNOWN; unrounded UNKNOWN",
+          "interval_counts_4_8": [
+            {
+              "passed": 13,
+              "failed": 0,
+              "unknown": 0
+            },
+            {
+              "passed": 9,
+              "failed": 3,
+              "unknown": 1
+            },
+            {
+              "passed": 2,
+              "failed": 6,
+              "unknown": 5
+            },
+            null,
+            null
+          ]
+        },
+        "valid": {
+          "recorded_pass_counts": {
+            "4": 12,
+            "5": 10,
+            "6": 5,
+            "7": null,
+            "8": null
+          },
+          "signed_errors": [
+            "-0.000001",
+            "0.000000",
+            "0.000000",
+            "0.000002",
+            "0.000002",
+            "0.000000",
+            "-0.000002",
+            "0.000000",
+            "0.000001",
+            "0.000000",
+            "0.000016",
+            "-0.000003",
+            "-0.000042"
+          ],
+          "max_absolute": "0.000042",
+          "scope": "recorded six-decimal values only; seven/eight UNKNOWN; unrounded UNKNOWN",
+          "interval_counts_4_8": [
+            {
+              "passed": 12,
+              "failed": 1,
+              "unknown": 0
+            },
+            {
+              "passed": 10,
+              "failed": 3,
+              "unknown": 0
+            },
+            {
+              "passed": 5,
+              "failed": 4,
+              "unknown": 4
+            },
+            null,
+            null
+          ]
+        }
+      },
+      "mse_vs_MSPEC07_recorded": {
+        "train": {
+          "counts_4_6": [
+            13,
+            13,
+            13
+          ],
+          "max_absolute": "0.000000",
+          "signed_errors": [
+            "0.000000",
+            "0.000000",
+            "0.000000",
+            "0.000000",
+            "0.000000",
+            "0.000000",
+            "0.000000",
+            "0.000000",
+            "0.000000",
+            "0.000000",
+            "0.000000",
+            "0.000000",
+            "0.000000"
+          ],
+          "scope": "NPU-to-NPU comparison, not A0 alignment",
+          "interval_counts_4_8": [
+            {
+              "passed": 13,
+              "failed": 0,
+              "unknown": 0
+            },
+            {
+              "passed": 12,
+              "failed": 0,
+              "unknown": 1
+            },
+            {
+              "passed": 6,
+              "failed": 0,
+              "unknown": 7
+            },
+            null,
+            null
+          ],
+          "true_error_upper_bound": "0.000001"
+        },
+        "valid": {
+          "counts_4_6": [
+            13,
+            13,
+            13
+          ],
+          "max_absolute": "0.000000",
+          "signed_errors": [
+            "0.000000",
+            "0.000000",
+            "0.000000",
+            "0.000000",
+            "0.000000",
+            "0.000000",
+            "0.000000",
+            "0.000000",
+            "0.000000",
+            "0.000000",
+            "0.000000",
+            "0.000000",
+            "0.000000"
+          ],
+          "scope": "NPU-to-NPU comparison, not A0 alignment",
+          "interval_counts_4_8": [
+            {
+              "passed": 13,
+              "failed": 0,
+              "unknown": 0
+            },
+            {
+              "passed": 12,
+              "failed": 0,
+              "unknown": 1
+            },
+            {
+              "passed": 6,
+              "failed": 0,
+              "unknown": 7
+            },
+            null,
+            null
+          ],
+          "true_error_upper_bound": "0.000001"
+        }
+      },
+      "phase1_confirmed": false
+    },
+    {
+      "name": "MSPEC-09",
+      "id": "0b49d27c6d134be18f333d06571d9a85",
+      "source": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/MSPEC-09/qrun.log",
+      "scope": "seed20261123 complete candidate; initial-state assertions in execution entry",
+      "epochs": 13,
+      "best_epoch": 2,
+      "epochs_match": true,
+      "best_epoch_match": true,
+      "seconds": "352.68",
+      "recorded_mse": [
+        [
+          "0.992361",
+          "0.995014"
+        ],
+        [
+          "0.988058",
+          "0.994383"
+        ],
+        [
+          "0.983709",
+          "0.993116"
+        ],
+        [
+          "0.980262",
+          "0.998335"
+        ],
+        [
+          "0.976012",
+          "0.997790"
+        ],
+        [
+          "0.970004",
+          "1.000350"
+        ],
+        [
+          "0.964657",
+          "1.005879"
+        ],
+        [
+          "0.958426",
+          "1.008223"
+        ],
+        [
+          "0.950087",
+          "1.014869"
+        ],
+        [
+          "0.943402",
+          "1.021124"
+        ],
+        [
+          "0.936216",
+          "1.030068"
+        ],
+        [
+          "0.929204",
+          "1.030345"
+        ],
+        [
+          "0.920586",
+          "1.040192"
+        ]
+      ],
+      "unrounded_mse": "UNKNOWN: original scalar logs unavailable beyond recorded digits",
+      "signals": {
+        "IC": {
+          "raw": "0.041810786731013946",
+          "reference": "0.04180606584538365",
+          "signed": "0.000004720885630296",
+          "absolute": "0.000004720885630296",
+          "distance4": "0",
+          "passed": {
+            "4": true,
+            "5": true,
+            "6": false,
+            "7": false,
+            "8": false
+          }
+        },
+        "ICIR": {
+          "raw": "0.3227817275153155",
+          "reference": "0.3227357231726083",
+          "signed": "0.0000460043427072",
+          "absolute": "0.0000460043427072",
+          "distance4": "0.0000317275153155",
+          "passed": {
+            "4": false,
+            "5": false,
+            "6": false,
+            "7": false,
+            "8": false
+          }
+        },
+        "Rank IC": {
+          "raw": "0.05109628759525362",
+          "reference": "0.05109123076346863",
+          "signed": "0.00000505683178499",
+          "absolute": "0.00000505683178499",
+          "distance4": "0",
+          "passed": {
+            "4": true,
+            "5": false,
+            "6": false,
+            "7": false,
+            "8": false
+          }
+        },
+        "Rank ICIR": {
+          "raw": "0.4171757702422737",
+          "reference": "0.4171107223356375",
+          "signed": "0.0000650479066362",
+          "absolute": "0.0000650479066362",
+          "distance4": "0.0000257702422737",
+          "passed": {
+            "4": false,
+            "5": false,
+            "6": false,
+            "7": false,
+            "8": false
+          }
+        }
+      },
+      "signal_counts": [
+        2,
+        1,
+        0,
+        0,
+        0
+      ],
+      "mse_vs_A0": {
+        "train": {
+          "recorded_pass_counts": {
+            "4": 13,
+            "5": 9,
+            "6": 2,
+            "7": null,
+            "8": null
+          },
+          "signed_errors": [
+            "0.000000",
+            "0.000000",
+            "-0.000001",
+            "0.000001",
+            "-0.000001",
+            "-0.000001",
+            "-0.000001",
+            "-0.000002",
+            "-0.000007",
+            "-0.000008",
+            "-0.000010",
+            "-0.000010",
+            "-0.000010"
+          ],
+          "max_absolute": "0.000010",
+          "scope": "recorded six-decimal values only; seven/eight UNKNOWN; unrounded UNKNOWN",
+          "interval_counts_4_8": [
+            {
+              "passed": 13,
+              "failed": 0,
+              "unknown": 0
+            },
+            {
+              "passed": 8,
+              "failed": 4,
+              "unknown": 1
+            },
+            {
+              "passed": 1,
+              "failed": 6,
+              "unknown": 6
+            },
+            null,
+            null
+          ]
+        },
+        "valid": {
+          "recorded_pass_counts": {
+            "4": 12,
+            "5": 7,
+            "6": 2,
+            "7": null,
+            "8": null
+          },
+          "signed_errors": [
+            "0.000000",
+            "-0.000001",
+            "0.000000",
+            "0.000001",
+            "0.000001",
+            "-0.000004",
+            "-0.000002",
+            "-0.000003",
+            "0.000007",
+            "-0.000002",
+            "0.000019",
+            "0.000001",
+            "-0.000041"
+          ],
+          "max_absolute": "0.000041",
+          "scope": "recorded six-decimal values only; seven/eight UNKNOWN; unrounded UNKNOWN",
+          "interval_counts_4_8": [
+            {
+              "passed": 11,
+              "failed": 1,
+              "unknown": 1
+            },
+            {
+              "passed": 6,
+              "failed": 5,
+              "unknown": 2
+            },
+            {
+              "passed": 2,
+              "failed": 6,
+              "unknown": 5
+            },
+            null,
+            null
+          ]
+        }
+      },
+      "mse_vs_MSPEC07_recorded": {
+        "train": {
+          "counts_4_6": [
+            13,
+            12,
+            3
+          ],
+          "max_absolute": "0.000008",
+          "signed_errors": [
+            "0.000000",
+            "0.000001",
+            "-0.000001",
+            "0.000000",
+            "-0.000001",
+            "-0.000001",
+            "-0.000001",
+            "0.000000",
+            "-0.000002",
+            "-0.000002",
+            "-0.000001",
+            "-0.000003",
+            "-0.000008"
+          ],
+          "scope": "NPU-to-NPU comparison, not A0 alignment",
+          "interval_counts_4_8": [
+            {
+              "passed": 13,
+              "failed": 0,
+              "unknown": 0
+            },
+            {
+              "passed": 11,
+              "failed": 1,
+              "unknown": 1
+            },
+            {
+              "passed": 2,
+              "failed": 3,
+              "unknown": 8
+            },
+            null,
+            null
+          ],
+          "true_error_upper_bound": "0.000009"
+        },
+        "valid": {
+          "counts_4_6": [
+            13,
+            9,
+            2
+          ],
+          "max_absolute": "0.000006",
+          "signed_errors": [
+            "0.000001",
+            "-0.000001",
+            "0.000000",
+            "-0.000001",
+            "-0.000001",
+            "-0.000004",
+            "0.000000",
+            "-0.000003",
+            "0.000006",
+            "-0.000002",
+            "0.000003",
+            "0.000004",
+            "0.000001"
+          ],
+          "scope": "NPU-to-NPU comparison, not A0 alignment",
+          "interval_counts_4_8": [
+            {
+              "passed": 12,
+              "failed": 0,
+              "unknown": 1
+            },
+            {
+              "passed": 7,
+              "failed": 3,
+              "unknown": 3
+            },
+            {
+              "passed": 1,
+              "failed": 6,
+              "unknown": 6
+            },
+            null,
+            null
+          ],
+          "true_error_upper_bound": "0.000007"
+        }
+      },
+      "phase1_confirmed": false
+    },
+    {
+      "name": "MSPEC-16",
+      "id": "61a079632b7549589e8d9fea0f266c42",
+      "source": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/MSPEC-16/qrun.log",
+      "scope": "seed20261123 complete candidate; initial-state assertions in execution entry",
+      "epochs": 13,
+      "best_epoch": 2,
+      "epochs_match": true,
+      "best_epoch_match": true,
+      "seconds": "441.70",
+      "recorded_mse": [
+        [
+          "0.992361",
+          "0.995013"
+        ],
+        [
+          "0.988058",
+          "0.994384"
+        ],
+        [
+          "0.983709",
+          "0.993116"
+        ],
+        [
+          "0.980262",
+          "0.998335"
+        ],
+        [
+          "0.976013",
+          "0.997791"
+        ],
+        [
+          "0.970005",
+          "1.000353"
+        ],
+        [
+          "0.964657",
+          "1.005881"
+        ],
+        [
+          "0.958428",
+          "1.008226"
+        ],
+        [
+          "0.950088",
+          "1.014868"
+        ],
+        [
+          "0.943405",
+          "1.021130"
+        ],
+        [
+          "0.936218",
+          "1.030069"
+        ],
+        [
+          "0.929208",
+          "1.030339"
+        ],
+        [
+          "0.920591",
+          "1.040205"
+        ]
+      ],
+      "unrounded_mse": "UNKNOWN: original scalar logs unavailable beyond recorded digits",
+      "signals": {
+        "IC": {
+          "raw": "0.04181003582098781",
+          "reference": "0.04180606584538365",
+          "signed": "0.00000396997560416",
+          "absolute": "0.00000396997560416",
+          "distance4": "0",
+          "passed": {
+            "4": true,
+            "5": true,
+            "6": false,
+            "7": false,
+            "8": false
+          }
+        },
+        "ICIR": {
+          "raw": "0.32277783128585325",
+          "reference": "0.3227357231726083",
+          "signed": "0.00004210811324495",
+          "absolute": "0.00004210811324495",
+          "distance4": "0.00002783128585325",
+          "passed": {
+            "4": false,
+            "5": false,
+            "6": false,
+            "7": false,
+            "8": false
+          }
+        },
+        "Rank IC": {
+          "raw": "0.05110299135727871",
+          "reference": "0.05109123076346863",
+          "signed": "0.00001176059381008",
+          "absolute": "0.00001176059381008",
+          "distance4": "0",
+          "passed": {
+            "4": true,
+            "5": false,
+            "6": false,
+            "7": false,
+            "8": false
+          }
+        },
+        "Rank ICIR": {
+          "raw": "0.4172058691213049",
+          "reference": "0.4171107223356375",
+          "signed": "0.0000951467856674",
+          "absolute": "0.0000951467856674",
+          "distance4": "0.0000558691213049",
+          "passed": {
+            "4": false,
+            "5": false,
+            "6": false,
+            "7": false,
+            "8": false
+          }
+        }
+      },
+      "signal_counts": [
+        2,
+        1,
+        0,
+        0,
+        0
+      ],
+      "mse_vs_A0": {
+        "train": {
+          "recorded_pass_counts": {
+            "4": 13,
+            "5": 10,
+            "6": 5,
+            "7": null,
+            "8": null
+          },
+          "signed_errors": [
+            "0.000000",
+            "0.000000",
+            "-0.000001",
+            "0.000001",
+            "0.000000",
+            "0.000000",
+            "-0.000001",
+            "0.000000",
+            "-0.000006",
+            "-0.000005",
+            "-0.000008",
+            "-0.000006",
+            "-0.000005"
+          ],
+          "max_absolute": "0.000008",
+          "scope": "recorded six-decimal values only; seven/eight UNKNOWN; unrounded UNKNOWN",
+          "interval_counts_4_8": [
+            {
+              "passed": 13,
+              "failed": 0,
+              "unknown": 0
+            },
+            {
+              "passed": 9,
+              "failed": 2,
+              "unknown": 2
+            },
+            {
+              "passed": 2,
+              "failed": 5,
+              "unknown": 6
+            },
+            null,
+            null
+          ]
+        },
+        "valid": {
+          "recorded_pass_counts": {
+            "4": 12,
+            "5": 9,
+            "6": 4,
+            "7": null,
+            "8": null
+          },
+          "signed_errors": [
+            "-0.000001",
+            "0.000000",
+            "0.000000",
+            "0.000001",
+            "0.000002",
+            "-0.000001",
+            "0.000000",
+            "0.000000",
+            "0.000006",
+            "0.000004",
+            "0.000020",
+            "-0.000005",
+            "-0.000028"
+          ],
+          "max_absolute": "0.000028",
+          "scope": "recorded six-decimal values only; seven/eight UNKNOWN; unrounded UNKNOWN",
+          "interval_counts_4_8": [
+            {
+              "passed": 12,
+              "failed": 1,
+              "unknown": 0
+            },
+            {
+              "passed": 9,
+              "failed": 3,
+              "unknown": 1
+            },
+            {
+              "passed": 3,
+              "failed": 5,
+              "unknown": 5
+            },
+            null,
+            null
+          ]
+        }
+      },
+      "mse_vs_MSPEC07_recorded": {
+        "train": {
+          "counts_4_6": [
+            13,
+            13,
+            4
+          ],
+          "max_absolute": "0.000003",
+          "signed_errors": [
+            "0.000000",
+            "0.000001",
+            "-0.000001",
+            "0.000000",
+            "0.000000",
+            "0.000000",
+            "-0.000001",
+            "0.000002",
+            "-0.000001",
+            "0.000001",
+            "0.000001",
+            "0.000001",
+            "-0.000003"
+          ],
+          "scope": "NPU-to-NPU comparison, not A0 alignment",
+          "interval_counts_4_8": [
+            {
+              "passed": 13,
+              "failed": 0,
+              "unknown": 0
+            },
+            {
+              "passed": 11,
+              "failed": 0,
+              "unknown": 2
+            },
+            {
+              "passed": 1,
+              "failed": 2,
+              "unknown": 10
+            },
+            null,
+            null
+          ],
+          "true_error_upper_bound": "0.000004"
+        },
+        "valid": {
+          "counts_4_6": [
+            13,
+            10,
+            5
+          ],
+          "max_absolute": "0.000014",
+          "signed_errors": [
+            "0.000000",
+            "0.000000",
+            "0.000000",
+            "-0.000001",
+            "0.000000",
+            "-0.000001",
+            "0.000002",
+            "0.000000",
+            "0.000005",
+            "0.000004",
+            "0.000004",
+            "-0.000002",
+            "0.000014"
+          ],
+          "scope": "NPU-to-NPU comparison, not A0 alignment",
+          "interval_counts_4_8": [
+            {
+              "passed": 13,
+              "failed": 0,
+              "unknown": 0
+            },
+            {
+              "passed": 9,
+              "failed": 2,
+              "unknown": 2
+            },
+            {
+              "passed": 3,
+              "failed": 4,
+              "unknown": 6
+            },
+            null,
+            null
+          ],
+          "true_error_upper_bound": "0.000015"
+        }
+      },
+      "phase1_confirmed": false
+    },
+    {
+      "name": "MSPEC-17",
+      "id": "faea432e855a486fa991156a6f62f0af",
+      "source": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/MSPEC-17/qrun.log",
+      "scope": "seed20261123 complete candidate; initial-state assertions in execution entry",
+      "epochs": 13,
+      "best_epoch": 2,
+      "epochs_match": true,
+      "best_epoch_match": true,
+      "seconds": "413.74",
+      "recorded_mse": [
+        [
+          "0.992361",
+          "0.995013"
+        ],
+        [
+          "0.988058",
+          "0.994383"
+        ],
+        [
+          "0.983710",
+          "0.993116"
+        ],
+        [
+          "0.980262",
+          "0.998335"
+        ],
+        [
+          "0.976013",
+          "0.997791"
+        ],
+        [
+          "0.970005",
+          "1.000354"
+        ],
+        [
+          "0.964658",
+          "1.005879"
+        ],
+        [
+          "0.958426",
+          "1.008226"
+        ],
+        [
+          "0.950089",
+          "1.014864"
+        ],
+        [
+          "0.943404",
+          "1.021125"
+        ],
+        [
+          "0.936219",
+          "1.030069"
+        ],
+        [
+          "0.929208",
+          "1.030343"
+        ],
+        [
+          "0.920593",
+          "1.040191"
+        ]
+      ],
+      "unrounded_mse": "UNKNOWN: original scalar logs unavailable beyond recorded digits",
+      "signals": {
+        "IC": {
+          "raw": "0.041810317141903565",
+          "reference": "0.04180606584538365",
+          "signed": "0.000004251296519915",
+          "absolute": "0.000004251296519915",
+          "distance4": "0",
+          "passed": {
+            "4": true,
+            "5": true,
+            "6": false,
+            "7": false,
+            "8": false
+          }
+        },
+        "ICIR": {
+          "raw": "0.3227831871067816",
+          "reference": "0.3227357231726083",
+          "signed": "0.0000474639341733",
+          "absolute": "0.0000474639341733",
+          "distance4": "0.0000331871067816",
+          "passed": {
+            "4": false,
+            "5": false,
+            "6": false,
+            "7": false,
+            "8": false
+          }
+        },
+        "Rank IC": {
+          "raw": "0.05109926538735294",
+          "reference": "0.05109123076346863",
+          "signed": "0.00000803462388431",
+          "absolute": "0.00000803462388431",
+          "distance4": "0",
+          "passed": {
+            "4": true,
+            "5": false,
+            "6": false,
+            "7": false,
+            "8": false
+          }
+        },
+        "Rank ICIR": {
+          "raw": "0.41718125926094624",
+          "reference": "0.4171107223356375",
+          "signed": "0.00007053692530874",
+          "absolute": "0.00007053692530874",
+          "distance4": "0.00003125926094624",
+          "passed": {
+            "4": false,
+            "5": false,
+            "6": false,
+            "7": false,
+            "8": false
+          }
+        }
+      },
+      "signal_counts": [
+        2,
+        1,
+        0,
+        0,
+        0
+      ],
+      "mse_vs_A0": {
+        "train": {
+          "recorded_pass_counts": {
+            "4": 13,
+            "5": 10,
+            "6": 6,
+            "7": null,
+            "8": null
+          },
+          "signed_errors": [
+            "0.000000",
+            "0.000000",
+            "0.000000",
+            "0.000001",
+            "0.000000",
+            "0.000000",
+            "0.000000",
+            "-0.000002",
+            "-0.000005",
+            "-0.000006",
+            "-0.000007",
+            "-0.000006",
+            "-0.000003"
+          ],
+          "max_absolute": "0.000007",
+          "scope": "recorded six-decimal values only; seven/eight UNKNOWN; unrounded UNKNOWN",
+          "interval_counts_4_8": [
+            {
+              "passed": 13,
+              "failed": 0,
+              "unknown": 0
+            },
+            {
+              "passed": 9,
+              "failed": 3,
+              "unknown": 1
+            },
+            {
+              "passed": 3,
+              "failed": 6,
+              "unknown": 4
+            },
+            null,
+            null
+          ]
+        },
+        "valid": {
+          "recorded_pass_counts": {
+            "4": 12,
+            "5": 9,
+            "6": 3,
+            "7": null,
+            "8": null
+          },
+          "signed_errors": [
+            "-0.000001",
+            "-0.000001",
+            "0.000000",
+            "0.000001",
+            "0.000002",
+            "0.000000",
+            "-0.000002",
+            "0.000000",
+            "0.000002",
+            "-0.000001",
+            "0.000020",
+            "-0.000001",
+            "-0.000042"
+          ],
+          "max_absolute": "0.000042",
+          "scope": "recorded six-decimal values only; seven/eight UNKNOWN; unrounded UNKNOWN",
+          "interval_counts_4_8": [
+            {
+              "passed": 12,
+              "failed": 1,
+              "unknown": 0
+            },
+            {
+              "passed": 9,
+              "failed": 2,
+              "unknown": 2
+            },
+            {
+              "passed": 3,
+              "failed": 3,
+              "unknown": 7
+            },
+            null,
+            null
+          ]
+        }
+      },
+      "mse_vs_MSPEC07_recorded": {
+        "train": {
+          "counts_4_6": [
+            13,
+            13,
+            9
+          ],
+          "max_absolute": "0.000002",
+          "signed_errors": [
+            "0.000000",
+            "0.000001",
+            "0.000000",
+            "0.000000",
+            "0.000000",
+            "0.000000",
+            "0.000000",
+            "0.000000",
+            "0.000000",
+            "0.000000",
+            "0.000002",
+            "0.000001",
+            "-0.000001"
+          ],
+          "scope": "NPU-to-NPU comparison, not A0 alignment",
+          "interval_counts_4_8": [
+            {
+              "passed": 13,
+              "failed": 0,
+              "unknown": 0
+            },
+            {
+              "passed": 12,
+              "failed": 0,
+              "unknown": 1
+            },
+            {
+              "passed": 5,
+              "failed": 0,
+              "unknown": 8
+            },
+            null,
+            null
+          ],
+          "true_error_upper_bound": "0.000003"
+        },
+        "valid": {
+          "counts_4_6": [
+            13,
+            11,
+            7
+          ],
+          "max_absolute": "0.000004",
+          "signed_errors": [
+            "0.000000",
+            "-0.000001",
+            "0.000000",
+            "-0.000001",
+            "0.000000",
+            "0.000000",
+            "0.000000",
+            "0.000000",
+            "0.000001",
+            "-0.000001",
+            "0.000004",
+            "0.000002",
+            "0.000000"
+          ],
+          "scope": "NPU-to-NPU comparison, not A0 alignment",
+          "interval_counts_4_8": [
+            {
+              "passed": 13,
+              "failed": 0,
+              "unknown": 0
+            },
+            {
+              "passed": 10,
+              "failed": 0,
+              "unknown": 3
+            },
+            {
+              "passed": 3,
+              "failed": 1,
+              "unknown": 9
+            },
+            null,
+            null
+          ],
+          "true_error_upper_bound": "0.000005"
+        }
+      },
+      "phase1_confirmed": false
+    },
+    {
+      "name": "TSPEC-02",
+      "id": "d8074b8ef4a445558c30008cf023665d",
+      "source": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/TSPEC-02/qrun.log",
+      "scope": "seed20261123 complete candidate; initial-state assertions in execution entry",
+      "epochs": 13,
+      "best_epoch": 2,
+      "epochs_match": true,
+      "best_epoch_match": true,
+      "seconds": "326.32",
+      "recorded_mse": [
+        [
+          "0.992361",
+          "0.995014"
+        ],
+        [
+          "0.988058",
+          "0.994383"
+        ],
+        [
+          "0.983709",
+          "0.993116"
+        ],
+        [
+          "0.980262",
+          "0.998335"
+        ],
+        [
+          "0.976012",
+          "0.997790"
+        ],
+        [
+          "0.970004",
+          "1.000350"
+        ],
+        [
+          "0.964657",
+          "1.005879"
+        ],
+        [
+          "0.958426",
+          "1.008223"
+        ],
+        [
+          "0.950087",
+          "1.014869"
+        ],
+        [
+          "0.943402",
+          "1.021124"
+        ],
+        [
+          "0.936216",
+          "1.030068"
+        ],
+        [
+          "0.929204",
+          "1.030345"
+        ],
+        [
+          "0.920586",
+          "1.040192"
+        ]
+      ],
+      "unrounded_mse": "UNKNOWN: original scalar logs unavailable beyond recorded digits",
+      "signals": {
+        "IC": {
+          "raw": "0.04181046796149951",
+          "reference": "0.04180606584538365",
+          "signed": "0.00000440211611586",
+          "absolute": "0.00000440211611586",
+          "distance4": "0",
+          "passed": {
+            "4": true,
+            "5": true,
+            "6": false,
+            "7": false,
+            "8": false
+          }
+        },
+        "ICIR": {
+          "raw": "0.32277973636516916",
+          "reference": "0.3227357231726083",
+          "signed": "0.00004401319256086",
+          "absolute": "0.00004401319256086",
+          "distance4": "0.00002973636516916",
+          "passed": {
+            "4": false,
+            "5": false,
+            "6": false,
+            "7": false,
+            "8": false
+          }
+        },
+        "Rank IC": {
+          "raw": "0.05109636114409828",
+          "reference": "0.05109123076346863",
+          "signed": "0.00000513038062965",
+          "absolute": "0.00000513038062965",
+          "distance4": "0",
+          "passed": {
+            "4": true,
+            "5": false,
+            "6": false,
+            "7": false,
+            "8": false
+          }
+        },
+        "Rank ICIR": {
+          "raw": "0.417176753552185",
+          "reference": "0.4171107223356375",
+          "signed": "0.0000660312165475",
+          "absolute": "0.0000660312165475",
+          "distance4": "0.000026753552185",
+          "passed": {
+            "4": false,
+            "5": false,
+            "6": false,
+            "7": false,
+            "8": false
+          }
+        }
+      },
+      "signal_counts": [
+        2,
+        1,
+        0,
+        0,
+        0
+      ],
+      "mse_vs_A0": {
+        "train": {
+          "recorded_pass_counts": {
+            "4": 13,
+            "5": 9,
+            "6": 2,
+            "7": null,
+            "8": null
+          },
+          "signed_errors": [
+            "0.000000",
+            "0.000000",
+            "-0.000001",
+            "0.000001",
+            "-0.000001",
+            "-0.000001",
+            "-0.000001",
+            "-0.000002",
+            "-0.000007",
+            "-0.000008",
+            "-0.000010",
+            "-0.000010",
+            "-0.000010"
+          ],
+          "max_absolute": "0.000010",
+          "scope": "recorded six-decimal values only; seven/eight UNKNOWN; unrounded UNKNOWN",
+          "interval_counts_4_8": [
+            {
+              "passed": 13,
+              "failed": 0,
+              "unknown": 0
+            },
+            {
+              "passed": 8,
+              "failed": 4,
+              "unknown": 1
+            },
+            {
+              "passed": 1,
+              "failed": 6,
+              "unknown": 6
+            },
+            null,
+            null
+          ]
+        },
+        "valid": {
+          "recorded_pass_counts": {
+            "4": 12,
+            "5": 7,
+            "6": 2,
+            "7": null,
+            "8": null
+          },
+          "signed_errors": [
+            "0.000000",
+            "-0.000001",
+            "0.000000",
+            "0.000001",
+            "0.000001",
+            "-0.000004",
+            "-0.000002",
+            "-0.000003",
+            "0.000007",
+            "-0.000002",
+            "0.000019",
+            "0.000001",
+            "-0.000041"
+          ],
+          "max_absolute": "0.000041",
+          "scope": "recorded six-decimal values only; seven/eight UNKNOWN; unrounded UNKNOWN",
+          "interval_counts_4_8": [
+            {
+              "passed": 11,
+              "failed": 1,
+              "unknown": 1
+            },
+            {
+              "passed": 6,
+              "failed": 5,
+              "unknown": 2
+            },
+            {
+              "passed": 2,
+              "failed": 6,
+              "unknown": 5
+            },
+            null,
+            null
+          ]
+        }
+      },
+      "mse_vs_MSPEC07_recorded": {
+        "train": {
+          "counts_4_6": [
+            13,
+            12,
+            3
+          ],
+          "max_absolute": "0.000008",
+          "signed_errors": [
+            "0.000000",
+            "0.000001",
+            "-0.000001",
+            "0.000000",
+            "-0.000001",
+            "-0.000001",
+            "-0.000001",
+            "0.000000",
+            "-0.000002",
+            "-0.000002",
+            "-0.000001",
+            "-0.000003",
+            "-0.000008"
+          ],
+          "scope": "NPU-to-NPU comparison, not A0 alignment",
+          "interval_counts_4_8": [
+            {
+              "passed": 13,
+              "failed": 0,
+              "unknown": 0
+            },
+            {
+              "passed": 11,
+              "failed": 1,
+              "unknown": 1
+            },
+            {
+              "passed": 2,
+              "failed": 3,
+              "unknown": 8
+            },
+            null,
+            null
+          ],
+          "true_error_upper_bound": "0.000009"
+        },
+        "valid": {
+          "counts_4_6": [
+            13,
+            9,
+            2
+          ],
+          "max_absolute": "0.000006",
+          "signed_errors": [
+            "0.000001",
+            "-0.000001",
+            "0.000000",
+            "-0.000001",
+            "-0.000001",
+            "-0.000004",
+            "0.000000",
+            "-0.000003",
+            "0.000006",
+            "-0.000002",
+            "0.000003",
+            "0.000004",
+            "0.000001"
+          ],
+          "scope": "NPU-to-NPU comparison, not A0 alignment",
+          "interval_counts_4_8": [
+            {
+              "passed": 12,
+              "failed": 0,
+              "unknown": 1
+            },
+            {
+              "passed": 7,
+              "failed": 3,
+              "unknown": 3
+            },
+            {
+              "passed": 1,
+              "failed": 6,
+              "unknown": 6
+            },
+            null,
+            null
+          ],
+          "true_error_upper_bound": "0.000007"
+        }
+      },
+      "phase1_confirmed": false
+    },
+    {
+      "name": "run10",
+      "id": "f9ec2d85cfc44abea5041e135b0b3165",
+      "source": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/MSPEC-09/receipt.json",
+      "scope": "run10 log extraction archived in MSPEC09 receipt",
+      "epochs": 13,
+      "best_epoch": 2,
+      "epochs_match": true,
+      "best_epoch_match": true,
+      "seconds": 348.07851370517164,
+      "recorded_mse": [
+        [
+          "0.992361",
+          "0.995014"
+        ],
+        [
+          "0.988058",
+          "0.994383"
+        ],
+        [
+          "0.983709",
+          "0.993116"
+        ],
+        [
+          "0.980262",
+          "0.998335"
+        ],
+        [
+          "0.976012",
+          "0.997790"
+        ],
+        [
+          "0.970004",
+          "1.000350"
+        ],
+        [
+          "0.964657",
+          "1.005879"
+        ],
+        [
+          "0.958426",
+          "1.008223"
+        ],
+        [
+          "0.950087",
+          "1.014869"
+        ],
+        [
+          "0.943402",
+          "1.021124"
+        ],
+        [
+          "0.936216",
+          "1.030068"
+        ],
+        [
+          "0.929204",
+          "1.030345"
+        ],
+        [
+          "0.920586",
+          "1.040192"
+        ]
+      ],
+      "unrounded_mse": "UNKNOWN: original scalar logs unavailable beyond recorded digits",
+      "signals": {
+        "IC": {
+          "raw": "0.041810470771296425",
+          "reference": "0.04180606584538365",
+          "signed": "0.000004404925912775",
+          "absolute": "0.000004404925912775",
+          "distance4": "0",
+          "passed": {
+            "4": true,
+            "5": true,
+            "6": false,
+            "7": false,
+            "8": false
+          }
+        },
+        "ICIR": {
+          "raw": "0.32277976711557693",
+          "reference": "0.3227357231726083",
+          "signed": "0.00004404394296863",
+          "absolute": "0.00004404394296863",
+          "distance4": "0.00002976711557693",
+          "passed": {
+            "4": false,
+            "5": false,
+            "6": false,
+            "7": false,
+            "8": false
+          }
+        },
+        "Rank IC": {
+          "raw": "0.051096425251926966",
+          "reference": "0.05109123076346863",
+          "signed": "0.000005194488458336",
+          "absolute": "0.000005194488458336",
+          "distance4": "0",
+          "passed": {
+            "4": true,
+            "5": false,
+            "6": false,
+            "7": false,
+            "8": false
+          }
+        },
+        "Rank ICIR": {
+          "raw": "0.4171769322089922",
+          "reference": "0.4171107223356375",
+          "signed": "0.0000662098733547",
+          "absolute": "0.0000662098733547",
+          "distance4": "0.0000269322089922",
+          "passed": {
+            "4": false,
+            "5": false,
+            "6": false,
+            "7": false,
+            "8": false
+          }
+        }
+      },
+      "signal_counts": [
+        2,
+        1,
+        0,
+        0,
+        0
+      ],
+      "mse_vs_A0": {
+        "train": {
+          "recorded_pass_counts": {
+            "4": 13,
+            "5": 9,
+            "6": 2,
+            "7": null,
+            "8": null
+          },
+          "signed_errors": [
+            "0.000000",
+            "0.000000",
+            "-0.000001",
+            "0.000001",
+            "-0.000001",
+            "-0.000001",
+            "-0.000001",
+            "-0.000002",
+            "-0.000007",
+            "-0.000008",
+            "-0.000010",
+            "-0.000010",
+            "-0.000010"
+          ],
+          "max_absolute": "0.000010",
+          "scope": "recorded six-decimal values only; seven/eight UNKNOWN; unrounded UNKNOWN",
+          "interval_counts_4_8": [
+            {
+              "passed": 13,
+              "failed": 0,
+              "unknown": 0
+            },
+            {
+              "passed": 8,
+              "failed": 4,
+              "unknown": 1
+            },
+            {
+              "passed": 1,
+              "failed": 6,
+              "unknown": 6
+            },
+            null,
+            null
+          ]
+        },
+        "valid": {
+          "recorded_pass_counts": {
+            "4": 12,
+            "5": 7,
+            "6": 2,
+            "7": null,
+            "8": null
+          },
+          "signed_errors": [
+            "0.000000",
+            "-0.000001",
+            "0.000000",
+            "0.000001",
+            "0.000001",
+            "-0.000004",
+            "-0.000002",
+            "-0.000003",
+            "0.000007",
+            "-0.000002",
+            "0.000019",
+            "0.000001",
+            "-0.000041"
+          ],
+          "max_absolute": "0.000041",
+          "scope": "recorded six-decimal values only; seven/eight UNKNOWN; unrounded UNKNOWN",
+          "interval_counts_4_8": [
+            {
+              "passed": 11,
+              "failed": 1,
+              "unknown": 1
+            },
+            {
+              "passed": 6,
+              "failed": 5,
+              "unknown": 2
+            },
+            {
+              "passed": 2,
+              "failed": 6,
+              "unknown": 5
+            },
+            null,
+            null
+          ]
+        }
+      },
+      "mse_vs_MSPEC07_recorded": {
+        "train": {
+          "counts_4_6": [
+            13,
+            12,
+            3
+          ],
+          "max_absolute": "0.000008",
+          "signed_errors": [
+            "0.000000",
+            "0.000001",
+            "-0.000001",
+            "0.000000",
+            "-0.000001",
+            "-0.000001",
+            "-0.000001",
+            "0.000000",
+            "-0.000002",
+            "-0.000002",
+            "-0.000001",
+            "-0.000003",
+            "-0.000008"
+          ],
+          "scope": "NPU-to-NPU comparison, not A0 alignment",
+          "interval_counts_4_8": [
+            {
+              "passed": 13,
+              "failed": 0,
+              "unknown": 0
+            },
+            {
+              "passed": 11,
+              "failed": 1,
+              "unknown": 1
+            },
+            {
+              "passed": 2,
+              "failed": 3,
+              "unknown": 8
+            },
+            null,
+            null
+          ],
+          "true_error_upper_bound": "0.000009"
+        },
+        "valid": {
+          "counts_4_6": [
+            13,
+            9,
+            2
+          ],
+          "max_absolute": "0.000006",
+          "signed_errors": [
+            "0.000001",
+            "-0.000001",
+            "0.000000",
+            "-0.000001",
+            "-0.000001",
+            "-0.000004",
+            "0.000000",
+            "-0.000003",
+            "0.000006",
+            "-0.000002",
+            "0.000003",
+            "0.000004",
+            "0.000001"
+          ],
+          "scope": "NPU-to-NPU comparison, not A0 alignment",
+          "interval_counts_4_8": [
+            {
+              "passed": 12,
+              "failed": 0,
+              "unknown": 1
+            },
+            {
+              "passed": 7,
+              "failed": 3,
+              "unknown": 3
+            },
+            {
+              "passed": 1,
+              "failed": 6,
+              "unknown": 6
+            },
+            null,
+            null
+          ],
+          "true_error_upper_bound": "0.000007"
+        }
+      },
+      "phase1_confirmed": false
+    },
+    {
+      "name": "C-Pilot",
+      "id": "c5607e531b8244688fedc273939e697b",
+      "source": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/C-Pilot/npu.json",
+      "scope": "per-epoch log missing in current Mac archive",
+      "epochs": 13,
+      "best_epoch": 2,
+      "epochs_match": true,
+      "best_epoch_match": true,
+      "seconds": 378.44480274710804,
+      "recorded_mse": null,
+      "unrounded_mse": "UNKNOWN: original scalar logs unavailable beyond recorded digits",
+      "signals": {
+        "IC": {
+          "raw": "0.04181046772609154",
+          "reference": "0.04180606584538365",
+          "signed": "0.00000440188070789",
+          "absolute": "0.00000440188070789",
+          "distance4": "0",
+          "passed": {
+            "4": true,
+            "5": true,
+            "6": false,
+            "7": false,
+            "8": false
+          }
+        },
+        "ICIR": {
+          "raw": "0.3227797275054545",
+          "reference": "0.3227357231726083",
+          "signed": "0.0000440043328462",
+          "absolute": "0.0000440043328462",
+          "distance4": "0.0000297275054545",
+          "passed": {
+            "4": false,
+            "5": false,
+            "6": false,
+            "7": false,
+            "8": false
+          }
+        },
+        "Rank IC": {
+          "raw": "0.0510965889113578",
+          "reference": "0.05109123076346863",
+          "signed": "0.00000535814788917",
+          "absolute": "0.00000535814788917",
+          "distance4": "0",
+          "passed": {
+            "4": true,
+            "5": false,
+            "6": false,
+            "7": false,
+            "8": false
+          }
+        },
+        "Rank ICIR": {
+          "raw": "0.4171777997542542",
+          "reference": "0.4171107223356375",
+          "signed": "0.0000670774186167",
+          "absolute": "0.0000670774186167",
+          "distance4": "0.0000277997542542",
+          "passed": {
+            "4": false,
+            "5": false,
+            "6": false,
+            "7": false,
+            "8": false
+          }
+        }
+      },
+      "signal_counts": [
+        2,
+        1,
+        0,
+        0,
+        0
+      ],
+      "mse_vs_A0": {
+        "train": {
+          "recorded_pass_counts": {
+            "4": null,
+            "5": null,
+            "6": null,
+            "7": null,
+            "8": null
+          },
+          "signed_errors": null,
+          "max_absolute": null,
+          "scope": "A0 per-epoch log absent or candidate log absent; UNKNOWN",
+          "interval_counts_4_8": null
+        },
+        "valid": {
+          "recorded_pass_counts": {
+            "4": null,
+            "5": null,
+            "6": null,
+            "7": null,
+            "8": null
+          },
+          "signed_errors": null,
+          "max_absolute": null,
+          "scope": "A0 per-epoch log absent or candidate log absent; UNKNOWN",
+          "interval_counts_4_8": null
+        }
+      },
+      "mse_vs_MSPEC07_recorded": {},
+      "phase1_confirmed": null
+    },
+    {
+      "name": "candidate01",
+      "id": "9fc597fa27d248889857ed1f6c03a29b",
+      "source": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/candidate01.json",
+      "scope": "per-epoch log missing in current Mac archive",
+      "epochs": 13,
+      "best_epoch": 2,
+      "epochs_match": true,
+      "best_epoch_match": true,
+      "seconds": 349.02970569673926,
+      "recorded_mse": null,
+      "unrounded_mse": "UNKNOWN: original scalar logs unavailable beyond recorded digits",
+      "signals": {
+        "IC": {
+          "raw": "0.04181046844888834",
+          "reference": "0.04180606584538365",
+          "signed": "0.00000440260350469",
+          "absolute": "0.00000440260350469",
+          "distance4": "0",
+          "passed": {
+            "4": true,
+            "5": true,
+            "6": false,
+            "7": false,
+            "8": false
+          }
+        },
+        "ICIR": {
+          "raw": "0.322779735019029",
+          "reference": "0.3227357231726083",
+          "signed": "0.0000440118464207",
+          "absolute": "0.0000440118464207",
+          "distance4": "0.000029735019029",
+          "passed": {
+            "4": false,
+            "5": false,
+            "6": false,
+            "7": false,
+            "8": false
+          }
+        },
+        "Rank IC": {
+          "raw": "0.051096307821789456",
+          "reference": "0.05109123076346863",
+          "signed": "0.000005077058320826",
+          "absolute": "0.000005077058320826",
+          "distance4": "0",
+          "passed": {
+            "4": true,
+            "5": false,
+            "6": false,
+            "7": false,
+            "8": false
+          }
+        },
+        "Rank ICIR": {
+          "raw": "0.41717594185505996",
+          "reference": "0.4171107223356375",
+          "signed": "0.00006521951942246",
+          "absolute": "0.00006521951942246",
+          "distance4": "0.00002594185505996",
+          "passed": {
+            "4": false,
+            "5": false,
+            "6": false,
+            "7": false,
+            "8": false
+          }
+        }
+      },
+      "signal_counts": [
+        2,
+        1,
+        0,
+        0,
+        0
+      ],
+      "mse_vs_A0": {
+        "train": {
+          "recorded_pass_counts": {
+            "4": null,
+            "5": null,
+            "6": null,
+            "7": null,
+            "8": null
+          },
+          "signed_errors": null,
+          "max_absolute": null,
+          "scope": "A0 per-epoch log absent or candidate log absent; UNKNOWN",
+          "interval_counts_4_8": null
+        },
+        "valid": {
+          "recorded_pass_counts": {
+            "4": null,
+            "5": null,
+            "6": null,
+            "7": null,
+            "8": null
+          },
+          "signed_errors": null,
+          "max_absolute": null,
+          "scope": "A0 per-epoch log absent or candidate log absent; UNKNOWN",
+          "interval_counts_4_8": null
+        }
+      },
+      "mse_vs_MSPEC07_recorded": {},
+      "phase1_confirmed": null
+    },
+    {
+      "name": "历史 Alpha158 recorder",
+      "id": "f9ff0bee43f14d369921733d21ce7048",
+      "source": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/native_seed_20261123/scores.json",
+      "scope": "源码和运行身份待补证",
+      "epochs": null,
+      "best_epoch": null,
+      "epochs_match": null,
+      "best_epoch_match": null,
+      "seconds": null,
+      "recorded_mse": null,
+      "unrounded_mse": "UNKNOWN: original scalar logs unavailable beyond recorded digits",
+      "signals": {
+        "IC": {
+          "raw": "0.034813775362943916",
+          "reference": "0.04180606584538365",
+          "signed": "-0.006992290482439734",
+          "absolute": "0.006992290482439734",
+          "distance4": "0.006936224637056084",
+          "passed": {
+            "4": false,
+            "5": false,
+            "6": false,
+            "7": false,
+            "8": false
+          }
+        },
+        "ICIR": {
+          "raw": "0.2761383828428546",
+          "reference": "0.3227357231726083",
+          "signed": "-0.0465973403297537",
+          "absolute": "0.0465973403297537",
+          "distance4": "0.0465116171571454",
+          "passed": {
+            "4": false,
+            "5": false,
+            "6": false,
+            "7": false,
+            "8": false
+          }
+        },
+        "Rank IC": {
+          "raw": "0.04653199593787447",
+          "reference": "0.05109123076346863",
+          "signed": "-0.00455923482559416",
+          "absolute": "0.00455923482559416",
+          "distance4": "0.00451800406212553",
+          "passed": {
+            "4": false,
+            "5": false,
+            "6": false,
+            "7": false,
+            "8": false
+          }
+        },
+        "Rank ICIR": {
+          "raw": "0.3793726447374286",
+          "reference": "0.4171107223356375",
+          "signed": "-0.0377380775982089",
+          "absolute": "0.0377380775982089",
+          "distance4": "0.0376773552625714",
+          "passed": {
+            "4": false,
+            "5": false,
+            "6": false,
+            "7": false,
+            "8": false
+          }
+        }
+      },
+      "signal_counts": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "mse_vs_A0": {
+        "train": {
+          "recorded_pass_counts": {
+            "4": null,
+            "5": null,
+            "6": null,
+            "7": null,
+            "8": null
+          },
+          "signed_errors": null,
+          "max_absolute": null,
+          "scope": "A0 per-epoch log absent or candidate log absent; UNKNOWN",
+          "interval_counts_4_8": null
+        },
+        "valid": {
+          "recorded_pass_counts": {
+            "4": null,
+            "5": null,
+            "6": null,
+            "7": null,
+            "8": null
+          },
+          "signed_errors": null,
+          "max_absolute": null,
+          "scope": "A0 per-epoch log absent or candidate log absent; UNKNOWN",
+          "interval_counts_4_8": null
+        }
+      },
+      "mse_vs_MSPEC07_recorded": {},
+      "phase1_confirmed": null
+    },
+    {
+      "name": "历史 Alpha158 recorder",
+      "id": "b026117b0bb5495aaae8702d40efb3d4",
+      "source": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/native_seed_20261123/scores.json",
+      "scope": "源码和运行身份待补证",
+      "epochs": null,
+      "best_epoch": null,
+      "epochs_match": null,
+      "best_epoch_match": null,
+      "seconds": null,
+      "recorded_mse": null,
+      "unrounded_mse": "UNKNOWN: original scalar logs unavailable beyond recorded digits",
+      "signals": {
+        "IC": {
+          "raw": "0.02947035602746064",
+          "reference": "0.04180606584538365",
+          "signed": "-0.01233570981792301",
+          "absolute": "0.01233570981792301",
+          "distance4": "0.01227964397253936",
+          "passed": {
+            "4": false,
+            "5": false,
+            "6": false,
+            "7": false,
+            "8": false
+          }
+        },
+        "ICIR": {
+          "raw": "0.22415194130373908",
+          "reference": "0.3227357231726083",
+          "signed": "-0.09858378186886922",
+          "absolute": "0.09858378186886922",
+          "distance4": "0.09849805869626092",
+          "passed": {
+            "4": false,
+            "5": false,
+            "6": false,
+            "7": false,
+            "8": false
+          }
+        },
+        "Rank IC": {
+          "raw": "0.04404010867567778",
+          "reference": "0.05109123076346863",
+          "signed": "-0.00705112208779085",
+          "absolute": "0.00705112208779085",
+          "distance4": "0.00700989132432222",
+          "passed": {
+            "4": false,
+            "5": false,
+            "6": false,
+            "7": false,
+            "8": false
+          }
+        },
+        "Rank ICIR": {
+          "raw": "0.35123231471495514",
+          "reference": "0.4171107223356375",
+          "signed": "-0.06587840762068236",
+          "absolute": "0.06587840762068236",
+          "distance4": "0.06581768528504486",
+          "passed": {
+            "4": false,
+            "5": false,
+            "6": false,
+            "7": false,
+            "8": false
+          }
+        }
+      },
+      "signal_counts": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "mse_vs_A0": {
+        "train": {
+          "recorded_pass_counts": {
+            "4": null,
+            "5": null,
+            "6": null,
+            "7": null,
+            "8": null
+          },
+          "signed_errors": null,
+          "max_absolute": null,
+          "scope": "A0 per-epoch log absent or candidate log absent; UNKNOWN",
+          "interval_counts_4_8": null
+        },
+        "valid": {
+          "recorded_pass_counts": {
+            "4": null,
+            "5": null,
+            "6": null,
+            "7": null,
+            "8": null
+          },
+          "signed_errors": null,
+          "max_absolute": null,
+          "scope": "A0 per-epoch log absent or candidate log absent; UNKNOWN",
+          "interval_counts_4_8": null
+        }
+      },
+      "mse_vs_MSPEC07_recorded": {},
+      "phase1_confirmed": null
+    },
+    {
+      "name": "历史 Alpha158 recorder",
+      "id": "0aa53499664b431c9f159b4d2b763ea9",
+      "source": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/native_seed_20261123/scores.json",
+      "scope": "源码和运行身份待补证",
+      "epochs": null,
+      "best_epoch": null,
+      "epochs_match": null,
+      "best_epoch_match": null,
+      "seconds": null,
+      "recorded_mse": null,
+      "unrounded_mse": "UNKNOWN: original scalar logs unavailable beyond recorded digits",
+      "signals": {
+        "IC": {
+          "raw": "0.036050666972773905",
+          "reference": "0.04180606584538365",
+          "signed": "-0.005755398872609745",
+          "absolute": "0.005755398872609745",
+          "distance4": "0.005699333027226095",
+          "passed": {
+            "4": false,
+            "5": false,
+            "6": false,
+            "7": false,
+            "8": false
+          }
+        },
+        "ICIR": {
+          "raw": "0.28600817360162645",
+          "reference": "0.3227357231726083",
+          "signed": "-0.03672754957098185",
+          "absolute": "0.03672754957098185",
+          "distance4": "0.03664182639837355",
+          "passed": {
+            "4": false,
+            "5": false,
+            "6": false,
+            "7": false,
+            "8": false
+          }
+        },
+        "Rank IC": {
+          "raw": "0.04532175322474666",
+          "reference": "0.05109123076346863",
+          "signed": "-0.00576947753872197",
+          "absolute": "0.00576947753872197",
+          "distance4": "0.00572824677525334",
+          "passed": {
+            "4": false,
+            "5": false,
+            "6": false,
+            "7": false,
+            "8": false
+          }
+        },
+        "Rank ICIR": {
+          "raw": "0.3647542598360718",
+          "reference": "0.4171107223356375",
+          "signed": "-0.0523564624995657",
+          "absolute": "0.0523564624995657",
+          "distance4": "0.0522957401639282",
+          "passed": {
+            "4": false,
+            "5": false,
+            "6": false,
+            "7": false,
+            "8": false
+          }
+        }
+      },
+      "signal_counts": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "mse_vs_A0": {
+        "train": {
+          "recorded_pass_counts": {
+            "4": null,
+            "5": null,
+            "6": null,
+            "7": null,
+            "8": null
+          },
+          "signed_errors": null,
+          "max_absolute": null,
+          "scope": "A0 per-epoch log absent or candidate log absent; UNKNOWN",
+          "interval_counts_4_8": null
+        },
+        "valid": {
+          "recorded_pass_counts": {
+            "4": null,
+            "5": null,
+            "6": null,
+            "7": null,
+            "8": null
+          },
+          "signed_errors": null,
+          "max_absolute": null,
+          "scope": "A0 per-epoch log absent or candidate log absent; UNKNOWN",
+          "interval_counts_4_8": null
+        }
+      },
+      "mse_vs_MSPEC07_recorded": {},
+      "phase1_confirmed": null
+    },
+    {
+      "name": "历史 Alpha158 recorder",
+      "id": "3a72cc53734947f081bf9ea48266ca80",
+      "source": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/native_seed_20261123/scores.json",
+      "scope": "源码和运行身份待补证",
+      "epochs": null,
+      "best_epoch": null,
+      "epochs_match": null,
+      "best_epoch_match": null,
+      "seconds": null,
+      "recorded_mse": null,
+      "unrounded_mse": "UNKNOWN: original scalar logs unavailable beyond recorded digits",
+      "signals": {
+        "IC": {
+          "raw": "0.042311372666878594",
+          "reference": "0.04180606584538365",
+          "signed": "0.000505306821494944",
+          "absolute": "0.000505306821494944",
+          "distance4": "0.000461372666878594",
+          "passed": {
+            "4": false,
+            "5": false,
+            "6": false,
+            "7": false,
+            "8": false
+          }
+        },
+        "ICIR": {
+          "raw": "0.3375117149998015",
+          "reference": "0.3227357231726083",
+          "signed": "0.0147759918271932",
+          "absolute": "0.0147759918271932",
+          "distance4": "0.0147617149998015",
+          "passed": {
+            "4": false,
+            "5": false,
+            "6": false,
+            "7": false,
+            "8": false
+          }
+        },
+        "Rank IC": {
+          "raw": "0.05201671610526679",
+          "reference": "0.05109123076346863",
+          "signed": "0.00092548534179816",
+          "absolute": "0.00092548534179816",
+          "distance4": "0.00086671610526679",
+          "passed": {
+            "4": false,
+            "5": false,
+            "6": false,
+            "7": false,
+            "8": false
+          }
+        },
+        "Rank ICIR": {
+          "raw": "0.42350266847145357",
+          "reference": "0.4171107223356375",
+          "signed": "0.00639194613581607",
+          "absolute": "0.00639194613581607",
+          "distance4": "0.00635266847145357",
+          "passed": {
+            "4": false,
+            "5": false,
+            "6": false,
+            "7": false,
+            "8": false
+          }
+        }
+      },
+      "signal_counts": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "mse_vs_A0": {
+        "train": {
+          "recorded_pass_counts": {
+            "4": null,
+            "5": null,
+            "6": null,
+            "7": null,
+            "8": null
+          },
+          "signed_errors": null,
+          "max_absolute": null,
+          "scope": "A0 per-epoch log absent or candidate log absent; UNKNOWN",
+          "interval_counts_4_8": null
+        },
+        "valid": {
+          "recorded_pass_counts": {
+            "4": null,
+            "5": null,
+            "6": null,
+            "7": null,
+            "8": null
+          },
+          "signed_errors": null,
+          "max_absolute": null,
+          "scope": "A0 per-epoch log absent or candidate log absent; UNKNOWN",
+          "interval_counts_4_8": null
+        }
+      },
+      "mse_vs_MSPEC07_recorded": {},
+      "phase1_confirmed": null
+    },
+    {
+      "name": "历史 Alpha158 recorder",
+      "id": "35dff08f05944002b2a9f5566826e18c",
+      "source": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/native_seed_20261123/scores.json",
+      "scope": "源码和运行身份待补证",
+      "epochs": null,
+      "best_epoch": null,
+      "epochs_match": null,
+      "best_epoch_match": null,
+      "seconds": null,
+      "recorded_mse": null,
+      "unrounded_mse": "UNKNOWN: original scalar logs unavailable beyond recorded digits",
+      "signals": {
+        "IC": {
+          "raw": "0.037405552873657204",
+          "reference": "0.04180606584538365",
+          "signed": "-0.004400512971726446",
+          "absolute": "0.004400512971726446",
+          "distance4": "0.004344447126342796",
+          "passed": {
+            "4": false,
+            "5": false,
+            "6": false,
+            "7": false,
+            "8": false
+          }
+        },
+        "ICIR": {
+          "raw": "0.27770745365733945",
+          "reference": "0.3227357231726083",
+          "signed": "-0.04502826951526885",
+          "absolute": "0.04502826951526885",
+          "distance4": "0.04494254634266055",
+          "passed": {
+            "4": false,
+            "5": false,
+            "6": false,
+            "7": false,
+            "8": false
+          }
+        },
+        "Rank IC": {
+          "raw": "0.04585065450190163",
+          "reference": "0.05109123076346863",
+          "signed": "-0.00524057626156700",
+          "absolute": "0.00524057626156700",
+          "distance4": "0.00519934549809837",
+          "passed": {
+            "4": false,
+            "5": false,
+            "6": false,
+            "7": false,
+            "8": false
+          }
+        },
+        "Rank ICIR": {
+          "raw": "0.3581994315634805",
+          "reference": "0.4171107223356375",
+          "signed": "-0.0589112907721570",
+          "absolute": "0.0589112907721570",
+          "distance4": "0.0588505684365195",
+          "passed": {
+            "4": false,
+            "5": false,
+            "6": false,
+            "7": false,
+            "8": false
+          }
+        }
+      },
+      "signal_counts": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "mse_vs_A0": {
+        "train": {
+          "recorded_pass_counts": {
+            "4": null,
+            "5": null,
+            "6": null,
+            "7": null,
+            "8": null
+          },
+          "signed_errors": null,
+          "max_absolute": null,
+          "scope": "A0 per-epoch log absent or candidate log absent; UNKNOWN",
+          "interval_counts_4_8": null
+        },
+        "valid": {
+          "recorded_pass_counts": {
+            "4": null,
+            "5": null,
+            "6": null,
+            "7": null,
+            "8": null
+          },
+          "signed_errors": null,
+          "max_absolute": null,
+          "scope": "A0 per-epoch log absent or candidate log absent; UNKNOWN",
+          "interval_counts_4_8": null
+        }
+      },
+      "mse_vs_MSPEC07_recorded": {},
+      "phase1_confirmed": null
+    },
+    {
+      "name": "历史 Alpha158 recorder",
+      "id": "f4ad875cd71f4ac4aa3a2cc8a5b63ee6",
+      "source": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/native_seed_20261123/scores.json",
+      "scope": "源码和运行身份待补证",
+      "epochs": null,
+      "best_epoch": null,
+      "epochs_match": null,
+      "best_epoch_match": null,
+      "seconds": null,
+      "recorded_mse": null,
+      "unrounded_mse": "UNKNOWN: original scalar logs unavailable beyond recorded digits",
+      "signals": {
+        "IC": {
+          "raw": "0.03470207746596884",
+          "reference": "0.04180606584538365",
+          "signed": "-0.00710398837941481",
+          "absolute": "0.00710398837941481",
+          "distance4": "0.00704792253403116",
+          "passed": {
+            "4": false,
+            "5": false,
+            "6": false,
+            "7": false,
+            "8": false
+          }
+        },
+        "ICIR": {
+          "raw": "0.26997781313381003",
+          "reference": "0.3227357231726083",
+          "signed": "-0.05275791003879827",
+          "absolute": "0.05275791003879827",
+          "distance4": "0.05267218686618997",
+          "passed": {
+            "4": false,
+            "5": false,
+            "6": false,
+            "7": false,
+            "8": false
+          }
+        },
+        "Rank IC": {
+          "raw": "0.04105884776274355",
+          "reference": "0.05109123076346863",
+          "signed": "-0.01003238300072508",
+          "absolute": "0.01003238300072508",
+          "distance4": "0.00999115223725645",
+          "passed": {
+            "4": false,
+            "5": false,
+            "6": false,
+            "7": false,
+            "8": false
+          }
+        },
+        "Rank ICIR": {
+          "raw": "0.3348269595634215",
+          "reference": "0.4171107223356375",
+          "signed": "-0.0822837627722160",
+          "absolute": "0.0822837627722160",
+          "distance4": "0.0822230404365785",
+          "passed": {
+            "4": false,
+            "5": false,
+            "6": false,
+            "7": false,
+            "8": false
+          }
+        }
+      },
+      "signal_counts": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "mse_vs_A0": {
+        "train": {
+          "recorded_pass_counts": {
+            "4": null,
+            "5": null,
+            "6": null,
+            "7": null,
+            "8": null
+          },
+          "signed_errors": null,
+          "max_absolute": null,
+          "scope": "A0 per-epoch log absent or candidate log absent; UNKNOWN",
+          "interval_counts_4_8": null
+        },
+        "valid": {
+          "recorded_pass_counts": {
+            "4": null,
+            "5": null,
+            "6": null,
+            "7": null,
+            "8": null
+          },
+          "signed_errors": null,
+          "max_absolute": null,
+          "scope": "A0 per-epoch log absent or candidate log absent; UNKNOWN",
+          "interval_counts_4_8": null
+        }
+      },
+      "mse_vs_MSPEC07_recorded": {},
+      "phase1_confirmed": null
+    },
+    {
+      "name": "历史 Alpha158 recorder",
+      "id": "0d85ace8a0454a24ad399f77ca21ff3e",
+      "source": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/native_seed_20261123/scores.json",
+      "scope": "源码和运行身份待补证",
+      "epochs": null,
+      "best_epoch": null,
+      "epochs_match": null,
+      "best_epoch_match": null,
+      "seconds": null,
+      "recorded_mse": null,
+      "unrounded_mse": "UNKNOWN: original scalar logs unavailable beyond recorded digits",
+      "signals": {
+        "IC": {
+          "raw": "0.03980199557480782",
+          "reference": "0.04180606584538365",
+          "signed": "-0.00200407027057583",
+          "absolute": "0.00200407027057583",
+          "distance4": "0.00194800442519218",
+          "passed": {
+            "4": false,
+            "5": false,
+            "6": false,
+            "7": false,
+            "8": false
+          }
+        },
+        "ICIR": {
+          "raw": "0.3030231204358684",
+          "reference": "0.3227357231726083",
+          "signed": "-0.0197126027367399",
+          "absolute": "0.0197126027367399",
+          "distance4": "0.0196268795641316",
+          "passed": {
+            "4": false,
+            "5": false,
+            "6": false,
+            "7": false,
+            "8": false
+          }
+        },
+        "Rank IC": {
+          "raw": "0.0511868127040244",
+          "reference": "0.05109123076346863",
+          "signed": "0.00009558194055577",
+          "absolute": "0.00009558194055577",
+          "distance4": "0.0000368127040244",
+          "passed": {
+            "4": false,
+            "5": false,
+            "6": false,
+            "7": false,
+            "8": false
+          }
+        },
+        "Rank ICIR": {
+          "raw": "0.4125861091506483",
+          "reference": "0.4171107223356375",
+          "signed": "-0.0045246131849892",
+          "absolute": "0.0045246131849892",
+          "distance4": "0.0044638908493517",
+          "passed": {
+            "4": false,
+            "5": false,
+            "6": false,
+            "7": false,
+            "8": false
+          }
+        }
+      },
+      "signal_counts": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "mse_vs_A0": {
+        "train": {
+          "recorded_pass_counts": {
+            "4": null,
+            "5": null,
+            "6": null,
+            "7": null,
+            "8": null
+          },
+          "signed_errors": null,
+          "max_absolute": null,
+          "scope": "A0 per-epoch log absent or candidate log absent; UNKNOWN",
+          "interval_counts_4_8": null
+        },
+        "valid": {
+          "recorded_pass_counts": {
+            "4": null,
+            "5": null,
+            "6": null,
+            "7": null,
+            "8": null
+          },
+          "signed_errors": null,
+          "max_absolute": null,
+          "scope": "A0 per-epoch log absent or candidate log absent; UNKNOWN",
+          "interval_counts_4_8": null
+        }
+      },
+      "mse_vs_MSPEC07_recorded": {},
+      "phase1_confirmed": null
+    },
+    {
+      "name": "历史 Alpha158 recorder",
+      "id": "0c663f08202549b7944148d0a015fbc9",
+      "source": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/native_seed_20261123/scores.json",
+      "scope": "源码和运行身份待补证",
+      "epochs": null,
+      "best_epoch": null,
+      "epochs_match": null,
+      "best_epoch_match": null,
+      "seconds": null,
+      "recorded_mse": null,
+      "unrounded_mse": "UNKNOWN: original scalar logs unavailable beyond recorded digits",
+      "signals": {
+        "IC": {
+          "raw": "0.028237663582605155",
+          "reference": "0.04180606584538365",
+          "signed": "-0.013568402262778495",
+          "absolute": "0.013568402262778495",
+          "distance4": "0.013512336417394845",
+          "passed": {
+            "4": false,
+            "5": false,
+            "6": false,
+            "7": false,
+            "8": false
+          }
+        },
+        "ICIR": {
+          "raw": "0.21311883059412023",
+          "reference": "0.3227357231726083",
+          "signed": "-0.10961689257848807",
+          "absolute": "0.10961689257848807",
+          "distance4": "0.10953116940587977",
+          "passed": {
+            "4": false,
+            "5": false,
+            "6": false,
+            "7": false,
+            "8": false
+          }
+        },
+        "Rank IC": {
+          "raw": "0.044381212239642504",
+          "reference": "0.05109123076346863",
+          "signed": "-0.006710018523826126",
+          "absolute": "0.006710018523826126",
+          "distance4": "0.006668787760357496",
+          "passed": {
+            "4": false,
+            "5": false,
+            "6": false,
+            "7": false,
+            "8": false
+          }
+        },
+        "Rank ICIR": {
+          "raw": "0.3390558673964528",
+          "reference": "0.4171107223356375",
+          "signed": "-0.0780548549391847",
+          "absolute": "0.0780548549391847",
+          "distance4": "0.0779941326035472",
+          "passed": {
+            "4": false,
+            "5": false,
+            "6": false,
+            "7": false,
+            "8": false
+          }
+        }
+      },
+      "signal_counts": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "mse_vs_A0": {
+        "train": {
+          "recorded_pass_counts": {
+            "4": null,
+            "5": null,
+            "6": null,
+            "7": null,
+            "8": null
+          },
+          "signed_errors": null,
+          "max_absolute": null,
+          "scope": "A0 per-epoch log absent or candidate log absent; UNKNOWN",
+          "interval_counts_4_8": null
+        },
+        "valid": {
+          "recorded_pass_counts": {
+            "4": null,
+            "5": null,
+            "6": null,
+            "7": null,
+            "8": null
+          },
+          "signed_errors": null,
+          "max_absolute": null,
+          "scope": "A0 per-epoch log absent or candidate log absent; UNKNOWN",
+          "interval_counts_4_8": null
+        }
+      },
+      "mse_vs_MSPEC07_recorded": {},
+      "phase1_confirmed": null
+    },
+    {
+      "name": "历史 Alpha158 recorder",
+      "id": "21c00925b80c4a4fbc3ae74f08ecdabe",
+      "source": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/native_seed_20261123/scores.json",
+      "scope": "源码和运行身份待补证",
+      "epochs": null,
+      "best_epoch": null,
+      "epochs_match": null,
+      "best_epoch_match": null,
+      "seconds": null,
+      "recorded_mse": null,
+      "unrounded_mse": "UNKNOWN: original scalar logs unavailable beyond recorded digits",
+      "signals": {
+        "IC": {
+          "raw": "0.030997794592545414",
+          "reference": "0.04180606584538365",
+          "signed": "-0.010808271252838236",
+          "absolute": "0.010808271252838236",
+          "distance4": "0.010752205407454586",
+          "passed": {
+            "4": false,
+            "5": false,
+            "6": false,
+            "7": false,
+            "8": false
+          }
+        },
+        "ICIR": {
+          "raw": "0.22367365158031868",
+          "reference": "0.3227357231726083",
+          "signed": "-0.09906207159228962",
+          "absolute": "0.09906207159228962",
+          "distance4": "0.09897634841968132",
+          "passed": {
+            "4": false,
+            "5": false,
+            "6": false,
+            "7": false,
+            "8": false
+          }
+        },
+        "Rank IC": {
+          "raw": "0.046454162501961944",
+          "reference": "0.05109123076346863",
+          "signed": "-0.004637068261506686",
+          "absolute": "0.004637068261506686",
+          "distance4": "0.004595837498038056",
+          "passed": {
+            "4": false,
+            "5": false,
+            "6": false,
+            "7": false,
+            "8": false
+          }
+        },
+        "Rank ICIR": {
+          "raw": "0.35586037974897783",
+          "reference": "0.4171107223356375",
+          "signed": "-0.06125034258665967",
+          "absolute": "0.06125034258665967",
+          "distance4": "0.06118962025102217",
+          "passed": {
+            "4": false,
+            "5": false,
+            "6": false,
+            "7": false,
+            "8": false
+          }
+        }
+      },
+      "signal_counts": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "mse_vs_A0": {
+        "train": {
+          "recorded_pass_counts": {
+            "4": null,
+            "5": null,
+            "6": null,
+            "7": null,
+            "8": null
+          },
+          "signed_errors": null,
+          "max_absolute": null,
+          "scope": "A0 per-epoch log absent or candidate log absent; UNKNOWN",
+          "interval_counts_4_8": null
+        },
+        "valid": {
+          "recorded_pass_counts": {
+            "4": null,
+            "5": null,
+            "6": null,
+            "7": null,
+            "8": null
+          },
+          "signed_errors": null,
+          "max_absolute": null,
+          "scope": "A0 per-epoch log absent or candidate log absent; UNKNOWN",
+          "interval_counts_4_8": null
+        }
+      },
+      "mse_vs_MSPEC07_recorded": {},
+      "phase1_confirmed": null
+    },
+    {
+      "name": "历史 Alpha158 recorder",
+      "id": "52bfd2eb72714c18b6ca23eb139437e5",
+      "source": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/native_seed_20261123/scores.json",
+      "scope": "源码和运行身份待补证",
+      "epochs": null,
+      "best_epoch": null,
+      "epochs_match": null,
+      "best_epoch_match": null,
+      "seconds": null,
+      "recorded_mse": null,
+      "unrounded_mse": "UNKNOWN: original scalar logs unavailable beyond recorded digits",
+      "signals": {
+        "IC": {
+          "raw": "0.035217083924335646",
+          "reference": "0.04180606584538365",
+          "signed": "-0.006588981921048004",
+          "absolute": "0.006588981921048004",
+          "distance4": "0.006532916075664354",
+          "passed": {
+            "4": false,
+            "5": false,
+            "6": false,
+            "7": false,
+            "8": false
+          }
+        },
+        "ICIR": {
+          "raw": "0.27076250820775216",
+          "reference": "0.3227357231726083",
+          "signed": "-0.05197321496485614",
+          "absolute": "0.05197321496485614",
+          "distance4": "0.05188749179224784",
+          "passed": {
+            "4": false,
+            "5": false,
+            "6": false,
+            "7": false,
+            "8": false
+          }
+        },
+        "Rank IC": {
+          "raw": "0.04850702345526248",
+          "reference": "0.05109123076346863",
+          "signed": "-0.00258420730820615",
+          "absolute": "0.00258420730820615",
+          "distance4": "0.00254297654473752",
+          "passed": {
+            "4": false,
+            "5": false,
+            "6": false,
+            "7": false,
+            "8": false
+          }
+        },
+        "Rank ICIR": {
+          "raw": "0.3840913598885168",
+          "reference": "0.4171107223356375",
+          "signed": "-0.0330193624471207",
+          "absolute": "0.0330193624471207",
+          "distance4": "0.0329586401114832",
+          "passed": {
+            "4": false,
+            "5": false,
+            "6": false,
+            "7": false,
+            "8": false
+          }
+        }
+      },
+      "signal_counts": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "mse_vs_A0": {
+        "train": {
+          "recorded_pass_counts": {
+            "4": null,
+            "5": null,
+            "6": null,
+            "7": null,
+            "8": null
+          },
+          "signed_errors": null,
+          "max_absolute": null,
+          "scope": "A0 per-epoch log absent or candidate log absent; UNKNOWN",
+          "interval_counts_4_8": null
+        },
+        "valid": {
+          "recorded_pass_counts": {
+            "4": null,
+            "5": null,
+            "6": null,
+            "7": null,
+            "8": null
+          },
+          "signed_errors": null,
+          "max_absolute": null,
+          "scope": "A0 per-epoch log absent or candidate log absent; UNKNOWN",
+          "interval_counts_4_8": null
+        }
+      },
+      "mse_vs_MSPEC07_recorded": {},
+      "phase1_confirmed": null
+    },
+    {
+      "name": "原始 YAML 原生 NPU",
+      "id": "33f01f4343fb4c32837fda02268e06ae",
+      "source": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/native_seed_20261123/scores.json",
+      "scope": "verified",
+      "epochs": null,
+      "best_epoch": null,
+      "epochs_match": null,
+      "best_epoch_match": null,
+      "seconds": 302.04,
+      "recorded_mse": null,
+      "unrounded_mse": "UNKNOWN: original scalar logs unavailable beyond recorded digits",
+      "signals": {
+        "IC": {
+          "raw": "0.02366362203828908",
+          "reference": "0.04180606584538365",
+          "signed": "-0.01814244380709457",
+          "absolute": "0.01814244380709457",
+          "distance4": "0.01808637796171092",
+          "passed": {
+            "4": false,
+            "5": false,
+            "6": false,
+            "7": false,
+            "8": false
+          }
+        },
+        "ICIR": {
+          "raw": "0.17409709041640828",
+          "reference": "0.3227357231726083",
+          "signed": "-0.14863863275620002",
+          "absolute": "0.14863863275620002",
+          "distance4": "0.14855290958359172",
+          "passed": {
+            "4": false,
+            "5": false,
+            "6": false,
+            "7": false,
+            "8": false
+          }
+        },
+        "Rank IC": {
+          "raw": "0.03728546255271064",
+          "reference": "0.05109123076346863",
+          "signed": "-0.01380576821075799",
+          "absolute": "0.01380576821075799",
+          "distance4": "0.01376453744728936",
+          "passed": {
+            "4": false,
+            "5": false,
+            "6": false,
+            "7": false,
+            "8": false
+          }
+        },
+        "Rank ICIR": {
+          "raw": "0.28257080577537935",
+          "reference": "0.4171107223356375",
+          "signed": "-0.13453991656025815",
+          "absolute": "0.13453991656025815",
+          "distance4": "0.13447919422462065",
+          "passed": {
+            "4": false,
+            "5": false,
+            "6": false,
+            "7": false,
+            "8": false
+          }
+        }
+      },
+      "signal_counts": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "mse_vs_A0": {
+        "train": {
+          "recorded_pass_counts": {
+            "4": null,
+            "5": null,
+            "6": null,
+            "7": null,
+            "8": null
+          },
+          "signed_errors": null,
+          "max_absolute": null,
+          "scope": "A0 per-epoch log absent or candidate log absent; UNKNOWN",
+          "interval_counts_4_8": null
+        },
+        "valid": {
+          "recorded_pass_counts": {
+            "4": null,
+            "5": null,
+            "6": null,
+            "7": null,
+            "8": null
+          },
+          "signed_errors": null,
+          "max_absolute": null,
+          "scope": "A0 per-epoch log absent or candidate log absent; UNKNOWN",
+          "interval_counts_4_8": null
+        }
+      },
+      "mse_vs_MSPEC07_recorded": {},
+      "phase1_confirmed": null
+    },
+    {
+      "name": "原生设备路径 / B-NPU run01",
+      "id": "714afbe7de554ffa930f201d502d7a01",
+      "source": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/native_seed_20261123/scores.json",
+      "scope": "verified",
+      "epochs": null,
+      "best_epoch": null,
+      "epochs_match": null,
+      "best_epoch_match": null,
+      "seconds": 357.96987027395517,
+      "recorded_mse": null,
+      "unrounded_mse": "UNKNOWN: original scalar logs unavailable beyond recorded digits",
+      "signals": {
+        "IC": {
+          "raw": "0.041810470771296425",
+          "reference": "0.04180606584538365",
+          "signed": "0.000004404925912775",
+          "absolute": "0.000004404925912775",
+          "distance4": "0",
+          "passed": {
+            "4": true,
+            "5": true,
+            "6": false,
+            "7": false,
+            "8": false
+          }
+        },
+        "ICIR": {
+          "raw": "0.32277976711557693",
+          "reference": "0.3227357231726083",
+          "signed": "0.00004404394296863",
+          "absolute": "0.00004404394296863",
+          "distance4": "0.00002976711557693",
+          "passed": {
+            "4": false,
+            "5": false,
+            "6": false,
+            "7": false,
+            "8": false
+          }
+        },
+        "Rank IC": {
+          "raw": "0.051096425251926966",
+          "reference": "0.05109123076346863",
+          "signed": "0.000005194488458336",
+          "absolute": "0.000005194488458336",
+          "distance4": "0",
+          "passed": {
+            "4": true,
+            "5": false,
+            "6": false,
+            "7": false,
+            "8": false
+          }
+        },
+        "Rank ICIR": {
+          "raw": "0.4171769322089922",
+          "reference": "0.4171107223356375",
+          "signed": "0.0000662098733547",
+          "absolute": "0.0000662098733547",
+          "distance4": "0.0000269322089922",
+          "passed": {
+            "4": false,
+            "5": false,
+            "6": false,
+            "7": false,
+            "8": false
+          }
+        }
+      },
+      "signal_counts": [
+        2,
+        1,
+        0,
+        0,
+        0
+      ],
+      "mse_vs_A0": {
+        "train": {
+          "recorded_pass_counts": {
+            "4": null,
+            "5": null,
+            "6": null,
+            "7": null,
+            "8": null
+          },
+          "signed_errors": null,
+          "max_absolute": null,
+          "scope": "A0 per-epoch log absent or candidate log absent; UNKNOWN",
+          "interval_counts_4_8": null
+        },
+        "valid": {
+          "recorded_pass_counts": {
+            "4": null,
+            "5": null,
+            "6": null,
+            "7": null,
+            "8": null
+          },
+          "signed_errors": null,
+          "max_absolute": null,
+          "scope": "A0 per-epoch log absent or candidate log absent; UNKNOWN",
+          "interval_counts_4_8": null
+        }
+      },
+      "mse_vs_MSPEC07_recorded": {},
+      "phase1_confirmed": null
+    },
+    {
+      "name": "原生设备路径 / B-NPU run02",
+      "id": "db4ce744692946cb82145e66ecce3a87",
+      "source": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/native_seed_20261123/scores.json",
+      "scope": "verified",
+      "epochs": null,
+      "best_epoch": null,
+      "epochs_match": null,
+      "best_epoch_match": null,
+      "seconds": 467.21530514769256,
+      "recorded_mse": null,
+      "unrounded_mse": "UNKNOWN: original scalar logs unavailable beyond recorded digits",
+      "signals": {
+        "IC": {
+          "raw": "0.041810470771296425",
+          "reference": "0.04180606584538365",
+          "signed": "0.000004404925912775",
+          "absolute": "0.000004404925912775",
+          "distance4": "0",
+          "passed": {
+            "4": true,
+            "5": true,
+            "6": false,
+            "7": false,
+            "8": false
+          }
+        },
+        "ICIR": {
+          "raw": "0.32277976711557693",
+          "reference": "0.3227357231726083",
+          "signed": "0.00004404394296863",
+          "absolute": "0.00004404394296863",
+          "distance4": "0.00002976711557693",
+          "passed": {
+            "4": false,
+            "5": false,
+            "6": false,
+            "7": false,
+            "8": false
+          }
+        },
+        "Rank IC": {
+          "raw": "0.051096425251926966",
+          "reference": "0.05109123076346863",
+          "signed": "0.000005194488458336",
+          "absolute": "0.000005194488458336",
+          "distance4": "0",
+          "passed": {
+            "4": true,
+            "5": false,
+            "6": false,
+            "7": false,
+            "8": false
+          }
+        },
+        "Rank ICIR": {
+          "raw": "0.4171769322089922",
+          "reference": "0.4171107223356375",
+          "signed": "0.0000662098733547",
+          "absolute": "0.0000662098733547",
+          "distance4": "0.0000269322089922",
+          "passed": {
+            "4": false,
+            "5": false,
+            "6": false,
+            "7": false,
+            "8": false
+          }
+        }
+      },
+      "signal_counts": [
+        2,
+        1,
+        0,
+        0,
+        0
+      ],
+      "mse_vs_A0": {
+        "train": {
+          "recorded_pass_counts": {
+            "4": null,
+            "5": null,
+            "6": null,
+            "7": null,
+            "8": null
+          },
+          "signed_errors": null,
+          "max_absolute": null,
+          "scope": "A0 per-epoch log absent or candidate log absent; UNKNOWN",
+          "interval_counts_4_8": null
+        },
+        "valid": {
+          "recorded_pass_counts": {
+            "4": null,
+            "5": null,
+            "6": null,
+            "7": null,
+            "8": null
+          },
+          "signed_errors": null,
+          "max_absolute": null,
+          "scope": "A0 per-epoch log absent or candidate log absent; UNKNOWN",
+          "interval_counts_4_8": null
+        }
+      },
+      "mse_vs_MSPEC07_recorded": {},
+      "phase1_confirmed": null
+    },
+    {
+      "name": "原生设备路径 / B-NPU run04",
+      "id": "bf563f5d121a441a90bd037b8c3b0211",
+      "source": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/native_seed_20261123/scores.json",
+      "scope": "verified",
+      "epochs": null,
+      "best_epoch": null,
+      "epochs_match": null,
+      "best_epoch_match": null,
+      "seconds": 351.4382919911295,
+      "recorded_mse": null,
+      "unrounded_mse": "UNKNOWN: original scalar logs unavailable beyond recorded digits",
+      "signals": {
+        "IC": {
+          "raw": "0.041810470771296425",
+          "reference": "0.04180606584538365",
+          "signed": "0.000004404925912775",
+          "absolute": "0.000004404925912775",
+          "distance4": "0",
+          "passed": {
+            "4": true,
+            "5": true,
+            "6": false,
+            "7": false,
+            "8": false
+          }
+        },
+        "ICIR": {
+          "raw": "0.32277976711557693",
+          "reference": "0.3227357231726083",
+          "signed": "0.00004404394296863",
+          "absolute": "0.00004404394296863",
+          "distance4": "0.00002976711557693",
+          "passed": {
+            "4": false,
+            "5": false,
+            "6": false,
+            "7": false,
+            "8": false
+          }
+        },
+        "Rank IC": {
+          "raw": "0.051096425251926966",
+          "reference": "0.05109123076346863",
+          "signed": "0.000005194488458336",
+          "absolute": "0.000005194488458336",
+          "distance4": "0",
+          "passed": {
+            "4": true,
+            "5": false,
+            "6": false,
+            "7": false,
+            "8": false
+          }
+        },
+        "Rank ICIR": {
+          "raw": "0.4171769322089922",
+          "reference": "0.4171107223356375",
+          "signed": "0.0000662098733547",
+          "absolute": "0.0000662098733547",
+          "distance4": "0.0000269322089922",
+          "passed": {
+            "4": false,
+            "5": false,
+            "6": false,
+            "7": false,
+            "8": false
+          }
+        }
+      },
+      "signal_counts": [
+        2,
+        1,
+        0,
+        0,
+        0
+      ],
+      "mse_vs_A0": {
+        "train": {
+          "recorded_pass_counts": {
+            "4": null,
+            "5": null,
+            "6": null,
+            "7": null,
+            "8": null
+          },
+          "signed_errors": null,
+          "max_absolute": null,
+          "scope": "A0 per-epoch log absent or candidate log absent; UNKNOWN",
+          "interval_counts_4_8": null
+        },
+        "valid": {
+          "recorded_pass_counts": {
+            "4": null,
+            "5": null,
+            "6": null,
+            "7": null,
+            "8": null
+          },
+          "signed_errors": null,
+          "max_absolute": null,
+          "scope": "A0 per-epoch log absent or candidate log absent; UNKNOWN",
+          "interval_counts_4_8": null
+        }
+      },
+      "mse_vs_MSPEC07_recorded": {},
+      "phase1_confirmed": null
+    },
+    {
+      "name": "原生设备路径 / B-NPU run05",
+      "id": "d69995bae2d84b489a5a272908b66586",
+      "source": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/native_seed_20261123/scores.json",
+      "scope": "verified",
+      "epochs": null,
+      "best_epoch": null,
+      "epochs_match": null,
+      "best_epoch_match": null,
+      "seconds": 346.39742291904986,
+      "recorded_mse": null,
+      "unrounded_mse": "UNKNOWN: original scalar logs unavailable beyond recorded digits",
+      "signals": {
+        "IC": {
+          "raw": "0.041810470771296425",
+          "reference": "0.04180606584538365",
+          "signed": "0.000004404925912775",
+          "absolute": "0.000004404925912775",
+          "distance4": "0",
+          "passed": {
+            "4": true,
+            "5": true,
+            "6": false,
+            "7": false,
+            "8": false
+          }
+        },
+        "ICIR": {
+          "raw": "0.32277976711557693",
+          "reference": "0.3227357231726083",
+          "signed": "0.00004404394296863",
+          "absolute": "0.00004404394296863",
+          "distance4": "0.00002976711557693",
+          "passed": {
+            "4": false,
+            "5": false,
+            "6": false,
+            "7": false,
+            "8": false
+          }
+        },
+        "Rank IC": {
+          "raw": "0.051096425251926966",
+          "reference": "0.05109123076346863",
+          "signed": "0.000005194488458336",
+          "absolute": "0.000005194488458336",
+          "distance4": "0",
+          "passed": {
+            "4": true,
+            "5": false,
+            "6": false,
+            "7": false,
+            "8": false
+          }
+        },
+        "Rank ICIR": {
+          "raw": "0.4171769322089922",
+          "reference": "0.4171107223356375",
+          "signed": "0.0000662098733547",
+          "absolute": "0.0000662098733547",
+          "distance4": "0.0000269322089922",
+          "passed": {
+            "4": false,
+            "5": false,
+            "6": false,
+            "7": false,
+            "8": false
+          }
+        }
+      },
+      "signal_counts": [
+        2,
+        1,
+        0,
+        0,
+        0
+      ],
+      "mse_vs_A0": {
+        "train": {
+          "recorded_pass_counts": {
+            "4": null,
+            "5": null,
+            "6": null,
+            "7": null,
+            "8": null
+          },
+          "signed_errors": null,
+          "max_absolute": null,
+          "scope": "A0 per-epoch log absent or candidate log absent; UNKNOWN",
+          "interval_counts_4_8": null
+        },
+        "valid": {
+          "recorded_pass_counts": {
+            "4": null,
+            "5": null,
+            "6": null,
+            "7": null,
+            "8": null
+          },
+          "signed_errors": null,
+          "max_absolute": null,
+          "scope": "A0 per-epoch log absent or candidate log absent; UNKNOWN",
+          "interval_counts_4_8": null
+        }
+      },
+      "mse_vs_MSPEC07_recorded": {},
+      "phase1_confirmed": null
+    },
+    {
+      "name": "原生设备路径 / B-NPU run06",
+      "id": "928204738fc5412cb71a3ebc0a6eba5a",
+      "source": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/native_seed_20261123/scores.json",
+      "scope": "verified",
+      "epochs": null,
+      "best_epoch": null,
+      "epochs_match": null,
+      "best_epoch_match": null,
+      "seconds": 351.1852764682844,
+      "recorded_mse": null,
+      "unrounded_mse": "UNKNOWN: original scalar logs unavailable beyond recorded digits",
+      "signals": {
+        "IC": {
+          "raw": "0.041810470771296425",
+          "reference": "0.04180606584538365",
+          "signed": "0.000004404925912775",
+          "absolute": "0.000004404925912775",
+          "distance4": "0",
+          "passed": {
+            "4": true,
+            "5": true,
+            "6": false,
+            "7": false,
+            "8": false
+          }
+        },
+        "ICIR": {
+          "raw": "0.32277976711557693",
+          "reference": "0.3227357231726083",
+          "signed": "0.00004404394296863",
+          "absolute": "0.00004404394296863",
+          "distance4": "0.00002976711557693",
+          "passed": {
+            "4": false,
+            "5": false,
+            "6": false,
+            "7": false,
+            "8": false
+          }
+        },
+        "Rank IC": {
+          "raw": "0.051096425251926966",
+          "reference": "0.05109123076346863",
+          "signed": "0.000005194488458336",
+          "absolute": "0.000005194488458336",
+          "distance4": "0",
+          "passed": {
+            "4": true,
+            "5": false,
+            "6": false,
+            "7": false,
+            "8": false
+          }
+        },
+        "Rank ICIR": {
+          "raw": "0.4171769322089922",
+          "reference": "0.4171107223356375",
+          "signed": "0.0000662098733547",
+          "absolute": "0.0000662098733547",
+          "distance4": "0.0000269322089922",
+          "passed": {
+            "4": false,
+            "5": false,
+            "6": false,
+            "7": false,
+            "8": false
+          }
+        }
+      },
+      "signal_counts": [
+        2,
+        1,
+        0,
+        0,
+        0
+      ],
+      "mse_vs_A0": {
+        "train": {
+          "recorded_pass_counts": {
+            "4": null,
+            "5": null,
+            "6": null,
+            "7": null,
+            "8": null
+          },
+          "signed_errors": null,
+          "max_absolute": null,
+          "scope": "A0 per-epoch log absent or candidate log absent; UNKNOWN",
+          "interval_counts_4_8": null
+        },
+        "valid": {
+          "recorded_pass_counts": {
+            "4": null,
+            "5": null,
+            "6": null,
+            "7": null,
+            "8": null
+          },
+          "signed_errors": null,
+          "max_absolute": null,
+          "scope": "A0 per-epoch log absent or candidate log absent; UNKNOWN",
+          "interval_counts_4_8": null
+        }
+      },
+      "mse_vs_MSPEC07_recorded": {},
+      "phase1_confirmed": null
+    },
+    {
+      "name": "原生设备路径 / B-NPU run07",
+      "id": "c0448c5fcc354a6e8bcb866b0523c50e",
+      "source": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/native_seed_20261123/scores.json",
+      "scope": "verified",
+      "epochs": null,
+      "best_epoch": null,
+      "epochs_match": null,
+      "best_epoch_match": null,
+      "seconds": 348.3402403732762,
+      "recorded_mse": null,
+      "unrounded_mse": "UNKNOWN: original scalar logs unavailable beyond recorded digits",
+      "signals": {
+        "IC": {
+          "raw": "0.041810470771296425",
+          "reference": "0.04180606584538365",
+          "signed": "0.000004404925912775",
+          "absolute": "0.000004404925912775",
+          "distance4": "0",
+          "passed": {
+            "4": true,
+            "5": true,
+            "6": false,
+            "7": false,
+            "8": false
+          }
+        },
+        "ICIR": {
+          "raw": "0.32277976711557693",
+          "reference": "0.3227357231726083",
+          "signed": "0.00004404394296863",
+          "absolute": "0.00004404394296863",
+          "distance4": "0.00002976711557693",
+          "passed": {
+            "4": false,
+            "5": false,
+            "6": false,
+            "7": false,
+            "8": false
+          }
+        },
+        "Rank IC": {
+          "raw": "0.051096425251926966",
+          "reference": "0.05109123076346863",
+          "signed": "0.000005194488458336",
+          "absolute": "0.000005194488458336",
+          "distance4": "0",
+          "passed": {
+            "4": true,
+            "5": false,
+            "6": false,
+            "7": false,
+            "8": false
+          }
+        },
+        "Rank ICIR": {
+          "raw": "0.4171769322089922",
+          "reference": "0.4171107223356375",
+          "signed": "0.0000662098733547",
+          "absolute": "0.0000662098733547",
+          "distance4": "0.0000269322089922",
+          "passed": {
+            "4": false,
+            "5": false,
+            "6": false,
+            "7": false,
+            "8": false
+          }
+        }
+      },
+      "signal_counts": [
+        2,
+        1,
+        0,
+        0,
+        0
+      ],
+      "mse_vs_A0": {
+        "train": {
+          "recorded_pass_counts": {
+            "4": null,
+            "5": null,
+            "6": null,
+            "7": null,
+            "8": null
+          },
+          "signed_errors": null,
+          "max_absolute": null,
+          "scope": "A0 per-epoch log absent or candidate log absent; UNKNOWN",
+          "interval_counts_4_8": null
+        },
+        "valid": {
+          "recorded_pass_counts": {
+            "4": null,
+            "5": null,
+            "6": null,
+            "7": null,
+            "8": null
+          },
+          "signed_errors": null,
+          "max_absolute": null,
+          "scope": "A0 per-epoch log absent or candidate log absent; UNKNOWN",
+          "interval_counts_4_8": null
+        }
+      },
+      "mse_vs_MSPEC07_recorded": {},
+      "phase1_confirmed": null
+    },
+    {
+      "name": "原生设备路径 / B-NPU run08",
+      "id": "bccbd8e416b2437eb23c89374402ca88",
+      "source": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/native_seed_20261123/scores.json",
+      "scope": "verified",
+      "epochs": null,
+      "best_epoch": null,
+      "epochs_match": null,
+      "best_epoch_match": null,
+      "seconds": 411.67365289852023,
+      "recorded_mse": null,
+      "unrounded_mse": "UNKNOWN: original scalar logs unavailable beyond recorded digits",
+      "signals": {
+        "IC": {
+          "raw": "0.041810470771296425",
+          "reference": "0.04180606584538365",
+          "signed": "0.000004404925912775",
+          "absolute": "0.000004404925912775",
+          "distance4": "0",
+          "passed": {
+            "4": true,
+            "5": true,
+            "6": false,
+            "7": false,
+            "8": false
+          }
+        },
+        "ICIR": {
+          "raw": "0.32277976711557693",
+          "reference": "0.3227357231726083",
+          "signed": "0.00004404394296863",
+          "absolute": "0.00004404394296863",
+          "distance4": "0.00002976711557693",
+          "passed": {
+            "4": false,
+            "5": false,
+            "6": false,
+            "7": false,
+            "8": false
+          }
+        },
+        "Rank IC": {
+          "raw": "0.051096425251926966",
+          "reference": "0.05109123076346863",
+          "signed": "0.000005194488458336",
+          "absolute": "0.000005194488458336",
+          "distance4": "0",
+          "passed": {
+            "4": true,
+            "5": false,
+            "6": false,
+            "7": false,
+            "8": false
+          }
+        },
+        "Rank ICIR": {
+          "raw": "0.4171769322089922",
+          "reference": "0.4171107223356375",
+          "signed": "0.0000662098733547",
+          "absolute": "0.0000662098733547",
+          "distance4": "0.0000269322089922",
+          "passed": {
+            "4": false,
+            "5": false,
+            "6": false,
+            "7": false,
+            "8": false
+          }
+        }
+      },
+      "signal_counts": [
+        2,
+        1,
+        0,
+        0,
+        0
+      ],
+      "mse_vs_A0": {
+        "train": {
+          "recorded_pass_counts": {
+            "4": null,
+            "5": null,
+            "6": null,
+            "7": null,
+            "8": null
+          },
+          "signed_errors": null,
+          "max_absolute": null,
+          "scope": "A0 per-epoch log absent or candidate log absent; UNKNOWN",
+          "interval_counts_4_8": null
+        },
+        "valid": {
+          "recorded_pass_counts": {
+            "4": null,
+            "5": null,
+            "6": null,
+            "7": null,
+            "8": null
+          },
+          "signed_errors": null,
+          "max_absolute": null,
+          "scope": "A0 per-epoch log absent or candidate log absent; UNKNOWN",
+          "interval_counts_4_8": null
+        }
+      },
+      "mse_vs_MSPEC07_recorded": {},
+      "phase1_confirmed": null
+    },
+    {
+      "name": "原生设备路径 / B-NPU run09",
+      "id": "b397a6143c8943ae8a92d0b48d7b12b1",
+      "source": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/native_seed_20261123/scores.json",
+      "scope": "verified",
+      "epochs": null,
+      "best_epoch": null,
+      "epochs_match": null,
+      "best_epoch_match": null,
+      "seconds": 414.6422144630924,
+      "recorded_mse": null,
+      "unrounded_mse": "UNKNOWN: original scalar logs unavailable beyond recorded digits",
+      "signals": {
+        "IC": {
+          "raw": "0.041810470771296425",
+          "reference": "0.04180606584538365",
+          "signed": "0.000004404925912775",
+          "absolute": "0.000004404925912775",
+          "distance4": "0",
+          "passed": {
+            "4": true,
+            "5": true,
+            "6": false,
+            "7": false,
+            "8": false
+          }
+        },
+        "ICIR": {
+          "raw": "0.32277976711557693",
+          "reference": "0.3227357231726083",
+          "signed": "0.00004404394296863",
+          "absolute": "0.00004404394296863",
+          "distance4": "0.00002976711557693",
+          "passed": {
+            "4": false,
+            "5": false,
+            "6": false,
+            "7": false,
+            "8": false
+          }
+        },
+        "Rank IC": {
+          "raw": "0.051096425251926966",
+          "reference": "0.05109123076346863",
+          "signed": "0.000005194488458336",
+          "absolute": "0.000005194488458336",
+          "distance4": "0",
+          "passed": {
+            "4": true,
+            "5": false,
+            "6": false,
+            "7": false,
+            "8": false
+          }
+        },
+        "Rank ICIR": {
+          "raw": "0.4171769322089922",
+          "reference": "0.4171107223356375",
+          "signed": "0.0000662098733547",
+          "absolute": "0.0000662098733547",
+          "distance4": "0.0000269322089922",
+          "passed": {
+            "4": false,
+            "5": false,
+            "6": false,
+            "7": false,
+            "8": false
+          }
+        }
+      },
+      "signal_counts": [
+        2,
+        1,
+        0,
+        0,
+        0
+      ],
+      "mse_vs_A0": {
+        "train": {
+          "recorded_pass_counts": {
+            "4": null,
+            "5": null,
+            "6": null,
+            "7": null,
+            "8": null
+          },
+          "signed_errors": null,
+          "max_absolute": null,
+          "scope": "A0 per-epoch log absent or candidate log absent; UNKNOWN",
+          "interval_counts_4_8": null
+        },
+        "valid": {
+          "recorded_pass_counts": {
+            "4": null,
+            "5": null,
+            "6": null,
+            "7": null,
+            "8": null
+          },
+          "signed_errors": null,
+          "max_absolute": null,
+          "scope": "A0 per-epoch log absent or candidate log absent; UNKNOWN",
+          "interval_counts_4_8": null
+        }
+      },
+      "mse_vs_MSPEC07_recorded": {},
+      "phase1_confirmed": null
+    },
+    {
+      "name": "B-NPU 采样审计",
+      "id": "a4138b480c914bb08f14e380b2124d23",
+      "source": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/native_seed_20261123/scores.json",
+      "scope": "verified",
+      "epochs": null,
+      "best_epoch": null,
+      "epochs_match": null,
+      "best_epoch_match": null,
+      "seconds": 349.277,
+      "recorded_mse": null,
+      "unrounded_mse": "UNKNOWN: original scalar logs unavailable beyond recorded digits",
+      "signals": {
+        "IC": {
+          "raw": "0.041810470771296425",
+          "reference": "0.04180606584538365",
+          "signed": "0.000004404925912775",
+          "absolute": "0.000004404925912775",
+          "distance4": "0",
+          "passed": {
+            "4": true,
+            "5": true,
+            "6": false,
+            "7": false,
+            "8": false
+          }
+        },
+        "ICIR": {
+          "raw": "0.32277976711557693",
+          "reference": "0.3227357231726083",
+          "signed": "0.00004404394296863",
+          "absolute": "0.00004404394296863",
+          "distance4": "0.00002976711557693",
+          "passed": {
+            "4": false,
+            "5": false,
+            "6": false,
+            "7": false,
+            "8": false
+          }
+        },
+        "Rank IC": {
+          "raw": "0.051096425251926966",
+          "reference": "0.05109123076346863",
+          "signed": "0.000005194488458336",
+          "absolute": "0.000005194488458336",
+          "distance4": "0",
+          "passed": {
+            "4": true,
+            "5": false,
+            "6": false,
+            "7": false,
+            "8": false
+          }
+        },
+        "Rank ICIR": {
+          "raw": "0.4171769322089922",
+          "reference": "0.4171107223356375",
+          "signed": "0.0000662098733547",
+          "absolute": "0.0000662098733547",
+          "distance4": "0.0000269322089922",
+          "passed": {
+            "4": false,
+            "5": false,
+            "6": false,
+            "7": false,
+            "8": false
+          }
+        }
+      },
+      "signal_counts": [
+        2,
+        1,
+        0,
+        0,
+        0
+      ],
+      "mse_vs_A0": {
+        "train": {
+          "recorded_pass_counts": {
+            "4": null,
+            "5": null,
+            "6": null,
+            "7": null,
+            "8": null
+          },
+          "signed_errors": null,
+          "max_absolute": null,
+          "scope": "A0 per-epoch log absent or candidate log absent; UNKNOWN",
+          "interval_counts_4_8": null
+        },
+        "valid": {
+          "recorded_pass_counts": {
+            "4": null,
+            "5": null,
+            "6": null,
+            "7": null,
+            "8": null
+          },
+          "signed_errors": null,
+          "max_absolute": null,
+          "scope": "A0 per-epoch log absent or candidate log absent; UNKNOWN",
+          "interval_counts_4_8": null
+        }
+      },
+      "mse_vs_MSPEC07_recorded": {},
+      "phase1_confirmed": null
+    },
+    {
+      "name": "C-Pilot NPU 复现",
+      "id": "225cb71b578e4ca9960bf555ea59d0b1",
+      "source": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/native_seed_20261123/scores.json",
+      "scope": "verified",
+      "epochs": null,
+      "best_epoch": null,
+      "epochs_match": null,
+      "best_epoch_match": null,
+      "seconds": 368.2034593457356,
+      "recorded_mse": null,
+      "unrounded_mse": "UNKNOWN: original scalar logs unavailable beyond recorded digits",
+      "signals": {
+        "IC": {
+          "raw": "0.04181046772609154",
+          "reference": "0.04180606584538365",
+          "signed": "0.00000440188070789",
+          "absolute": "0.00000440188070789",
+          "distance4": "0",
+          "passed": {
+            "4": true,
+            "5": true,
+            "6": false,
+            "7": false,
+            "8": false
+          }
+        },
+        "ICIR": {
+          "raw": "0.3227797275054545",
+          "reference": "0.3227357231726083",
+          "signed": "0.0000440043328462",
+          "absolute": "0.0000440043328462",
+          "distance4": "0.0000297275054545",
+          "passed": {
+            "4": false,
+            "5": false,
+            "6": false,
+            "7": false,
+            "8": false
+          }
+        },
+        "Rank IC": {
+          "raw": "0.0510965889113578",
+          "reference": "0.05109123076346863",
+          "signed": "0.00000535814788917",
+          "absolute": "0.00000535814788917",
+          "distance4": "0",
+          "passed": {
+            "4": true,
+            "5": false,
+            "6": false,
+            "7": false,
+            "8": false
+          }
+        },
+        "Rank ICIR": {
+          "raw": "0.4171777997542542",
+          "reference": "0.4171107223356375",
+          "signed": "0.0000670774186167",
+          "absolute": "0.0000670774186167",
+          "distance4": "0.0000277997542542",
+          "passed": {
+            "4": false,
+            "5": false,
+            "6": false,
+            "7": false,
+            "8": false
+          }
+        }
+      },
+      "signal_counts": [
+        2,
+        1,
+        0,
+        0,
+        0
+      ],
+      "mse_vs_A0": {
+        "train": {
+          "recorded_pass_counts": {
+            "4": null,
+            "5": null,
+            "6": null,
+            "7": null,
+            "8": null
+          },
+          "signed_errors": null,
+          "max_absolute": null,
+          "scope": "A0 per-epoch log absent or candidate log absent; UNKNOWN",
+          "interval_counts_4_8": null
+        },
+        "valid": {
+          "recorded_pass_counts": {
+            "4": null,
+            "5": null,
+            "6": null,
+            "7": null,
+            "8": null
+          },
+          "signed_errors": null,
+          "max_absolute": null,
+          "scope": "A0 per-epoch log absent or candidate log absent; UNKNOWN",
+          "interval_counts_4_8": null
+        }
+      },
+      "mse_vs_MSPEC07_recorded": {},
+      "phase1_confirmed": null
+    }
+  ],
+  "provisional_base": "MSPEC-07",
+  "decision": "MSPEC07确定为当前阶段研发底座。训练四位13/13、验证12/13保守确认；自然13轮最佳epoch2与A0一致；信号3/4。第一阶段尚差验证epoch10及ICIR。其他候选各自完整记录保留，不能拼接。"
+}

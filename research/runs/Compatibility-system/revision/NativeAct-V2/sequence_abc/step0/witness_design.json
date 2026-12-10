@@ -1,0 +1,16 @@
+{
+  "candidate_bias_order": {
+    "input_then_recurrent": 0.0,
+    "combine_biases_first": 2.9802322387695312e-08
+  },
+  "candidate_projection": {
+    "x_only_fp32_then_tf32_rne": [
+      0.06219152361154556,
+      0.062176499515771866
+    ],
+    "w_only_fp32_then_tf32_rne": [
+      0.06219152361154556,
+      0.062176499515771866
+    ]
+  }
+}

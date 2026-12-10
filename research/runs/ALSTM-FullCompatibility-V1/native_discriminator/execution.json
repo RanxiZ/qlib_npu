@@ -1,0 +1,14 @@
+{
+  "status": "USER_RECEIPT_COMPLETE",
+  "authorized_runs": 1,
+  "used_launches": 1,
+  "hard_seconds": 180,
+  "updates": 0,
+  "reason": "No configured A100 SSH or shared artifact route; manual original-host execution required",
+  "launch": "a100_authorized_paste.sh",
+  "payload": "Frozen source payload unchanged; wrapper adds one-launch marker and completion boundary",
+  "exit_status": 0,
+  "total_seconds": "UNKNOWN",
+  "scope_gate_raw": false,
+  "dispatch_review": "Only Memset category discrepancy; frozen fail preserved"
+}

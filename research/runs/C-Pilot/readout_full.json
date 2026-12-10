@@ -1,0 +1,42 @@
+{
+  "metrics": {
+    "IC": "0.04181046763437943",
+    "Rank IC": "0.0510964223851568",
+    "ICIR": "0.3227797257209175",
+    "Rank ICIR": "0.4171755095641193",
+    "1day.benchmark.mean": "0.000477148947538808",
+    "1day.benchmark.std": "0.012295153923332691",
+    "1day.benchmark.annualized_return": "0.11356145143508911",
+    "1day.benchmark.information_ratio": "0.598698930195947",
+    "1day.benchmark.max_drawdown": "-0.37047892808914185",
+    "1day.excess_return_without_cost.mean": "0.00033891300130869907",
+    "1day.excess_return_without_cost.std": "0.004068818460631096",
+    "1day.excess_return_without_cost.annualized_return": "0.08066129431147037",
+    "1day.excess_return_without_cost.information_ratio": "1.2850155843798061",
+    "1day.excess_return_without_cost.max_drawdown": "-0.06233098574987889",
+    "1day.excess_return_with_cost.mean": "0.0001615670221888505",
+    "1day.excess_return_with_cost.std": "0.004068426937619183",
+    "1day.excess_return_with_cost.annualized_return": "0.03845295128094642",
+    "1day.excess_return_with_cost.information_ratio": "0.6126531601539732",
+    "1day.excess_return_with_cost.max_drawdown": "-0.08151953250062365",
+    "1day.ffr": "1.0",
+    "1day.pa": "0.0",
+    "1day.pos": "0.0"
+  },
+  "rank_sd": 0.12248183609470333,
+  "ric_days": {
+    "production": 5,
+    "fp64": 4
+  },
+  "pred_seconds": 0.076364959590137,
+  "backtest_and_summary_s": 27.1411016266793,
+  "raw_rms": {
+    "native": 2.7902046003888836e-8,
+    "candidate": 1.6552026952489254e-8
+  },
+  "business": [
+    "1510f9dac46439e7c73d3b777ef52124808aba09fb174426dedd8571d5e243ce",
+    "1abc1bfc173f086293f30699e95d23b16cc18af682a939393ce788ba4ff03e8d",
+    "d0f8fa676c28a08067ab75a5a6d60d9711cc6b9290edf348272772010e378b0b"
+  ]
+}

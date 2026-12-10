@@ -1,0 +1,222 @@
+{
+  "return_sha256": "e2538976530de6d8a7b5bdf215153c38bfcd5ef9e53e7553f895b9e76635eef4",
+  "runs": {
+    "d098173cd2e34ceab49c7e5ebe213a9c": {
+      "metadata": [
+        "TASK_MATCH True",
+        "MODEL seed/device/optimizer/net None ('cuda', 0) Adam ALSTMModel",
+        "OTHER_CONFIG_DIFF ['data_handler_config']",
+        "PATCH code_diff.txt e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855 []",
+        "PATCH code_cached.txt e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855 []"
+      ],
+      "metrics": {
+        "1day.benchmark.annualized_return": "0.11356145143508911",
+        "1day.benchmark.information_ratio": "0.598698930195947",
+        "1day.benchmark.max_drawdown": "-0.37047892808914185",
+        "1day.benchmark.mean": "0.000477148947538808",
+        "1day.benchmark.std": "0.012295153923332691",
+        "1day.excess_return_with_cost.annualized_return": "0.1054228577739611",
+        "1day.excess_return_with_cost.information_ratio": "1.6934688397899684",
+        "1day.excess_return_with_cost.max_drawdown": "-0.055531925065513715",
+        "1day.excess_return_with_cost.mean": "0.0004429531839242063",
+        "1day.excess_return_with_cost.std": "0.004035237457635601",
+        "1day.excess_return_without_cost.annualized_return": "0.14976574917174473",
+        "1day.excess_return_without_cost.information_ratio": "2.405008605940145",
+        "1day.excess_return_without_cost.max_drawdown": "-0.04679327524730076",
+        "1day.excess_return_without_cost.mean": "0.000629267853662793",
+        "1day.excess_return_without_cost.std": "0.004036522615092898",
+        "1day.ffr": "1.0",
+        "1day.pa": "0.0",
+        "1day.pos": "0.0",
+        "IC": "0.044450214661870886",
+        "ICIR": "0.3586455791769062",
+        "Rank IC": "0.05407573389008546",
+        "Rank ICIR": "0.4432012107445473"
+      }
+    },
+    "a304fa87bcb5459599c31b8c142dd163": {
+      "metadata": [
+        "TASK_MATCH True",
+        "MODEL seed/device/optimizer/net None ('cuda', 0) Adam ALSTMModel",
+        "OTHER_CONFIG_DIFF ['data_handler_config']",
+        "PATCH code_diff.txt c00be71218628f9a8426197f2f15029f90b55e09f46a656dab1ad133fb83d44e ['diff --git a/examples/benchmarks/LightGBM/workflow_config_lightgbm_Alpha158.yaml b/examples/benchmarks/LightGBM/workflow_config_lightgbm_Alpha158.yaml', 'diff --git a/examples/benchmarks/XGBoost/workflow_config_xgboost_Alpha158.yaml b/examples/benchmarks/XGBoost/workflow_config_xgboost_Alpha158.yaml']",
+        "PATCH code_cached.txt e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855 []"
+      ],
+      "metrics": {
+        "1day.benchmark.annualized_return": "0.11356145143508911",
+        "1day.benchmark.information_ratio": "0.598698930195947",
+        "1day.benchmark.max_drawdown": "-0.37047892808914185",
+        "1day.benchmark.mean": "0.000477148947538808",
+        "1day.benchmark.std": "0.012295153923332691",
+        "1day.excess_return_with_cost.annualized_return": "0.03263778359155047",
+        "1day.excess_return_with_cost.information_ratio": "0.4762839357481948",
+        "1day.excess_return_with_cost.max_drawdown": "-0.08745854952004223",
+        "1day.excess_return_with_cost.mean": "0.0001371335445023129",
+        "1day.excess_return_with_cost.std": "0.004441874114292534",
+        "1day.excess_return_without_cost.annualized_return": "0.07857957243711475",
+        "1day.excess_return_without_cost.information_ratio": "1.1466679288510313",
+        "1day.excess_return_without_cost.max_drawdown": "-0.06081760790982785",
+        "1day.excess_return_without_cost.mean": "0.00033016627074417964",
+        "1day.excess_return_without_cost.std": "0.004442050760058545",
+        "1day.ffr": "1.0",
+        "1day.pa": "0.0",
+        "1day.pos": "0.0",
+        "IC": "0.038164361101309816",
+        "ICIR": "0.30861527982886267",
+        "Rank IC": "0.045989272784619464",
+        "Rank ICIR": "0.3917470787222104"
+      }
+    },
+    "a055db0d7c664cb8bb756d9c7ec2b45d": {
+      "metadata": [
+        "TASK_MATCH True",
+        "MODEL seed/device/optimizer/net None ('cuda', 0) Adam ALSTMModel",
+        "OTHER_CONFIG_DIFF ['data_handler_config']",
+        "PATCH code_diff.txt c00be71218628f9a8426197f2f15029f90b55e09f46a656dab1ad133fb83d44e ['diff --git a/examples/benchmarks/LightGBM/workflow_config_lightgbm_Alpha158.yaml b/examples/benchmarks/LightGBM/workflow_config_lightgbm_Alpha158.yaml', 'diff --git a/examples/benchmarks/XGBoost/workflow_config_xgboost_Alpha158.yaml b/examples/benchmarks/XGBoost/workflow_config_xgboost_Alpha158.yaml']",
+        "PATCH code_cached.txt e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855 []"
+      ],
+      "metrics": {
+        "1day.benchmark.annualized_return": "0.11356145143508911",
+        "1day.benchmark.information_ratio": "0.598698930195947",
+        "1day.benchmark.max_drawdown": "-0.37047892808914185",
+        "1day.benchmark.mean": "0.000477148947538808",
+        "1day.benchmark.std": "0.012295153923332691",
+        "1day.excess_return_with_cost.annualized_return": "0.026275191690498953",
+        "1day.excess_return_with_cost.information_ratio": "0.3605263753486215",
+        "1day.excess_return_with_cost.max_drawdown": "-0.11273120454233823",
+        "1day.excess_return_with_cost.mean": "0.00011039996508613005",
+        "1day.excess_return_with_cost.std": "0.004724114033088157",
+        "1day.excess_return_without_cost.annualized_return": "0.06838265797943192",
+        "1day.excess_return_without_cost.information_ratio": "0.9384256689586056",
+        "1day.excess_return_without_cost.max_drawdown": "-0.10217685721611575",
+        "1day.excess_return_without_cost.mean": "0.0002873220923505543",
+        "1day.excess_return_without_cost.std": "0.004723431486891386",
+        "1day.ffr": "1.0",
+        "1day.pa": "0.0",
+        "1day.pos": "0.0",
+        "IC": "0.02810146063401396",
+        "ICIR": "0.20269198191516768",
+        "Rank IC": "0.0422955946571832",
+        "Rank ICIR": "0.3072195666681706"
+      }
+    },
+    "f5e3d8b77f754859b12da3df003c0102": {
+      "metadata": [
+        "TASK_MATCH True",
+        "MODEL seed/device/optimizer/net None ('cuda', 0) Adam ALSTMModel",
+        "OTHER_CONFIG_DIFF ['data_handler_config']",
+        "PATCH code_diff.txt c00be71218628f9a8426197f2f15029f90b55e09f46a656dab1ad133fb83d44e ['diff --git a/examples/benchmarks/LightGBM/workflow_config_lightgbm_Alpha158.yaml b/examples/benchmarks/LightGBM/workflow_config_lightgbm_Alpha158.yaml', 'diff --git a/examples/benchmarks/XGBoost/workflow_config_xgboost_Alpha158.yaml b/examples/benchmarks/XGBoost/workflow_config_xgboost_Alpha158.yaml']",
+        "PATCH code_cached.txt e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855 []"
+      ],
+      "metrics": {
+        "1day.benchmark.annualized_return": "0.11356145143508911",
+        "1day.benchmark.information_ratio": "0.598698930195947",
+        "1day.benchmark.max_drawdown": "-0.37047892808914185",
+        "1day.benchmark.mean": "0.000477148947538808",
+        "1day.benchmark.std": "0.012295153923332691",
+        "1day.excess_return_with_cost.annualized_return": "0.07833362859795373",
+        "1day.excess_return_with_cost.information_ratio": "1.1835743129448404",
+        "1day.excess_return_with_cost.max_drawdown": "-0.08111866461574103",
+        "1day.excess_return_with_cost.mean": "0.00032913289326871317",
+        "1day.excess_return_with_cost.std": "0.004290068581347482",
+        "1day.excess_return_without_cost.annualized_return": "0.12090602414256153",
+        "1day.excess_return_without_cost.information_ratio": "1.8267588821496024",
+        "1day.excess_return_without_cost.max_drawdown": "-0.07784250604565472",
+        "1day.excess_return_without_cost.mean": "0.0005080085048006787",
+        "1day.excess_return_without_cost.std": "0.004290206869385733",
+        "1day.ffr": "1.0",
+        "1day.pa": "0.0",
+        "1day.pos": "0.0",
+        "IC": "0.039920188526115896",
+        "ICIR": "0.32386708952799304",
+        "Rank IC": "0.04846104773175324",
+        "Rank ICIR": "0.4023045861561961"
+      }
+    },
+    "92247f68c4e5410bbf03bfa308356f09": {
+      "metadata": [
+        "TASK_MATCH True",
+        "MODEL seed/device/optimizer/net None ('cuda', 0) Adam ALSTMModel",
+        "OTHER_CONFIG_DIFF ['data_handler_config']",
+        "PATCH code_diff.txt c00be71218628f9a8426197f2f15029f90b55e09f46a656dab1ad133fb83d44e ['diff --git a/examples/benchmarks/LightGBM/workflow_config_lightgbm_Alpha158.yaml b/examples/benchmarks/LightGBM/workflow_config_lightgbm_Alpha158.yaml', 'diff --git a/examples/benchmarks/XGBoost/workflow_config_xgboost_Alpha158.yaml b/examples/benchmarks/XGBoost/workflow_config_xgboost_Alpha158.yaml']",
+        "PATCH code_cached.txt e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855 []"
+      ],
+      "metrics": {
+        "1day.benchmark.annualized_return": "0.11356145143508911",
+        "1day.benchmark.information_ratio": "0.598698930195947",
+        "1day.benchmark.max_drawdown": "-0.37047892808914185",
+        "1day.benchmark.mean": "0.000477148947538808",
+        "1day.benchmark.std": "0.012295153923332691",
+        "1day.excess_return_with_cost.annualized_return": "0.02344221405506507",
+        "1day.excess_return_with_cost.information_ratio": "0.38617788980415985",
+        "1day.excess_return_with_cost.max_drawdown": "-0.10856914787349113",
+        "1day.excess_return_with_cost.mean": "9.849669771035744e-05",
+        "1day.excess_return_with_cost.std": "0.003934800733026425",
+        "1day.excess_return_without_cost.annualized_return": "0.06473057730383361",
+        "1day.excess_return_without_cost.information_ratio": "1.0666143721724684",
+        "1day.excess_return_without_cost.max_drawdown": "-0.09533189065959849",
+        "1day.excess_return_without_cost.mean": "0.0002719772155623261",
+        "1day.excess_return_without_cost.std": "0.003933811725278495",
+        "1day.ffr": "1.0",
+        "1day.pa": "0.0",
+        "1day.pos": "0.0",
+        "IC": "0.026955400243048145",
+        "ICIR": "0.18992077716892078",
+        "Rank IC": "0.04248073189556115",
+        "Rank ICIR": "0.30949118115280594"
+      }
+    }
+  },
+  "pair_counts_6_7_8": {
+    "d098173cd2e34ceab49c7e5ebe213a9c a304fa87bcb5459599c31b8c142dd163": [
+      8,
+      8,
+      8
+    ],
+    "d098173cd2e34ceab49c7e5ebe213a9c a055db0d7c664cb8bb756d9c7ec2b45d": [
+      8,
+      8,
+      8
+    ],
+    "d098173cd2e34ceab49c7e5ebe213a9c f5e3d8b77f754859b12da3df003c0102": [
+      8,
+      8,
+      8
+    ],
+    "d098173cd2e34ceab49c7e5ebe213a9c 92247f68c4e5410bbf03bfa308356f09": [
+      8,
+      8,
+      8
+    ],
+    "a304fa87bcb5459599c31b8c142dd163 a055db0d7c664cb8bb756d9c7ec2b45d": [
+      8,
+      8,
+      8
+    ],
+    "a304fa87bcb5459599c31b8c142dd163 f5e3d8b77f754859b12da3df003c0102": [
+      8,
+      8,
+      8
+    ],
+    "a304fa87bcb5459599c31b8c142dd163 92247f68c4e5410bbf03bfa308356f09": [
+      8,
+      8,
+      8
+    ],
+    "a055db0d7c664cb8bb756d9c7ec2b45d f5e3d8b77f754859b12da3df003c0102": [
+      8,
+      8,
+      8
+    ],
+    "a055db0d7c664cb8bb756d9c7ec2b45d 92247f68c4e5410bbf03bfa308356f09": [
+      8,
+      8,
+      8
+    ],
+    "f5e3d8b77f754859b12da3df003c0102 92247f68c4e5410bbf03bfa308356f09": [
+      8,
+      8,
+      8
+    ]
+  }
+}

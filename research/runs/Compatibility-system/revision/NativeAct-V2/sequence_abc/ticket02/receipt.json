@@ -1,0 +1,31 @@
+{
+  "source": "user-returned A100 terminal receipt",
+  "gpu_index": 2,
+  "gpu_uuid": "GPU-1029bed5-0a3f-71b4-67b1-a54ceb563202",
+  "ticket": 2,
+  "remote_work": "/tmp/alstm_cudnn_sequence.Cne4Bs",
+  "queue_wait_seconds": 0.36167966295033693,
+  "task_seconds": 29.109297547023743,
+  "task_exit": 1,
+  "outer_status": 1,
+  "tainted": false,
+  "timed_out": false,
+  "lease_released_utc": "2026-12-01T02:21:04.527428+00:00",
+  "identity": {
+    "reference": "6a6385578a6b46b69c3ddfed80dcbd58",
+    "state": "2f5d7fa4f1522821ee8280d14c333038ae90bcb6137431a961d1726cb926a4c3",
+    "x": "393acc0061203d83267541bcebd40700c0c97dedf03052553e5532b40126aa1a",
+    "x_stride": [1280, 64, 1],
+    "h0": "d58201a30b35a60612306667b083ca4dfaf9efa107386fff36188e42c34c3c19",
+    "u": "949f58a93fc17da3cb8d04ae029403cbba53b1b3ab7375330728008bc4966c11",
+    "u_stride": [1280, 64, 1],
+    "loss": 1.0192515843997432,
+    "seed": 20261123,
+    "tf32": [true, true]
+  },
+  "failure": "AttributeError: 'ALSTMModel' object has no attribute 'fc_in'",
+  "boundary": "Arm A external Linear VJP parameter lookup, before arm results were saved",
+  "optimizer_updates": 0,
+  "paired_errors": "UNKNOWN",
+  "launches_under_initial_authorization": 1
+}

@@ -1,0 +1,70 @@
+[
+  {
+    "event_id": "GRU-CANNBot-native-intake-20261130",
+    "receiver": "ALSTM",
+    "timestamp": "2026-11-30T19:56:53.055747+08:00",
+    "evidence_verified": true,
+    "evidence_checked": {
+      "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/AlignedGRUCell/cannbot_native/A100_GRU_CELL_ARITHMETIC_SPEC.md": "1428b38c3b69337a165453b656163b18ff7ad6b237e357735869a62d4202d656",
+      "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/AlignedGRUCell/cannbot_native/reference_inputs.sha256.json": "f5a8bfcdc11bbb760c13c5e7d8a62161dc55a61d5fce08f666bb5feb87a5031c",
+      "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/AlignedGRUCell/cannbot_native/workflow-state.json": "2ae5699a3f043c8932dd4832c08014900de3669a4b1b4fe389881c496391bdc4"
+    },
+    "decision": "采用",
+    "plan_impact": "复用 CUDA 规范、原生指纹和阶段门禁，省去重复算术辨识及另开 CANNBot 树。后续只验 GRU 发布的实际修正版及 ALSTM 保持自身投影范围。",
+    "avoided": "不重复源研究阶段及已存在的原生样本，不额外启动未批准 qrun。"
+  },
+  {
+    "event_id": "TF-SHARED-device-fifo-20261130",
+    "receiver": "ALSTM",
+    "timestamp": "2026-11-30T19:56:53.056208+08:00",
+    "evidence_verified": true,
+    "evidence_checked": {
+      "/Users/zranxi/Projects/qlib-npu/z30084427/_handoff/device_queue/run.py": "cf840a456e7d0a169a6a555bbc4055876a331292eae46ce2eb39fea9ef96cdb3",
+      "/Users/zranxi/Projects/qlib-npu/z30084427/_handoff/device_queue/README.md": "b76c87d6c896a451e891a768148d98cc209ec3a9af8b44d375fa42dd250070dd",
+      "/Users/zranxi/Projects/qlib-npu/z30084427/Transformer_remigration/cannbot05/queue_deployment.log": "be04a983880512d620bac78bdd206628f390099c309751795596e227d9a13d68"
+    },
+    "decision": "采用",
+    "plan_impact": "HiDeVLab 入口摘要与 Mac 公共源码相符，ALSTM 已使用同一物理卡 FIFO。A100 部署不外推。",
+    "avoided": "不重复源研究阶段及已存在的原生样本，不额外启动未批准 qrun。"
+  },
+  {
+    "event_id": "TF-CANNBot05-eval-pre-fifo-contention-20261130",
+    "receiver": "ALSTM",
+    "timestamp": "2026-11-30T19:56:53.056646+08:00",
+    "evidence_verified": true,
+    "evidence_checked": {
+      "/Users/zranxi/Projects/qlib-npu/z30084427/Transformer_remigration/cannbot05/eval_run.log": "3df48f1ca90a95d4aa300d5981512a2b3ae4a225dffb17bd917da2cb29fb63fc",
+      "/Users/zranxi/Projects/qlib-npu/z30084427/TCN_restart_20261125/reports/v102_research_rerun_20261130.md": "a5c6e8aad0c874731e13d8cdf171d55d23bd1fc2b7076e872c3287844bb4efbb",
+      "/Users/zranxi/Projects/qlib-npu/z30084427/Transformer_remigration/cannbot05/queue_deployment.log": "be04a983880512d620bac78bdd206628f390099c309751795596e227d9a13d68"
+    },
+    "decision": "采用",
+    "plan_impact": "排队锁覆盖数据准备和板上计算，保留实际污染标记，不干预其他 PID。",
+    "avoided": "不重复源研究阶段及已存在的原生样本，不额外启动未批准 qrun。"
+  },
+  {
+    "event_id": "TF-CANNBot05-v119-ordered-dw-20261130",
+    "receiver": "ALSTM",
+    "timestamp": "2026-11-30T19:56:53.057001+08:00",
+    "evidence_verified": true,
+    "evidence_checked": {
+      "/Users/zranxi/Projects/qlib-npu/z30084427/Transformer_remigration/cannbot05/report.md": "8c7e137a954a71c5d68cb4be7dd4521395d02195161832b5adbfb86aced57681",
+      "/Users/zranxi/Projects/qlib-npu/z30084427/Transformer_remigration/cannbot05/train_and_cube.json": "7fdf6aed362c5dfacfb6013e42b90c64b0ed6a61f726aa65e72406f8107ca87f",
+      "/Users/zranxi/Projects/qlib-npu/z30084427/Transformer_remigration/cannbot05/dw/ffn_dw.asc": "d9e37a86816a974413a20bad887c200b93a9e64dec4091a21b8debcb0d68d97c"
+    },
+    "decision": "部分采用",
+    "plan_impact": "保留源码与整体数值验证逻辑。Transformer FFN 归约不进入 ALSTM cell。",
+    "avoided": "不重复源研究阶段及已存在的原生样本，不额外启动未批准 qrun。"
+  },
+  {
+    "event_id": "GRU-CANNBot-A100-queue-bootstrap-20261130",
+    "receiver": "ALSTM",
+    "timestamp": "2026-11-30T19:58:21.274824+08:00",
+    "evidence_verified": true,
+    "evidence_checked": {
+      "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/AlignedGRUCell/cannbot_native/a100_queue_bootstrap.sh": "8acc05967e02fbc248ffa7cacaf7618965f96ba88e9a7a070bd52d689b6895ef",
+      "/Users/zranxi/Projects/qlib-npu/z30084427/_handoff/device_queue/run.py": "cf840a456e7d0a169a6a555bbc4055876a331292eae46ce2eb39fea9ef96cdb3"
+    },
+    "decision": "采用共用入口，不执行 GRU 探针",
+    "plan_impact": "已确认 A100 缺共享入口。ALSTM 固定 GPU 2，保留一次预算，待原机共用队列部署核验后人工运行。"
+  }
+]

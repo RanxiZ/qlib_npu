@@ -1,0 +1,19 @@
+{
+  "status": "COMPLETE_CLEAN_PRECISION_FAIL_NOT_PROMOTED",
+  "authorized_runs": 1,
+  "submitted": 1,
+  "task_seconds": 500.2633800627664,
+  "remote": "/workspace/alstm_nativeact_v2.GvoSwm/fullcompat_v1_qrun_20261202",
+  "approval": "User approved900s request",
+  "entry_note": "Same numerical modules; observational phase timers; direct exec leased qrun; CPU-only metric collection after release, no model reload",
+  "ticket": 141,
+  "recorder": "c9197dfcb75e4b2e85d77e5a76ece955",
+  "qrun_seconds": "500.21",
+  "queue_wait_seconds": 1.36283047683537,
+  "epochs": 13,
+  "best_epoch": 2,
+  "tainted": false,
+  "exit": 0,
+  "used_runs": 1,
+  "additional_runs": 0
+}

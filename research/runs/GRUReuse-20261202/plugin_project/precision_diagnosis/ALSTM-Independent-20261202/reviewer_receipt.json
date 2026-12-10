@@ -1,0 +1,17 @@
+{
+  "role": "model-train-precision-reviewer-agent",
+  "version": "1.0.0",
+  "review_section": "有限值偏差",
+  "adapter": "Codex prompt-constrained; no native permission hooks",
+  "symptom_skill_loaded": false,
+  "status": "REVIEWED_OFFLINE_EVIDENCE_INSUFFICIENT",
+  "confidence": "insufficient evidence",
+  "manifest_sha_verified": 16,
+  "new_runtime_experiments": 0,
+  "model_kernel_edits": 0,
+  "outputs": [
+    "final_report.md",
+    "reviewer_report.md"
+  ],
+  "execution_gate": "unexecuted probe needs actual caller identity/dtype/layout/mode/fresh Role graph and hook cleanup; current budget0"
+}

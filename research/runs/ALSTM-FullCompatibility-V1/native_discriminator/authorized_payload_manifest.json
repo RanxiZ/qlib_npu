@@ -1,0 +1,9 @@
+{
+  "sha256": "aee55dd657262166abcae6bf38c11cd01e2bb430b24bbc1a01ec1788c1288c92",
+  "reason": "AST-preserved frozen diagnostic; only unused historical probe functions removed; original imports/helpers/constants preserved",
+  "files": {
+    "controlled.py": "a8e408f2284cb9b6305f7ad5fd91b72a58bb7f05ba65bc6b5484a9288f6e4203",
+    "diagnose.py": "8991751f82e2ad45e2aefc405c97b03f8faffb83bed76d63f76d99436e76451c",
+    "probe.py": "a4af96e19a1377704d61a3f03e6215a3832d4e14809d846706df041f972a8d56"
+  }
+}

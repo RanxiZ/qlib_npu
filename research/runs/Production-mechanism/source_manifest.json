@@ -1,0 +1,22 @@
+[
+  {
+    "source": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/Production-mechanism/common.py",
+    "target": "/workspace/alstm_phase2/Production_mechanism/common.py",
+    "sha256": "0cd977ac62f7e8501a694c26886d534e4e5caf003a9d130a5e32b6e32b5d858e"
+  },
+  {
+    "source": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/Production-mechanism/candidate.py",
+    "target": "/workspace/alstm_phase2/Production_mechanism/candidate.py",
+    "sha256": "2b1520b3fb5e574fb9d6083256cf284a7628e5875953f0a800120427d3d69a7f"
+  },
+  {
+    "source": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/Production-mechanism/probe.py",
+    "target": "/workspace/alstm_phase2/Production_mechanism/probe.py",
+    "sha256": "8ccac12b943ed80f7cabac3da220c035623126e05d773eea9d8035abd6fd2919"
+  },
+  {
+    "source": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/Production-mechanism/launch.sh",
+    "target": "/workspace/alstm_phase2/Production_mechanism/launch.sh",
+    "sha256": "d1dba5121ef69e43400055393866222e93c35629ae9ed18a0c9e1e665043ccea"
+  }
+]

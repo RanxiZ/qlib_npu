@@ -1,0 +1,1280 @@
+{
+  "stage": 2,
+  "frozen_protocol": "A100 native qrun seed 20261123",
+  "baseline_seconds": 348.34,
+  "preferred_seconds": 383.174,
+  "hard_seconds": 418.008,
+  "branch": "alstm-phase2-train",
+  "base": "1902eb308103d27426fe475b7464ec0e86d1813a",
+  "workspace": "/workspace/alstm_phase2",
+  "npu_checkpoint_sha256": "312fd15d76ee69c7995987d5afd6ff67bbc04d2db1f2b024cfe9d5ec09513a0e",
+  "a100_recorder": null,
+  "a100_checkpoint_archive": {
+    "id": "f83ed174bff7472e940e4a321b2b05ae",
+    "verified_sha256": "c9d5b65b3d8b0895fd08ca295c14f9f2dc9abb04c4153b773257c20730f3f982"
+  },
+  "authorized_a100_transport": "no configured A100 SSH/shared artifact route identified",
+  "hypotheses": [
+    "output weight gradient reduction",
+    "hidden representation including attention"
+  ],
+  "full_candidates_used": 2,
+  "probe": "runs/probe.log on NPU",
+  "queue_pid": 271710,
+  "local_screen": "6/6 lower mean absolute frozen-input head reduction error for native FP32 sum; runs/probe.log and six npz",
+  "candidate01": {
+    "pid": 276844,
+    "path": "/workspace/alstm_phase2/candidate01",
+    "change": "linear weight gradient only",
+    "status": "closed; no production promotion. Both target gaps worse, one 7-place gain",
+    "valid_performance": false,
+    "foreign": [
+      278474
+    ],
+    "counts": {
+      "signal": [
+        2,
+        2,
+        0
+      ],
+      "backtest": [
+        10,
+        10,
+        10
+      ],
+      "benchmark": [
+        5,
+        5,
+        5
+      ],
+      "trade": [
+        3,
+        3,
+        3
+      ],
+      "model": [
+        12,
+        12,
+        10
+      ],
+      "overall": [
+        20,
+        20,
+        18
+      ]
+    },
+    "raw_seconds": 349.02970569673926
+  },
+  "a100_action": null,
+  "common_reference": {
+    "state_sha256": "2f5d7fa4f1522821ee8280d14c333038ae90bcb6137431a961d1726cb926a4c3",
+    "x_sha256_matches": 3,
+    "prediction_full_hash_matches": 3,
+    "rows_per_panel": 800,
+    "max_absolute_host_difference": 0,
+    "split_max": [
+      3.469446951953614e-17,
+      8.326672684688674e-17,
+      4.163336342344337e-17
+    ],
+    "scope": "initial train panels only",
+    "all_labels_and_indices_match": true
+  },
+  "next": "Obtain frozen A100 CPU FP64 B before candidate selection.",
+  "active_hypotheses": [],
+  "representation_evidence": "runs/representation.jsonl",
+  "a100_future_physical_gpu": 2,
+  "gru_evidence": "../gru_phase2/runs/P2-09/comparison.json",
+  "production": "NPU native path retained; no accepted aligned candidate",
+  "pair_evidence": "runs/pair_margins.json",
+  "pair_counterfactual": "runs/pair_counterfactual.json",
+  "candidate_daily_comparison": {
+    "changed": 5,
+    "closer": 2,
+    "farther": 3,
+    "production_mismatch_days": 69,
+    "baseline_mismatch_days": 66,
+    "new_mismatches": 3,
+    "resolved": 0,
+    "mean": 0.05109630782178946,
+    "std": 0.12248143455871172
+  },
+  "date_attribution": "runs/date_attribution.json",
+  "candidate01_archive": "runs/candidate01_frozen.tar.gz",
+  "best_epoch": {
+    "index_zero_based": 2,
+    "ordinal_one_based": 3,
+    "candidate01_params_sha256": "b4e52f201d0eea3f5f366abf277c3d340839d212dc73499c8f68bb6b0e8e8a50",
+    "B_NPU_params_sha256": "312fd15d76ee69c7995987d5afd6ff67bbc04d2db1f2b024cfe9d5ec09513a0e"
+  },
+  "stock_panel": {
+    "target_dates": [
+      "2017-05-25",
+      "2019-10-21",
+      "2019-10-23",
+      "2018-01-08",
+      "2017-11-22"
+    ],
+    "control_dates": [
+      "2017-01-03",
+      "2018-10-18",
+      "2020-07-31"
+    ],
+    "control_rule": "first, middle and last test day; closest valid B-score pair per control day, deterministic code order for ties",
+    "npu": "runs/stock_pairs/npu_ranks.jsonl",
+    "status": "8/8 original-order, full/valid universe and labels match; production and reference daily values verified; 6 A/B and 4 B/D pair events, controls zero",
+    "bd_pairs": "runs/stock_pairs/bd_pairs.json",
+    "a100_sha256": "37f9b6a8482efba682d7345a7c0d985192fd48531b14336856046cd6843db704"
+  },
+  "a100_pair_mechanism": "runs/stock_pairs/a100_mechanism.json",
+  "split_equivalence": {
+    "layer": 0,
+    "time_range": [
+      5.364418029785156e-07,
+      6.854534149169922e-07
+    ],
+    "batches": 19,
+    "gpu_uuid": "not supplied in returned block"
+  },
+  "a100_lower_screen": {
+    "gpu": "GPU-8a71c819-bcf2-74d2-dcd0-d82dc1707877",
+    "improved_lower_mae_batches": 19,
+    "restored": 4,
+    "disagreements": 6,
+    "controls_retained": 3,
+    "median_warm_us": [
+      669.861,
+      873.676
+    ],
+    "full_test": "runs/lower_full.json"
+  },
+  "common_training_audit": "runs/common/semantic_audit.md",
+  "common_cpu_window": "runs/common/cpu_window.log",
+  "native_preflight": "complete; contested timing excluded",
+  "lower_inference_freeze": "runs/common/freeze.json",
+  "status": "Foundation qualified; formal six-place score 8/22",
+  "transfer_rule": "A100 and HiDeLab file exchange prohibited; manual scripts and compact result text only",
+  "resume_trigger": "recoverable historical evidence or distinct NPU mechanism",
+  "preflight_manifest": "runs/common/preflight.sha256",
+  "gru_pilot_checkpoint": {
+    "checked": "2026-11-26",
+    "npu": "../gru_phase2/runs/D-Pilot/npu.json",
+    "npu_metrics": 14,
+    "a100": "complete; see GRU D-Pilot FP64 comparison",
+    "decision": "superseded by paired ALSTM application"
+  },
+  "gru_full_evidence": "../gru_phase2/runs/D-Pilot/FP64/comparison.json",
+  "cpilot_precheck": {
+    "npu_resume": "runs/C-Pilot/npu_resume.txt",
+    "cost": "runs/C-Pilot/cost.txt",
+    "cuda": "runs/C-Pilot/a100_precheck.json",
+    "full_runs_authorized": true,
+    "review": "runs/C-Pilot/pilot_review.md"
+  },
+  "cpilot_trial": {
+    "npu_dir": "/workspace/alstm_phase2/C-Pilot/run01",
+    "a100_dir": "/home/h60072769/alstm_phase2_evidence/C-Pilot/run01",
+    "remaining_candidates": 1,
+    "npu": "runs/C-Pilot/npu.json",
+    "npu_performance_valid": false,
+    "comparisons": "runs/C-Pilot/comparisons.json",
+    "a100": "runs/C-Pilot/a100.json",
+    "paired_counts": [
+      21,
+      20,
+      18
+    ],
+    "model_counts": [
+      13,
+      12,
+      10
+    ],
+    "a100_performance_valid": false,
+    "decision": "retain research checkpoints; no promotion",
+    "npu_fp64": "runs/C-Pilot/npu_fp64.json",
+    "a100_fp64": "runs/C-Pilot/a100_fp64.json",
+    "joint_fp64": "runs/C-Pilot/fp64_comparison.json",
+    "fp64_counts": [
+      21,
+      19,
+      18
+    ],
+    "paired_production_failed": [
+      "Rank ICIR"
+    ],
+    "paired_fp64_failed": [
+      "Rank IC"
+    ]
+  },
+  "joint_inference": {
+    "freeze": "runs/C-Pilot/joint_frozen.sha256",
+    "npu_cast": "runs/C-Pilot/representation_npu.json",
+    "a100_cast": "pending; neither per-score artifacts nor cast evidence available locally; user deferred A100 operation",
+    "panel_selection": "first, middle, last validation session; all same-day reference-adjacent pairs; closest and median strictly positive gaps",
+    "full_candidates_remaining": 1,
+    "panel": "runs/C-Pilot/valid_path_summary.json",
+    "npu_archive": "/workspace/alstm_phase2/C-Pilot",
+    "readout": "FP32 multiplication, native feature-axis sum, unchanged bias and float32 output; pilot checkpoint inference only",
+    "npu_archive_sha256": {
+      "params.pkl": "035a6c541a5756f98863254e7c8bbcb5e881431499854a2fa271759eae27a64d",
+      "pred.pkl": "8d8de3757cd7008acd3e5916cab72357fcdc7e3a9f06eaf44580fe92127fafb3",
+      "label.pkl": "88b596ac89cd997ce5dbf8e968d565b1f853f4a786b7048984cafee0639944b6",
+      "pred64.pkl": "9641b659556dbbe9156f35b5ffb10b5e8a1a09db07e5215d589ca346c306faaa",
+      "daily.pkl": "f91c5aff27626d4140c15823c0559eab49382aa8350f9d6e29a6264453e19d4d"
+    },
+    "screen": "runs/C-Pilot/readout_screen.json",
+    "full": "runs/C-Pilot/readout_full.json",
+    "comparison": "runs/C-Pilot/readout_comparison.json",
+    "decision": "close FP32 feature-reduction readout; both rank gaps worsened; reserve last full slot",
+    "gru_grouping": "../gru_phase2/runs/CommonGrouping/full_compare.json"
+  },
+  "cpilot_replication01": {
+    "separate_repeat_budget": {
+      "approved": {
+        "A100": 1,
+        "NPU": 1
+      },
+      "confirmed_starts": {
+        "A100": null,
+        "NPU": 1
+      },
+      "completed": {
+        "NPU": 1,
+        "A100": null
+      }
+    },
+    "technical_candidates_used": 2,
+    "remaining_technical_candidates": 1,
+    "npu_dir": "/workspace/alstm_phase2/C-Pilot/replication01",
+    "npu_driver_sha256": "4f3b3e814ad4db428282eb1682d4362583d0a46e63a11896152589f2aa18c001",
+    "npu_worker_pid": 760809,
+    "a100_dir": "/home/h60072769/alstm_phase2_evidence/C-Pilot/replication01",
+    "a100_gpu_uuid": "GPU-1029bed5-0a3f-71b4-67b1-a54ceb563202",
+    "a100_driver_sha256": "80a376de47f1c3ffaa08be43753bc38a7080594a83e1fbe3a00059f91e78fd6f",
+    "a100_status": "paused; no submission marker at expected path in returned namespace",
+    "npu_result": "runs/C-Pilot/replication01/npu.json",
+    "npu_repeat_exact": 22,
+    "npu_performance_valid": true,
+    "npu_full_seconds": 368.2034593457356,
+    "npu_native_ratio": 1.0570231938500765,
+    "npu_fp64": "reuse first C-Pilot result, identical state and predictions",
+    "status": "paused by user; completed NPU retained; A100 handoff previously issued, execution unconfirmed"
+  },
+  "formal_target": "A100 native qrun seed 20261123",
+  "formal_reference_recorder": "6a6385578a6b46b69c3ddfed80dcbd58",
+  "formal_acceptance": "acceptance.json",
+  "best_official_candidate": null,
+  "a0_recovery": {
+    "B_A100": "f83ed174bff7472e940e4a321b2b05ae",
+    "C_A100": "727046af371f4e70a35a406b1ed54058",
+    "checkpoint_archive_role": "B-A100 research",
+    "official_score": [
+      8,
+      8,
+      8
+    ],
+    "technical_candidates_used": 2,
+    "technical_candidates_remaining": 1,
+    "new_training_runs": 0,
+    "scan": {
+      "recorders": 280,
+      "ALSTM158": 40,
+      "explicit_seed": 35,
+      "unseeded_finished": 5,
+      "read_errors": 0
+    },
+    "candidates": "runs/A0/recovery_scan.json",
+    "first_pre_metric_review": "d098173cd2e34ceab49c7e5ebe213a9c",
+    "next": "Trace archived A0 initial state, sample order and earliest portfolio divergence where available; no new training",
+    "numeric_reference_frozen": true,
+    "scorecard": "runs/A0/scorecard.md",
+    "stability": "runs/A0/native_five.json"
+  },
+  "effective_reference_policy": "acceptance.json",
+  "effective_formal_recorder": "6a6385578a6b46b69c3ddfed80dcbd58",
+  "effective_formal_counts": null,
+  "effective_score_scope": "historical comparison only until fixed-seed G0–G4 qualify",
+  "native_scorecard": "../native_reference_audit/recovered_scorecard.md",
+  "native_raw_reference": "../native_reference_audit/reference_values.json",
+  "foundation_qualification": {
+    "seed": 20261123,
+    "gates": {
+      "G0": "PASS",
+      "G1": "PASS",
+      "G2": "PASS",
+      "G3": "PASS",
+      "G4": "PASS",
+      "G5": "PASS"
+    },
+    "optimization_paused": false,
+    "evidence": "runs/ISPEC/report.md",
+    "additional_candidate_authorization": 0,
+    "a100_native_seeded_runs_authorized": 5,
+    "first_valid_preselected": true,
+    "qualified_reference": "6a6385578a6b46b69c3ddfed80dcbd58",
+    "historical_unseeded_reference": "d098173cd2e34ceab49c7e5ebe213a9c",
+    "npu_training_authorized": false
+  },
+  "qualification_gate": {
+    "seed": 20261123,
+    "status": {
+      "G0": "PASS",
+      "G1": "PASS",
+      "G2": "PASS",
+      "G3": "PASS",
+      "G4": "PASS",
+      "G5": "PASS"
+    },
+    "optimization_released": true,
+    "additional_runs_authorized": 0,
+    "report": "runs/ISPEC/report.md",
+    "a100_native_seeded_runs_authorized": 5,
+    "npu_training_authorized": false
+  },
+  "qualification": {
+    "seed": 20261123,
+    "metrics": 22,
+    "min_digits": 6,
+    "hard_seconds": 418.008,
+    "gates": {
+      "G0": "PASS",
+      "G1": "PASS",
+      "G2": "PASS",
+      "G3": "PASS",
+      "G4": "PASS",
+      "G5": "PASS"
+    },
+    "prospective_reference": "6a6385578a6b46b69c3ddfed80dcbd58",
+    "qualified_reference": "6a6385578a6b46b69c3ddfed80dcbd58",
+    "optimization_authorized": true,
+    "new_training_authorized": false,
+    "a100_native_seeded_runs_authorized": 5,
+    "npu_training_authorized": false
+  },
+  "qualification_audit": "runs/native_seed_20261123/npu_reuse.json",
+  "new_candidates_paused": false,
+  "native_seed_rebuild": {
+    "seed": 20261123,
+    "reference": "6a6385578a6b46b69c3ddfed80dcbd58",
+    "valid_a100": 5,
+    "valid_a100_scope": "authenticated in this local series so far; archive inventory checked on A100 before launch",
+    "a100_training_cap": 5,
+    "npu_training_cap": 0,
+    "npu_technical_remaining": 1,
+    "qualification": {
+      "G0": "PASS",
+      "G1": "PASS",
+      "G2": "PASS",
+      "G3": "PASS",
+      "G4": "PASS",
+      "G5": "PASS"
+    },
+    "status": "A100 stable and frozen",
+    "abandon_on_first_7dp_failure": true,
+    "npu_evidence": "runs/native_seed_20261123/npu_reuse.json",
+    "receipt_tool": "tools/native_seed_score.py",
+    "old_a0": "d098173cd2e34ceab49c7e5ebe213a9c",
+    "partial_receipt": "runs/native_seed_20261123/partial_receipt.json",
+    "prospective_reference": "6a6385578a6b46b69c3ddfed80dcbd58",
+    "pair_counts": {
+      "6": 22,
+      "7": 22,
+      "8": 22
+    },
+    "scores": "runs/native_seed_20261123/scores.json",
+    "decision": "Retain native NPU as working baseline; no full training candidate improved six-place count against frozen reference.",
+    "precision_report": "runs/native_seed_20261123/precision_4_8.md",
+    "fixed_weight_coverage": "Six archived readouts scored. No GRU-only HF32 full replay identified.",
+    "fixed_weight_report": "runs/ISPEC/report.md"
+  },
+  "tspec_report": "runs/TSPEC-01/report.md",
+  "tspec01_handoff": "B组22项已回传，14项有符号差全部闭合。情况C：优先训练与生产推理共用的GRU计算规范。TSPEC-02仅晋级真实批次验证。",
+  "tspec02": {
+    "name": "ALSTM-TSPEC-02-FusedGRUCell",
+    "recorder": "d8074b8ef4a445558c30008cf023665d",
+    "decision": "情况 D。自然最佳 epoch 2，13 轮，326.32 秒。应用峰值分配 1009975296 B；设备采样 HBM 峰值 6555 / 131072 MB，AICore 采样范围 0–49%。采样出现另一 PID 1249774，归属未核实，计时仅作为本次观测。六位 8/22、模型 0/14。关闭按时间步融合 cell 的精度路线，既有完整训练余额 0。",
+    "remaining": 0,
+    "report": "runs/TSPEC-02/report.md",
+    "counts": {
+      "signal": [
+        2,
+        1,
+        0,
+        0,
+        0
+      ],
+      "model_backtest": [
+        4,
+        2,
+        0,
+        0,
+        0
+      ],
+      "benchmark_derived": [
+        5,
+        5,
+        5,
+        5,
+        5
+      ],
+      "trade": [
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "model": [
+        6,
+        3,
+        0,
+        0,
+        0
+      ],
+      "all": [
+        14,
+        11,
+        8,
+        8,
+        8
+      ]
+    }
+  },
+  "current_full_candidates_remaining": 0,
+  "sspec01": {
+    "decision": "TorchAir GE 两层 20 步 FP32 前反向执行成功；已测图仍逐步展开。计算边界判定 A，精度接口路线按情况 C 关闭。",
+    "sspec02": false,
+    "full_runs": 0,
+    "report": "runs/SSPEC-01/report.md"
+  },
+  "mspec01": {
+    "decision": "C",
+    "report": "runs/MSPEC-01/report.md",
+    "a100_fixed_weight_diagnostic": "requested_only",
+    "gru_rspec_native_direction": "no archived receipt",
+    "full_runs": 0
+  },
+  "mspec02": {
+    "status": "completed",
+    "full_runs": 0,
+    "report": "runs/MSPEC-02/report.md",
+    "decision": "情况 C：仅换 GRU 已改变排名及交易路径；两项线性信号逆向，两项排名信号同向，回测存在明显抵消。"
+  },
+  "mspec03a": {
+    "decision": "C",
+    "input_bias_boundary": "UNKNOWN",
+    "hypothesis": "closed",
+    "a100_operations": 0,
+    "full_runs": 0,
+    "report": "runs/MSPEC-03/report.md"
+  },
+  "mspec04a": {
+    "decision": "C",
+    "verified_projection_fix": null,
+    "full_runs": 0,
+    "a100_operations": 0,
+    "report": "runs/MSPEC-04/report.md"
+  },
+  "mspec05": {
+    "status": "05B_panel_pass",
+    "full_runs": 0,
+    "report": "runs/MSPEC-05/decision.md",
+    "receipt": "runs/MSPEC-05/a100_gate_receipt.log",
+    "decision": "情况 A（限面板）：第一层单换重现两个预定换位，独立验证分差以第一层效应为主；对照对以交互为主。尚未识别第一层投影算术规范，无完整训练候选。",
+    "results": "runs/MSPEC-05/panel_results.json",
+    "repair": null
+  },
+  "mspec06": {
+    "status": "06C_complete_qrun_requested_only",
+    "repair": null,
+    "full_runs": 0,
+    "paired_score": "runs/MSPEC-06/paired_score.json",
+    "receipt": "runs/MSPEC-06/native_receipt.json",
+    "repair_prototype": "runs/MSPEC-06/first_layer.py",
+    "device_validation": "runs/MSPEC-06/device06b.log",
+    "fixed_weight": {
+      "signal": [
+        2,
+        1,
+        0,
+        0,
+        0
+      ],
+      "model_backtest": [
+        4,
+        2,
+        2,
+        0,
+        0
+      ],
+      "benchmark_derived": [
+        5,
+        5,
+        5,
+        5,
+        5
+      ],
+      "trade": [
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "model": [
+        6,
+        3,
+        2,
+        0,
+        0
+      ],
+      "all": [
+        14,
+        11,
+        10,
+        8,
+        8
+      ]
+    },
+    "result": "runs/MSPEC-06/full_scores.json"
+  },
+  "mspec07": {
+    "status": "complete",
+    "name": "ALSTM-FirstInputHF32",
+    "seed": 20261123,
+    "max_seconds": 840,
+    "runs_started": 1,
+    "remaining": 0,
+    "remote": "/workspace/alstm_phase2/MSPEC07_full",
+    "decision": "C",
+    "counts": {
+      "signal": [
+        3,
+        2,
+        0,
+        0,
+        0
+      ],
+      "model_backtest": [
+        4,
+        1,
+        0,
+        0,
+        0
+      ],
+      "benchmark_derived": [
+        5,
+        5,
+        5,
+        5,
+        5
+      ],
+      "trade": [
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "model": [
+        7,
+        3,
+        0,
+        0,
+        0
+      ],
+      "all": [
+        15,
+        11,
+        8,
+        8,
+        8
+      ]
+    },
+    "seconds": "346.14",
+    "recorder": "d30f002d168c499494bbe4732576049c",
+    "report": "runs/MSPEC-07/report.md",
+    "event": "ALSTM-MSPEC07-fb3079ad531b"
+  },
+  "mspec08": {
+    "status": "complete",
+    "remaining": 0,
+    "full_runs": 0,
+    "counts": {
+      "A": {
+        "signal": [
+          2,
+          1,
+          0,
+          0,
+          0
+        ],
+        "model_backtest": [
+          4,
+          2,
+          0,
+          0,
+          0
+        ],
+        "benchmark_derived": [
+          5,
+          5,
+          5,
+          5,
+          5
+        ],
+        "trade": [
+          3,
+          3,
+          3,
+          3,
+          3
+        ],
+        "all": [
+          14,
+          11,
+          8,
+          8,
+          8
+        ],
+        "model": [
+          6,
+          3,
+          0,
+          0,
+          0
+        ]
+      },
+      "B": {
+        "signal": [
+          2,
+          1,
+          0,
+          0,
+          0
+        ],
+        "model_backtest": [
+          4,
+          2,
+          2,
+          0,
+          0
+        ],
+        "benchmark_derived": [
+          5,
+          5,
+          5,
+          5,
+          5
+        ],
+        "trade": [
+          3,
+          3,
+          3,
+          3,
+          3
+        ],
+        "all": [
+          14,
+          11,
+          10,
+          8,
+          8
+        ],
+        "model": [
+          6,
+          3,
+          2,
+          0,
+          0
+        ]
+      },
+      "C": {
+        "signal": [
+          2,
+          1,
+          0,
+          0,
+          0
+        ],
+        "model_backtest": [
+          4,
+          1,
+          0,
+          0,
+          0
+        ],
+        "benchmark_derived": [
+          5,
+          5,
+          5,
+          5,
+          5
+        ],
+        "trade": [
+          3,
+          3,
+          3,
+          3,
+          3
+        ],
+        "all": [
+          14,
+          10,
+          8,
+          8,
+          8
+        ],
+        "model": [
+          6,
+          2,
+          0,
+          0,
+          0
+        ]
+      },
+      "D": {
+        "signal": [
+          3,
+          2,
+          0,
+          0,
+          0
+        ],
+        "model_backtest": [
+          4,
+          1,
+          0,
+          0,
+          0
+        ],
+        "benchmark_derived": [
+          5,
+          5,
+          5,
+          5,
+          5
+        ],
+        "trade": [
+          3,
+          3,
+          3,
+          3,
+          3
+        ],
+        "all": [
+          15,
+          11,
+          8,
+          8,
+          8
+        ],
+        "model": [
+          7,
+          3,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "event": "ALSTM-MSPEC08-9996c84afbf5",
+    "decision": "主裁决 C，伴随显著交互。B 为当前最佳六位固定权重方向。申请一次原生训练、评估和自然选模，最终生产推理仅启用 L0 整段输入 HF32 的独立完整 qrun，探索上限840秒。C/D 回测交易路径一致，两项均值和信息比率退化随新权重出现；四项信号收益来源不同。实际新增计算修复无。已有前向 TensorOp 见证不外推到外部 Linear/Tanh 所需 dX，原生训练反向算术仍缺配对证据。",
+    "report": "runs/MSPEC-08/report.md"
+  },
+  "mspec09": {
+    "status": "complete",
+    "name": "ALSTM-NativeTrain-FirstInputHF32Infer",
+    "seed": 20261123,
+    "max_seconds": 840,
+    "runs_started": 1,
+    "remaining": 0,
+    "remote": "/workspace/alstm_phase2/MSPEC09_full",
+    "decision": "A",
+    "counts": {
+      "signal": [
+        2,
+        1,
+        0,
+        0,
+        0
+      ],
+      "model_backtest": [
+        4,
+        2,
+        2,
+        0,
+        0
+      ],
+      "benchmark_derived": [
+        5,
+        5,
+        5,
+        5,
+        5
+      ],
+      "trade": [
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "model": [
+        6,
+        3,
+        2,
+        0,
+        0
+      ],
+      "all": [
+        14,
+        11,
+        10,
+        8,
+        8
+      ]
+    },
+    "seconds": "352.68",
+    "recorder": "0b49d27c6d134be18f333d06571d9a85",
+    "report": "runs/MSPEC-09/report.md",
+    "event": "ALSTM-MSPEC09-66502784e757",
+    "research_baseline": false,
+    "six_digit_remaining": 12
+  },
+  "mspec10": {
+    "priority": 4,
+    "research_baseline": "MSPEC-07",
+    "six_digit_best": "MSPEC-09",
+    "a100": "first_batch_pass_outer_status_unknown",
+    "full_runs": 0,
+    "report": "runs/MSPEC-10/report.md",
+    "receipt": "runs/MSPEC-10/first_batch_receipt.json",
+    "trace_readback": "complete_status_0",
+    "repair": null,
+    "dw_E": "TensorOp plus split-K, both matching events",
+    "dw_native": "UNKNOWN"
+  },
+  "mspec11": {
+    "status": "business_attribution_complete",
+    "full_runs": 0,
+    "a100_runs": 0,
+    "repair": null,
+    "event": "ALSTM-MSPEC11-8c94db3c857e",
+    "report": "runs/MSPEC-11/report.md"
+  },
+  "mspec12": {
+    "status": "a100_bridge_pass_path_control_unverified",
+    "full_runs": 0,
+    "repair": "runs/MSPEC-12/projection.py",
+    "vjp": "deferred",
+    "receipt": "runs/MSPEC-12/a100_bridge_receipt.json"
+  },
+  "mspec12c": {
+    "decision": "D",
+    "status": "X_identity_mismatch",
+    "a100_runs": 0,
+    "npu_identity_runs": 1,
+    "full_runs": 0,
+    "report": "runs/MSPEC-12C/decision.md"
+  },
+  "mspec13": {
+    "status": "upstream_paired_no_repair_yet",
+    "full_runs": 0,
+    "repair": null,
+    "report": "runs/MSPEC-13/decision.md",
+    "paired": "runs/MSPEC-13/paired.json",
+    "a100_runs": 1
+  },
+  "mspec14": {
+    "status": "complete",
+    "full_runs": 0,
+    "report": "runs/MSPEC-14/decision.md",
+    "decision": "C_on_frozen_panel",
+    "rne10": "closed",
+    "paired": "runs/MSPEC-14/paired.json"
+  },
+  "mspec15": {
+    "status": "complete",
+    "full_runs": 0,
+    "fixed_weight_runs": 1,
+    "report": "runs/MSPEC-15/report.md",
+    "counts": {
+      "signal": [
+        2,
+        1,
+        0,
+        0,
+        0
+      ],
+      "model_backtest": [
+        2,
+        4,
+        0,
+        0,
+        0
+      ],
+      "benchmark_derived": [
+        5,
+        5,
+        5,
+        5,
+        5
+      ],
+      "trade": [
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "model": [
+        4,
+        5,
+        0,
+        0,
+        0
+      ],
+      "all": [
+        12,
+        13,
+        8,
+        8,
+        8
+      ]
+    },
+    "decision": "固定权重情况 B，按四位优先关闭当前双层输入HF32候选的完整训练晋级。MSPEC07权重上四位15→12，失去双口径标准差及Rank ICIR，无新增；五位11→13。年化、信息比率、ICIR区间距离缩小但不足抵消四位损失。"
+  },
+  "MSPEC16": {
+    "candidate": "FirstInputHF32-L1InputHF32TrainOnly",
+    "budget": 1,
+    "stage_spec": {
+      "training": "L0/L1 input HF32 on; recurrent/backward off",
+      "evaluation_validation_production": "MSPEC07 L0 input on; all others off"
+    },
+    "status": "complete_closed",
+    "remote": "/workspace/alstm_phase2/MSPEC16_full",
+    "history_duplicate": false,
+    "wall_limit": 840,
+    "budget_used": 1,
+    "first_update_verified": true,
+    "decision": "情况C：关闭本次L1输入HF32仅真实训练阶段候选。四位15→14，无新增，失去Rank ICIR；禁止继续枚举HF32阶段组合。保留MSPEC07四位主底座及MSPEC09六位独立成果。",
+    "recorder": "61a079632b7549589e8d9fea0f266c42",
+    "counts": {
+      "signal": [
+        2,
+        1,
+        0,
+        0,
+        0
+      ],
+      "model_backtest": [
+        4,
+        2,
+        0,
+        0,
+        0
+      ],
+      "benchmark_derived": [
+        5,
+        5,
+        5,
+        5,
+        5
+      ],
+      "trade": [
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "model": [
+        6,
+        3,
+        0,
+        0,
+        0
+      ],
+      "all": [
+        14,
+        11,
+        8,
+        8,
+        8
+      ]
+    },
+    "changes_vs_mspec07": {
+      "4": {
+        "added": [],
+        "lost": [
+          "Rank ICIR"
+        ],
+        "net": -1
+      },
+      "5": {
+        "added": [
+          "1day.excess_return_without_cost.mean"
+        ],
+        "lost": [
+          "Rank IC"
+        ],
+        "net": 0
+      },
+      "6": {
+        "added": [],
+        "lost": [],
+        "net": 0
+      },
+      "7": {
+        "added": [],
+        "lost": [],
+        "net": 0
+      },
+      "8": {
+        "added": [],
+        "lost": [],
+        "net": 0
+      }
+    },
+    "seconds": 441.7,
+    "formal_performance_pass": false,
+    "excess_seconds": "23.692",
+    "epochs": 13,
+    "best_epoch": 2,
+    "peak_allocated_bytes": 1034551296,
+    "training_order_matches": "26/26",
+    "scope_verified": true,
+    "exit_status": 0,
+    "foreign_pid": "159797",
+    "foreign_pid_samples": 56,
+    "performance_scope": "真实完整观测，存在其他NPU进程，不能认定为稳定自身成本",
+    "full_training_runs": 1,
+    "fixed_weight_runs": 0,
+    "formal_acceptance": "0/5",
+    "report": "runs/MSPEC-16/report.md",
+    "next_candidate": "暂无新增完整候选；addmv草案因最新GRU完整无收益证据撤回",
+    "handoff": {
+      "published": "ALSTM-MSPEC16-32ae6d601139",
+      "received": [
+        "GRU-GSPEC13-fma-lowering-20261127",
+        "GRU-GSPEC14-lowcost-20261127",
+        "TCN-FSPEC14R-associated-20261127",
+        "TF-TSPEC07-reference-20261127",
+        "TF-TSPEC08-cost-close-20261127",
+        "TF-TSPEC09-backend-20261127",
+        "TF-TSPEC10-history-20261127",
+        "TCN-FSPEC15-full-20261127",
+        "GRU-acceleration-ready-20261127",
+        "TF-TSPEC11-ready-20261127",
+        "GRU-acceleration-results-20261127",
+        "TF-TSPEC11-full-20261127"
+      ],
+      "outgoing_receipts": [
+        "ALSTM-MSPEC16-32ae6d601139__GRU.json"
+      ],
+      "reuse": "阶段隔离与四位集合评价；不移植卷积RNE、不重复严格FMA",
+      "pending": "新发布事件等待其他工程真实签收"
+    }
+  },
+  "priority": "完整训练/验证MSE四位、自然轮次、四项信号四位优先；回测辅助",
+  "acceleration_rule": "四位优先；必要正确性后直接完整业务验证，不增加方向预检。",
+  "MSPEC17": {
+    "status": "complete",
+    "candidate": "FirstInputHF32-FusedCellTrainOnly",
+    "budget": 1,
+    "used": 1,
+    "wall_limit": 600,
+    "stage_spec": {
+      "candidate": "FirstInputHF32-FusedCellTrainOnly",
+      "seed": 20261123,
+      "train": "MSPEC07 projection permissions; both layers native _thnn_fused_gru_cell, projections without biases; cell applies bi/bh once",
+      "evaluation_validation_production": "exact MSPEC07 decomposed GRU L0 input HF32 only",
+      "backward": "native fused-cell autograd, matmul HF32 off; all 15 trainable params remain",
+      "history": "TSPEC02 native projection permissions/all phases fused; MSPEC07 L0 HF32/all phases decomposed. No identical complete candidate found.",
+      "budget": {
+        "qrun": 1,
+        "seconds": 600,
+        "A100": 0
+      },
+      "correctness_reuse": [
+        "TSPEC02/batch.py",
+        "TSPEC02/device.log",
+        "TSPEC02/preflight.log",
+        "MSPEC06/device06b.log"
+      ],
+      "precheck": "initial manifest, real first batch, both fused calls, finite 15 parameter gradients and Adam state; embedded in only qrun"
+    },
+    "history_duplicate": false,
+    "remote": "/workspace/alstm_phase2/MSPEC17_full",
+    "received": [
+      "TCN-FSPEC16-close-20261127",
+      "TF-TSPEC14-loss-close-20261127",
+      "TF-TSPEC13-backward-20261127",
+      "TF-TSPEC12-cross-close-20261127"
+    ],
+    "recorder": "faea432e855a486fa991156a6f62f0af",
+    "counts": {
+      "signal": [
+        2,
+        1,
+        0,
+        0,
+        0
+      ],
+      "model_backtest": [
+        4,
+        2,
+        2,
+        0,
+        0
+      ],
+      "benchmark_derived": [
+        5,
+        5,
+        5,
+        5,
+        5
+      ],
+      "trade": [
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "model": [
+        6,
+        3,
+        2,
+        0,
+        0
+      ],
+      "all": [
+        14,
+        11,
+        10,
+        8,
+        8
+      ]
+    },
+    "changes_vs07": {
+      "4": {
+        "added": [],
+        "lost": [
+          "Rank ICIR"
+        ],
+        "net": -1
+      },
+      "5": {
+        "added": [
+          "1day.excess_return_without_cost.mean"
+        ],
+        "lost": [
+          "Rank IC"
+        ],
+        "net": 0
+      },
+      "6": {
+        "added": [
+          "1day.excess_return_without_cost.mean",
+          "1day.excess_return_with_cost.mean"
+        ],
+        "lost": [],
+        "net": 2
+      },
+      "7": {
+        "added": [],
+        "lost": [],
+        "net": 0
+      },
+      "8": {
+        "added": [],
+        "lost": [],
+        "net": 0
+      }
+    },
+    "seconds": "413.74",
+    "formal_performance_pass": true,
+    "epochs": 13,
+    "best_epoch": 2,
+    "peak_allocated_bytes": 1034551296,
+    "foreign_pid": [
+      "229406",
+      "233219",
+      "237318",
+      "241768"
+    ],
+    "exit_status": 0,
+    "full_qrun_runs": 1,
+    "fixed_weight_runs": 0,
+    "decision": "不晋升，关闭当前融合cell训练应用；保留完整成果",
+    "note": "按最新训练轨迹与信号优先：相对MSPEC07，13轮训练和验证日志均13/13四位相同，自然13轮/最佳epoch2一致；不是A0轨迹对齐证明。信号四位3→2，失Rank ICIR且ICIR区间距离扩大；全部14/11/10/8/8，六位两项均值新增作为业务成果保留。413.74秒，采样有其他PID，非稳定性能证明。不再枚举融合阶段组合。MSPEC07暂作第一阶段底座，MSPEC09独立业务成果保留；A0逐轮MSE缺归档，需要只读既有日志摘要，不新增训练。",
+    "formal_acceptance": "0/5",
+    "report": "runs/MSPEC-17/report.md",
+    "phase1_decision": "相对07完整训练和验证曲线四位13/13区间确认相同，自然轮次相同，但信号3→2；不晋升。A0真实轨迹仍未核验。"
+  },
+  "training_signal_reference": {
+    "id": "6a6385578a6b46b69c3ddfed80dcbd58",
+    "epochs": 13,
+    "best_epoch": 2,
+    "epoch_mse": "archived six-decimal original A0 log receipt",
+    "receipt": "runs/TrainingSignal-review/a100_mse_archive.json",
+    "log_sha256": "970210c122a8070f6b8165712ce85002c86132c15e66a865ecfef3c531cd7589",
+    "outer_exit_status": 0
+  },
+  "training_signal_alignment": {
+    "report": "runs/TrainingSignal-review/report.md",
+    "archive_count": 29,
+    "base": "MSPEC-07",
+    "provisional": false,
+    "A0_epochs": 13,
+    "A0_best_epoch": 2,
+    "train_mse_4_8_pass_counts": [
+      13,
+      10,
+      5,
+      null,
+      null
+    ],
+    "valid_mse_4_8_pass_counts": [
+      12,
+      10,
+      5,
+      null,
+      null
+    ],
+    "A0_epoch_mse_status": "verified user-returned original log summary",
+    "signal_counts_4_8": [
+      3,
+      2,
+      0,
+      0,
+      0
+    ],
+    "remaining": [
+      "validation MSE epoch10 four-place mismatch",
+      "ICIR four-place mismatch"
+    ],
+    "unrounded_mse": "UNKNOWN",
+    "mse_seven_eight": "UNKNOWN: six-decimal log precision",
+    "no_new_historical_runs": true,
+    "interval_method": "双方六位日志±0.0000005，点值/确认/失败/UNKNOWN分开，7/8 UNKNOWN",
+    "next_action": "优先寻找同时影响有效训练轨迹与ICIR的实质不同成熟算子机制；无新运行授权，不针对epoch10修改统计或选模规则。",
+    "train_max_logged_error": "0.000009",
+    "valid_max_logged_error": "0.000042",
+    "train_max_true_error_upper_bound": "0.000010",
+    "valid_max_true_error_upper_bound": "0.000043",
+    "train_four_interval": {
+      "passed": 13,
+      "failed": 0,
+      "unknown": 0
+    },
+    "valid_four_interval": {
+      "passed": 12,
+      "failed": 1,
+      "unknown": 0
+    },
+    "phase1_complete": false
+  }
+}

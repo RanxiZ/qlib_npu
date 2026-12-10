@@ -1,0 +1,43 @@
+{
+  "decision": "保留MSPEC16权重原生生产推理为研究组合，不申请完整qrun；未满足本轮四信号全通过条件",
+  "route_a": "原始验证公式/批次/均值规范相同，原归档未保存逐轮checkpoint或验证预测；无可实施新修复，不改MSE或选模",
+  "route_b_candidate": "MSPEC16Weights-NativeProduction",
+  "checkpoint_recorder": "61a079632b7549589e8d9fea0f266c42",
+  "fingerprint": "01ae0ab3ae04b236035da3bffa77ac28811e79dc28fe71725bd5cbee2ce095f0",
+  "counts_4_8": [
+    3,
+    0,
+    0,
+    0,
+    0
+  ],
+  "baseline_counts_4_8": [
+    2,
+    0,
+    0,
+    0,
+    0
+  ],
+  "added_four": [
+    "Rank ICIR"
+  ],
+  "lost_four": [],
+  "remaining_signal": "Rank IC",
+  "remaining_rank_ic_raw": "0.05110057250687882",
+  "rank_ic_four_target": "[0.0510, 0.0511)",
+  "rank_ic_distance4": "5.7250687882E-7",
+  "rank_ic_distance_reduction_percent": "80.86130055762215",
+  "signal_wall_seconds": "24.28",
+  "data_ready_predict_seconds": 0.0757291242480278,
+  "peak_allocated_bytes": 1033901568,
+  "full_signal_runs": 1,
+  "training_runs": 0,
+  "backtests": 0,
+  "samples": 261207,
+  "days": 871,
+  "exit_status": 0,
+  "first_stage_complete": false,
+  "main_base": "MSPEC-07",
+  "technical_block": "07没有最后一轮状态供历史验证重放，且现有证据无独特验证修复；16原生推理Rank IC仍未截断对齐。不得用补偿、跳轮或旧配置枚举替代实际修复。",
+  "next_action": "保留本次单变量全量证据和07/16独立用途；无已冻结新机制，不重复运行或自动申请完整训练。"
+}

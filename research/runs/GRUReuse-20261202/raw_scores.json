@@ -1,0 +1,483 @@
+{
+  "rule": "Decimal original strings ROUND_DOWN signed fixed-point",
+  "rows": [
+    {
+      "metric": "1day.excess_return_without_cost.std",
+      "A0": "0.004052842041045352",
+      "MSPEC07": "0.004065165231387343",
+      "candidate": "0.004075353136816615",
+      "absolute": "0.000022511095771263",
+      "base_pass": {
+        "4": true,
+        "5": false,
+        "6": false,
+        "7": false,
+        "8": false
+      },
+      "candidate_pass": {
+        "4": true,
+        "5": false,
+        "6": false,
+        "7": false,
+        "8": false
+      }
+    },
+    {
+      "metric": "1day.excess_return_with_cost.std",
+      "A0": "0.00405235967719563",
+      "MSPEC07": "0.00406477930899767",
+      "candidate": "0.0040749751547943264",
+      "absolute": "0.0000226154775986964",
+      "base_pass": {
+        "4": true,
+        "5": false,
+        "6": false,
+        "7": false,
+        "8": false
+      },
+      "candidate_pass": {
+        "4": true,
+        "5": false,
+        "6": false,
+        "7": false,
+        "8": false
+      }
+    },
+    {
+      "metric": "1day.ffr",
+      "A0": "1.0",
+      "MSPEC07": "1.0",
+      "candidate": "1.0",
+      "absolute": "0.0",
+      "base_pass": {
+        "4": true,
+        "5": true,
+        "6": true,
+        "7": true,
+        "8": true
+      },
+      "candidate_pass": {
+        "4": true,
+        "5": true,
+        "6": true,
+        "7": true,
+        "8": true
+      }
+    },
+    {
+      "metric": "1day.pos",
+      "A0": "0.0",
+      "MSPEC07": "0.0",
+      "candidate": "0.0",
+      "absolute": "0.0",
+      "base_pass": {
+        "4": true,
+        "5": true,
+        "6": true,
+        "7": true,
+        "8": true
+      },
+      "candidate_pass": {
+        "4": true,
+        "5": true,
+        "6": true,
+        "7": true,
+        "8": true
+      }
+    },
+    {
+      "metric": "1day.excess_return_with_cost.information_ratio",
+      "A0": "0.6113864404021587",
+      "MSPEC07": "0.5976614833248558",
+      "candidate": "0.6238563993713757",
+      "absolute": "0.0124699589692170",
+      "base_pass": {
+        "4": false,
+        "5": false,
+        "6": false,
+        "7": false,
+        "8": false
+      },
+      "candidate_pass": {
+        "4": false,
+        "5": false,
+        "6": false,
+        "7": false,
+        "8": false
+      }
+    },
+    {
+      "metric": "1day.excess_return_without_cost.max_drawdown",
+      "A0": "-0.062419967634753715",
+      "MSPEC07": "-0.06233098574987889",
+      "candidate": "-0.06233098574987889",
+      "absolute": "0.000088981884874825",
+      "base_pass": {
+        "4": false,
+        "5": false,
+        "6": false,
+        "7": false,
+        "8": false
+      },
+      "candidate_pass": {
+        "4": false,
+        "5": false,
+        "6": false,
+        "7": false,
+        "8": false
+      }
+    },
+    {
+      "metric": "Rank IC",
+      "A0": "0.05109123076346863",
+      "MSPEC07": "0.05109445018442835",
+      "candidate": "0.051101350003438774",
+      "absolute": "0.000010119239970144",
+      "base_pass": {
+        "4": true,
+        "5": true,
+        "6": false,
+        "7": false,
+        "8": false
+      },
+      "candidate_pass": {
+        "4": false,
+        "5": false,
+        "6": false,
+        "7": false,
+        "8": false
+      }
+    },
+    {
+      "metric": "1day.excess_return_without_cost.mean",
+      "A0": "0.0003379922442083021",
+      "MSPEC07": "0.00033474339164718054",
+      "candidate": "0.00034215278992968885",
+      "absolute": "0.00000416054572138675",
+      "base_pass": {
+        "4": true,
+        "5": true,
+        "6": false,
+        "7": false,
+        "8": false
+      },
+      "candidate_pass": {
+        "4": true,
+        "5": false,
+        "6": false,
+        "7": false,
+        "8": false
+      }
+    },
+    {
+      "metric": "1day.excess_return_with_cost.max_drawdown",
+      "A0": "-0.08369247274485625",
+      "MSPEC07": "-0.08506257302913593",
+      "candidate": "-0.081419652721403",
+      "absolute": "0.00227282002345325",
+      "base_pass": {
+        "4": false,
+        "5": false,
+        "6": false,
+        "7": false,
+        "8": false
+      },
+      "candidate_pass": {
+        "4": false,
+        "5": false,
+        "6": false,
+        "7": false,
+        "8": false
+      }
+    },
+    {
+      "metric": "1day.excess_return_with_cost.mean",
+      "A0": "0.00016059621642260875",
+      "MSPEC07": "0.0001574721514482507",
+      "candidate": "0.00016478630701607046",
+      "absolute": "0.00000419009059346171",
+      "base_pass": {
+        "4": true,
+        "5": false,
+        "6": false,
+        "7": false,
+        "8": false
+      },
+      "candidate_pass": {
+        "4": true,
+        "5": true,
+        "6": false,
+        "7": false,
+        "8": false
+      }
+    },
+    {
+      "metric": "1day.excess_return_with_cost.annualized_return",
+      "A0": "0.03822189950858088",
+      "MSPEC07": "0.03747837204468366",
+      "candidate": "0.03921914106982477",
+      "absolute": "0.00099724156124389",
+      "base_pass": {
+        "4": false,
+        "5": false,
+        "6": false,
+        "7": false,
+        "8": false
+      },
+      "candidate_pass": {
+        "4": false,
+        "5": false,
+        "6": false,
+        "7": false,
+        "8": false
+      }
+    },
+    {
+      "metric": "1day.pa",
+      "A0": "0.0",
+      "MSPEC07": "0.0",
+      "candidate": "0.0",
+      "absolute": "0.0",
+      "base_pass": {
+        "4": true,
+        "5": true,
+        "6": true,
+        "7": true,
+        "8": true
+      },
+      "candidate_pass": {
+        "4": true,
+        "5": true,
+        "6": true,
+        "7": true,
+        "8": true
+      }
+    },
+    {
+      "metric": "ICIR",
+      "A0": "0.3227357231726083",
+      "MSPEC07": "0.32277822281099633",
+      "candidate": "0.32276597156222303",
+      "absolute": "0.00003024838961473",
+      "base_pass": {
+        "4": true,
+        "5": false,
+        "6": false,
+        "7": false,
+        "8": false
+      },
+      "candidate_pass": {
+        "4": true,
+        "5": false,
+        "6": false,
+        "7": false,
+        "8": false
+      }
+    },
+    {
+      "metric": "Rank ICIR",
+      "A0": "0.4171107223356375",
+      "MSPEC07": "0.4171484176835352",
+      "candidate": "0.417191017870117",
+      "absolute": "0.0000802955344795",
+      "base_pass": {
+        "4": true,
+        "5": false,
+        "6": false,
+        "7": false,
+        "8": false
+      },
+      "candidate_pass": {
+        "4": true,
+        "5": false,
+        "6": false,
+        "7": false,
+        "8": false
+      }
+    },
+    {
+      "metric": "1day.excess_return_without_cost.annualized_return",
+      "A0": "0.08044215412157589",
+      "MSPEC07": "0.07966892721202896",
+      "candidate": "0.08143236400326595",
+      "absolute": "0.00099020988169006",
+      "base_pass": {
+        "4": false,
+        "5": false,
+        "6": false,
+        "7": false,
+        "8": false
+      },
+      "candidate_pass": {
+        "4": false,
+        "5": false,
+        "6": false,
+        "7": false,
+        "8": false
+      }
+    },
+    {
+      "metric": "1day.excess_return_without_cost.information_ratio",
+      "A0": "1.2865762668291245",
+      "MSPEC07": "1.2703467714304804",
+      "candidate": "1.2952193292825671",
+      "absolute": "0.0086430624534426",
+      "base_pass": {
+        "4": false,
+        "5": false,
+        "6": false,
+        "7": false,
+        "8": false
+      },
+      "candidate_pass": {
+        "4": false,
+        "5": false,
+        "6": false,
+        "7": false,
+        "8": false
+      }
+    },
+    {
+      "metric": "IC",
+      "A0": "0.04180606584538365",
+      "MSPEC07": "0.04180972834529634",
+      "candidate": "0.041808533553538724",
+      "absolute": "0.000002467708155074",
+      "base_pass": {
+        "4": true,
+        "5": true,
+        "6": false,
+        "7": false,
+        "8": false
+      },
+      "candidate_pass": {
+        "4": true,
+        "5": true,
+        "6": false,
+        "7": false,
+        "8": false
+      }
+    },
+    {
+      "metric": "1day.benchmark.mean",
+      "A0": "0.000477148947538808",
+      "MSPEC07": "0.000477148947538808",
+      "candidate": "0.000477148947538808",
+      "absolute": "0E-18",
+      "base_pass": {
+        "4": true,
+        "5": true,
+        "6": true,
+        "7": true,
+        "8": true
+      },
+      "candidate_pass": {
+        "4": true,
+        "5": true,
+        "6": true,
+        "7": true,
+        "8": true
+      }
+    },
+    {
+      "metric": "1day.benchmark.std",
+      "A0": "0.012295153923332691",
+      "MSPEC07": "0.012295153923332691",
+      "candidate": "0.012295153923332691",
+      "absolute": "0E-18",
+      "base_pass": {
+        "4": true,
+        "5": true,
+        "6": true,
+        "7": true,
+        "8": true
+      },
+      "candidate_pass": {
+        "4": true,
+        "5": true,
+        "6": true,
+        "7": true,
+        "8": true
+      }
+    },
+    {
+      "metric": "1day.benchmark.annualized_return",
+      "A0": "0.11356145143508911",
+      "MSPEC07": "0.11356145143508911",
+      "candidate": "0.11356145143508911",
+      "absolute": "0E-17",
+      "base_pass": {
+        "4": true,
+        "5": true,
+        "6": true,
+        "7": true,
+        "8": true
+      },
+      "candidate_pass": {
+        "4": true,
+        "5": true,
+        "6": true,
+        "7": true,
+        "8": true
+      }
+    },
+    {
+      "metric": "1day.benchmark.information_ratio",
+      "A0": "0.598698930195947",
+      "MSPEC07": "0.598698930195947",
+      "candidate": "0.598698930195947",
+      "absolute": "0E-15",
+      "base_pass": {
+        "4": true,
+        "5": true,
+        "6": true,
+        "7": true,
+        "8": true
+      },
+      "candidate_pass": {
+        "4": true,
+        "5": true,
+        "6": true,
+        "7": true,
+        "8": true
+      }
+    },
+    {
+      "metric": "1day.benchmark.max_drawdown",
+      "A0": "-0.37047892808914185",
+      "MSPEC07": "-0.37047892808914185",
+      "candidate": "-0.37047892808914185",
+      "absolute": "0E-17",
+      "base_pass": {
+        "4": true,
+        "5": true,
+        "6": true,
+        "7": true,
+        "8": true
+      },
+      "candidate_pass": {
+        "4": true,
+        "5": true,
+        "6": true,
+        "7": true,
+        "8": true
+      }
+    }
+  ],
+  "counts": {
+    "base": {
+      "4": 16,
+      "5": 11,
+      "6": 8,
+      "7": 8,
+      "8": 8
+    },
+    "candidate": {
+      "4": 15,
+      "5": 10,
+      "6": 8,
+      "7": 8,
+      "8": 8
+    }
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "status": "REVIEWED_PASS_FOR_APPLICATION_PENDING_USER_AUTHORIZATION",
+  "files": [
+    {
+      "file": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/GRUReuse-20261202/plugin_project/precision_diagnosis/ALSTM-Independent-20261202/attempts/PairedCapture-Ready-20261202/capture.py",
+      "sha256": "a702ad53b4b464a6b355917046077b7e0abec328093915cc4f1480d99ce1101f",
+      "bytes": 5709,
+      "target": "/workspace/alstm_paired_capture_20261202/capture.py"
+    },
+    {
+      "file": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/GRUReuse-20261202/plugin_project/precision_diagnosis/ALSTM-Independent-20261202/attempts/PairedCapture-Ready-20261202/normal_loss_observer.py",
+      "sha256": "1ab7bf26a87a60b6f05781f6568aa285343d4e9d0d1f41226b298a19031d4658",
+      "bytes": 2527,
+      "target": "/workspace/alstm_paired_capture_20261202/normal_loss_observer.py"
+    },
+    {
+      "file": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/GRUReuse-20261202/plugin_project/precision_diagnosis/ALSTM-Independent-20261202/attempts/PairedCapture-Ready-20261202/a100_paste.sh",
+      "sha256": "1170e8545937948bd8f5c8da2d9bbaa5f42887be182a92c731d0456ed04827c2",
+      "bytes": 5768,
+      "target": "copy-paste A100 console; mktemp local bundle"
+    },
+    {
+      "file": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/GRUReuse-20261202/plugin_project/precision_diagnosis/ALSTM-Independent-20261202/attempts/PairedCapture-Ready-20261202/npu_task.sh",
+      "sha256": "d7a38d5ee30b73f9c310519d83646ca3e1a5da3e739c2effe39911d1b45c8c3b",
+      "bytes": 421,
+      "target": "/workspace/alstm_paired_capture_20261202/npu_task.sh"
+    }
+  ],
+  "commands": {
+    "A100": "paste a100_paste.sh; outer timeout-k1/179 total≤180 covers unpack/setup/smi/Python; internal165s",
+    "NPU": "existing shared FIFO exclusive task hard120s, body bash /workspace/alstm_paired_capture_20261202/npu_task.sh; internal115s"
+  },
+  "budgets": {
+    "A100": 180,
+    "NPU_FIFO": 120,
+    "queue": "separate",
+    "updates": 0,
+    "core_compile": 0,
+    "qrun": 0
+  },
+  "preconditions": [
+    "physical A100GPU2 UUID/free check; NPU queue guard unchanged",
+    "config/source SHA runtime gate",
+    "exact initial state and real first data/weights frozen hashes",
+    "15 parameter slots and empty optimizer state",
+    "fresh native installed full model path; not integrated141 replay",
+    "Within task execute real full CPU-reference15gradient finite check before native forward; initialization/context setup is still inside device task budget"
+  ],
+  "PASS": "paired identity gates + complete native capture/localCPUreference, finite whole tensor values; no business qualification",
+  "FAIL": "identity/missing grads/nonfinite/no firstbatch -> stop, no update",
+  "UNKNOWN": "branch U and unobserved async behavior; any absent native evidence",
+  "next": {
+    "confirmed_input": "official CATLASS/Flash capability investigation",
+    "confirmed_head_or_grad": "official diagnostic scope before repair selection",
+    "no_difference": "do not generate operator; advance weight/inference separation"
+  },
+  "limits": [
+    "no tensor exchange between hosts",
+    "native installed path diagnostic only; not141 candidate",
+    "localCPUreference is not A100 Golden",
+    "no actual successful model CPU precheck on this Mac"
+  ],
+  "reviewer_record": "reviewer_receipt.json"
+}

@@ -1,0 +1,26 @@
+--- official
+
++++ frozen_NPU
+
+@@ -4,11 +4,13 @@
+
+     dl_test = dataset.prepare(segment, col_set=['feature', 'label'], data_key=DataHandlerLP.DK_I)
+     dl_test.config(fillna_type='ffill+bfill')
+-    test_loader = DataLoader(dl_test, batch_size=self.batch_size, num_workers=self.n_jobs)
++    index = dl_test.get_index()
+     self.ALSTM_model.eval()
++    feature = dl_test.to_numpy()[:, :, 0:-1]
++    data = to_infer_device(feature, self.device, use_fp16=self.use_fp16, cache=self._infer_cache)
+     preds = []
+-    for data in test_loader:
+-        feature = data[:, :, 0:-1].to(self.device)
+-        with torch.no_grad():
+-            pred = self.ALSTM_model(feature.float()).detach().cpu().numpy()
+-        preds.append(pred)
+-    return pd.Series(np.concatenate(preds), index=dl_test.get_index())
++    with torch.no_grad():
++        for begin in range(0, len(data), self.pred_batch_size):
++            x = data[begin:begin + self.pred_batch_size]
++            preds.append(self.ALSTM_model(x).detach())
++    preds = torch.cat(preds).cpu().numpy()
++    return pd.Series(preds.reshape(-1), index=index)

@@ -1,0 +1,21 @@
+{
+  "role": "model-train-precision-numerical-mismatch-agent",
+  "version": "1.0.0",
+  "skill": "model-train-precision-numerical-mismatch",
+  "status": "OFFLINE_NUMERICAL_REVIEW_COMPLETE_REVIEWER_REQUIRED",
+  "route": "E01 scoped finite initialforward difference",
+  "highest_conclusion": "insufficient evidence for ALSTM-specific causalroot; actual wholehead native sensitivity measured",
+  "runtime_experiments": 0,
+  "model_or_kernel_edits": 0,
+  "diagnostic_source_edits": [
+    "joint_loss_probe.py:5headgrad capture and10+5 parameter count gate"
+  ],
+  "syntax_check": "Python compile(source) only; no modelimport,optimizer/device execution",
+  "full_Preflight_and_R0stability": "UNKNOWN",
+  "outputs": [
+    "numerical_diagnosis.md",
+    "repair_specs.json",
+    "evidence_gap_matrix.json"
+  ],
+  "probe_sha256": "dda7e5568008f7f59c9f382c97d03263069c521da2fc2e186498f826c39de75a"
+}

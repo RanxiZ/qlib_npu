@@ -1,0 +1,120 @@
+{
+  "status": "PENDING_SEPARATE_READONLY_ORIGINAL_HOST_ACCESS_APPROVAL",
+  "professional_owner": "/root/cannbot_evidence_primary under frozen official workflow",
+  "purpose": "Resolve existing artifact availability before deciding any new capture; metadata-only bounded request, no device",
+  "items": [
+    {
+      "name": "Formal A0",
+      "recorder": "6a6385578a6b46b69c3ddfed80dcbd58",
+      "platform": "Original A100 host; physical GPU UUID GPU-1029bed5-0a3f-71b4-67b1-a54ceb563202",
+      "hostname": "UNKNOWN",
+      "access": "UNKNOWN; no SSH entry invented, original operator console may supply metadata",
+      "artifact_root": "UNKNOWN",
+      "search_roots": [
+        "/home/h60072769",
+        "/root",
+        "/tmp",
+        "/workspace",
+        "/home/mlruns"
+      ],
+      "search_roots_status": "Historical a100.sh candidate roots only, not confirmed recorder storage roots; do not authorize broad recursive search by implication",
+      "model_source": "/usr/local/lib/python3.12/dist-packages/qlib/contrib/model/pytorch_alstm_ts.py",
+      "source": [
+        "runs/native_seed_20261123/a100_runs.json",
+        "runs/native_seed_20261123/a100.sh"
+      ],
+      "missing": [
+        "recorder backend/root",
+        "actual best checkpoint path",
+        "checkpoint file/tensor identity",
+        "runtime production-load evidence"
+      ]
+    },
+    {
+      "name": "MSPEC-07",
+      "recorder": "d30f002d168c499494bbe4732576049c",
+      "platform": "Original 950PR/HiDeVLab runtime",
+      "hostname": "UNKNOWN",
+      "access": "UNKNOWN in this request; do not reuse legacy launch.sh device wait loop",
+      "artifact_root": "UNKNOWN; local launch uses relative cwd and MLflow artifacts glob",
+      "known_source_root": "/workspace/qlib_alstm_github_1902eb3",
+      "known_config": "/workspace/alstm_B_five_20261125/seeded.yaml",
+      "checkpoint_published_sha": "12212cad928c445f488f9ae98c5b247f9e214167d86ee0ba22e9918010b0fea8",
+      "source": [
+        "runs/MSPEC-07/launch.sh",
+        "runs/MSPEC-07/collect.py",
+        "runs/MSPEC-07/receipt.json",
+        "runs/MSPEC-07/qrun.log"
+      ],
+      "missing": [
+        "original task cwd/MLflow artifact root",
+        "confirmation params.pkl maps published SHA",
+        "actual loaded parameter manifest"
+      ]
+    },
+    {
+      "name": "FIFO141",
+      "recorder": "c9197dfcb75e4b2e85d77e5a76ece955",
+      "platform": "Original 950PR/HiDeVLab runtime",
+      "hostname": "UNKNOWN",
+      "access": "UNKNOWN in this request; no remote command authorized",
+      "workdir": "/workspace/alstm_nativeact_v2.GvoSwm/fullcompat_v1_qrun_20261202",
+      "artifact_root_pattern": "/workspace/alstm_nativeact_v2.GvoSwm/fullcompat_v1_qrun_20261202/mlruns/*/c9197dfcb75e4b2e85d77e5a76ece955/artifacts",
+      "artifact_root_status": "workdir measured in preflight; mlruns glob convention from collector; exact experiment directory UNKNOWN",
+      "known_artifact_names": [
+        "params.pkl",
+        "pred.pkl",
+        "label.pkl",
+        "portfolio_analysis/report_normal_1day.pkl",
+        "portfolio_analysis/port_analysis_1day.pkl",
+        "portfolio_analysis/indicator_analysis_1day.pkl"
+      ],
+      "source": [
+        "runs/ALSTM-FullCompatibility-V1/qrun/preflight.log",
+        "runs/ALSTM-FullCompatibility-V1/qrun/collect_metrics_cpu.py",
+        "runs/ALSTM-FullCompatibility-V1/qrun/receipt_cpu.json"
+      ],
+      "missing": [
+        "exact experiment dir",
+        "best checkpoint file SHA",
+        "saved/actual-loaded tensor manifest",
+        "original branch-U/15grad raw evidence filenames"
+      ]
+    }
+  ],
+  "requested_actions": [
+    "Operator first identifies exact recorder storage root and permitted host/container identity",
+    "Within each confirmed recorder artifacts directory list filenames, byte sizes, modification times and existing manifest/checksum/log records only",
+    "Hash params.pkl/pred.pkl/label.pkl as opaque bytes if files exist; no pickle/torch/numpy tensor deserialization",
+    "Read existing textual params/config/meta/source-manifest and existing best-save/load/production-identity log lines; do not generate tensor manifests by loading model",
+    "Within previously recorded native-discriminator archive root only, inventory existing U/gradient/input pairing files when exact root is supplied; no guessed recursive whole-host scan"
+  ],
+  "forbidden": [
+    "model load or import training stack",
+    "tensor serialization/deserialization or values transfer",
+    "new training/backward/update/device query or synchronization",
+    "SSH connection, upload, core build, qrun",
+    "broad recursive home/root scan",
+    "A100↔HiDeVLab file exchange"
+  ],
+  "limits": {
+    "device_seconds": 0,
+    "updates": 0,
+    "compile": 0,
+    "upload": 0,
+    "qrun": 0,
+    "requested_output": "compact textual metadata + exact original paths; no model/gradient/activation/operand payload"
+  },
+  "stop": [
+    "host/container or exact permitted root unidentified",
+    "outside approved recorder path",
+    "would deserialize or invoke device",
+    "missing artifact: report UNKNOWN, no rerun"
+  ],
+  "outcomes": {
+    "existing_complete_identity_pair": "Cancel matching new capture and return to official evidence review",
+    "only checkpoint bytes/hash": "Identity inventory only; production loading equality remains UNKNOWN",
+    "missing_artifacts": "Freeze exact host caller/inputs before a separate zero-update device request"
+  },
+  "execution": "NOT EXECUTED; commands absent because verified access and exact two recorder roots unresolved"
+}

@@ -1,0 +1,154 @@
+{
+  "0_off_cube_last": {
+    "settings": {
+      "cube": 0,
+      "hf32": false
+    },
+    "same_as_0": {
+      "linear": true,
+      "dx": true,
+      "dw": true,
+      "db": true,
+      "mm": true,
+      "bridge": true
+    },
+    "errors": {},
+    "A100_H": {
+      "rms_32": 7.522266969850994e-05,
+      "max_32": 0.00016376376152038574
+    }
+  },
+  "0_on_cube_last": {
+    "settings": {
+      "cube": 0,
+      "hf32": true
+    },
+    "same_as_0": {
+      "linear": true,
+      "dx": true,
+      "dw": true,
+      "db": true,
+      "mm": true,
+      "bridge": true
+    },
+    "errors": {},
+    "A100_H": {
+      "rms_32": 7.522266969850994e-05,
+      "max_32": 0.00016376376152038574
+    }
+  },
+  "3_off_cube_last": {
+    "settings": {
+      "cube": 3,
+      "hf32": false
+    },
+    "same_as_0": {
+      "linear": false,
+      "dx": false,
+      "dw": false,
+      "db": true,
+      "mm": false,
+      "bridge": false
+    },
+    "errors": {},
+    "A100_H": {
+      "rms_32": 5.061483293824053e-08,
+      "max_32": 1.1920928955078125e-07
+    }
+  },
+  "4_off_cube_last": {
+    "settings": {
+      "cube": 4,
+      "hf32": false
+    },
+    "same_as_0": {
+      "linear": true,
+      "dx": true,
+      "dw": true,
+      "db": true,
+      "mm": false,
+      "bridge": true
+    },
+    "errors": {},
+    "A100_H": {
+      "rms_32": 7.522266969850994e-05,
+      "max_32": 0.00016376376152038574
+    }
+  },
+  "4_on_cube_last": {
+    "settings": {
+      "cube": 4,
+      "hf32": true
+    },
+    "same_as_0": {
+      "linear": true,
+      "dx": true,
+      "dw": true,
+      "db": true,
+      "mm": false,
+      "bridge": true
+    },
+    "errors": {},
+    "A100_H": {
+      "rms_32": 7.522266969850994e-05,
+      "max_32": 0.00016376376152038574
+    }
+  },
+  "4_on_hf_last": {
+    "settings": {
+      "cube": 4,
+      "hf32": true
+    },
+    "same_as_0": {
+      "linear": true,
+      "dx": true,
+      "dw": true,
+      "db": true,
+      "mm": false,
+      "bridge": true
+    },
+    "errors": {},
+    "A100_H": {
+      "rms_32": 7.522266969850994e-05,
+      "max_32": 0.00016376376152038574
+    }
+  },
+  "default_off_cube_last": {
+    "settings": {
+      "cube": null,
+      "hf32": false
+    },
+    "same_as_0": {
+      "linear": true,
+      "dx": true,
+      "dw": true,
+      "db": true,
+      "mm": true,
+      "bridge": true
+    },
+    "errors": {},
+    "A100_H": {
+      "rms_32": 7.522266969850994e-05,
+      "max_32": 0.00016376376152038574
+    }
+  },
+  "default_on_cube_last": {
+    "settings": {
+      "cube": null,
+      "hf32": true
+    },
+    "same_as_0": {
+      "linear": false,
+      "dx": false,
+      "dw": false,
+      "db": true,
+      "mm": false,
+      "bridge": false
+    },
+    "errors": {},
+    "A100_H": {
+      "rms_32": 5.061483293824053e-08,
+      "max_32": 1.1920928955078125e-07
+    }
+  }
+}

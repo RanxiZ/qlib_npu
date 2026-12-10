@@ -1,0 +1,11 @@
+--- official
+
++++ frozen_NPU
+
+@@ -1,4 +1,4 @@
+
+ def forward(self, inputs):
+-    (rnn_out, _) = self.rnn(self.net(inputs))
++    rnn_out = rnn_forward(self.rnn, self.net(inputs))
+     attention_score = self.att_net(rnn_out)
+     out_att = torch.mul(rnn_out, attention_score)

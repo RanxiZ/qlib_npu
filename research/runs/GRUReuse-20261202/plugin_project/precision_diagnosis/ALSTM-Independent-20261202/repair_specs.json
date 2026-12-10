@@ -1,0 +1,138 @@
+{
+  "schema": 1,
+  "status": "NO_VERIFIED_ALSTM_SPECIFIC_ROOT_CAUSE; conditional executable acquisition and repair gates",
+  "common": {
+    "authorization": "offline_spec_only; any original-host/device collection requires separate approval",
+    "protected": [
+      "formal A0 identity",
+      "MSPEC-07",
+      "FIFO124 tainted decision",
+      "FIFO140/141 receipts",
+      "GRU public ownership"
+    ],
+    "golden_policy": "Actual A100 native result only within recorded state/shape/dispatch; CPU or analytic output is not native Golden",
+    "metrics": "paired full tensor MAE/RMS/max/p99/unequal after identity/layout checks; ULP only from actual tensor values; business direct Decimal truncation separately"
+  },
+  "specifications": [
+    {
+      "id": "C1",
+      "component": "External Linear20->64",
+      "confirmed_difference": "Archived P differs before Tanh in sampled cross-device comparison, but strict real operand/layout pairing explicitly unsupported by E09",
+      "grade": "insufficient evidence for mechanism/root cause",
+      "contract": "P=inputs@W.T+b; exact multiply/cast/accumulation/bias order UNKNOWN",
+      "operands": "actual first training batch [800,20,20], W[64,20], b[64]; E09 records A0 three operand hashes but no strictly paired NPU X",
+      "upstream": "actual dLoss/dP from same true-Loss graph, not random U",
+      "A100": "E09 actual P/X 32 samples + hashes; full P numeric Golden local availability UNKNOWN",
+      "NPU": "archived sampled P RMS about3.7563e-8 only; no new fulltensor statistics",
+      "reuse": "existing Linear; evaluate mature Matmul before new kernel",
+      "plugin": "catlass-op-generator if paired actual evidence requires matrix arithmetic repair",
+      "change": "NONE authorized in model; isolate linear multiply vs bias only if matched operands yield difference",
+      "next": "First inspect original archive inventory for exact input/W/b layouts and matching hashes; if missing capture only these + P on one actual initial batch, no updates",
+      "validation": {
+        "local": "identity/shape/dtype/layout/provenance + measured whole-tensor statistics; preserve raw failed gates",
+        "model": "actual trueLoss/15effectivegrads/clip/Adam/RNG only at approved window; any final promotion requires natural training/bestselection/22business metrics",
+        "budget": "0 device seconds this round; future narrowly scoped acquisition budget to be approved by Primary after archive inventory"
+      }
+    },
+    {
+      "id": "C2",
+      "component": "External Tanh and effective backward",
+      "confirmed_difference": "X sampled difference exists with already differing P; independent Tanh discrepancy not established",
+      "grade": "insufficient evidence",
+      "contract": "X=tanh(P); dP=dX*(1-X^2) mathematical only, backend evaluation/order UNKNOWN",
+      "operands": "same actual saved P[800,20,64], X and original gradient dX",
+      "upstream": "real full-network dLoss/dX; not bias-gradient reconstruction",
+      "A100": "E09 X 32 samples; same-P native Tanh pair absent locally",
+      "NPU": "changed-P X statistics cannot isolate Tanh",
+      "reuse": "keep current native activation",
+      "plugin": "ops-direct-invoke-flash only if same-P forward/backward demonstrates useful discrepancy",
+      "change": "NONE selected until independent same-P result",
+      "next": "Reuse saved real P; minimum same-P X and real-gradient dP pair; do not rerun fullmodel",
+      "validation": {
+        "local": "identity/shape/dtype/layout/provenance + measured whole-tensor statistics; preserve raw failed gates",
+        "model": "actual trueLoss/15effectivegrads/clip/Adam/RNG only at approved window; any final promotion requires natural training/bestselection/22business metrics",
+        "budget": "0 device seconds this round; future narrowly scoped acquisition budget to be approved by Primary after archive inventory"
+      }
+    },
+    {
+      "id": "D1",
+      "component": "Fixed-H entire Attention/readout",
+      "confirmed_difference": "same A100 H/weights original-vs-strict head changed prediction and trueLoss U",
+      "grade": "measured whole-head sensitivity, not NPU defect",
+      "contract": "Linear64->32/Tanh/Linear32->1/SoftmaxT/(alpha*H).sumT; concat(last,context)->Linear128->1",
+      "operands": "same real H[800,20,64], all 5 head params, labels/weights and mode; A0 replay assertions",
+      "upstream": "actual true-Loss dPrediction/dZ",
+      "A100": "E07 prediction RMS6.188359946201489e-8,max2.7567148208618164e-7,748/800 unequal; U RMS6.690027988204497e-11,max6.693881005048752e-10",
+      "NPU": "same-H complete paired native NPU outputs absent locally; H-changed crossmodel result is confounded",
+      "reuse": "retain full existing head; weighted time-major prototype historically no numerical benefit in measured NPU case",
+      "plugin": "catlass-op-generator for isolated linear only; ops-direct-invoke-flash/direct-invoke for demonstrated nonlinear/reduction gap",
+      "change": "No primitive singled out by whole-head switch; do not RNA-convert Attention based on GRU",
+      "next": "Inventory original same-H archive first; if missing a single same-H head replay should save intermediate32/scorer/alpha/context/Z/pred/Loss/U, avoid mode sweep",
+      "validation": {
+        "local": "identity/shape/dtype/layout/provenance + measured whole-tensor statistics; preserve raw failed gates",
+        "model": "actual trueLoss/15effectivegrads/clip/Adam/RNG only at approved window; any final promotion requires natural training/bestselection/22business metrics",
+        "budget": "0 device seconds this round; future narrowly scoped acquisition budget to be approved by Primary after archive inventory"
+      }
+    },
+    {
+      "id": "D2",
+      "component": "TrueLoss Attention + last-state branch U",
+      "confirmed_difference": "Two paths source-confirmed; no actual omission/duplication/accumulation defect proven",
+      "grade": "source mathematics confirmed; native numerical behavior UNKNOWN",
+      "contract": "U_total=U_attention+scatter_last(U_last); actual merge scheduling/dtype/rounding UNKNOWN",
+      "operands": "same actual graph H,Z[800,128],alpha,headparams and true labels/sampleweights; Z first64 last-state,next64 context",
+      "upstream": "dZ=autograd.grad(actualLoss,Z); branch seeds selectively zero the sibling half",
+      "A100": "real totalU hash949f58a9... only; no four-way branch vectors locally",
+      "NPU": "140 effective wiring correct at measured scope; branch decomposition absent",
+      "reuse": "framework autograd; diagnostic joint_loss_probe.py; no replacement backward",
+      "plugin": "framework wiring fix first if omission/duplicate proven; ascendc-backward-gen or ops-direct-invoke only for established numerical need",
+      "change": "Diagnostic-only 5 head gradient capture added; model unchanged",
+      "next": "Highest priority: collect actual selective Uattention/Ulast/originalUtotal plus15grads in one initial realLoss graph, zero updates; directLoss upstream gradient paired comparison requires separate equivalent graph because Role single-backward guard",
+      "validation": {
+        "local": "identity/shape/dtype/layout/provenance + measured whole-tensor statistics; preserve raw failed gates",
+        "model": "actual trueLoss/15effectivegrads/clip/Adam/RNG only at approved window; any final promotion requires natural training/bestselection/22business metrics",
+        "budget": "0 device seconds this round; future narrowly scoped acquisition budget to be approved by Primary after archive inventory"
+      }
+    },
+    {
+      "id": "D3",
+      "component": "Effective parameter edges, GRU L1 RNA and downstream optimizer consumption",
+      "confirmed_difference": "140 matched independent two RNA references and two updates; A100 controlled L1 ih/hh RNA20/20 each, not complete accumulation tree",
+      "grade": "scoped wiring verified; full native math/business causality not verified",
+      "contract": "L1 dW both operands RNA within controlled scope; original dX/db; L0 not inferred; effective 15 parameters clip3 then originalAdam",
+      "operands": "actual L1 input/recurrent operands and real gateG; ALSTM L0 input64 unlike standaloneGRU20",
+      "upstream": "same real totalU passed once through both layers",
+      "A100": "E07 controlled Golden only; E09 dual-vs-split dW nonzero while dX/db/H identical; no fulltree conclusion",
+      "NPU": "E05 independentRNA references and15effectivegrads/two updates passed; no repeated run authorized",
+      "reuse": "existing linked matureRNA; accept GRU R1 versioned host/edge methodology only",
+      "plugin": "publicGRU owner for shared backward mechanism; no private duplicate kernel",
+      "change": "No new dW/reduction kernel; do not implement chronology from4controlledrows",
+      "next": "Use D2 totalU and one upstreamVJP; compare actual NPU gradients to paired native vectors when available; clip/Adam archive reuse",
+      "validation": {
+        "local": "identity/shape/dtype/layout/provenance + measured whole-tensor statistics; preserve raw failed gates",
+        "model": "actual trueLoss/15effectivegrads/clip/Adam/RNG only at approved window; any final promotion requires natural training/bestselection/22business metrics",
+        "budget": "0 device seconds this round; future narrowly scoped acquisition budget to be approved by Primary after archive inventory"
+      }
+    },
+    {
+      "id": "E1",
+      "component": "Bestepoch2 training-weight vs inference causal separation",
+      "confirmed_difference": "complete141 business failure confirmed; best2 selected, same checkpoint across paths unproven",
+      "grade": "business failure confirmed; causal split UNKNOWN",
+      "contract": "Compare fixed exact checkpoint and exact test identity under each inference path; training identities distinct",
+      "operands": "best2 state_dict tensor identities + actual loaded state_dict + testinput/order + all predictedscores",
+      "upstream": "not-applicable production inference; no training update",
+      "A100": "formalA0 bestcheckpoint paired crosspath outputs missing locally; not assumed missing on host",
+      "NPU": "141 normal completion and source bestload do not establish bytewise load identity",
+      "reuse": "archive inventory first; no ProtocolB rerun",
+      "plugin": "model-infer-precision-debug only if same-weight inference issue confirmed",
+      "change": "No production model change based on currently confounded business scores",
+      "next": "Inventory exact saved and loaded checkpoint fingerprint manifests, existing per-sample scores/ranks; if absent request one fixed-checkpoint zero-update inference pair, not complete training",
+      "validation": {
+        "local": "identity/shape/dtype/layout/provenance + measured whole-tensor statistics; preserve raw failed gates",
+        "model": "actual trueLoss/15effectivegrads/clip/Adam/RNG only at approved window; any final promotion requires natural training/bestselection/22business metrics",
+        "budget": "0 device seconds this round; future narrowly scoped acquisition budget to be approved by Primary after archive inventory"
+      }
+    }
+  ]
+}

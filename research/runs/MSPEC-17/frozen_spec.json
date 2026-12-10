@@ -1,0 +1,20 @@
+{
+  "candidate": "FirstInputHF32-FusedCellTrainOnly",
+  "seed": 20261123,
+  "train": "MSPEC07 projection permissions; both layers native _thnn_fused_gru_cell, projections without biases; cell applies bi/bh once",
+  "evaluation_validation_production": "exact MSPEC07 decomposed GRU L0 input HF32 only",
+  "backward": "native fused-cell autograd, matmul HF32 off; all 15 trainable params remain",
+  "history": "TSPEC02 native projection permissions/all phases fused; MSPEC07 L0 HF32/all phases decomposed. No identical complete candidate found.",
+  "budget": {
+    "qrun": 1,
+    "seconds": 600,
+    "A100": 0
+  },
+  "correctness_reuse": [
+    "TSPEC02/batch.py",
+    "TSPEC02/device.log",
+    "TSPEC02/preflight.log",
+    "MSPEC06/device06b.log"
+  ],
+  "precheck": "initial manifest, real first batch, both fused calls, finite 15 parameter gradients and Adam state; embedded in only qrun"
+}

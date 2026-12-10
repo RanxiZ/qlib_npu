@@ -1,0 +1,43 @@
+{
+  "candidate": "MSPEC07-SharedCell-TrainOnly-NativeAct-V2",
+  "status": "REQUESTED_NOT_APPROVED_NOT_STARTED",
+  "requested_full_qruns": 1,
+  "proposed_safety_budget_seconds": 900,
+  "prior_precision_phase_wall_reference_seconds": 418.008,
+  "final_speed_target_after_precision_freeze": 1.3,
+  "official_a100": "6a6385578a6b46b69c3ddfed80dcbd58",
+  "seed": 20261123,
+  "manifest_sha": "73f039b518dcf61f3e7413acb9b70ceea4f3740b66ce470322cb0de9537852ce",
+  "binary_sha": "e2effbf4ac7f79fa17160e92e002c4f322d4562eef20325b3e2ce3e14e8ba5ed",
+  "base_source_sha": "ccc16781666aedac865de1986d81a6065b23653ced7fc44396af086e915ae45d",
+  "initial_state_sha": "2f5d7fa4f1522821ee8280d14c333038ae90bcb6137431a961d1726cb926a4c3",
+  "training": "Same MSPEC-07 data, initialization, ordering, two layers and 20 steps, L0 input HF32 only and backward native, replace cell during training only. Preserve original optimizer, scheduler, evaluation, early stopping, natural selection, production, external Tanh and Attention.",
+  "gate_evidence": {
+    "pair_ticket": 45,
+    "system_ticket": 48,
+    "paired_full_sha_per_case": [
+      7,
+      7
+    ],
+    "system_second_median_ms": {
+      "mspec07": 16.637153923511505,
+      "aten": 12.696749530732632,
+      "aligned": 8.042832836508751,
+      "revised": 10.0172758102417
+    }
+  },
+  "records": [
+    "13 natural rounds target and best zero-based epoch 2 target",
+    "unrounded actual train and validation MSE by epoch, ROUND_DOWN",
+    "four signal raw values and all 22 business metrics at 4 to 8 places",
+    "full uninterrupted wall, resource occupancy, FIFO wait separate, no precision-based early stop"
+  ],
+  "fifo": "/workspace/.model_device_queue/v1/run.py, npu index 0, exclusive lease",
+  "risk": "GRU independent qrun lost Rank ICIR four-place. ALSTM paired ATen cell is not A0 cuDNN end-to-end. No business or stage-1 gain asserted before qrun.",
+  "evidence": {
+    "four_way.json": "9959b58fcf6e3a6298d835563ceddb975581cdf51d2ebed3f668912a3ff00e05",
+    "system_result.json": "0a2494a1f61be262637082bd726f9a70e612913d91aae634bbac47b34a55b163",
+    "pair_host_exact.log": "c567bc1a428b02fd01fbf7642c10cccc8188d084b4388bf20c76ad223f1bda39",
+    "system.log": "6296311479ca140945f1dc91642705b4925d6589a7b2b8bc7f9ec7371ab15c13"
+  }
+}

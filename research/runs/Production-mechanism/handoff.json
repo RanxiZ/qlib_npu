@@ -1,0 +1,15 @@
+{
+  "published": [
+    "ALSTM-Production-layout-3d9885cd8ba2"
+  ],
+  "received": [
+    "TF-TSPEC18-decoder-close-20261127",
+    "TCN-CONV-insn-unresolved-20261127",
+    "TCN-CONV-error-audit-20261127",
+    "TF-TSPEC19-ffn-errors-20261127"
+  ],
+  "peer_receipts": [],
+  "reused": "冻结生产身份、仅目标算子profile、共同初态独立构造及指纹配对",
+  "avoided": "原800/16000重复回放、无依据Addmv全量、无数值变化布局原型的全量信号",
+  "pending": "限定A100本机数值/stride/事件回执；未签收模型待接收"
+}

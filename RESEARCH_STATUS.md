@@ -1,0 +1,16 @@
+# 真实研发状态 — 保存日期2026-12-10
+
+1. 唯一A100 A0 recorder `6a6385578a6b46b69c3ddfed80dcbd58`，seed20261123；历史显示412.240秒，已有精确记录412.236644414952秒，均不新测或重新冻结。自然13轮/零基best2。22原值与逐轮显示/区间见FullCompatibility qrun/result.md及native_seed记录；缺未舍入A0 MSE仍UNKNOWN。
+2. MSPEC-07 recorder `d30f002d168c499494bbe4732576049c`，346.140秒，已验证运行底座。恢复入口见RESUME，不用141替代。
+3. NativeAct-V2约279.150秒；保留有效门控/隐藏机制及完整业务限制，不视为正式精度达标。
+4. 最新完整关联候选FullCompatibility-V1：恢复模型组织+NativeActV2+L1InputRNA前向+L1两路双侧RNA dW；原dX/db/Loss/clip/Adam；非全网逐位匹配。
+5. GRU公共组件仅R1限定接收，不能把独立GRU20维L0当ALSTM64维适用性证明，不移植失败整套GRU候选；公共RNA/Matmul/门控/BPTT重复研发暂停。
+6. 外部Linear、Tanh及Attention：固定H仅整头敏感性，非NPU业务根因；同P激活、头部各算子及权重形成/预测因果仍有缺口。
+7. L1前向RNA及两路dW有受控原生依据；完整cuDNN累加树UNKNOWN，不能由4时间归约用例实现顺/逆生产树；L0不得机械套用。
+8. CPU固定U及连续两更新有效15参数/clip/Adam/RNG测试已归档。FIFO140真实设备固定U和两更新通过，两路各自RNA独立参考max0；不再重跑。
+9. FIFO141完整自然训练clean0、13轮best2、500.21秒：4/5/6/7/8通过15/10/8/8/8，模型相关六位0/14；不晋升。MSPEC07正式直接截断复算16/11/8/8/8。四信号Full digits5/4/3/4。22项原值、误差、逐轮MSE完整表见research/runs/ALSTM-FullCompatibility-V1/qrun/result.md。更快不能补偿精度未达标。正式原生NPU基准348.34秒、目标383.174、硬限418.008及A100/NPU≥1.3同时保护；研究500.21不能改基准。
+10. CANNBot1.0.0实际Intake/Preflight归档/Scope/E01/Reviewer，经已披露Codex角色桥；官方文档commit1733e2b3626abc0da7390fb566aae3d8f0aff606，Skill commit ac7e9c906b5b30a969f54e51f840ad94720864e6，具体SHA以角色及文档回执为准。专业Numerical实际生成capture/observer/launcher，Reviewer发现并修复CPU门禁、整体timeout和P/X配对缺陷。当前成熟RNA/Matmul复用，无新增CANNBot核心核；NativeAct release历史implementation=manual-ascendc如实保留，不改称CANNBot新核。ALSTM正式性能进化未启动，无世界模型/轮次/新性能成果可声明。
+11. 孤立RNA整训路线结束；124 tainted/unknownPID保留，数值仅研究证据。140、141不重复。历史Protocol B18/22八位不是正式A0，恢复源码和已有CPU成果保留但不重训。失败及无收益变体保留decision摘要，不携冗余原始张量。
+12. 最新FIFO160：clean0/taintedfalse/timedoutfalse，任务23.95045618992299秒/排队1.3838095683604479；新受控原生模型初态、CPU15梯度门禁+一次真实Loss反向、0更新。仅受观察路径，非141回接；P相对本端CPU RMS5.257831261031015e-8，max7.152557373046875e-7，非A100差异；分支U、无观察异步、clip/Adam消费无新增证明。
+13. A100180秒原机paste已批准但尚无回执；NPU120秒一次额度已用，不能把剩余时间当重跑权。所有研发因本次保存任务暂停；旧批准不等于恢复后的新设备授权，执行前核最新状态与资源。A100待执行先确认是否已实际执行，避免重复。
+14. 外部原始证据：MSPEC07 params.pkl SHA12212cad928c445f488f9ae98c5b247f9e214167d86ee0ba22e9918010b0fea8，原机/workspace/alstm_phase2/MSPEC07_full/mlruns/331364249529155648/d30f002d168c499494bbe4732576049c/artifacts；141 params SHA36617e6c7994c07a1ef7865c22d555f7e8108e0490ba8f5e7b9621fdd835cdd8，原机/workspace/alstm_nativeact_v2.GvoSwm/fullcompat_v1_qrun_20261202/mlruns/711565139557465041/c9197dfcb75e4b2e85d77e5a76ece955/artifacts。文件存在不证明实际生产加载逐值身份；不可经GitHub中转。原A100 tensors留原机，元数据/用途/其他被排除文件SHA见EXTERNAL_EVIDENCE.json及既有receipt。没有新增数值机制根因已确认。

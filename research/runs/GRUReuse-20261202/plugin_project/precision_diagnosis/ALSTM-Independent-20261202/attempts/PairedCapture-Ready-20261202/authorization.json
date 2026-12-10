@@ -1,0 +1,28 @@
+{
+  "user_request": "结束重复离线诊断并推进真实取证及精度修复",
+  "approved": [
+    "one bounded readonly archive check",
+    "actual evidence handoff",
+    "CANNBot professional diagnosis and final runnable capture entry preparation"
+  ],
+  "not_approved": [
+    "upload",
+    "device",
+    "core compile",
+    "parameter update",
+    "qrun"
+  ],
+  "future_upper_bounds": {
+    "A100_seconds": 180,
+    "NPU_FIFO_seconds": 120,
+    "updates": 0,
+    "qrun": 0,
+    "core_compile": 0
+  },
+  "old_bases_frozen": [
+    "formal A0",
+    "MSPEC07",
+    "124 taint",
+    "140/141 no repeat"
+  ]
+}

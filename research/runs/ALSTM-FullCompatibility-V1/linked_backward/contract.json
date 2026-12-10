@@ -1,0 +1,21 @@
+{
+  "status": "INPUT_AND_ACCEPTANCE_PREPARED_NOT_INTEGRATED_OR_BOARD_TESTED",
+  "source_files": {
+    "mature_l1_dw.py": "43e8a386b6723d980d27625ac8f11d6ccc8ce2125a4dc9336ea5eed4215c2b6c",
+    "role_guard.py": "76b1b7e5a99e964a21a2e0be6237971b98193acf52ee89a1a18ff2d1d9cf9bd2"
+  },
+  "mature_implementation": "Exact copy of GRU l1_dw_rna.py; two-sided RNA plus mature FP32 matmul; no native accumulation emulation",
+  "specification": "L1 only, two distinct time,batch paired [16000,64] / [16000,192] inputs. Apply two-sided conversion only to dW; do not modify dX/db. Bias evidence defines G only in sparse controlled witness.",
+  "golden": "../native_discriminator/result/native_controlled_golden.json",
+  "independent_cases": "Separate dyadic roles: ih source[0,0]=2 source[1,0]=1 with gate[0,0]=gate[1,0]=1 gives dW[0,0]=3; hh source[0,0]=-4 source[1,0]=-2 and gate values1 gives -6. Distinct retained buffers, separate references; no data tuning.",
+  "constraints": [
+    "Original forward components and full Attention retained; no isolated RNA switch grid",
+    "Do not transplant GRU custom VJP wiring while its paired-output anomaly is unresolved",
+    "No FP64 replacement Golden; exact dyadic oracle auxiliary only",
+    "No assumed cuDNN accumulation order; ih/hh controlled signatures differ",
+    "role_guard requires before/after retained output, nonoverlapping storage and effective raw grad slot; no clone/global-sync workaround"
+  ],
+  "cannbot_decision": "No new conversion kernel: mature conversion sufficient. Reduction kernel blocked by UNKNOWN full layout/tree. Head compatibility needs its own operand rule/Golden before generation.",
+  "next_work": "Implement and independently preflight per-role effective wiring; reuse original full ALSTM two-batch entry; only then request one950PR <=240s",
+  "device_authorization": false
+}

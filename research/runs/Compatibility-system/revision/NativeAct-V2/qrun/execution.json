@@ -1,0 +1,65 @@
+{
+  "status": "COMPLETE",
+  "user_approval": "同意",
+  "authorized_runs": 1,
+  "used_launches": 1,
+  "task_budget_seconds": 900,
+  "evidence_request": "runs/Compatibility-system/revision/NativeAct-V2/qrun_request.json",
+  "entry_hashes": [
+    "3d6e24ad4ff5feb0f11a2877b7abe9d5fb7451518fd6d52e9d195018667490db  run.py",
+    "81b11d441e58826cd418ee84c5b2b9704e7875a6dc12c7fd1faadcb67fe9e04a  launch.sh",
+    "77a40bac10e9a0c448a326a18a3aad8aff9b4b9863baac869e379722fdc065e9  collect.py",
+    "38b6f96b0e6fc2ae65a922715092121839886c6faaf47d6a18029f20daac9072  identity.py",
+    "36de0397a4bcc0c418626f508eb05af73776164066e5760bd7a27a4ab22748fe  first_layer.py"
+  ],
+  "fifo_ticket": 55,
+  "queue_wait_seconds": 62.74811473488808,
+  "remote": "/workspace/alstm_nativeact_v2.GvoSwm/full_qrun",
+  "receipt": "runs/Compatibility-system/revision/NativeAct-V2/qrun/fifo.log",
+  "event": "ALSTM-NativeActV2-Qrun55-20261201",
+  "recorder": "43e7eccac3c04efc986f3a843ebaaf1a",
+  "qrun_seconds": "279.15",
+  "leased_task_seconds": 286.9673247123137,
+  "peak_allocator_bytes": 1034818048,
+  "stage1": "7/8",
+  "all_counts": [
+    16,
+    12,
+    8,
+    8,
+    8
+  ],
+  "signal_counts": [
+    4,
+    2,
+    0,
+    0,
+    0
+  ],
+  "changes_vs_mspec07": {
+    "4": {
+      "added": [],
+      "lost": []
+    },
+    "5": {
+      "added": [
+        "1day.excess_return_with_cost.mean"
+      ],
+      "lost": []
+    },
+    "6": {
+      "added": [],
+      "lost": []
+    },
+    "7": {
+      "added": [],
+      "lost": []
+    },
+    "8": {
+      "added": [],
+      "lost": []
+    }
+  },
+  "a100_over_950pr_single_run": 1.476756741590371,
+  "decision": "retain independently measured result; formal MSPEC-07 remains frozen"
+}

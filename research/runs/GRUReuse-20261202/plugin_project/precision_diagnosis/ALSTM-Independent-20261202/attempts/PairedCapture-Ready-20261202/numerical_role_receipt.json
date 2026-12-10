@@ -1,0 +1,14 @@
+{
+  "role": "model-train-precision-numerical-mismatch-agent",
+  "version": "1.0.0",
+  "actual_source_generated": [
+    "capture.py",
+    "normal_loss_observer.py",
+    "a100_paste.sh",
+    "npu_task.sh"
+  ],
+  "tests": "cpu_precheck.json",
+  "device_executed": false,
+  "source_scope": "fresh native installed full ALSTM firstbatch and true Loss, not historical checkpoint or141 repeat",
+  "scope_handoff": "scope_handoff.md"
+}

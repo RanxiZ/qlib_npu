@@ -1,0 +1,25 @@
+{
+  "stage": "R1_SCOPED_EVIDENCE_RECEIVED_NOT_DEPLOYED",
+  "source_event": "GRU-R1-LimitedSharedComponents-Release-20261202",
+  "R1": "6 source SHA verified; scoped methods accepted, not deployed",
+  "R2": "not released as full numeric compatibility",
+  "R3": "GRU FIFO144 all14 business errors worsen; not accepted",
+  "R4": "UNKNOWN no applicable accepted release",
+  "required_fields": [
+    "commit",
+    "source_sha",
+    "library_sha",
+    "plugin_skills",
+    "soc_cann_post4",
+    "host_api",
+    "shapes_dtype_stride_layout",
+    "rounding_reduction",
+    "golden_indices",
+    "tests_limits",
+    "receipt",
+    "performance_scope",
+    "open_risks"
+  ],
+  "library_verification": "published SHA only; no independent binary read",
+  "last_review": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/GRUReuse-20261202/plugin_project/precision_diagnosis/ALSTM-Independent-20261202/gru_r1_receipt_review.json"
+}

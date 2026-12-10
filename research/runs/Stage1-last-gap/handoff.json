@@ -1,0 +1,13 @@
+{
+  "published": [
+    "ALSTM-Native16-signals-3681f687c8c2"
+  ],
+  "received": [
+    "TF-TSPEC17-decoder-skip-20261127",
+    "TCN-PHASE1-fullnative-result-20261127"
+  ],
+  "peer_receipts": [],
+  "reused": "原生生产实现、严格同权重及原分块核验、ROUND_DOWN评分",
+  "avoided": "全模型trace、最后轮MSE人为修正、回测与重训、Decoder形状机械移植",
+  "pending": "尚未写入真实回执的接收方待接收"
+}

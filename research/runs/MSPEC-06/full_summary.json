@@ -1,0 +1,38 @@
+{
+  "seconds": 0.0799547266215086,
+  "backtest": 34.1152684642002,
+  "peak": 1033901568,
+  "mae": 1.2142624098377522e-05,
+  "rms": 1.592466583760248e-05,
+  "max_abs": 0.00012153387069702148,
+  "counts": {
+    "other": 68,
+    "L0.ih": 17,
+    "L0.hh": 340,
+    "L1.ih": 17,
+    "L1.hh": 340
+  },
+  "fingerprint": "f57680adbcf6457871a0e390cadb4d1819cbb4a7f7e59016dc06da2bc80b3b12",
+  "checkpoint": "3422f46a96178117ff490eb1f57a6d9d67e7d53ef2f4b6300fa36e3e0f05c18f",
+  "index": "6df9e09f9480278ee0844442b7502a6667690d29f088f5859b3962ab2fcbd8ec",
+  "rank_days": 816,
+  "rank_rows": 4675,
+  "top_days": 7,
+  "top_replacements": 7,
+  "path_days": {
+    "holding_records": 114,
+    "holding_members": 100,
+    "orders": 113,
+    "fills": 113
+  },
+  "daily_IC": {
+    "changed": 871,
+    "mae": 1.369702993798067e-05,
+    "max": 7.317716315899392e-05
+  },
+  "daily_RankIC": {
+    "changed": 808,
+    "mae": 7.304648687955172e-05,
+    "max": 0.0003562503426920022
+  }
+}

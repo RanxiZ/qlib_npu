@@ -1,0 +1,82 @@
+{
+  "date": "2026-12-02T15:35:20.679035+08:00",
+  "official_commit_observed": "1733e2b3626abc0da7390fb566aae3d8f0aff606",
+  "commit_caveat": "master files fetched immediately before commit query; no frozen stack upgrade",
+  "installed_version": "1.0.0",
+  "online_visits": [
+    "https://github.com/hicann/cannbot",
+    "https://github.com/hicann/cannbot/blob/master/plugins-community/model-train-precision-diagnose/quickstart.md",
+    "https://github.com/hicann/cannbot-skills/blob/master/docs/feature-list.md"
+  ],
+  "docs": [
+    {
+      "url": "https://raw.githubusercontent.com/hicann/cannbot/master/plugins-community/model-train-precision-diagnose/quickstart.md",
+      "file": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/GRUReuse-20261202/plugin_project/precision_diagnosis/ALSTM-Independent-20261202/attempts/D01-D04-Evidence-20261202/official_docs/quickstart.md",
+      "sha256": "9050df95b8b4bc63377f021b4b31a6dd6f4fa91a58447912799e37f772dd9971",
+      "matches_frozen": true
+    },
+    {
+      "url": "https://raw.githubusercontent.com/hicann/cannbot/master/plugins-community/model-train-precision-diagnose/workflows/references/scope-reduction.md",
+      "file": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/GRUReuse-20261202/plugin_project/precision_diagnosis/ALSTM-Independent-20261202/attempts/D01-D04-Evidence-20261202/official_docs/workflows/references/scope-reduction.md",
+      "sha256": "b7e14675b34a020cbd8d29fe8862416831907c185c288f87122199617f9922cf",
+      "matches_frozen": true
+    },
+    {
+      "url": "https://raw.githubusercontent.com/hicann/cannbot/master/plugins-community/model-train-precision-diagnose/workflows/references/reviewer-contract.md",
+      "file": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/GRUReuse-20261202/plugin_project/precision_diagnosis/ALSTM-Independent-20261202/attempts/D01-D04-Evidence-20261202/official_docs/workflows/references/reviewer-contract.md",
+      "sha256": "d303d25e96a7042d8e495c625e34762cf88381357a49b6ce247a9a99733b9f33",
+      "matches_frozen": true
+    },
+    {
+      "url": "https://raw.githubusercontent.com/hicann/cannbot/master/plugins-community/model-train-precision-diagnose/workflows/references/subagent-prompt-templates.md",
+      "file": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/GRUReuse-20261202/plugin_project/precision_diagnosis/ALSTM-Independent-20261202/attempts/D01-D04-Evidence-20261202/official_docs/workflows/references/subagent-prompt-templates.md",
+      "sha256": "7cef77ca8573c56af318e29f0453ce3143051bfad74ebbc968c7e107401c20a4",
+      "matches_frozen": true
+    },
+    {
+      "url": "https://raw.githubusercontent.com/hicann/cannbot/master/plugins-community/model-train-precision-diagnose/workflows/references/evidence-and-risk-policy.md",
+      "file": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/GRUReuse-20261202/plugin_project/precision_diagnosis/ALSTM-Independent-20261202/attempts/D01-D04-Evidence-20261202/official_docs/workflows/references/evidence-and-risk-policy.md",
+      "sha256": "888ebca6bbd35b0f937db96e94e53eb37c5f1d3390066f0826dab6998607f301",
+      "matches_frozen": true
+    },
+    {
+      "url": "https://raw.githubusercontent.com/hicann/cannbot/master/plugins-community/model-train-precision-diagnose/workflows/references/preflight-checklist.md",
+      "file": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/GRUReuse-20261202/plugin_project/precision_diagnosis/ALSTM-Independent-20261202/attempts/D01-D04-Evidence-20261202/official_docs/workflows/references/preflight-checklist.md",
+      "sha256": "305d79e98c17589422b6c406b4617dc310a04552fef02a2f42f65825f207211d",
+      "matches_frozen": true
+    },
+    {
+      "url": "https://raw.githubusercontent.com/hicann/cannbot/master/plugins-community/model-train-precision-diagnose/workflows/references/tool-semantics-and-version-probe.md",
+      "file": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/GRUReuse-20261202/plugin_project/precision_diagnosis/ALSTM-Independent-20261202/attempts/D01-D04-Evidence-20261202/official_docs/workflows/references/tool-semantics-and-version-probe.md",
+      "sha256": "15e9c4559485b7438d98fbf623f51df0cbe238baadf333ed96e78cc7bb4449d3",
+      "matches_frozen": true
+    },
+    {
+      "url": "https://raw.githubusercontent.com/hicann/cannbot/master/plugins-community/model-train-precision-diagnose/workflows/precision-diagnose-workflow.md",
+      "file": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/GRUReuse-20261202/plugin_project/precision_diagnosis/ALSTM-Independent-20261202/attempts/D01-D04-Evidence-20261202/official_docs/workflows/precision-diagnose-workflow.md",
+      "sha256": "84643d57378c9cfff7535803c530780dd1b7008ee077d4f60f0ec11c5039e676",
+      "matches_frozen": true
+    }
+  ],
+  "plugin_readme": "plugin README.md raw404; root README and plugin Quickstart are live official entry; no guessed replacement",
+  "supported_clients": [
+    "Codex",
+    "OpenCode",
+    "Claude Code",
+    "TRAE",
+    "DSH"
+  ],
+  "invocation": "Use frozen installed primary workflow and professional subagents via already approved Codex role bridge; not native hooks",
+  "dependencies": "existing local plugin and skill assets; real training runtime and msProbe not live checked",
+  "capability": "archive diagnosis, official probe review/preparation and CPU specifications only",
+  "inputs": "case records and D01-D04 existing artifacts plus USER_REQUEST.txt",
+  "outputs": "new attempt only; old final_report preserved",
+  "entry": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/GRUReuse-20261202/plugin_project/.cannbot/plugins/model-train-precision-diagnose/workflows/precision-diagnose-workflow.md",
+  "differences": "All 8 downloaded documents/role assets individually byte-compared; see docs[].matches_frozen",
+  "limitations": "offline only, no upload/remote/device/new core build/updates/qrun/performance",
+  "additional_fetch_status": {
+    "intake-routing/record-templates/cluster/dump-gates/3-agent-files": "7 parallel raw requests timed out; not claimed online verified; intake pinned-commit retry pending",
+    "local_frozen_assets": "available; professional Primary must decide workflow readiness under remaining documentation gap",
+    "pinned_intake_retry": "20s timeout, not verified online"
+  }
+}

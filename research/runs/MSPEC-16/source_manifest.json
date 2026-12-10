@@ -1,0 +1,16 @@
+{
+  "direction": "Mac authored source → HiDeVLab",
+  "files": [
+    {
+      "source": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/MSPEC-16/run.py",
+      "target": "/workspace/alstm_phase2/MSPEC16_full/run.py",
+      "sha256": "903508519a9cea4d9e0724268fe77c8da18f8b1fcaf8f5ca93c7e75dfdb2853d"
+    },
+    {
+      "source": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/MSPEC-16/launch.sh",
+      "target": "/workspace/alstm_phase2/MSPEC16_full/launch.sh",
+      "sha256": "ba5b413e8a5efa21aefc665b8974325d3c3041b24a074f68f8f754d5683c4854"
+    }
+  ],
+  "excluded": "No A100 tensors, weights, activations, predictions or artifacts; first_layer.py reused on HiDeVLab itself."
+}

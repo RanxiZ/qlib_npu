@@ -1,0 +1,26 @@
+{
+  "time": "2026-12-02T15:10:57.551435+08:00",
+  "files": {
+    "joint_loss_probe.py": "dda7e5568008f7f59c9f382c97d03263069c521da2fc2e186498f826c39de75a",
+    "final_report.md": "b69f99332351d02d2d3335f115c1fc20248a146b8d439c9e6dba016eb7af03ca",
+    "reviewer_report.md": "f3cadc375d3fd7505355f0bcd29234229b75809ecc1bf85ede772ba036b577e9",
+    "numerical_role_receipt.json": "2fefeb06b84637c6b0ac51a0f82be302d0f99140a81f7d74ab940c67a66b45af",
+    "handoff_receipts.json": "cf9dbc6ef8679afbf88243decb2f94405bcb4cea10fad8b3bf00e9e0c1f07b3f",
+    "role_dispatch.json": "07d6a590ae7417d930dd3ff05824e62330d955d2c892190be7842cb1de5ad300",
+    "evidence_manifest.json": "87a7ab57f48e0600954721716df3c403ddd266cd27269ea25a9b7a63712efe78",
+    "reviewer_receipt.json": "699a74921a2c2cdeb62acf92c17f4a2e46a34309cf250a1a2c98281f13762c56",
+    "scope_receipt.json": "d39993732d3dee4a409490eb17237ef1d03af8afffcd13e08d31bc3e32ef6cd7",
+    "preflight_record.md": "9489bf1c650cd3104c83ff09020b0682b6d31cb7248ef42905a9e6e0eeeda49e",
+    "scope_record.md": "3d0aee21f55490becf2ac7fc199981c8578e296c42e604962fba3a80dd8319f3",
+    "gru_r1_receipt_review.json": "ffa498855221d17dde610b233e54f7f8f4e52f9402fd09f761b6ba33efbbbe54",
+    "experiment_matrix.md": "2796bbb1dfe9e3eea0ccf4ac9c120960f3ab43bc66d278a6eb7c49fa168da460",
+    "delivery.md": "beceb21d24e94e1d16cfb066581e796d461d58aa49f2a3314f73d0ccca0e6385",
+    "evidence_index.md": "a20c24f9df6259d321c9258364f4c89bb32a0cdd2382581bd49f81b1de99173e",
+    "workflow_state.json": "996e74f8967f61b1b95395beddc1ae3ba29a656ecbc3dd645affb99de571a9e7",
+    "numerical_diagnosis.md": "5e8c9be5fc20f30c691e5f2c4995d018317d8281c8e00caca1e9e3692b9fbbc9",
+    "evidence_gap_matrix.json": "9e844b8906e938e72a8da6f6f1462130a4ea0de0b90ac73aea17723ed8f2f149",
+    "repair_specs.json": "c8c22ee7e05fdd960294aa5c7a8afdbe857b2fd9196c4c5eaa1c3d8eb9740721",
+    "intake_record.md": "4695763832b22c01439cd643dd3513baae8007cbe8ee02aa86ec765d8e776835"
+  },
+  "published_event": "ALSTM-IndependentDiagnosis-Reviewed-20261202"
+}

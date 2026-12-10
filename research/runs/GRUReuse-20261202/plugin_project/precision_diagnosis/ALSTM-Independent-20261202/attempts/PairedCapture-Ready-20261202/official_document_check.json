@@ -1,0 +1,13 @@
+{
+  "date": "2026-12-02",
+  "url": "https://github.com/hicann/cannbot/blob/master/plugins-community/model-train-precision-diagnose/quickstart.md",
+  "access": "Web tool successful read of current quickstart including supportedclients/workflow/boundaries; rawdownload20s timeout",
+  "installed": "1.0.0 no upgrade",
+  "frozen_quickstart_sha": "9050df95b8b4bc63377f021b4b31a6dd6f4fa91a58447912799e37f772dd9971",
+  "comparison": "Visible live Quickstart client/workflow/boundary semantics match frozen text; current raw byte-match NOT_RECONFIRMED; prior attempt8 docs byte-matched commit1733e2b3626abc0da7390fb566aae3d8f0aff606",
+  "entry": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/GRUReuse-20261202/plugin_project/.cannbot/plugins/model-train-precision-diagnose/workflows/precision-diagnose-workflow.md",
+  "client": "existing user-approved genericCodex professional role bridge; not native hooks",
+  "capability": "professional controlled paired-capture design/code/CPU checks only; no native execution",
+  "dependencies": "frozen actual artifacts; professional owner must bind caller/runtime paths",
+  "outputs": "final exact file manifests and runnable resource request, not another generic offline report"
+}

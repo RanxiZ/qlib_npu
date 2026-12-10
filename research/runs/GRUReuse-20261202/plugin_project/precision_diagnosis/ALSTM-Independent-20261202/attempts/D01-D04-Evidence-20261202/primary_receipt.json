@@ -1,0 +1,30 @@
+{
+  "state": "REVIEWED_OFFLINE_EVIDENCE_INSUFFICIENT",
+  "actual_tasks": [
+    {
+      "stage": "ScopeReducer",
+      "task": "/root/cannbot_evidence_primary/scope",
+      "state": "complete"
+    },
+    {
+      "stage": "Numerical",
+      "task": "/root/cannbot_evidence_primary/numerical",
+      "state": "complete",
+      "receipt": "numerical_role_receipt.json"
+    },
+    {
+      "stage": "Reviewer",
+      "task": "/root/cannbot_evidence_primary/reviewer",
+      "state": "complete",
+      "receipt": "reviewer_receipt.json"
+    }
+  ],
+  "parent_preserved": true,
+  "professional_result": "Six local NPZ disqualified as A0/141 checkpoints; old probe retired for normal-backward evidence; new observer only local interface and rejection-gate tested",
+  "unfinished": [
+    "four real U vectors",
+    "successful fullmodel observer precheck",
+    "bound native caller and complete device application"
+  ],
+  "next": "Original-host archive inventory before new capture; no remote access performed"
+}

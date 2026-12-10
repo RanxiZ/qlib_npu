@@ -1,0 +1,338 @@
+{
+  "run": {
+    "run": "run01",
+    "id": "9fc597fa27d248889857ed1f6c03a29b",
+    "seconds": 349.02970569673926,
+    "foreign": [
+      278474
+    ],
+    "monitor_errors": [],
+    "epochs": 13,
+    "best": [
+      "2"
+    ],
+    "metrics": {
+      "IC": "0.04181046844888834",
+      "ICIR": "0.322779735019029",
+      "Rank IC": "0.051096307821789456",
+      "Rank ICIR": "0.41717594185505996",
+      "1day.excess_return_without_cost.mean": "0.0003389130013086991",
+      "1day.excess_return_without_cost.std": "0.00406881846063108",
+      "1day.excess_return_without_cost.annualized_return": "0.08066129431147039",
+      "1day.excess_return_without_cost.information_ratio": "1.2850155843798112",
+      "1day.excess_return_without_cost.max_drawdown": "-0.0623309857498788",
+      "1day.excess_return_with_cost.mean": "0.00016156702218885058",
+      "1day.excess_return_with_cost.std": "0.004068426937619168",
+      "1day.excess_return_with_cost.annualized_return": "0.03845295128094644",
+      "1day.excess_return_with_cost.information_ratio": "0.6126531601539756",
+      "1day.excess_return_with_cost.max_drawdown": "-0.08151953250062394",
+      "1day.ffr": "1.0",
+      "1day.pa": "0.0",
+      "1day.pos": "0.0",
+      "1day.benchmark.mean": "0.000477148947538808",
+      "1day.benchmark.std": "0.012295153923332691",
+      "1day.benchmark.annualized_return": "0.11356145143508911",
+      "1day.benchmark.information_ratio": "0.598698930195947",
+      "1day.benchmark.max_drawdown": "-0.37047892808914185"
+    }
+  },
+  "metrics": {
+    "IC": {
+      "a100": "0.04181045899172724",
+      "npu": "0.04181046844888834",
+      "npu_minus_a100": "9.45716110E-9",
+      "gap6": "0",
+      "passed": [
+        true,
+        true,
+        false
+      ],
+      "baseline": "0.041810470771296425"
+    },
+    "ICIR": {
+      "a100": "0.32277965282860327",
+      "npu": "0.322779735019029",
+      "npu_minus_a100": "8.219042573E-8",
+      "gap6": "0",
+      "passed": [
+        true,
+        true,
+        false
+      ],
+      "baseline": "0.32277976711557693"
+    },
+    "Rank IC": {
+      "a100": "0.05109705060989486",
+      "npu": "0.051096307821789456",
+      "npu_minus_a100": "-7.42788105404E-7",
+      "gap6": "1.92178210544E-7",
+      "passed": [
+        false,
+        false,
+        false
+      ],
+      "baseline": "0.051096425251926966"
+    },
+    "Rank ICIR": {
+      "a100": "0.4171816876298067",
+      "npu": "0.41717594185505996",
+      "npu_minus_a100": "-0.00000574577474674",
+      "gap6": "0.00000555814494004",
+      "passed": [
+        false,
+        false,
+        false
+      ],
+      "baseline": "0.4171769322089922"
+    },
+    "1day.excess_return_without_cost.mean": {
+      "a100": "0.0003389130013086991",
+      "npu": "0.0003389130013086991",
+      "npu_minus_a100": "0E-19",
+      "gap6": "0",
+      "passed": [
+        true,
+        true,
+        true
+      ],
+      "baseline": "0.0003389130013086991"
+    },
+    "1day.excess_return_without_cost.std": {
+      "a100": "0.00406881846063108",
+      "npu": "0.00406881846063108",
+      "npu_minus_a100": "0E-17",
+      "gap6": "0",
+      "passed": [
+        true,
+        true,
+        true
+      ],
+      "baseline": "0.00406881846063108"
+    },
+    "1day.excess_return_without_cost.annualized_return": {
+      "a100": "0.08066129431147039",
+      "npu": "0.08066129431147039",
+      "npu_minus_a100": "0E-17",
+      "gap6": "0",
+      "passed": [
+        true,
+        true,
+        true
+      ],
+      "baseline": "0.08066129431147039"
+    },
+    "1day.excess_return_without_cost.information_ratio": {
+      "a100": "1.2850155843798112",
+      "npu": "1.2850155843798112",
+      "npu_minus_a100": "0E-16",
+      "gap6": "0",
+      "passed": [
+        true,
+        true,
+        true
+      ],
+      "baseline": "1.2850155843798112"
+    },
+    "1day.excess_return_without_cost.max_drawdown": {
+      "a100": "-0.0623309857498788",
+      "npu": "-0.0623309857498788",
+      "npu_minus_a100": "0E-16",
+      "gap6": "0",
+      "passed": [
+        true,
+        true,
+        true
+      ],
+      "baseline": "-0.0623309857498788"
+    },
+    "1day.excess_return_with_cost.mean": {
+      "a100": "0.00016156702218885058",
+      "npu": "0.00016156702218885058",
+      "npu_minus_a100": "0E-20",
+      "gap6": "0",
+      "passed": [
+        true,
+        true,
+        true
+      ],
+      "baseline": "0.00016156702218885058"
+    },
+    "1day.excess_return_with_cost.std": {
+      "a100": "0.004068426937619168",
+      "npu": "0.004068426937619168",
+      "npu_minus_a100": "0E-18",
+      "gap6": "0",
+      "passed": [
+        true,
+        true,
+        true
+      ],
+      "baseline": "0.004068426937619168"
+    },
+    "1day.excess_return_with_cost.annualized_return": {
+      "a100": "0.03845295128094644",
+      "npu": "0.03845295128094644",
+      "npu_minus_a100": "0E-17",
+      "gap6": "0",
+      "passed": [
+        true,
+        true,
+        true
+      ],
+      "baseline": "0.03845295128094644"
+    },
+    "1day.excess_return_with_cost.information_ratio": {
+      "a100": "0.6126531601539756",
+      "npu": "0.6126531601539756",
+      "npu_minus_a100": "0E-16",
+      "gap6": "0",
+      "passed": [
+        true,
+        true,
+        true
+      ],
+      "baseline": "0.6126531601539756"
+    },
+    "1day.excess_return_with_cost.max_drawdown": {
+      "a100": "-0.08151953250062394",
+      "npu": "-0.08151953250062394",
+      "npu_minus_a100": "0E-17",
+      "gap6": "0",
+      "passed": [
+        true,
+        true,
+        true
+      ],
+      "baseline": "-0.08151953250062394"
+    },
+    "1day.ffr": {
+      "a100": "1.0",
+      "npu": "1.0",
+      "npu_minus_a100": "0.0",
+      "gap6": "0",
+      "passed": [
+        true,
+        true,
+        true
+      ],
+      "baseline": "1.0"
+    },
+    "1day.pa": {
+      "a100": "0.0",
+      "npu": "0.0",
+      "npu_minus_a100": "0.0",
+      "gap6": "0",
+      "passed": [
+        true,
+        true,
+        true
+      ],
+      "baseline": "0.0"
+    },
+    "1day.pos": {
+      "a100": "0.0",
+      "npu": "0.0",
+      "npu_minus_a100": "0.0",
+      "gap6": "0",
+      "passed": [
+        true,
+        true,
+        true
+      ],
+      "baseline": "0.0"
+    },
+    "1day.benchmark.mean": {
+      "a100": "0.000477148947538808",
+      "npu": "0.000477148947538808",
+      "npu_minus_a100": "0E-18",
+      "gap6": "0",
+      "passed": [
+        true,
+        true,
+        true
+      ],
+      "baseline": "0.000477148947538808"
+    },
+    "1day.benchmark.std": {
+      "a100": "0.012295153923332691",
+      "npu": "0.012295153923332691",
+      "npu_minus_a100": "0E-18",
+      "gap6": "0",
+      "passed": [
+        true,
+        true,
+        true
+      ],
+      "baseline": "0.012295153923332691"
+    },
+    "1day.benchmark.annualized_return": {
+      "a100": "0.11356145143508911",
+      "npu": "0.11356145143508911",
+      "npu_minus_a100": "0E-17",
+      "gap6": "0",
+      "passed": [
+        true,
+        true,
+        true
+      ],
+      "baseline": "0.11356145143508911"
+    },
+    "1day.benchmark.information_ratio": {
+      "a100": "0.598698930195947",
+      "npu": "0.598698930195947",
+      "npu_minus_a100": "0E-15",
+      "gap6": "0",
+      "passed": [
+        true,
+        true,
+        true
+      ],
+      "baseline": "0.598698930195947"
+    },
+    "1day.benchmark.max_drawdown": {
+      "a100": "-0.37047892808914185",
+      "npu": "-0.37047892808914185",
+      "npu_minus_a100": "0E-17",
+      "gap6": "0",
+      "passed": [
+        true,
+        true,
+        true
+      ],
+      "baseline": "-0.37047892808914185"
+    }
+  },
+  "counts": {
+    "signal": [
+      2,
+      2,
+      0
+    ],
+    "backtest": [
+      10,
+      10,
+      10
+    ],
+    "benchmark": [
+      5,
+      5,
+      5
+    ],
+    "trade": [
+      3,
+      3,
+      3
+    ],
+    "model": [
+      12,
+      12,
+      10
+    ],
+    "overall": [
+      20,
+      20,
+      18
+    ]
+  },
+  "seconds_ratio": 1.0019799784599508
+}

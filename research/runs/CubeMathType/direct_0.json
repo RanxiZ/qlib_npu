@@ -1,0 +1,15 @@
+{
+  "mode": 0,
+  "get_workspace_rc": 0,
+  "torch_mm": {
+    "sha": "b8f6e81c3de03ffe82042325389fa6353c4efee86f38235c467cd68b7caae3a3",
+    "rms": 3.832972311597564e-08,
+    "max": 4.747517656777944e-07
+  },
+  "execute_rc": 0,
+  "direct_mm": {
+    "sha": "b8f6e81c3de03ffe82042325389fa6353c4efee86f38235c467cd68b7caae3a3",
+    "rms": 3.832972311597564e-08,
+    "max": 4.747517656777944e-07
+  }
+}

@@ -1,0 +1,576 @@
+{
+  "production": {
+    "metrics": {
+      "1day.excess_return_without_cost.std": {
+        "raw": "0.00406881846063108",
+        "A0": "0.004052842041045352",
+        "signed": "0.000015976419585728",
+        "absolute": "0.000015976419585728",
+        "distance6": "0.00001531846063108",
+        "pass_digits": [
+          4
+        ]
+      },
+      "1day.excess_return_with_cost.std": {
+        "raw": "0.004068426937619168",
+        "A0": "0.00405235967719563",
+        "signed": "0.000016067260423538",
+        "absolute": "0.000016067260423538",
+        "distance6": "0.000015926937619168",
+        "pass_digits": [
+          4
+        ]
+      },
+      "1day.ffr": {
+        "raw": "1.0",
+        "A0": "1.0",
+        "signed": "0.0",
+        "absolute": "0.0",
+        "distance6": "0",
+        "pass_digits": [
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      },
+      "1day.pos": {
+        "raw": "0.0",
+        "A0": "0.0",
+        "signed": "0.0",
+        "absolute": "0.0",
+        "distance6": "0",
+        "pass_digits": [
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      },
+      "1day.excess_return_with_cost.information_ratio": {
+        "raw": "0.6126531601539756",
+        "A0": "0.6113864404021587",
+        "signed": "0.0012667197518169",
+        "absolute": "0.0012667197518169",
+        "distance6": "0.0012666601539756",
+        "pass_digits": []
+      },
+      "1day.excess_return_without_cost.max_drawdown": {
+        "raw": "-0.0623309857498788",
+        "A0": "-0.062419967634753715",
+        "signed": "0.000088981884874915",
+        "absolute": "0.000088981884874915",
+        "distance6": "0.0000885142501212",
+        "pass_digits": []
+      },
+      "Rank IC": {
+        "raw": "0.051096425251926966",
+        "A0": "0.05109123076346863",
+        "signed": "0.000005194488458336",
+        "absolute": "0.000005194488458336",
+        "distance6": "0.000004925251926966",
+        "pass_digits": [
+          4
+        ]
+      },
+      "1day.excess_return_without_cost.mean": {
+        "raw": "0.0003389130013086991",
+        "A0": "0.0003379922442083021",
+        "signed": "9.207571003970E-7",
+        "absolute": "9.207571003970E-7",
+        "distance6": "4.130013086991E-7",
+        "pass_digits": [
+          4,
+          5
+        ]
+      },
+      "1day.excess_return_with_cost.max_drawdown": {
+        "raw": "-0.08151953250062394",
+        "A0": "-0.08369247274485625",
+        "signed": "0.00217294024423231",
+        "absolute": "0.00217294024423231",
+        "distance6": "0.00217196749937606",
+        "pass_digits": []
+      },
+      "1day.excess_return_with_cost.mean": {
+        "raw": "0.00016156702218885058",
+        "A0": "0.00016059621642260875",
+        "signed": "9.7080576624183E-7",
+        "absolute": "9.7080576624183E-7",
+        "distance6": "6.702218885058E-8",
+        "pass_digits": [
+          4,
+          5
+        ]
+      },
+      "1day.excess_return_with_cost.annualized_return": {
+        "raw": "0.03845295128094644",
+        "A0": "0.03822189950858088",
+        "signed": "0.00023105177236556",
+        "absolute": "0.00023105177236556",
+        "distance6": "0.00023045128094644",
+        "pass_digits": []
+      },
+      "1day.pa": {
+        "raw": "0.0",
+        "A0": "0.0",
+        "signed": "0.0",
+        "absolute": "0.0",
+        "distance6": "0",
+        "pass_digits": [
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      },
+      "ICIR": {
+        "raw": "0.32277976711557693",
+        "A0": "0.3227357231726083",
+        "signed": "0.00004404394296863",
+        "absolute": "0.00004404394296863",
+        "distance6": "0.00004326711557693",
+        "pass_digits": []
+      },
+      "Rank ICIR": {
+        "raw": "0.4171769322089922",
+        "A0": "0.4171107223356375",
+        "signed": "0.0000662098733547",
+        "absolute": "0.0000662098733547",
+        "distance6": "0.0000654322089922",
+        "pass_digits": []
+      },
+      "1day.excess_return_without_cost.annualized_return": {
+        "raw": "0.08066129431147039",
+        "A0": "0.08044215412157589",
+        "signed": "0.00021914018989450",
+        "absolute": "0.00021914018989450",
+        "distance6": "0.00021879431147039",
+        "pass_digits": []
+      },
+      "1day.excess_return_without_cost.information_ratio": {
+        "raw": "1.2850155843798112",
+        "A0": "1.2865762668291245",
+        "signed": "-0.0015606824493133",
+        "absolute": "0.0015606824493133",
+        "distance6": "0.0015599156201888",
+        "pass_digits": []
+      },
+      "IC": {
+        "raw": "0.041810470771296425",
+        "A0": "0.04180606584538365",
+        "signed": "0.000004404925912775",
+        "absolute": "0.000004404925912775",
+        "distance6": "0.000003970771296425",
+        "pass_digits": [
+          4,
+          5
+        ]
+      },
+      "1day.benchmark.mean": {
+        "raw": "0.000477148947538808",
+        "A0": "0.000477148947538808",
+        "signed": "0E-18",
+        "absolute": "0E-18",
+        "distance6": "0",
+        "pass_digits": [
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      },
+      "1day.benchmark.std": {
+        "raw": "0.012295153923332691",
+        "A0": "0.012295153923332691",
+        "signed": "0E-18",
+        "absolute": "0E-18",
+        "distance6": "0",
+        "pass_digits": [
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      },
+      "1day.benchmark.annualized_return": {
+        "raw": "0.11356145143508911",
+        "A0": "0.11356145143508911",
+        "signed": "0E-17",
+        "absolute": "0E-17",
+        "distance6": "0",
+        "pass_digits": [
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      },
+      "1day.benchmark.information_ratio": {
+        "raw": "0.598698930195947",
+        "A0": "0.598698930195947",
+        "signed": "0E-15",
+        "absolute": "0E-15",
+        "distance6": "0",
+        "pass_digits": [
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      },
+      "1day.benchmark.max_drawdown": {
+        "raw": "-0.37047892808914185",
+        "A0": "-0.37047892808914185",
+        "signed": "0E-17",
+        "absolute": "0E-17",
+        "distance6": "0",
+        "pass_digits": [
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      }
+    },
+    "counts": {
+      "signal": [
+        2,
+        1,
+        0,
+        0,
+        0
+      ],
+      "model_backtest": [
+        4,
+        2,
+        0,
+        0,
+        0
+      ],
+      "benchmark_derived": [
+        5,
+        5,
+        5,
+        5,
+        5
+      ],
+      "trade": [
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "model": [
+        6,
+        3,
+        0,
+        0,
+        0
+      ],
+      "all": [
+        14,
+        11,
+        8,
+        8,
+        8
+      ]
+    }
+  },
+  "fp64": {
+    "metrics": {
+      "1day.excess_return_without_cost.std": {
+        "raw": "0.004068818460631086",
+        "A0": "0.004052842041045352",
+        "signed": "0.000015976419585734",
+        "absolute": "0.000015976419585734",
+        "distance6": "0.000015318460631086",
+        "pass_digits": [
+          4
+        ]
+      },
+      "1day.excess_return_with_cost.std": {
+        "raw": "0.004068426937619174",
+        "A0": "0.00405235967719563",
+        "signed": "0.000016067260423544",
+        "absolute": "0.000016067260423544",
+        "distance6": "0.000015926937619174",
+        "pass_digits": [
+          4
+        ]
+      },
+      "1day.ffr": {
+        "raw": "1.0",
+        "A0": "1.0",
+        "signed": "0.0",
+        "absolute": "0.0",
+        "distance6": "0",
+        "pass_digits": [
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      },
+      "1day.pos": {
+        "raw": "0.0",
+        "A0": "0.0",
+        "signed": "0.0",
+        "absolute": "0.0",
+        "distance6": "0",
+        "pass_digits": [
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      },
+      "1day.excess_return_with_cost.information_ratio": {
+        "raw": "0.6126531601539752",
+        "A0": "0.6113864404021587",
+        "signed": "0.0012667197518165",
+        "absolute": "0.0012667197518165",
+        "distance6": "0.0012666601539752",
+        "pass_digits": []
+      },
+      "1day.excess_return_without_cost.max_drawdown": {
+        "raw": "-0.06233098574987933",
+        "A0": "-0.062419967634753715",
+        "signed": "0.000088981884874385",
+        "absolute": "0.000088981884874385",
+        "distance6": "0.00008851425012067",
+        "pass_digits": []
+      },
+      "Rank IC": {
+        "raw": "0.051096458231169886",
+        "A0": "0.05109123076346863",
+        "signed": "0.000005227467701256",
+        "absolute": "0.000005227467701256",
+        "distance6": "0.000004958231169886",
+        "pass_digits": [
+          4
+        ]
+      },
+      "1day.excess_return_without_cost.mean": {
+        "raw": "0.00033891300130869923",
+        "A0": "0.0003379922442083021",
+        "signed": "9.2075710039713E-7",
+        "absolute": "9.2075710039713E-7",
+        "distance6": "4.1300130869923E-7",
+        "pass_digits": [
+          4,
+          5
+        ]
+      },
+      "1day.excess_return_with_cost.max_drawdown": {
+        "raw": "-0.08151953250062399",
+        "A0": "-0.08369247274485625",
+        "signed": "0.00217294024423226",
+        "absolute": "0.00217294024423226",
+        "distance6": "0.00217196749937601",
+        "pass_digits": []
+      },
+      "1day.excess_return_with_cost.mean": {
+        "raw": "0.00016156702218885068",
+        "A0": "0.00016059621642260875",
+        "signed": "9.7080576624193E-7",
+        "absolute": "9.7080576624193E-7",
+        "distance6": "6.702218885068E-8",
+        "pass_digits": [
+          4,
+          5
+        ]
+      },
+      "1day.excess_return_with_cost.annualized_return": {
+        "raw": "0.03845295128094646",
+        "A0": "0.03822189950858088",
+        "signed": "0.00023105177236558",
+        "absolute": "0.00023105177236558",
+        "distance6": "0.00023045128094646",
+        "pass_digits": []
+      },
+      "1day.pa": {
+        "raw": "0.0",
+        "A0": "0.0",
+        "signed": "0.0",
+        "absolute": "0.0",
+        "distance6": "0",
+        "pass_digits": [
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      },
+      "ICIR": {
+        "raw": "0.32277976661282115",
+        "A0": "0.3227357231726083",
+        "signed": "0.00004404344021285",
+        "absolute": "0.00004404344021285",
+        "distance6": "0.00004326661282115",
+        "pass_digits": []
+      },
+      "Rank ICIR": {
+        "raw": "0.4171772234796725",
+        "A0": "0.4171107223356375",
+        "signed": "0.0000665011440350",
+        "absolute": "0.0000665011440350",
+        "distance6": "0.0000657234796725",
+        "pass_digits": []
+      },
+      "1day.excess_return_without_cost.annualized_return": {
+        "raw": "0.08066129431147041",
+        "A0": "0.08044215412157589",
+        "signed": "0.00021914018989452",
+        "absolute": "0.00021914018989452",
+        "distance6": "0.00021879431147041",
+        "pass_digits": []
+      },
+      "1day.excess_return_without_cost.information_ratio": {
+        "raw": "1.28501558437981",
+        "A0": "1.2865762668291245",
+        "signed": "-0.0015606824493145",
+        "absolute": "0.0015606824493145",
+        "distance6": "0.00155991562019",
+        "pass_digits": []
+      },
+      "IC": {
+        "raw": "0.04181047042145807",
+        "A0": "0.04180606584538365",
+        "signed": "0.00000440457607442",
+        "absolute": "0.00000440457607442",
+        "distance6": "0.00000397042145807",
+        "pass_digits": [
+          4,
+          5
+        ]
+      },
+      "1day.benchmark.mean": {
+        "raw": "0.000477148947538808",
+        "A0": "0.000477148947538808",
+        "signed": "0E-18",
+        "absolute": "0E-18",
+        "distance6": "0",
+        "pass_digits": [
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      },
+      "1day.benchmark.std": {
+        "raw": "0.012295153923332691",
+        "A0": "0.012295153923332691",
+        "signed": "0E-18",
+        "absolute": "0E-18",
+        "distance6": "0",
+        "pass_digits": [
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      },
+      "1day.benchmark.annualized_return": {
+        "raw": "0.11356145143508911",
+        "A0": "0.11356145143508911",
+        "signed": "0E-17",
+        "absolute": "0E-17",
+        "distance6": "0",
+        "pass_digits": [
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      },
+      "1day.benchmark.information_ratio": {
+        "raw": "0.598698930195947",
+        "A0": "0.598698930195947",
+        "signed": "0E-15",
+        "absolute": "0E-15",
+        "distance6": "0",
+        "pass_digits": [
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      },
+      "1day.benchmark.max_drawdown": {
+        "raw": "-0.37047892808914185",
+        "A0": "-0.37047892808914185",
+        "signed": "0E-17",
+        "absolute": "0E-17",
+        "distance6": "0",
+        "pass_digits": [
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      }
+    },
+    "counts": {
+      "signal": [
+        2,
+        1,
+        0,
+        0,
+        0
+      ],
+      "model_backtest": [
+        4,
+        2,
+        0,
+        0,
+        0
+      ],
+      "benchmark_derived": [
+        5,
+        5,
+        5,
+        5,
+        5
+      ],
+      "trade": [
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "model": [
+        6,
+        3,
+        0,
+        0,
+        0
+      ],
+      "all": [
+        14,
+        11,
+        8,
+        8,
+        8
+      ]
+    }
+  }
+}

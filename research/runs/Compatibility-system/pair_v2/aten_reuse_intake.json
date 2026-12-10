@@ -1,0 +1,64 @@
+{
+  "received": [
+    {
+      "event_id": "GRU-CANNBot-A100-home-queue-20261130",
+      "receiver": "ALSTM",
+      "received_at": "2026-11-30T20:15:06.392539+08:00",
+      "evidence_verified": true,
+      "evidence_checked": {
+        "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/AlignedGRUCell/cannbot_native/a100_queue_bootstrap.sh": "9294edfcbb89c2d7aa2b2e5b259ea9189956d3bec766393d48d1086d1087f6bc"
+      },
+      "decision": "部分采用",
+      "plan_impact": "已被后续回执取代，继续使用 /workspace 共享队列。",
+      "follow_up": "保留 GPU 2 已验证范围，与其他卡运行状态分列。"
+    },
+    {
+      "event_id": "GRU-CANNBot-A100-reuse-workspace-20261130",
+      "receiver": "ALSTM",
+      "received_at": "2026-11-30T20:15:06.392539+08:00",
+      "evidence_verified": true,
+      "evidence_checked": {
+        "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/Compatibility-system/pair_v2/a100_receipt.log": "4a308f75252b8561d762b879a988b9d9021897e9a84a1e9970d85e1579449e85",
+        "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/AlignedGRUCell/cannbot_native/a100_queue_bootstrap.sh": "9294edfcbb89c2d7aa2b2e5b259ea9189956d3bec766393d48d1086d1087f6bc"
+      },
+      "decision": "部分采用",
+      "plan_impact": "复用同一入口和按物理 UUID 区分租约。",
+      "follow_up": "保留 GPU 2 已验证范围，与其他卡运行状态分列。"
+    },
+    {
+      "event_id": "GRU-CANNBot-A100-queue-sha-20261130",
+      "receiver": "ALSTM",
+      "received_at": "2026-11-30T20:15:06.392539+08:00",
+      "evidence_verified": true,
+      "evidence_checked": {
+        "/Users/zranxi/Projects/qlib-npu/z30084427/_handoff/device_queue/run.py": "cf840a456e7d0a169a6a555bbc4055876a331292eae46ce2eb39fea9ef96cdb3",
+        "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/AlignedGRUCell/cannbot_native/a100_queue_bootstrap.sh": "9294edfcbb89c2d7aa2b2e5b259ea9189956d3bec766393d48d1086d1087f6bc"
+      },
+      "decision": "部分采用",
+      "plan_impact": "已核对固定 SHA；当前事件未交付修正版或 GRU 探针数值。",
+      "follow_up": "保留 GPU 2 已验证范围，与其他卡运行状态分列。"
+    },
+    {
+      "event_id": "TCN-V102-research-retry-full-fit-20261130",
+      "receiver": "ALSTM",
+      "received_at": "2026-11-30T20:15:06.392539+08:00",
+      "evidence_verified": true,
+      "evidence_checked": {
+        "/Users/zranxi/Projects/qlib-npu/z30084427/TCN_restart_20261125/reports/v102_research_retry_20261130.md": "318fd2ee2ffe1579657b0c48242cfedd967d4afecdbc21188eb78ca9931fc68f",
+        "/Users/zranxi/Projects/qlib-npu/z30084427/TCN_restart_20261125/reports/v102_research_retry_20261130_score.json": "ae6d0123bc209ee3c584e0f8d6fd883cb3a02ee095143e38880d930ce3c4ca3e",
+        "/Users/zranxi/Projects/qlib-npu/z30084427/TCN_restart_20261125/runs/v102_research_retry_20261130/trajectory.jsonl": "866c649c6ad8480d7a8cb48cbcd83b7e7202686f343fbd4264f1c6f35de991f1"
+      },
+      "decision": "部分采用",
+      "plan_impact": "独立自然训练、补回尾段和连续正式墙钟分列；不移植 TCN 卷积计算。",
+      "follow_up": "保留 GPU 2 已验证范围，与其他卡运行状态分列。"
+    }
+  ],
+  "gru_sources": {
+    "gru_phase2/runs/AlignedGRUCell/cannbot_native/A100_GRU_CELL_ARITHMETIC_SPEC.md": "1428b38c3b69337a165453b656163b18ff7ad6b237e357735869a62d4202d656",
+    "gru_phase2/runs/AlignedGRUCell/cannbot_native/workflow-state.json": "2ae5699a3f043c8932dd4832c08014900de3669a4b1b4fe389881c496391bdc4",
+    "gru_phase2/runs/AlignedGRUCell/cannbot_native/reference_inputs.sha256.json": "f5a8bfcdc11bbb760c13c5e7d8a62161dc55a61d5fce08f666bb5feb87a5031c",
+    "gru_phase2/runs/AlignedGRUCell/cannbot_native/inputs/source/aligned_gru.asc": "2357189a7a4538b277fa8fa47edd1ef0ed195bfa5d1ae7e788c25318a7e007df"
+  },
+  "revised_code": "NO_PUBLISHED_IMPLEMENTATION_OR_PAIRED_RESULT",
+  "workflow_status": "awaiting"
+}

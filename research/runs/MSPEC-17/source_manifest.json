@@ -1,0 +1,12 @@
+[
+  {
+    "source": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/MSPEC-17/run.py",
+    "target": "/workspace/alstm_phase2/MSPEC17_full/run.py",
+    "sha256": "d9bfb21396b0bb19bd8cae9a6e17be1dac80722cf2ad211b1f6c59be05c6c8aa"
+  },
+  {
+    "source": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/MSPEC-17/launch.sh",
+    "target": "/workspace/alstm_phase2/MSPEC17_full/launch.sh",
+    "sha256": "71355b7094d4e7d83d59ffab652a09bc987195c3103d0d661281030a8d6fd8d6"
+  }
+]

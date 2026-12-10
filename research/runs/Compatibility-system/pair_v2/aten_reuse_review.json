@@ -1,0 +1,272 @@
+{
+  "mature_aten_history": "MSPEC-17 FirstInputHF32-FusedCellTrainOnly equivalent training and inference policy",
+  "new_mature_candidate": false,
+  "qrun_requested": false,
+  "new_a100_runs": 0,
+  "new_npu_runs": 0,
+  "new_qruns": 0,
+  "stage1": "MSPEC-07 7/8",
+  "conditional_candidate": "MSPEC07-SharedCell-TrainOnly with evidenced revision",
+  "gru_revision": "awaiting; no published repair or evidence",
+  "formal_wall_limit_seconds": 418.008,
+  "formal_reference": "6a6385578a6b46b69c3ddfed80dcbd58",
+  "report": "runs/Compatibility-system/pair_v2/aten_reuse_review.md",
+  "historical": {
+    "MSPEC-07": {
+      "all_counts": [
+        16,
+        11,
+        8,
+        8,
+        8
+      ],
+      "signal_counts": [
+        4,
+        2,
+        0,
+        0,
+        0
+      ],
+      "seconds": "346.14",
+      "epochs": 13,
+      "best_epoch": 2,
+      "mse_4_pass": {
+        "train": 13,
+        "valid": 12
+      }
+    },
+    "MSPEC-17": {
+      "all_counts": [
+        16,
+        11,
+        8,
+        8,
+        8
+      ],
+      "signal_counts": [
+        4,
+        1,
+        0,
+        0,
+        0
+      ],
+      "seconds": "413.74",
+      "epochs": 13,
+      "best_epoch": 2,
+      "mse_4_pass": {
+        "train": 13,
+        "valid": 12
+      }
+    },
+    "TSPEC-02": {
+      "all_counts": [
+        16,
+        11,
+        8,
+        8,
+        8
+      ],
+      "signal_counts": [
+        4,
+        1,
+        0,
+        0,
+        0
+      ],
+      "seconds": "326.32",
+      "epochs": 13,
+      "best_epoch": 2,
+      "mse_4_pass": {
+        "train": 13,
+        "valid": 12
+      }
+    },
+    "MSPEC-16": {
+      "all_counts": [
+        14,
+        9,
+        8,
+        8,
+        8
+      ],
+      "signal_counts": [
+        2,
+        0,
+        0,
+        0,
+        0
+      ],
+      "seconds": "441.70",
+      "epochs": 13,
+      "best_epoch": 2,
+      "mse_4_pass": {
+        "train": 13,
+        "valid": 13
+      }
+    }
+  },
+  "directions_absolute_sample_statistics": [
+    {
+      "layer": 0,
+      "step": 1,
+      "name": "Y",
+      "direction": {
+        "max": "equal",
+        "mae": "lower",
+        "rms": "lower",
+        "relative_rms": "lower",
+        "p99": "equal"
+      },
+      "rms_change_percent": -8.813154094737497
+    },
+    {
+      "layer": 0,
+      "step": 1,
+      "name": "dI",
+      "direction": {
+        "max": "equal",
+        "mae": "higher",
+        "rms": "higher",
+        "relative_rms": "higher",
+        "p99": "higher"
+      },
+      "rms_change_percent": 19.777597948921134
+    },
+    {
+      "layer": 0,
+      "step": 1,
+      "name": "dG",
+      "direction": {
+        "max": "higher",
+        "mae": "higher",
+        "rms": "higher",
+        "relative_rms": "higher",
+        "p99": "higher"
+      },
+      "rms_change_percent": 35.074225330207874
+    },
+    {
+      "layer": 0,
+      "step": 1,
+      "name": "dHprev",
+      "direction": {
+        "max": "equal",
+        "mae": "equal",
+        "rms": "equal",
+        "relative_rms": "equal",
+        "p99": "equal"
+      },
+      "rms_change_percent": 0.0
+    },
+    {
+      "layer": 0,
+      "step": 1,
+      "name": "db_input",
+      "direction": {
+        "max": "higher",
+        "mae": "higher",
+        "rms": "higher",
+        "relative_rms": "higher",
+        "p99": "higher"
+      },
+      "rms_change_percent": 3.2906478540827733
+    },
+    {
+      "layer": 0,
+      "step": 1,
+      "name": "db_recurrent",
+      "direction": {
+        "max": "higher",
+        "mae": "higher",
+        "rms": "higher",
+        "relative_rms": "higher",
+        "p99": "higher"
+      },
+      "rms_change_percent": 79.45329001474855
+    },
+    {
+      "layer": 1,
+      "step": 19,
+      "name": "Y",
+      "direction": {
+        "max": "lower",
+        "mae": "lower",
+        "rms": "lower",
+        "relative_rms": "lower",
+        "p99": "lower"
+      },
+      "rms_change_percent": -44.78992577769255
+    },
+    {
+      "layer": 1,
+      "step": 19,
+      "name": "dI",
+      "direction": {
+        "max": "lower",
+        "mae": "higher",
+        "rms": "lower",
+        "relative_rms": "lower",
+        "p99": "lower"
+      },
+      "rms_change_percent": -26.382908985675748
+    },
+    {
+      "layer": 1,
+      "step": 19,
+      "name": "dG",
+      "direction": {
+        "max": "lower",
+        "mae": "higher",
+        "rms": "lower",
+        "relative_rms": "lower",
+        "p99": "lower"
+      },
+      "rms_change_percent": -26.06965457476431
+    },
+    {
+      "layer": 1,
+      "step": 19,
+      "name": "dHprev",
+      "direction": {
+        "max": "equal",
+        "mae": "equal",
+        "rms": "equal",
+        "relative_rms": "equal",
+        "p99": "equal"
+      },
+      "rms_change_percent": 0.0
+    },
+    {
+      "layer": 1,
+      "step": 19,
+      "name": "db_input",
+      "direction": {
+        "max": "equal",
+        "mae": "higher",
+        "rms": "higher",
+        "relative_rms": "higher",
+        "p99": "lower"
+      },
+      "rms_change_percent": 2.0901480041554787
+    },
+    {
+      "layer": 1,
+      "step": 19,
+      "name": "db_recurrent",
+      "direction": {
+        "max": "higher",
+        "mae": "higher",
+        "rms": "higher",
+        "relative_rms": "higher",
+        "p99": "higher"
+      },
+      "rms_change_percent": 67.63756974588799
+    }
+  ],
+  "gradient_rms_directions": {
+    "lower": 2,
+    "equal": 2,
+    "higher": 6
+  },
+  "event": "ALSTM-MatureATenReuse-b7a7927e4b70"
+}

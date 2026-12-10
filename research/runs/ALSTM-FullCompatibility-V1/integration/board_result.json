@@ -1,0 +1,200 @@
+{
+  "status": "CLEAN_DEVICE_CORRECTNESS_PASS_BUSINESS_UNTESTED",
+  "ticket": 140,
+  "queue_wait_seconds": 1.3760903114452958,
+  "task_seconds": 26.071798913180828,
+  "updates": [
+    {
+      "step": 1,
+      "loss": 1.0192516398054885,
+      "prediction_first": -0.003932750318199396,
+      "audited_step_seconds": 0.29742033779621124,
+      "a100_first_prediction": -0.0039338618516922,
+      "prediction_first_abs_error": 1.1115334928035736e-06,
+      "roles": [
+        {
+          "role": "rnn.weight_ih_l1",
+          "max_error": 0.0,
+          "sha": "2303db4dc9ccd8241175fc1ba9d5d2901c2ee2016804c1c1f393bd4d83c6afdc",
+          "storage": [
+            19792612245504,
+            49152
+          ]
+        },
+        {
+          "role": "rnn.weight_hh_l1",
+          "max_error": 0.0,
+          "sha": "0cd2be568a4ece1f7eca5b920714916925feb7f8ed24ad1ec819d036bf30bfcc",
+          "storage": [
+            19792578691072,
+            49152
+          ]
+        }
+      ],
+      "groups": 15,
+      "rng_equal": true
+    },
+    {
+      "step": 2,
+      "loss": 0.9932714691113023,
+      "prediction_first": -0.04492371529340744,
+      "audited_step_seconds": 0.10623668786138296,
+      "a100_first_prediction": -0.0039338618516922,
+      "prediction_first_abs_error": null,
+      "roles": [
+        {
+          "role": "rnn.weight_ih_l1",
+          "max_error": 0.0,
+          "sha": "ba129fdb9bce4c8c109677c306d721e648b65bf47bfd52d3c8859b1f6c78f4ee",
+          "storage": [
+            19792589176832,
+            49152
+          ]
+        },
+        {
+          "role": "rnn.weight_hh_l1",
+          "max_error": 0.0,
+          "sha": "430a00eac890cf6bb1d544c6abed295da2c2006ad610ce9c0188241d2fec230e",
+          "storage": [
+            19792572137472,
+            49152
+          ]
+        }
+      ],
+      "groups": 15,
+      "rng_equal": true
+    }
+  ],
+  "paired_raw_metrics": {
+    "first_prediction": {
+      "before": {
+        "a100_raw": "-0.0039338618516922",
+        "npu_raw": "-0.003914275672286749",
+        "signed_error": "0.000019586179405451",
+        "absolute_error": "0.000019586179405451",
+        "relative_error": "0.0049788681310772922411067907912422213360288473412384790607621987877836145189777235",
+        "status": "DIFFERENT",
+        "matching_decimal_places": 4
+      },
+      "after": {
+        "a100_raw": "-0.0039338618516922",
+        "npu_raw": "-0.003932750318199396",
+        "signed_error": "0.000001111533492804",
+        "absolute_error": "0.000001111533492804",
+        "relative_error": "0.00028255529418905748588331258312699985812478159091459823172344419575323615697037601",
+        "status": "DIFFERENT",
+        "matching_decimal_places": 5
+      }
+    },
+    "first_loss": {
+      "before": {
+        "a100_raw": "1.0192515843997432",
+        "npu_raw": "1.0192513069930393",
+        "signed_error": "-2.774067039E-7",
+        "absolute_error": "2.774067039E-7",
+        "relative_error": "2.7216705683452052380267568497538116470148081908941434879200189900118813696853499E-7",
+        "status": "DIFFERENT",
+        "matching_decimal_places": 6
+      },
+      "after": {
+        "a100_raw": "1.0192515843997432",
+        "npu_raw": "1.0192516398054885",
+        "signed_error": "5.54057453E-8",
+        "absolute_error": "5.54057453E-8",
+        "relative_error": "5.4359243731398765195571888485457058133725934066380972328531458727937952743398585E-8",
+        "status": "DIFFERENT",
+        "matching_decimal_places": 6
+      }
+    },
+    "gru1.H": {
+      "before": {
+        "a100_raw": -0.012240026146173477,
+        "npu_raw": -0.012239222414791584,
+        "signed_error": "8.03731381893E-7",
+        "absolute_error": "8.03731381893E-7",
+        "relative_error": "0.000065664188319096485498877307625737424736462646177830531370256150832693006710019892",
+        "status": "DIFFERENT",
+        "matching_decimal_places": 4
+      },
+      "after": {
+        "a100_raw": -0.012240026146173477,
+        "npu_raw": -0.01224004290997982,
+        "signed_error": "-1.6763806343E-8",
+        "absolute_error": "1.6763806343E-8",
+        "relative_error": "0.0000013695890958730316255008458944106400732173178964072516241245093832172727848785444",
+        "status": "DIFFERENT",
+        "matching_decimal_places": 7
+      },
+      "before_RNA": {
+        "a100_raw": -0.012240026146173477,
+        "npu_raw": -0.01224004290997982,
+        "signed_error": "-1.6763806343E-8",
+        "absolute_error": "1.6763806343E-8",
+        "relative_error": "0.0000013695890958730316255008458944106400732173178964072516241245093832172727848785444",
+        "status": "DIFFERENT",
+        "matching_decimal_places": 7
+      }
+    },
+    "grad.before.rnn.weight_ih_l1": {
+      "before": {
+        "a100_raw": -4.179097231826745e-05,
+        "npu_raw": -4.178583913017064e-05,
+        "signed_error": "5.13318809681E-9",
+        "absolute_error": "5.13318809681E-9",
+        "relative_error": "0.00012283007099517059620073187175960824843563030243530718790618201793508439851426339",
+        "status": "DIFFERENT",
+        "matching_decimal_places": 7
+      },
+      "after": {
+        "a100_raw": -4.179097231826745e-05,
+        "npu_raw": -4.179362440481782e-05,
+        "signed_error": "-2.65208655037E-9",
+        "absolute_error": "2.65208655037E-9",
+        "relative_error": "0.000063460752484352556617346610277848253463103104741007358407377497906674737162425737",
+        "status": "DIFFERENT",
+        "matching_decimal_places": 8
+      },
+      "before_RNA": {
+        "a100_raw": -4.179097231826745e-05,
+        "npu_raw": -4.1785649955272675e-05,
+        "signed_error": "5.322362994775E-9",
+        "absolute_error": "5.322362994775E-9",
+        "relative_error": "0.00012735676390205730349225120352896110416877952077827173557191824378842609693259316",
+        "status": "DIFFERENT",
+        "matching_decimal_places": 7
+      }
+    },
+    "grad.before.rnn.weight_hh_l1": {
+      "before": {
+        "a100_raw": 2.0628047423087992e-05,
+        "npu_raw": 2.0628474885597825e-05,
+        "signed_error": "4.27462509833E-10",
+        "absolute_error": "4.27462509833E-10",
+        "relative_error": "0.000020722393208896812568509807796580208831157645640658307131369405822550136729092887",
+        "status": "DIFFERENT",
+        "matching_decimal_places": 9
+      },
+      "after": {
+        "a100_raw": 2.0628047423087992e-05,
+        "npu_raw": 2.0629640857805498e-05,
+        "signed_error": "1.593434717506E-9",
+        "absolute_error": "1.593434717506E-9",
+        "relative_error": "0.000077246027451078299159702524128734617922972591737953451945959005557613467930942640",
+        "status": "DIFFERENT",
+        "matching_decimal_places": 8
+      },
+      "before_RNA": {
+        "a100_raw": 2.0628047423087992e-05,
+        "npu_raw": 2.062535349978134e-05,
+        "signed_error": "-2.693923306652E-9",
+        "absolute_error": "2.693923306652E-9",
+        "relative_error": "0.00013059516741447956045979588082295740613464975801938749976143866920762951595911125",
+        "status": "DIFFERENT",
+        "matching_decimal_places": 8
+      }
+    }
+  },
+  "fixed_U": "returned slots and retained reverse-call checks passed",
+  "source": "Frozen integration/request.json scope, no new device experiment",
+  "limits": "First coordinates only for A0; full-vector device comparisons are to local archived baselines, not A0. Independent RNA reference consistency is not A0 full accuracy."
+}

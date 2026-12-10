@@ -1,0 +1,11 @@
+{
+  "changed": 5,
+  "closer": 2,
+  "farther": 3,
+  "production_mismatch_days": 69,
+  "baseline_mismatch_days": 66,
+  "new_mismatches": 3,
+  "resolved": 0,
+  "mean": 0.05109630782178946,
+  "std": 0.12248143455871172
+}

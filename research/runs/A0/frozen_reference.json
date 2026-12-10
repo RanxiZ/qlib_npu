@@ -1,0 +1,63 @@
+{
+  "recorder": "d098173cd2e34ceab49c7e5ebe213a9c",
+  "start_ms": "1791959863207",
+  "argv": [
+    "/usr/local/bin/qrun",
+    "benchmarks/ALSTM/workflow_config_alstm_Alpha158.yaml"
+  ],
+  "kwargs": {
+    "GPU": "0",
+    "batch_size": "800",
+    "d_feat": "20",
+    "dropout": "0.0",
+    "early_stop": "10",
+    "hidden_size": "64",
+    "loss": "mse",
+    "lr": "0.001",
+    "metric": "loss",
+    "n_epochs": "200",
+    "n_jobs": "20",
+    "num_layers": "2",
+    "rnn_type": "GRU"
+  },
+  "current_yaml_sha": "c3f1bb33dde95bc5e62e61d8ca37574ba75fdaa2900b8ab1b1690275abb81764",
+  "saved_task_sha": "630bf1f1ec6fc5b3d4fda80a0ab2e6f020e02571c87fd125dd3c7e4951f1bed4",
+  "commit": null,
+  "metrics": {
+    "1day.excess_return_with_cost.annualized_return": "0.1054228577739611",
+    "1day.excess_return_with_cost.information_ratio": "1.6934688397899684",
+    "1day.excess_return_with_cost.max_drawdown": "-0.055531925065513715",
+    "1day.excess_return_with_cost.mean": "0.0004429531839242063",
+    "1day.excess_return_with_cost.std": "0.004035237457635601",
+    "1day.excess_return_without_cost.annualized_return": "0.14976574917174473",
+    "1day.excess_return_without_cost.information_ratio": "2.405008605940145",
+    "1day.excess_return_without_cost.max_drawdown": "-0.04679327524730076",
+    "1day.excess_return_without_cost.mean": "0.000629267853662793",
+    "1day.excess_return_without_cost.std": "0.004036522615092898",
+    "1day.ffr": "1.0",
+    "1day.pa": "0.0",
+    "1day.pos": "0.0",
+    "IC": "0.044450214661870886",
+    "ICIR": "0.3586455791769062",
+    "Rank IC": "0.05407573389008546",
+    "Rank ICIR": "0.4432012107445473",
+    "1day.benchmark.mean": "0.000477148947538808",
+    "1day.benchmark.std": "0.012295153923332691",
+    "1day.benchmark.annualized_return": "0.11356145143508911",
+    "1day.benchmark.information_ratio": "0.598698930195947",
+    "1day.benchmark.max_drawdown": "-0.37047892808914185"
+  },
+  "id": "d098173cd2e34ceab49c7e5ebe213a9c",
+  "verified_native": true,
+  "selection": "earliest clean recorder preselected before scoring",
+  "historical_precision_trace": null,
+  "historical_rng_state": null,
+  "historical_model_source_hash": null,
+  "evidence": [
+    "TASK_MATCH True",
+    "MODEL seed/device/optimizer/net None ('cuda', 0) Adam ALSTMModel",
+    "OTHER_CONFIG_DIFF ['data_handler_config']",
+    "PATCH code_diff.txt e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855 []",
+    "PATCH code_cached.txt e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855 []"
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "status": "SOURCE_SHA_VERIFIED_SCOPED_R1_NOT_DEPLOYED",
+  "source": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/GRU-R1-20261202/release_manifest.json",
+  "checks": [
+    {
+      "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/GRU-FullCompatibility-V1/cannbot_queue_fix/implementation/l1_dw_rna_reg.asc",
+      "expected": "c246571ade451f1b7b38d734aa9e0941a0acd6a719c44d210ba9ebbbbe59f2f0",
+      "actual": "c246571ade451f1b7b38d734aa9e0941a0acd6a719c44d210ba9ebbbbe59f2f0",
+      "match": true
+    },
+    {
+      "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/GRU-FullCompatibility-V1/cannbot_queue_fix/implementation/wrapper.py",
+      "expected": "141fd46ff0f717a6e4008bfc96d41f1016b7c564ceb119953695e2cccbaaba8d",
+      "actual": "141fd46ff0f717a6e4008bfc96d41f1016b7c564ceb119953695e2cccbaaba8d",
+      "match": true
+    },
+    {
+      "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/GRU-FullCompatibility-V1/cannbot_queue_fix/implementation/CMakeLists.txt",
+      "expected": "d96b40510b07ad58649ffac2bf9e3b6842fd922f6edeea7df18a544a0ad724f4",
+      "actual": "d96b40510b07ad58649ffac2bf9e3b6842fd922f6edeea7df18a544a0ad724f4",
+      "match": true
+    },
+    {
+      "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/GRU-FullCompatibility-V1/cannbot_queue_fix/implementation/build.sh",
+      "expected": "6846061c5f1bca5efbc27e2ba574902f02f060696780342d450d1e37559e16ed",
+      "actual": "6846061c5f1bca5efbc27e2ba574902f02f060696780342d450d1e37559e16ed",
+      "match": true
+    },
+    {
+      "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/GRU-FullCompatibility-V1/integration/effective_vjp.py",
+      "expected": "14e928a220c575801620619d219f145b73c0fcf19cff0f4ce10d66b8a80a284e",
+      "actual": "14e928a220c575801620619d219f145b73c0fcf19cff0f4ce10d66b8a80a284e",
+      "match": true
+    },
+    {
+      "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/GRU-FullCompatibility-V1/integration/candidate.py",
+      "expected": "0d6f94f1ddc2cb3a260557f25137eb588aa7fd7c842a9eb38830a03b57123c7f",
+      "actual": "0d6f94f1ddc2cb3a260557f25137eb588aa7fd7c842a9eb38830a03b57123c7f",
+      "match": true
+    }
+  ],
+  "library_sha": "ce8a8861e41a1fb31496b2e285aa11b087ef33cceb7d2a57cc585b2ca6e5d18e",
+  "library_verification": "published receipt only;binary not independently read this turn",
+  "limits": [
+    "Second update lacks own same-operand matureRNA reference",
+    "All historical anomalies unique cause remains strong candidate",
+    "Complete natural training not yet validated at release",
+    "ALSTM own shape/upstream/Attention combined backward must be independently verified"
+  ],
+  "shape": "pack16000x64/16000x192;not fullALSTM64L0validation",
+  "R2": "not established globally",
+  "R3": "not established",
+  "R4": "not established"
+}

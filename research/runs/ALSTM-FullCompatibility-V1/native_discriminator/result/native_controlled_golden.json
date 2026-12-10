@@ -1,0 +1,686 @@
+{
+  "source_sha256": "af4ddb2ba0175bd2a279941cdcdffd1f2efcb117bf5944d190e7905da44b815e",
+  "scope": "ALSTM64/64 controlled L1 dW at listed single-product coordinates; native scalar values not whole-GEMM specification",
+  "rows": [
+    {
+      "coordinate": [
+        128,
+        1
+      ],
+      "kind": "H",
+      "terms_hh": [
+        0.25
+      ],
+      "observed_hh": 0.25,
+      "observed_ih": 0.5,
+      "observed_db_hh": 0.25,
+      "observed_db_ih": 0.5,
+      "exact_hh": 0.25,
+      "exact_ih": 0.5,
+      "chronological_hh": 0.25,
+      "reverse_hh": 0.25,
+      "oracle_hh": {
+        "rne": [
+          0.25,
+          0.25
+        ],
+        "rna": [
+          0.25,
+          0.25
+        ]
+      },
+      "exact_db_hh": 0.25,
+      "exact_db_ih": 0.5
+    },
+    {
+      "coordinate": [
+        129,
+        1
+      ],
+      "kind": "H",
+      "terms_hh": [
+        0.2501220405101776
+      ],
+      "observed_hh": 0.25,
+      "observed_ih": 0.5,
+      "observed_db_hh": 0.25,
+      "observed_db_ih": 0.5,
+      "exact_hh": 0.2501220405101776,
+      "exact_ih": 0.5002440810203552,
+      "chronological_hh": 0.2501220405101776,
+      "reverse_hh": 0.2501220405101776,
+      "oracle_hh": {
+        "rne": [
+          0.25,
+          0.2501220405101776
+        ],
+        "rna": [
+          0.25,
+          0.2501220405101776
+        ]
+      },
+      "exact_db_hh": 0.25,
+      "exact_db_ih": 0.5
+    },
+    {
+      "coordinate": [
+        130,
+        1
+      ],
+      "kind": "H",
+      "terms_hh": [
+        0.2501220703125
+      ],
+      "observed_hh": 0.250244140625,
+      "observed_ih": 0.50048828125,
+      "observed_db_hh": 0.25,
+      "observed_db_ih": 0.5,
+      "exact_hh": 0.2501220703125,
+      "exact_ih": 0.500244140625,
+      "chronological_hh": 0.2501220703125,
+      "reverse_hh": 0.2501220703125,
+      "oracle_hh": {
+        "rne": [
+          0.25,
+          0.2501220703125
+        ],
+        "rna": [
+          0.250244140625,
+          0.2501220703125
+        ]
+      },
+      "exact_db_hh": 0.25,
+      "exact_db_ih": 0.5
+    },
+    {
+      "coordinate": [
+        131,
+        1
+      ],
+      "kind": "H",
+      "terms_hh": [
+        0.2501221001148224
+      ],
+      "observed_hh": 0.250244140625,
+      "observed_ih": 0.50048828125,
+      "observed_db_hh": 0.25,
+      "observed_db_ih": 0.5,
+      "exact_hh": 0.2501221001148224,
+      "exact_ih": 0.5002442002296448,
+      "chronological_hh": 0.2501221001148224,
+      "reverse_hh": 0.2501221001148224,
+      "oracle_hh": {
+        "rne": [
+          0.250244140625,
+          0.2501221001148224
+        ],
+        "rna": [
+          0.250244140625,
+          0.2501221001148224
+        ]
+      },
+      "exact_db_hh": 0.25,
+      "exact_db_ih": 0.5
+    },
+    {
+      "coordinate": [
+        132,
+        1
+      ],
+      "kind": "H",
+      "terms_hh": [
+        0.250244140625
+      ],
+      "observed_hh": 0.250244140625,
+      "observed_ih": 0.50048828125,
+      "observed_db_hh": 0.25,
+      "observed_db_ih": 0.5,
+      "exact_hh": 0.250244140625,
+      "exact_ih": 0.50048828125,
+      "chronological_hh": 0.250244140625,
+      "reverse_hh": 0.250244140625,
+      "oracle_hh": {
+        "rne": [
+          0.250244140625,
+          0.250244140625
+        ],
+        "rna": [
+          0.250244140625,
+          0.250244140625
+        ]
+      },
+      "exact_db_hh": 0.25,
+      "exact_db_ih": 0.5
+    },
+    {
+      "coordinate": [
+        133,
+        1
+      ],
+      "kind": "H",
+      "terms_hh": [
+        -0.25
+      ],
+      "observed_hh": -0.25,
+      "observed_ih": -0.5,
+      "observed_db_hh": 0.25,
+      "observed_db_ih": 0.5,
+      "exact_hh": -0.25,
+      "exact_ih": -0.5,
+      "chronological_hh": -0.25,
+      "reverse_hh": -0.25,
+      "oracle_hh": {
+        "rne": [
+          -0.25,
+          -0.25
+        ],
+        "rna": [
+          -0.25,
+          -0.25
+        ]
+      },
+      "exact_db_hh": 0.25,
+      "exact_db_ih": 0.5
+    },
+    {
+      "coordinate": [
+        134,
+        1
+      ],
+      "kind": "H",
+      "terms_hh": [
+        -0.2501220405101776
+      ],
+      "observed_hh": -0.25,
+      "observed_ih": -0.5,
+      "observed_db_hh": 0.25,
+      "observed_db_ih": 0.5,
+      "exact_hh": -0.2501220405101776,
+      "exact_ih": -0.5002440810203552,
+      "chronological_hh": -0.2501220405101776,
+      "reverse_hh": -0.2501220405101776,
+      "oracle_hh": {
+        "rne": [
+          -0.25,
+          -0.2501220405101776
+        ],
+        "rna": [
+          -0.25,
+          -0.2501220405101776
+        ]
+      },
+      "exact_db_hh": 0.25,
+      "exact_db_ih": 0.5
+    },
+    {
+      "coordinate": [
+        135,
+        1
+      ],
+      "kind": "H",
+      "terms_hh": [
+        -0.2501220703125
+      ],
+      "observed_hh": -0.250244140625,
+      "observed_ih": -0.50048828125,
+      "observed_db_hh": 0.25,
+      "observed_db_ih": 0.5,
+      "exact_hh": -0.2501220703125,
+      "exact_ih": -0.500244140625,
+      "chronological_hh": -0.2501220703125,
+      "reverse_hh": -0.2501220703125,
+      "oracle_hh": {
+        "rne": [
+          -0.25,
+          -0.2501220703125
+        ],
+        "rna": [
+          -0.250244140625,
+          -0.2501220703125
+        ]
+      },
+      "exact_db_hh": 0.25,
+      "exact_db_ih": 0.5
+    },
+    {
+      "coordinate": [
+        136,
+        1
+      ],
+      "kind": "H",
+      "terms_hh": [
+        -0.2501221001148224
+      ],
+      "observed_hh": -0.250244140625,
+      "observed_ih": -0.50048828125,
+      "observed_db_hh": 0.25,
+      "observed_db_ih": 0.5,
+      "exact_hh": -0.2501221001148224,
+      "exact_ih": -0.5002442002296448,
+      "chronological_hh": -0.2501221001148224,
+      "reverse_hh": -0.2501221001148224,
+      "oracle_hh": {
+        "rne": [
+          -0.250244140625,
+          -0.2501221001148224
+        ],
+        "rna": [
+          -0.250244140625,
+          -0.2501221001148224
+        ]
+      },
+      "exact_db_hh": 0.25,
+      "exact_db_ih": 0.5
+    },
+    {
+      "coordinate": [
+        137,
+        1
+      ],
+      "kind": "H",
+      "terms_hh": [
+        -0.250244140625
+      ],
+      "observed_hh": -0.250244140625,
+      "observed_ih": -0.50048828125,
+      "observed_db_hh": 0.25,
+      "observed_db_ih": 0.5,
+      "exact_hh": -0.250244140625,
+      "exact_ih": -0.50048828125,
+      "chronological_hh": -0.250244140625,
+      "reverse_hh": -0.250244140625,
+      "oracle_hh": {
+        "rne": [
+          -0.250244140625,
+          -0.250244140625
+        ],
+        "rna": [
+          -0.250244140625,
+          -0.250244140625
+        ]
+      },
+      "exact_db_hh": 0.25,
+      "exact_db_ih": 0.5
+    },
+    {
+      "coordinate": [
+        138,
+        1
+      ],
+      "kind": "G",
+      "terms_hh": [
+        1.0
+      ],
+      "observed_hh": 1.0,
+      "observed_ih": 2.0,
+      "observed_db_hh": 1.0,
+      "observed_db_ih": 2.0,
+      "exact_hh": 1.0,
+      "exact_ih": 2.0,
+      "chronological_hh": 1.0,
+      "reverse_hh": 1.0,
+      "oracle_hh": {
+        "rne": [
+          1.0,
+          1.0
+        ],
+        "rna": [
+          1.0,
+          1.0
+        ]
+      },
+      "exact_db_hh": 1.0,
+      "exact_db_ih": 2.0
+    },
+    {
+      "coordinate": [
+        139,
+        1
+      ],
+      "kind": "G",
+      "terms_hh": [
+        1.0004881620407104
+      ],
+      "observed_hh": 1.0,
+      "observed_ih": 2.0,
+      "observed_db_hh": 1.0004881620407104,
+      "observed_db_ih": 2.000976324081421,
+      "exact_hh": 1.0004881620407104,
+      "exact_ih": 2.000976324081421,
+      "chronological_hh": 1.0004881620407104,
+      "reverse_hh": 1.0004881620407104,
+      "oracle_hh": {
+        "rne": [
+          1.0004881620407104,
+          1.0
+        ],
+        "rna": [
+          1.0004881620407104,
+          1.0
+        ]
+      },
+      "exact_db_hh": 1.0004881620407104,
+      "exact_db_ih": 2.000976324081421
+    },
+    {
+      "coordinate": [
+        140,
+        1
+      ],
+      "kind": "G",
+      "terms_hh": [
+        1.00048828125
+      ],
+      "observed_hh": 1.0009765625,
+      "observed_ih": 2.001953125,
+      "observed_db_hh": 1.00048828125,
+      "observed_db_ih": 2.0009765625,
+      "exact_hh": 1.00048828125,
+      "exact_ih": 2.0009765625,
+      "chronological_hh": 1.00048828125,
+      "reverse_hh": 1.00048828125,
+      "oracle_hh": {
+        "rne": [
+          1.00048828125,
+          1.0
+        ],
+        "rna": [
+          1.00048828125,
+          1.0009765625
+        ]
+      },
+      "exact_db_hh": 1.00048828125,
+      "exact_db_ih": 2.0009765625
+    },
+    {
+      "coordinate": [
+        141,
+        1
+      ],
+      "kind": "G",
+      "terms_hh": [
+        1.0004884004592896
+      ],
+      "observed_hh": 1.0009765625,
+      "observed_ih": 2.001953125,
+      "observed_db_hh": 1.0004884004592896,
+      "observed_db_ih": 2.000976800918579,
+      "exact_hh": 1.0004884004592896,
+      "exact_ih": 2.000976800918579,
+      "chronological_hh": 1.0004884004592896,
+      "reverse_hh": 1.0004884004592896,
+      "oracle_hh": {
+        "rne": [
+          1.0004884004592896,
+          1.0009765625
+        ],
+        "rna": [
+          1.0004884004592896,
+          1.0009765625
+        ]
+      },
+      "exact_db_hh": 1.0004884004592896,
+      "exact_db_ih": 2.000976800918579
+    },
+    {
+      "coordinate": [
+        142,
+        1
+      ],
+      "kind": "G",
+      "terms_hh": [
+        1.0009765625
+      ],
+      "observed_hh": 1.0009765625,
+      "observed_ih": 2.001953125,
+      "observed_db_hh": 1.0009765625,
+      "observed_db_ih": 2.001953125,
+      "exact_hh": 1.0009765625,
+      "exact_ih": 2.001953125,
+      "chronological_hh": 1.0009765625,
+      "reverse_hh": 1.0009765625,
+      "oracle_hh": {
+        "rne": [
+          1.0009765625,
+          1.0009765625
+        ],
+        "rna": [
+          1.0009765625,
+          1.0009765625
+        ]
+      },
+      "exact_db_hh": 1.0009765625,
+      "exact_db_ih": 2.001953125
+    },
+    {
+      "coordinate": [
+        143,
+        1
+      ],
+      "kind": "G",
+      "terms_hh": [
+        -1.0
+      ],
+      "observed_hh": -1.0,
+      "observed_ih": -2.0,
+      "observed_db_hh": -1.0,
+      "observed_db_ih": -2.0,
+      "exact_hh": -1.0,
+      "exact_ih": -2.0,
+      "chronological_hh": -1.0,
+      "reverse_hh": -1.0,
+      "oracle_hh": {
+        "rne": [
+          -1.0,
+          -1.0
+        ],
+        "rna": [
+          -1.0,
+          -1.0
+        ]
+      },
+      "exact_db_hh": -1.0,
+      "exact_db_ih": -2.0
+    },
+    {
+      "coordinate": [
+        144,
+        1
+      ],
+      "kind": "G",
+      "terms_hh": [
+        -1.0004881620407104
+      ],
+      "observed_hh": -1.0,
+      "observed_ih": -2.0,
+      "observed_db_hh": -1.0004881620407104,
+      "observed_db_ih": -2.000976324081421,
+      "exact_hh": -1.0004881620407104,
+      "exact_ih": -2.000976324081421,
+      "chronological_hh": -1.0004881620407104,
+      "reverse_hh": -1.0004881620407104,
+      "oracle_hh": {
+        "rne": [
+          -1.0004881620407104,
+          -1.0
+        ],
+        "rna": [
+          -1.0004881620407104,
+          -1.0
+        ]
+      },
+      "exact_db_hh": -1.0004881620407104,
+      "exact_db_ih": -2.000976324081421
+    },
+    {
+      "coordinate": [
+        145,
+        1
+      ],
+      "kind": "G",
+      "terms_hh": [
+        -1.00048828125
+      ],
+      "observed_hh": -1.0009765625,
+      "observed_ih": -2.001953125,
+      "observed_db_hh": -1.00048828125,
+      "observed_db_ih": -2.0009765625,
+      "exact_hh": -1.00048828125,
+      "exact_ih": -2.0009765625,
+      "chronological_hh": -1.00048828125,
+      "reverse_hh": -1.00048828125,
+      "oracle_hh": {
+        "rne": [
+          -1.00048828125,
+          -1.0
+        ],
+        "rna": [
+          -1.00048828125,
+          -1.0009765625
+        ]
+      },
+      "exact_db_hh": -1.00048828125,
+      "exact_db_ih": -2.0009765625
+    },
+    {
+      "coordinate": [
+        146,
+        1
+      ],
+      "kind": "G",
+      "terms_hh": [
+        -1.0004884004592896
+      ],
+      "observed_hh": -1.0009765625,
+      "observed_ih": -2.001953125,
+      "observed_db_hh": -1.0004884004592896,
+      "observed_db_ih": -2.000976800918579,
+      "exact_hh": -1.0004884004592896,
+      "exact_ih": -2.000976800918579,
+      "chronological_hh": -1.0004884004592896,
+      "reverse_hh": -1.0004884004592896,
+      "oracle_hh": {
+        "rne": [
+          -1.0004884004592896,
+          -1.0009765625
+        ],
+        "rna": [
+          -1.0004884004592896,
+          -1.0009765625
+        ]
+      },
+      "exact_db_hh": -1.0004884004592896,
+      "exact_db_ih": -2.000976800918579
+    },
+    {
+      "coordinate": [
+        147,
+        1
+      ],
+      "kind": "G",
+      "terms_hh": [
+        -1.0009765625
+      ],
+      "observed_hh": -1.0009765625,
+      "observed_ih": -2.001953125,
+      "observed_db_hh": -1.0009765625,
+      "observed_db_ih": -2.001953125,
+      "exact_hh": -1.0009765625,
+      "exact_ih": -2.001953125,
+      "chronological_hh": -1.0009765625,
+      "reverse_hh": -1.0009765625,
+      "oracle_hh": {
+        "rne": [
+          -1.0009765625,
+          -1.0009765625
+        ],
+        "rna": [
+          -1.0009765625,
+          -1.0009765625
+        ]
+      },
+      "exact_db_hh": -1.0009765625,
+      "exact_db_ih": -2.001953125
+    },
+    {
+      "coordinate": [
+        148,
+        1
+      ],
+      "kind": "time",
+      "terms_hh": [
+        1.0,
+        2.9802322387695312e-08,
+        -1.0
+      ],
+      "observed_hh": 0.0,
+      "observed_ih": 0.0,
+      "observed_db_hh": -524287.0,
+      "observed_db_ih": -1048574.0,
+      "exact_hh": 2.9802322387695312e-08,
+      "exact_ih": 5.960464477539063e-08,
+      "chronological_hh": 0.0,
+      "reverse_hh": 0.0
+    },
+    {
+      "coordinate": [
+        149,
+        1
+      ],
+      "kind": "time",
+      "terms_hh": [
+        1.0,
+        -1.0,
+        2.9802322387695312e-08
+      ],
+      "observed_hh": 0.0,
+      "observed_ih": 5.960464477539063e-08,
+      "observed_db_hh": -62.984375,
+      "observed_db_ih": -125.96875,
+      "exact_hh": 2.9802322387695312e-08,
+      "exact_ih": 5.960464477539063e-08,
+      "chronological_hh": 2.9802322387695312e-08,
+      "reverse_hh": 0.0
+    },
+    {
+      "coordinate": [
+        150,
+        1
+      ],
+      "kind": "time",
+      "terms_hh": [
+        2.9802322387695312e-08,
+        1.0,
+        -1.0
+      ],
+      "observed_hh": 2.9802322387695312e-08,
+      "observed_ih": 0.0,
+      "observed_db_hh": -524224.0,
+      "observed_db_ih": -1048448.0,
+      "exact_hh": 2.9802322387695312e-08,
+      "exact_ih": 5.960464477539063e-08,
+      "chronological_hh": 0.0,
+      "reverse_hh": 2.9802322387695312e-08
+    },
+    {
+      "coordinate": [
+        151,
+        1
+      ],
+      "kind": "time",
+      "terms_hh": [
+        1.0,
+        2.9802322387695312e-08,
+        -1.0
+      ],
+      "observed_hh": 0.0,
+      "observed_ih": 0.0,
+      "observed_db_hh": -131068.0,
+      "observed_db_ih": -262136.0,
+      "exact_hh": 2.9802322387695312e-08,
+      "exact_ih": 5.960464477539063e-08,
+      "chronological_hh": 0.0,
+      "reverse_hh": 0.0
+    }
+  ]
+}

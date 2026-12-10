@@ -1,0 +1,113 @@
+{
+  "version": 2,
+  "reference": "A0 6a6385578a6b46b69c3ddfed80dcbd58 unchanged",
+  "route": "Restore complete historical orchestration; retain independently validated NativeActV2 components; add only A0-supported linked repairs, not whole Protocol B numeric semantics",
+  "candidate_status": "Restored executable correctness foundation; NOT complete A0-compatible candidate",
+  "components": [
+    {
+      "component": "external Linear/Tanh",
+      "reference_identity": "restored full graph; archived A100 P/X",
+      "reusable_implementation": "mature torch Linear/Tanh",
+      "confirmed_difference_or_missing_evidence": "real P differs before Tanh; native full accumulation UNKNOWN",
+      "new_operator_ready": false
+    },
+    {
+      "component": "L0 input projection",
+      "reference_identity": "ALSTM controlled A100 RNA witnesses; MSPEC07",
+      "reusable_implementation": "existing scoped HF32 / nativeact baseline",
+      "confirmed_difference_or_missing_evidence": "full actual accumulation and backward conversion UNKNOWN",
+      "new_operator_ready": false
+    },
+    {
+      "component": "L1 input projection",
+      "reference_identity": "ALSTM RNA controlled; full qrun124",
+      "reusable_implementation": "retain RNA mechanism as evidence, not train-only production",
+      "confirmed_difference_or_missing_evidence": "full business regression closes isolated RNA route",
+      "new_operator_ready": false
+    },
+    {
+      "component": "L0/L1 recurrent projections",
+      "reference_identity": "restored npu_rnn; A0 cuDNN trace",
+      "reusable_implementation": "mature FP32 projection; V2 boundaries retained",
+      "confirmed_difference_or_missing_evidence": "native operands/accumulation UNKNOWN; GRU not transplanted",
+      "new_operator_ready": false
+    },
+    {
+      "component": "gates and hidden update",
+      "reference_identity": "V2 frozen release and two-update archive",
+      "reusable_implementation": "NativeActV2 validated cell",
+      "confirmed_difference_or_missing_evidence": "ATen cell reference is not complete cuDNN Golden",
+      "new_operator_ready": false
+    },
+    {
+      "component": "interlayer full sequence",
+      "reference_identity": "ALSTM dual/split H and dX fingerprints",
+      "reusable_implementation": "full Bx20x64 sequence",
+      "confirmed_difference_or_missing_evidence": "split dW differs; do not replace dual dW Golden",
+      "new_operator_ready": false
+    },
+    {
+      "component": "effective backward",
+      "reference_identity": "15 groups historical and restored CPU two steps",
+      "reusable_implementation": "original autograd",
+      "confirmed_difference_or_missing_evidence": "A0 internal G and arithmetic UNKNOWN",
+      "new_operator_ready": false
+    },
+    {
+      "component": "weight gradients and time reduction",
+      "reference_identity": "native dual vs split nonzero dW differences",
+      "reusable_implementation": "existing FP32 proxy; no speculative RNA",
+      "confirmed_difference_or_missing_evidence": "partition, merge and operand conversion UNKNOWN for ALSTM",
+      "new_operator_ready": false
+    },
+    {
+      "component": "Attention full forward/backward",
+      "reference_identity": "restored64->32->1,Tanh,Softmax1,weighted sum",
+      "reusable_implementation": "full existing autograd; CPU whole graph checked",
+      "confirmed_difference_or_missing_evidence": "production layout and A0 accumulation Golden incomplete",
+      "new_operator_ready": false
+    },
+    {
+      "component": "output Linear",
+      "reference_identity": "restored128->1; earlier isolated output change rejected",
+      "reusable_implementation": "original Linear",
+      "confirmed_difference_or_missing_evidence": "fixed-weight native A0 Golden incomplete",
+      "new_operator_ready": false
+    },
+    {
+      "component": "Loss/reduction",
+      "reference_identity": "restored finite-mask MSE; float64 labels",
+      "reusable_implementation": "existing loss/metric",
+      "confirmed_difference_or_missing_evidence": "precise A0 epoch MSE UNKNOWN; CPU check not A0 reference",
+      "new_operator_ready": false
+    },
+    {
+      "component": "clip and Adam",
+      "reference_identity": "clip_grad_value3; Adam15; historical C-Pilot modified semantics",
+      "reusable_implementation": "original optimizer; do not import compensation",
+      "confirmed_difference_or_missing_evidence": "A0 systematic state contribution UNKNOWN",
+      "new_operator_ready": false
+    },
+    {
+      "component": "sampling/RNG",
+      "reference_identity": "qrun12426 sampler hashes; two-update RNG archive",
+      "reusable_implementation": "original loaders and seed20261123",
+      "confirmed_difference_or_missing_evidence": "epoch2 full RNG/state replay archive incomplete",
+      "new_operator_ready": false
+    },
+    {
+      "component": "train-eval/validation",
+      "reference_identity": "natural13/best2; original test_epoch",
+      "reusable_implementation": "unchanged eval route",
+      "confirmed_difference_or_missing_evidence": "rounded A0 logs only",
+      "new_operator_ready": false
+    },
+    {
+      "component": "production prediction",
+      "reference_identity": "fit loads best_param before save; predict same instance",
+      "reusable_implementation": "existing pred_batch16000 route",
+      "confirmed_difference_or_missing_evidence": "runtime epoch2 state-to-predict equality not logged; attribution UNKNOWN",
+      "new_operator_ready": false
+    }
+  ]
+}

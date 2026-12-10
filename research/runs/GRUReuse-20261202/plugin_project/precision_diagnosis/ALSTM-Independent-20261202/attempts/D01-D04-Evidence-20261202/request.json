@@ -1,0 +1,69 @@
+{
+  "status": "NOT_READY_FOR_DEVICE_APPLICATION",
+  "reason": "No locally bound formalA0/141 best checkpoint/load identity, exact native caller/runtime dependencies or actual branch-edge graph; library interface not a full executable device task",
+  "current_request": {
+    "remote_readonly_archive_inventory": "requires separately approved original-host access; no upload or device; list exact saved/loaded checkpoint, raw input and existing U/gradient artifacts first",
+    "upload_files": [],
+    "device_seconds": 0,
+    "updates": 0,
+    "qrun": 0,
+    "new_core_compile": 0
+  },
+  "future_upper_bound_only": {
+    "A100": 180,
+    "950PR_FIFO": 120,
+    "queue": "separate"
+  },
+  "prepared_files": [
+    {
+      "path": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/GRUReuse-20261202/plugin_project/precision_diagnosis/ALSTM-Independent-20261202/attempts/D01-D04-Evidence-20261202/archive_qualify.py",
+      "sha256": "054ef3bf77016b8e77d4a761f46c2107f0caaf18aae3f86d8f86b838465d6163",
+      "bytes": 1040,
+      "target_path": null,
+      "deployment_status": "local only, not approved/upload ready"
+    },
+    {
+      "path": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/GRUReuse-20261202/plugin_project/precision_diagnosis/ALSTM-Independent-20261202/attempts/D01-D04-Evidence-20261202/normal_loss_observer.py",
+      "sha256": "1ab7bf26a87a60b6f05781f6568aa285343d4e9d0d1f41226b298a19031d4658",
+      "bytes": 2527,
+      "target_path": null,
+      "deployment_status": "local only, not approved/upload ready"
+    },
+    {
+      "path": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/GRUReuse-20261202/plugin_project/precision_diagnosis/ALSTM-Independent-20261202/attempts/D01-D04-Evidence-20261202/test_local_entry.py",
+      "sha256": "074ca24fba81cafc7817d4d8fd00ca387ebe4f9dc7b81909172fbd91a175a7aa",
+      "bytes": 1197,
+      "target_path": null,
+      "deployment_status": "local only, not approved/upload ready"
+    }
+  ],
+  "preconditions": [
+    "Original-host artifact inventory",
+    "Formal recorded input/checkpoint/loss/runtime identities",
+    "Professional graph-specific branch plan and full real caller",
+    "IndependentReviewer plus exact file/target/budget approval"
+  ],
+  "steps": [
+    "Read existing archive inventory first",
+    "If evidence sufficient cancel device task",
+    "If insufficient freeze real caller and applicable platform only then request exact paired zero-update task"
+  ],
+  "verdicts": {
+    "PASS": "only properly identity-paired complete native observations answer declared mechanism; not business acceptance",
+    "FAIL": "missing/wrong tensors or effective edge -> stop and official diagnostic loop",
+    "UNKNOWN": "missing provenance or branch numerical equivalence -> no cause/promotion"
+  },
+  "stop": [
+    "Any runtime identity mismatch",
+    "Any parameter update or unapproved scope",
+    "Budget reached",
+    "Missing branch graph / incompatibleRole"
+  ],
+  "result_routing": {
+    "input_matrix_confirmed": "matureMatmul then CATLASS official docs/task",
+    "activation_or_reduction_confirmed": "official Flash capability+docs",
+    "joint_wiring_confirmed": "professional framework capability first",
+    "publicGRU_confirmed": "shared GRU owner",
+    "no_confirmed_mechanism": "no core kernel generation"
+  }
+}

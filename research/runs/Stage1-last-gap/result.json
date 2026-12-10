@@ -1,0 +1,30 @@
+{
+  "candidate": "MSPEC16Weights-NativeProduction",
+  "checkpoint_recorder": "61a079632b7549589e8d9fea0f266c42",
+  "fingerprint": "01ae0ab3ae04b236035da3bffa77ac28811e79dc28fe71725bd5cbee2ce095f0",
+  "checkpoint_sha": "c1720d469cca2f8096d6b2fa7c1585d5b18f849eab7747d337fd1155f33d182f",
+  "index_sha": "6df9e09f9480278ee0844442b7502a6667690d29f088f5859b3962ab2fcbd8ec",
+  "samples": 261207,
+  "days": 871,
+  "metrics": {
+    "IC": "0.04181025982862541",
+    "ICIR": "0.3227779789111468",
+    "Rank IC": "0.05110057250687882",
+    "Rank ICIR": "0.41719923723076363"
+  },
+  "calls": {
+    "other": 68,
+    "L0.ih": 17,
+    "L0.hh": 340,
+    "L1.ih": 17,
+    "L1.hh": 340
+  },
+  "predict_seconds": 0.0757291242480278,
+  "total_seconds": 21.47228341177106,
+  "peak_bytes": 1033901568,
+  "prediction_changed": 261164,
+  "prediction_mae": 1.1436745765935165e-05,
+  "prediction_rms": 1.5055987850358021e-05,
+  "prediction_max": 0.00010794401168823242,
+  "scope": "one fixed-weight native inference, no training or backtest; not independent end-to-end acceptance"
+}

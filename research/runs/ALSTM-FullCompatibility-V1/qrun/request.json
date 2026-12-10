@@ -1,0 +1,14 @@
+{
+  "status": "REQUESTED_NOT_AUTHORIZED_NOT_STARTED",
+  "candidate": "ALSTM-FullCompatibility-V1-linked-L1-forward-and-dual-dW",
+  "full_qruns": 1,
+  "task_seconds": 900,
+  "device": "950PR0000:91:00.0 shared FIFO exclusive",
+  "reference": "A0 6a6385578a6b46b69c3ddfed80dcbd58 unchanged",
+  "seed": 20261123,
+  "scope": "Same verified linked_layer/mature_l1_dw/l1_input_rna. Training only. Hooks removed each batch; original evaluation/validation/prediction, natural early stop and natural best reload unchanged. No other candidate.",
+  "basis": "FIFO140 clean26.0718s; fixedU and two true updates passed. First-loss and prediction gains vsV2 are retained forward gains; business gain not proven. Full cuDNN tree unknown does not block this exploratory qrun.",
+  "estimate": "Historical RNA qrun275.74s tainted observation only, V2 qualified279.15s. New linked dW production total UNKNOWN;900s safety bound, not claimed runtime.",
+  "record": "Raw train/valid MSE by natural epoch,all22 raw business metrics,train order,initial state,natural best,manifest,wall andFIFOtaint/wait. Model/tensors remain HiDeVLab.",
+  "stop": "One run only,no automatic retry or further experiments. Precision first; no intermediate bitwise acceptance or1.3x precondition."
+}

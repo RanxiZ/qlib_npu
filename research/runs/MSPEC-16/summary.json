@@ -1,0 +1,119 @@
+{
+  "decision": "情况C：关闭本次L1输入HF32仅真实训练阶段候选。四位15→14，无新增，失去Rank ICIR；禁止继续枚举HF32阶段组合。保留MSPEC07四位主底座及MSPEC09六位独立成果。",
+  "recorder": "61a079632b7549589e8d9fea0f266c42",
+  "counts": {
+    "signal": [
+      2,
+      1,
+      0,
+      0,
+      0
+    ],
+    "model_backtest": [
+      4,
+      2,
+      0,
+      0,
+      0
+    ],
+    "benchmark_derived": [
+      5,
+      5,
+      5,
+      5,
+      5
+    ],
+    "trade": [
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    "model": [
+      6,
+      3,
+      0,
+      0,
+      0
+    ],
+    "all": [
+      14,
+      11,
+      8,
+      8,
+      8
+    ]
+  },
+  "changes_vs_mspec07": {
+    "4": {
+      "added": [],
+      "lost": [
+        "Rank ICIR"
+      ],
+      "net": -1
+    },
+    "5": {
+      "added": [
+        "1day.excess_return_without_cost.mean"
+      ],
+      "lost": [
+        "Rank IC"
+      ],
+      "net": 0
+    },
+    "6": {
+      "added": [],
+      "lost": [],
+      "net": 0
+    },
+    "7": {
+      "added": [],
+      "lost": [],
+      "net": 0
+    },
+    "8": {
+      "added": [],
+      "lost": [],
+      "net": 0
+    }
+  },
+  "seconds": 441.7,
+  "formal_performance_pass": false,
+  "excess_seconds": "23.692",
+  "epochs": 13,
+  "best_epoch": 2,
+  "peak_allocated_bytes": 1034551296,
+  "training_order_matches": "26/26",
+  "scope_verified": true,
+  "exit_status": 0,
+  "foreign_pid": "159797",
+  "foreign_pid_samples": 56,
+  "performance_scope": "真实完整观测，存在其他NPU进程，不能认定为稳定自身成本",
+  "full_training_runs": 1,
+  "fixed_weight_runs": 0,
+  "formal_acceptance": "0/5",
+  "handoff": {
+    "published": "ALSTM-MSPEC16-32ae6d601139",
+    "received": [
+      "GRU-GSPEC13-fma-lowering-20261127",
+      "GRU-GSPEC14-lowcost-20261127",
+      "TCN-FSPEC14R-associated-20261127",
+      "TF-TSPEC07-reference-20261127",
+      "TF-TSPEC08-cost-close-20261127",
+      "TF-TSPEC09-backend-20261127",
+      "TF-TSPEC10-history-20261127",
+      "TCN-FSPEC15-full-20261127",
+      "GRU-acceleration-ready-20261127",
+      "TF-TSPEC11-ready-20261127",
+      "GRU-acceleration-results-20261127",
+      "TF-TSPEC11-full-20261127"
+    ],
+    "outgoing_receipts": [
+      "ALSTM-MSPEC16-32ae6d601139__GRU.json"
+    ],
+    "reuse": "阶段隔离与四位集合评价；不移植卷积RNE、不重复严格FMA",
+    "pending": "新发布事件等待其他工程真实签收"
+  },
+  "next_candidate": "暂无新增完整候选；addmv草案因最新GRU完整无收益证据撤回"
+}

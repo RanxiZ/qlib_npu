@@ -1,0 +1,18 @@
+{
+  "time": "2026-12-02T16:09:59.286425+08:00",
+  "supersedes_status_only": "archive_access_receipt.json initial failed routes are not the user-specified validated alias",
+  "command": "ssh -o BatchMode=yes -o ConnectTimeout=10 openlibing-DevEnv-446572 'hostname; pwd'",
+  "exit_code": 0,
+  "hostname": "9af35600db3a",
+  "cwd": "/root",
+  "archive_pass": "bounded ALSTM-only recorder exact-ID globs and known two run roots; completed",
+  "remote_commands": "stdlib metadata/hash/text reading only",
+  "model_loads": 0,
+  "tensor_deserializations": 0,
+  "npu_initializations": 0,
+  "device_queries": 0,
+  "remote_file_changes": 0,
+  "uploaded_files": 0,
+  "formalA0": "Not found within declared HiDeVALSTM roots; A100 archival availability not established",
+  "delivered_to": "CANNBot frozen Primary and Numerical via3 original output logs and metadata index"
+}

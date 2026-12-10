@@ -1,0 +1,32 @@
+{
+  "candidate": "NativeAct-V2-L1InputRNA-TrainOnly",
+  "status": "AUTHORIZED_ENTRY_CHECK",
+  "requested_full_qruns": 1,
+  "device": "950PR 0000:91:00.0",
+  "fifo": "/workspace/.model_device_queue/v1/run.py",
+  "hard_task_seconds": 900,
+  "queue_wait": "separate; not task budget",
+  "seed": 20261123,
+  "reference": "6a6385578a6b46b69c3ddfed80dcbd58",
+  "source": {
+    "launch.sh": "70035bbe6fb1f76716f5be885259529f7062f2f772a233e2e5077b8e4e182a59",
+    "collect.py": "77a40bac10e9a0c448a326a18a3aad8aff9b4b9863baac869e379722fdc065e9",
+    "run.py": "fa238230510f9148f64835b60a84071a47ea38ad7b5d5b62e2420a21fe11e68b",
+    "run_fifo.sh": "1b0412d396a1a5aff3b6b463431022cdec7d65ddaf0fc6d5ebfc0f6d577f93cc",
+    "l1_input_rna.py": "4e3878997386dce8daa31451c4c26cdd0fd5a284066be7139480bebc94d3b0e5",
+    "first_layer.py": "36de0397a4bcc0c418626f508eb05af73776164066e5760bd7a27a4ab22748fe",
+    "identity.py": "38b6f96b0e6fc2ae65a922715092121839886c6faaf47d6a18029f20daac9072",
+    "score.py": "368283cc68eebcdc3a90a9bb47dbb582e72a53980e1476fee7797ffd5d67e406",
+    "preflight.py": "06e56615b0dcbdb87a3aede8cc40df1a8a6eb77c29e179d5f09f9afd361f677f"
+  },
+  "scope": "Only L1 training input projection uses existing explicit RNA. Evaluation and prediction retain NativeAct-V2 routes. Original Adam, data order, initial state, early stopping and natural selection preserved.",
+  "outputs": "Original train/valid MSE per natural epoch, 22 business metrics, natural best epoch, train order fingerprints, loaded release identity, qrun wall, FIFO occupancy/exit. Model and tensors stay on HiDeVLab.",
+  "a100_epoch_mse": "UNKNOWN where only rounded logs exist; no new A100 run requested",
+  "acceptance": "Use compare_raw.py/shared raw_precision.series; minimum six business decimal prefix digits; unchanged stage MSE rules; 7-8 further targets; no intermediate bitwise gate.",
+  "cannbot": "No new operator necessary on current evidence; backward operand conversion/accumulation/reduction UNKNOWN for ALSTM. No CANNBot generation requested.",
+  "historical_runtime_seconds": {
+    "A100": 412.24,
+    "NativeActV2": 279.15
+  },
+  "performance_status": "RNA full performance UNKNOWN; no formal performance optimization before precision freeze"
+}

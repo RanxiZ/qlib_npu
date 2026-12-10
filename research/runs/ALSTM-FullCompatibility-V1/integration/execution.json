@@ -1,0 +1,18 @@
+{
+  "status": "COMPLETE_CLEAN",
+  "authorized_runs": 1,
+  "submitted": 1,
+  "task_seconds": 26.071798913180828,
+  "remote": "/workspace/alstm_nativeact_v2.GvoSwm/fullcompat_v1_two_20261202",
+  "approval": "User approved original integration/request.json only",
+  "date": "2026-12-02",
+  "A100_runs": 0,
+  "full_qruns": 0,
+  "fifo_ticket": 140,
+  "queue_wait_seconds": 1.3760903114452958,
+  "exit": 0,
+  "tainted": false,
+  "updates": 2,
+  "production_updates": 0,
+  "additional_runs": 0
+}

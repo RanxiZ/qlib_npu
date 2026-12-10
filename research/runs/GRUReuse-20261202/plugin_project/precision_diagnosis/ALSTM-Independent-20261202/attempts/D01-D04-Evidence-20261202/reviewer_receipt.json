@@ -1,0 +1,24 @@
+{
+  "role": "model-train-precision-reviewer-agent",
+  "version": "1.0.0",
+  "task": "/root/cannbot_evidence_primary/reviewer",
+  "section": "有限值偏差",
+  "role_sha256": "56e6e579d1a64f0657a04057a1a74d4e9308838cbd6c8a99d5b07573b311f15c",
+  "verdict": "REVIEWED_OFFLINE_EVIDENCE_INSUFFICIENT",
+  "symptom_skill_loaded": false,
+  "new_experiments": 0,
+  "independent_checks": [
+    "6NPZ fileSHA/member sets",
+    "3preparedfileSHA/bytes",
+    "4parent preservationSHA",
+    "generator source scope",
+    "normalobserver source semantics and3test scope"
+  ],
+  "code_change_required_before_local_record_acceptance": false,
+  "device_application": "NOT_READY",
+  "incomplete_deliverables": [
+    "four actual U evidence",
+    "qualified full device caller/application"
+  ],
+  "final_report_sha256": "a45df887cd73fa59af6bb0986077a13f34eebd3160d78f465632adf6cd4ff2cd"
+}

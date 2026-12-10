@@ -1,0 +1,26 @@
+{
+  "candidate_dot": {
+    "left_to_right": 0.0,
+    "small_term_retained": 2.9802322387695312e-08
+  },
+  "bias_only_candidates": {
+    "input_bias_n_quarter": 0.12245932966470718,
+    "recurrent_bias_n_half_reset_half": 0.12245932966470718,
+    "recurrent_bias_n_half_reset_omitted": 0.23105858266353607
+  },
+  "dual_relay_note": "The second layer applies another candidate nonlinear transform and may round the relay input. Use this arm for propagation controls, not to read the split reference values directly.",
+  "candidate_bias_order": {
+    "input_then_recurrent": 0.0,
+    "combine_biases_first": 2.9802322387695312e-08
+  },
+  "candidate_projection": {
+    "x_only_fp32_then_tf32_rne": [
+      0.06219152361154556,
+      0.062176499515771866
+    ],
+    "w_only_fp32_then_tf32_rne": [
+      0.06219152361154556,
+      0.062176499515771866
+    ]
+  }
+}

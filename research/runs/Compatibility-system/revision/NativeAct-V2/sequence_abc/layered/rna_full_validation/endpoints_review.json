@@ -1,0 +1,251 @@
+{
+  "scope": "real first batch endpoint samples from common initial parameters; real X and U not cross-device identical",
+  "paired": {
+    "mspec07": {
+      "first_coordinate": {
+        "gru1.H": {
+          "reference": -0.012240026146173477,
+          "actual": -0.012239206582307816,
+          "signed": "8.19563865661E-7",
+          "absolute": "8.19563865661E-7"
+        },
+        "grad.gru0.input": {
+          "reference": -5.098418114357628e-06,
+          "actual": -5.0993489821848925e-06,
+          "signed": "-9.308678272645E-10",
+          "absolute": "9.308678272645E-10"
+        },
+        "grad.before.net.fc_in.weight": {
+          "reference": -0.0011693801498040557,
+          "actual": -0.0011698749149218202,
+          "signed": "-4.947651177645E-7",
+          "absolute": "4.947651177645E-7"
+        },
+        "grad.before.net.fc_in.bias": {
+          "reference": 0.001576381386257708,
+          "actual": 0.0015756316715851426,
+          "signed": "-7.497146725654E-7",
+          "absolute": "7.497146725654E-7"
+        },
+        "grad.before.rnn.weight_ih_l0": {
+          "reference": 1.7471521118750388e-08,
+          "actual": 1.827743290050421e-08,
+          "signed": "8.05911781753822E-10",
+          "absolute": "8.05911781753822E-10"
+        },
+        "grad.before.rnn.weight_hh_l0": {
+          "reference": -3.3655983315838967e-06,
+          "actual": -3.3703290682751685e-06,
+          "signed": "-4.7307366912718E-9",
+          "absolute": "4.7307366912718E-9"
+        },
+        "grad.before.rnn.bias_ih_l0": {
+          "reference": -1.7699809177429415e-05,
+          "actual": -1.7715297872200608e-05,
+          "signed": "-1.5488694771193E-8",
+          "absolute": "1.5488694771193E-8"
+        },
+        "grad.before.rnn.bias_hh_l0": {
+          "reference": -1.7699809177429415e-05,
+          "actual": -1.7715297872200608e-05,
+          "signed": "-1.5488694771193E-8",
+          "absolute": "1.5488694771193E-8"
+        },
+        "grad.before.rnn.weight_ih_l1": {
+          "reference": -4.179097231826745e-05,
+          "actual": -4.178584640612826e-05,
+          "signed": "5.12591213919E-9",
+          "absolute": "5.12591213919E-9"
+        },
+        "grad.before.rnn.weight_hh_l1": {
+          "reference": 2.0628047423087992e-05,
+          "actual": 2.0628469428629614e-05,
+          "signed": "4.22005541622E-10",
+          "absolute": "4.22005541622E-10"
+        },
+        "grad.before.rnn.bias_ih_l1": {
+          "reference": -0.000141318014357239,
+          "actual": -0.00014133454533293843,
+          "signed": "-1.653097569943E-8",
+          "absolute": "1.653097569943E-8"
+        },
+        "grad.before.rnn.bias_hh_l1": {
+          "reference": -0.000141318014357239,
+          "actual": -0.00014133455988485366,
+          "signed": "-1.654552761466E-8",
+          "absolute": "1.654552761466E-8"
+        }
+      },
+      "loss": {
+        "reference": 1.0192515843997432,
+        "actual": 1.0192513076698495,
+        "signed": "-2.767298937E-7",
+        "absolute": "2.767298937E-7"
+      }
+    },
+    "nativeact_v2": {
+      "first_coordinate": {
+        "gru1.H": {
+          "reference": -0.012240026146173477,
+          "actual": -0.012239222414791584,
+          "signed": "8.03731381893E-7",
+          "absolute": "8.03731381893E-7"
+        },
+        "grad.gru0.input": {
+          "reference": -5.098418114357628e-06,
+          "actual": -5.099348072690191e-06,
+          "signed": "-9.29958332563E-10",
+          "absolute": "9.29958332563E-10"
+        },
+        "grad.before.net.fc_in.weight": {
+          "reference": -0.0011693801498040557,
+          "actual": -0.001169875031337142,
+          "signed": "-4.948815330863E-7",
+          "absolute": "4.948815330863E-7"
+        },
+        "grad.before.net.fc_in.bias": {
+          "reference": 0.001576381386257708,
+          "actual": 0.0015756317880004644,
+          "signed": "-7.495982572436E-7",
+          "absolute": "7.495982572436E-7"
+        },
+        "grad.before.rnn.weight_ih_l0": {
+          "reference": 1.7471521118750388e-08,
+          "actual": 1.8274477042723447e-08,
+          "signed": "8.02955923973059E-10",
+          "absolute": "8.02955923973059E-10"
+        },
+        "grad.before.rnn.weight_hh_l0": {
+          "reference": -3.3655983315838967e-06,
+          "actual": -3.3703324788803e-06,
+          "signed": "-4.7341472964033E-9",
+          "absolute": "4.7341472964033E-9"
+        },
+        "grad.before.rnn.bias_ih_l0": {
+          "reference": -1.7699809177429415e-05,
+          "actual": -1.7715299691190012e-05,
+          "signed": "-1.5490513760597E-8",
+          "absolute": "1.5490513760597E-8"
+        },
+        "grad.before.rnn.bias_hh_l0": {
+          "reference": -1.7699809177429415e-05,
+          "actual": -1.7715299691190012e-05,
+          "signed": "-1.5490513760597E-8",
+          "absolute": "1.5490513760597E-8"
+        },
+        "grad.before.rnn.weight_ih_l1": {
+          "reference": -4.179097231826745e-05,
+          "actual": -4.178583913017064e-05,
+          "signed": "5.13318809681E-9",
+          "absolute": "5.13318809681E-9"
+        },
+        "grad.before.rnn.weight_hh_l1": {
+          "reference": 2.0628047423087992e-05,
+          "actual": 2.0628474885597825e-05,
+          "signed": "4.27462509833E-10",
+          "absolute": "4.27462509833E-10"
+        },
+        "grad.before.rnn.bias_ih_l1": {
+          "reference": -0.000141318014357239,
+          "actual": -0.00014133455988485366,
+          "signed": "-1.654552761466E-8",
+          "absolute": "1.654552761466E-8"
+        },
+        "grad.before.rnn.bias_hh_l1": {
+          "reference": -0.000141318014357239,
+          "actual": -0.00014133455988485366,
+          "signed": "-1.654552761466E-8",
+          "absolute": "1.654552761466E-8"
+        }
+      },
+      "loss": {
+        "reference": 1.0192515843997432,
+        "actual": 1.0192513069930393,
+        "signed": "-2.774067039E-7",
+        "absolute": "2.774067039E-7"
+      }
+    },
+    "l1_input_rna": {
+      "first_coordinate": {
+        "gru1.H": {
+          "reference": -0.012240026146173477,
+          "actual": -0.01224004290997982,
+          "signed": "-1.6763806343E-8",
+          "absolute": "1.6763806343E-8"
+        },
+        "grad.gru0.input": {
+          "reference": -5.098418114357628e-06,
+          "actual": -5.0992571232200135e-06,
+          "signed": "-8.390088623855E-10",
+          "absolute": "8.390088623855E-10"
+        },
+        "grad.before.net.fc_in.weight": {
+          "reference": -0.0011693801498040557,
+          "actual": -0.001169640920124948,
+          "signed": "-2.607703208923E-7",
+          "absolute": "2.607703208923E-7"
+        },
+        "grad.before.net.fc_in.bias": {
+          "reference": 0.001576381386257708,
+          "actual": 0.001576408976688981,
+          "signed": "2.7590431273E-8",
+          "absolute": "2.7590431273E-8"
+        },
+        "grad.before.rnn.weight_ih_l0": {
+          "reference": 1.7471521118750388e-08,
+          "actual": 1.7662159734754823e-08,
+          "signed": "1.90638616004435E-10",
+          "absolute": "1.90638616004435E-10"
+        },
+        "grad.before.rnn.weight_hh_l0": {
+          "reference": -3.3655983315838967e-06,
+          "actual": -3.369664455021848e-06,
+          "signed": "-4.0661234379513E-9",
+          "absolute": "4.0661234379513E-9"
+        },
+        "grad.before.rnn.bias_ih_l0": {
+          "reference": -1.7699809177429415e-05,
+          "actual": -1.771104143699631e-05,
+          "signed": "-1.1232259566895E-8",
+          "absolute": "1.1232259566895E-8"
+        },
+        "grad.before.rnn.bias_hh_l0": {
+          "reference": -1.7699809177429415e-05,
+          "actual": -1.771104143699631e-05,
+          "signed": "-1.1232259566895E-8",
+          "absolute": "1.1232259566895E-8"
+        },
+        "grad.before.rnn.weight_ih_l1": {
+          "reference": -4.179097231826745e-05,
+          "actual": -4.1785649955272675e-05,
+          "signed": "5.322362994775E-9",
+          "absolute": "5.322362994775E-9"
+        },
+        "grad.before.rnn.weight_hh_l1": {
+          "reference": 2.0628047423087992e-05,
+          "actual": 2.062535349978134e-05,
+          "signed": "-2.693923306652E-9",
+          "absolute": "2.693923306652E-9"
+        },
+        "grad.before.rnn.bias_ih_l1": {
+          "reference": -0.000141318014357239,
+          "actual": -0.0001413191930623725,
+          "signed": "-1.1787051335E-9",
+          "absolute": "1.1787051335E-9"
+        },
+        "grad.before.rnn.bias_hh_l1": {
+          "reference": -0.000141318014357239,
+          "actual": -0.0001413191930623725,
+          "signed": "-1.1787051335E-9",
+          "absolute": "1.1787051335E-9"
+        }
+      },
+      "loss": {
+        "reference": 1.0192515843997432,
+        "actual": 1.0192516398054885,
+        "signed": "5.54057453E-8",
+        "absolute": "5.54057453E-8"
+      }
+    }
+  }
+}

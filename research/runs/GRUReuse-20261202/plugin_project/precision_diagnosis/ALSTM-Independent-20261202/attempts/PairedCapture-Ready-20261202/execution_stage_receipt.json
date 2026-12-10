@@ -1,0 +1,92 @@
+{
+  "professional_task": "/root/cannbot_evidence_primary/paired_capture_numerical",
+  "version": "1.0.0",
+  "session_id": 94771,
+  "ticket": 160,
+  "events": [
+    {
+      "event": "enqueued",
+      "utc": "2026-12-02T08:38:05.333995+00:00",
+      "ticket": 160,
+      "root": "/workspace/.model_device_queue/v1/npu-0000_91_00.0",
+      "pid": 233201,
+      "started_proc": "511956678",
+      "model": "ALSTM",
+      "task": "ALSTM-PairedCapture-20261202"
+    },
+    {
+      "event": "queue_check",
+      "utc": "2026-12-02T08:38:06.037038+00:00",
+      "head": {
+        "ticket": 160,
+        "pid": 233201,
+        "started_proc": "511956678",
+        "model": "ALSTM",
+        "task": "ALSTM-PairedCapture-20261202"
+      },
+      "active": null,
+      "inventory": {
+        "physical": "0000:91:00.0",
+        "health": "OK",
+        "util_percent": 0,
+        "used_mib": 5242,
+        "total_mib": 131072,
+        "pids": []
+      }
+    },
+    {
+      "event": "lease_acquired",
+      "utc": "2026-12-02T08:38:06.717326+00:00",
+      "ticket": 160,
+      "queue_wait_seconds": 1.3838095683604479,
+      "pid": 233201,
+      "started_proc": "511956678",
+      "model": "ALSTM",
+      "task": "ALSTM-PairedCapture-20261202"
+    },
+    {
+      "event": "device_start",
+      "utc": "2026-12-02T08:38:07.403192+00:00",
+      "inventory": {
+        "physical": "0000:91:00.0",
+        "health": "OK",
+        "util_percent": 0,
+        "used_mib": 5242,
+        "total_mib": 131072,
+        "pids": []
+      },
+      "command_name": "bash"
+    },
+    {
+      "event": "task_exit",
+      "utc": "2026-12-02T08:38:31.353707+00:00",
+      "code": 0,
+      "task_seconds": 23.95045618992299,
+      "tainted": false,
+      "timed_out": false
+    },
+    {
+      "event": "release_check",
+      "utc": "2026-12-02T08:38:31.958135+00:00",
+      "inventory": {
+        "physical": "0000:91:00.0",
+        "health": "OK",
+        "util_percent": 0,
+        "used_mib": 5277,
+        "total_mib": 131072,
+        "pids": []
+      }
+    },
+    {
+      "event": "lease_released",
+      "utc": "2026-12-02T08:38:31.958484+00:00",
+      "ticket": 160
+    }
+  ],
+  "A100": "PENDING_USER_CONSOLE_RESULT_NOT_EXECUTED_BY_AGENT",
+  "device_runs": 1,
+  "parameter_updates": 0,
+  "core_compiles": 0,
+  "qrun": 0,
+  "source_changes": 0
+}

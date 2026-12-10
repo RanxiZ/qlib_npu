@@ -1,0 +1,18 @@
+{
+  "official_ref": "main",
+  "status": "Official upstream snapshot vs frozen NPU file; NOT proof of A0 vendor source identity",
+  "AST_equal": {
+    "ALSTM.__init__": false,
+    "ALSTM.use_gpu": false,
+    "ALSTM.mse": true,
+    "ALSTM.loss_fn": true,
+    "ALSTM.metric_fn": true,
+    "ALSTM.train_epoch": true,
+    "ALSTM.test_epoch": true,
+    "ALSTM.fit": false,
+    "ALSTM.predict": false,
+    "ALSTMModel.__init__": true,
+    "ALSTMModel._build_model": true,
+    "ALSTMModel.forward": false
+  }
+}

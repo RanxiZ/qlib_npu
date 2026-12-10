@@ -1,0 +1,43 @@
+{
+  "recorder": "43e7eccac3c04efc986f3a843ebaaf1a",
+  "reference": "6a6385578a6b46b69c3ddfed80dcbd58",
+  "seed": 20261123,
+  "fifo_ticket": 55,
+  "host": "HiDeVLab",
+  "directory": "/workspace/alstm_nativeact_v2.GvoSwm/frozen_qrun55",
+  "recorder_relative_directory": "mlruns/257148232813008350/43e7eccac3c04efc986f3a843ebaaf1a",
+  "manifest_entries": 93,
+  "sha256_check": "PASS",
+  "regular_files_read_only": true,
+  "remote_sha256": {
+    "MANIFEST.sha256": "f2e3888028c4d2647bdfad95ce36ab5790ff716b12bba53cdc794f5ce4fd5a2b",
+    "qrun.log": "533dd90bbf3e81e62724afad07a2cd3ee812442d2614c83378b6706b02db1e1b",
+    "params.pkl": "cae6577088a275d1c5a9dc6bffbdbafcd8c76369df8c909e1eff88d3e7f13d06",
+    "pred.pkl": "bce2aea4e03fa93bcf995c5ce38e3bdd56517da533f709b0efea4be5a706aec4",
+    "report_normal_1day.pkl": "bd79c0359726c5793d1d1920a704b1884a7ecb5c0eeca3ad04db06a0a4bcc7c4",
+    "ic.pkl": "c8d315efcbe7cb84825f53db719241b43138b56fbc7ad393dd7b5214451f73df",
+    "ric.pkl": "b0cd439eed1841b811907efcbbc8ad9c0b470564063c73808c8a4fe87466cc88"
+  },
+  "local_sha256": {
+    "fifo.log": "442d4904e78b17b3f47107c164abe9dfb33fd0396f7e545aa8bc080fce60c8b4",
+    "scores.json": "f13a7444fc65ec4769369fc6c5c7bb65cbc71552beb99d08990176d7917013cc",
+    "execution.json": "9409d0b069a69d6f3c96515e81e3bd431913a20fe07c732ff049888edb0c1ad3"
+  },
+  "epoch12_evidence": {
+    "retained": [
+      "unrounded aggregate train MSE",
+      "unrounded aggregate validation MSE",
+      "training sampler order fingerprints"
+    ],
+    "absent_from_run_archive": [
+      "epoch 12 post-update checkpoint",
+      "epoch 12 per-batch validation predictions and losses",
+      "epoch 12 optimizer tensors"
+    ],
+    "validation_mse": "1.0401931122226562",
+    "a0_recorded_validation_mse": "1.040233",
+    "four_digit_lower_bound": "1.0402",
+    "distance_below_lower_bound": "0.0000068877773438",
+    "attribution": "UNKNOWN"
+  }
+}

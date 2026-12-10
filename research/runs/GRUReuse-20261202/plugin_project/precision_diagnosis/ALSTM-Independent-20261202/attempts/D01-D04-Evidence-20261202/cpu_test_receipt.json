@@ -1,0 +1,12 @@
+{
+  "archive_files_tested": 6,
+  "safe_parser": "ZIP/NPY headers/raw bytes; object dtype rejected, no pickle",
+  "numpy_import": "unavailable in current python; standard-library safe parser used",
+  "local_interface_tests": {
+    "passed": 3,
+    "scope": "identity/fresh-grad/count fail-closed only; no model/math/device execution"
+  },
+  "model_runtime_executed": false,
+  "probe_compile": "compile syntax only",
+  "new_updates": 0
+}

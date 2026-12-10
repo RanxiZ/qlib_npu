@@ -1,0 +1,35 @@
+{
+  "role": "model-train-precision-reviewer-agent@1.0.0",
+  "review_section": "\u6709\u9650\u503c\u504f\u5dee",
+  "status": "SCOPED_NPU_OBSERVED_CORRECTNESS_PASS_A100_PENDING",
+  "root_grade": "insufficient evidence",
+  "authorization": "execution_authorization.json",
+  "ticket": 160,
+  "clean": true,
+  "tainted": false,
+  "timed_out": false,
+  "queue_seconds": 1.3838095683604479,
+  "task_seconds": 23.95045618992299,
+  "verified": [
+    "3file deployed SHA/size match",
+    "raw summary exact JSON match",
+    "P paired input/stride/W/b identity",
+    "CPU15finite gate before observed NPU backward",
+    "0updates/optimizerempty/unchangedparameters assertions passed"
+  ],
+  "A100": "PENDING_NOT_PASS",
+  "forbidden_inferences": [
+    "A100 numerical alignment",
+    "Tanh independent root",
+    "normal unobserved async proof",
+    "clipAdam consumed grads",
+    "business improvement"
+  ],
+  "reviewer_new_device_runs": 0,
+  "evidence_sha": {
+    "execution_receipt.log": "1c5f1fa6f5ed832708d3e498332b6fecc5c7d001416b1b47aa529d64cb3fcefa",
+    "npu_summary.json": "cf268fa0cba9c171221d353c78834af0bf92e239d37462e687b9bbcf46c1b2a7",
+    "deployment_verified.log": "fd15e0f3a8dcb9bba5a6f692ab8d45f193ae0e2afb7acacfa41b57062246465b",
+    "execution_authorization.json": "d90da337af28071d88c78026f724b1a4da518e9213c778a27b322df058356835"
+  }
+}

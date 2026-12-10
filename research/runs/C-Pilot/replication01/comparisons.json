@@ -1,0 +1,4058 @@
+{
+  "npu2 vs npu1": {
+    "counts": {
+      "overall": [
+        22,
+        22,
+        22
+      ],
+      "model": [
+        14,
+        14,
+        14
+      ],
+      "signal": [
+        4,
+        4,
+        4
+      ],
+      "backtest": [
+        10,
+        10,
+        10
+      ],
+      "benchmark": [
+        5,
+        5,
+        5
+      ],
+      "trade": [
+        3,
+        3,
+        3
+      ]
+    },
+    "baseline_passes_lost": [],
+    "metrics": {
+      "IC": {
+        "left": "0.04181046772609154",
+        "right": "0.04181046772609154",
+        "left_minus_right": "0E-17",
+        "absolute": "0E-17",
+        "digits": {
+          "6": {
+            "left": "0.041810",
+            "right": "0.041810",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "7": {
+            "left": "0.0418105",
+            "right": "0.0418105",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "8": {
+            "left": "0.04181047",
+            "right": "0.04181047",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          }
+        }
+      },
+      "ICIR": {
+        "left": "0.3227797275054545",
+        "right": "0.3227797275054545",
+        "left_minus_right": "0E-16",
+        "absolute": "0E-16",
+        "digits": {
+          "6": {
+            "left": "0.322780",
+            "right": "0.322780",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "7": {
+            "left": "0.3227797",
+            "right": "0.3227797",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "8": {
+            "left": "0.32277973",
+            "right": "0.32277973",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          }
+        }
+      },
+      "Rank IC": {
+        "left": "0.0510965889113578",
+        "right": "0.0510965889113578",
+        "left_minus_right": "0E-16",
+        "absolute": "0E-16",
+        "digits": {
+          "6": {
+            "left": "0.051097",
+            "right": "0.051097",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "7": {
+            "left": "0.0510966",
+            "right": "0.0510966",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "8": {
+            "left": "0.05109659",
+            "right": "0.05109659",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          }
+        }
+      },
+      "Rank ICIR": {
+        "left": "0.4171777997542542",
+        "right": "0.4171777997542542",
+        "left_minus_right": "0E-16",
+        "absolute": "0E-16",
+        "digits": {
+          "6": {
+            "left": "0.417178",
+            "right": "0.417178",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "7": {
+            "left": "0.4171778",
+            "right": "0.4171778",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "8": {
+            "left": "0.41717780",
+            "right": "0.41717780",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          }
+        }
+      },
+      "1day.excess_return_without_cost.mean": {
+        "left": "0.0003389130013086991",
+        "right": "0.0003389130013086991",
+        "left_minus_right": "0E-19",
+        "absolute": "0E-19",
+        "digits": {
+          "6": {
+            "left": "0.000339",
+            "right": "0.000339",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "7": {
+            "left": "0.0003389",
+            "right": "0.0003389",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "8": {
+            "left": "0.00033891",
+            "right": "0.00033891",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          }
+        }
+      },
+      "1day.excess_return_without_cost.std": {
+        "left": "0.00406881846063108",
+        "right": "0.00406881846063108",
+        "left_minus_right": "0E-17",
+        "absolute": "0E-17",
+        "digits": {
+          "6": {
+            "left": "0.004069",
+            "right": "0.004069",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "7": {
+            "left": "0.0040688",
+            "right": "0.0040688",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "8": {
+            "left": "0.00406882",
+            "right": "0.00406882",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          }
+        }
+      },
+      "1day.excess_return_without_cost.annualized_return": {
+        "left": "0.08066129431147039",
+        "right": "0.08066129431147039",
+        "left_minus_right": "0E-17",
+        "absolute": "0E-17",
+        "digits": {
+          "6": {
+            "left": "0.080661",
+            "right": "0.080661",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "7": {
+            "left": "0.0806613",
+            "right": "0.0806613",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "8": {
+            "left": "0.08066129",
+            "right": "0.08066129",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          }
+        }
+      },
+      "1day.excess_return_without_cost.information_ratio": {
+        "left": "1.2850155843798112",
+        "right": "1.2850155843798112",
+        "left_minus_right": "0E-16",
+        "absolute": "0E-16",
+        "digits": {
+          "6": {
+            "left": "1.285016",
+            "right": "1.285016",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "7": {
+            "left": "1.2850156",
+            "right": "1.2850156",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "8": {
+            "left": "1.28501558",
+            "right": "1.28501558",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          }
+        }
+      },
+      "1day.excess_return_without_cost.max_drawdown": {
+        "left": "-0.0623309857498788",
+        "right": "-0.0623309857498788",
+        "left_minus_right": "0E-16",
+        "absolute": "0E-16",
+        "digits": {
+          "6": {
+            "left": "-0.062331",
+            "right": "-0.062331",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "7": {
+            "left": "-0.0623310",
+            "right": "-0.0623310",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "8": {
+            "left": "-0.06233099",
+            "right": "-0.06233099",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          }
+        }
+      },
+      "1day.excess_return_with_cost.mean": {
+        "left": "0.00016156702218885058",
+        "right": "0.00016156702218885058",
+        "left_minus_right": "0E-20",
+        "absolute": "0E-20",
+        "digits": {
+          "6": {
+            "left": "0.000162",
+            "right": "0.000162",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "7": {
+            "left": "0.0001616",
+            "right": "0.0001616",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "8": {
+            "left": "0.00016157",
+            "right": "0.00016157",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          }
+        }
+      },
+      "1day.excess_return_with_cost.std": {
+        "left": "0.004068426937619168",
+        "right": "0.004068426937619168",
+        "left_minus_right": "0E-18",
+        "absolute": "0E-18",
+        "digits": {
+          "6": {
+            "left": "0.004068",
+            "right": "0.004068",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "7": {
+            "left": "0.0040684",
+            "right": "0.0040684",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "8": {
+            "left": "0.00406843",
+            "right": "0.00406843",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          }
+        }
+      },
+      "1day.excess_return_with_cost.annualized_return": {
+        "left": "0.03845295128094644",
+        "right": "0.03845295128094644",
+        "left_minus_right": "0E-17",
+        "absolute": "0E-17",
+        "digits": {
+          "6": {
+            "left": "0.038453",
+            "right": "0.038453",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "7": {
+            "left": "0.0384530",
+            "right": "0.0384530",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "8": {
+            "left": "0.03845295",
+            "right": "0.03845295",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          }
+        }
+      },
+      "1day.excess_return_with_cost.information_ratio": {
+        "left": "0.6126531601539756",
+        "right": "0.6126531601539756",
+        "left_minus_right": "0E-16",
+        "absolute": "0E-16",
+        "digits": {
+          "6": {
+            "left": "0.612653",
+            "right": "0.612653",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "7": {
+            "left": "0.6126532",
+            "right": "0.6126532",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "8": {
+            "left": "0.61265316",
+            "right": "0.61265316",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          }
+        }
+      },
+      "1day.excess_return_with_cost.max_drawdown": {
+        "left": "-0.08151953250062394",
+        "right": "-0.08151953250062394",
+        "left_minus_right": "0E-17",
+        "absolute": "0E-17",
+        "digits": {
+          "6": {
+            "left": "-0.081520",
+            "right": "-0.081520",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "7": {
+            "left": "-0.0815195",
+            "right": "-0.0815195",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "8": {
+            "left": "-0.08151953",
+            "right": "-0.08151953",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          }
+        }
+      },
+      "1day.ffr": {
+        "left": "1.0",
+        "right": "1.0",
+        "left_minus_right": "0.0",
+        "absolute": "0.0",
+        "digits": {
+          "6": {
+            "left": "1.000000",
+            "right": "1.000000",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "7": {
+            "left": "1.0000000",
+            "right": "1.0000000",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "8": {
+            "left": "1.00000000",
+            "right": "1.00000000",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          }
+        }
+      },
+      "1day.pa": {
+        "left": "0.0",
+        "right": "0.0",
+        "left_minus_right": "0.0",
+        "absolute": "0.0",
+        "digits": {
+          "6": {
+            "left": "0.000000",
+            "right": "0.000000",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "7": {
+            "left": "0E-7",
+            "right": "0E-7",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "8": {
+            "left": "0E-8",
+            "right": "0E-8",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          }
+        }
+      },
+      "1day.pos": {
+        "left": "0.0",
+        "right": "0.0",
+        "left_minus_right": "0.0",
+        "absolute": "0.0",
+        "digits": {
+          "6": {
+            "left": "0.000000",
+            "right": "0.000000",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "7": {
+            "left": "0E-7",
+            "right": "0E-7",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "8": {
+            "left": "0E-8",
+            "right": "0E-8",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          }
+        }
+      },
+      "1day.benchmark.mean": {
+        "left": "0.000477148947538808",
+        "right": "0.000477148947538808",
+        "left_minus_right": "0E-18",
+        "absolute": "0E-18",
+        "digits": {
+          "6": {
+            "left": "0.000477",
+            "right": "0.000477",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "7": {
+            "left": "0.0004771",
+            "right": "0.0004771",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "8": {
+            "left": "0.00047715",
+            "right": "0.00047715",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          }
+        }
+      },
+      "1day.benchmark.std": {
+        "left": "0.012295153923332691",
+        "right": "0.012295153923332691",
+        "left_minus_right": "0E-18",
+        "absolute": "0E-18",
+        "digits": {
+          "6": {
+            "left": "0.012295",
+            "right": "0.012295",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "7": {
+            "left": "0.0122952",
+            "right": "0.0122952",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "8": {
+            "left": "0.01229515",
+            "right": "0.01229515",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          }
+        }
+      },
+      "1day.benchmark.annualized_return": {
+        "left": "0.11356145143508911",
+        "right": "0.11356145143508911",
+        "left_minus_right": "0E-17",
+        "absolute": "0E-17",
+        "digits": {
+          "6": {
+            "left": "0.113561",
+            "right": "0.113561",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "7": {
+            "left": "0.1135615",
+            "right": "0.1135615",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "8": {
+            "left": "0.11356145",
+            "right": "0.11356145",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          }
+        }
+      },
+      "1day.benchmark.information_ratio": {
+        "left": "0.598698930195947",
+        "right": "0.598698930195947",
+        "left_minus_right": "0E-15",
+        "absolute": "0E-15",
+        "digits": {
+          "6": {
+            "left": "0.598699",
+            "right": "0.598699",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "7": {
+            "left": "0.5986989",
+            "right": "0.5986989",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "8": {
+            "left": "0.59869893",
+            "right": "0.59869893",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          }
+        }
+      },
+      "1day.benchmark.max_drawdown": {
+        "left": "-0.37047892808914185",
+        "right": "-0.37047892808914185",
+        "left_minus_right": "0E-17",
+        "absolute": "0E-17",
+        "digits": {
+          "6": {
+            "left": "-0.370479",
+            "right": "-0.370479",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "7": {
+            "left": "-0.3704789",
+            "right": "-0.3704789",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "8": {
+            "left": "-0.37047893",
+            "right": "-0.37047893",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          }
+        }
+      }
+    },
+    "exact_values": 22
+  },
+  "a1001 vs npu1": {
+    "counts": {
+      "overall": [
+        21,
+        20,
+        18
+      ],
+      "model": [
+        13,
+        12,
+        10
+      ],
+      "signal": [
+        3,
+        2,
+        0
+      ],
+      "backtest": [
+        10,
+        10,
+        10
+      ],
+      "benchmark": [
+        5,
+        5,
+        5
+      ],
+      "trade": [
+        3,
+        3,
+        3
+      ]
+    },
+    "baseline_passes_lost": [],
+    "metrics": {
+      "IC": {
+        "left": "0.041810463722488395",
+        "right": "0.04181046772609154",
+        "left_minus_right": "-4.003603145E-9",
+        "absolute": "4.003603145E-9",
+        "digits": {
+          "6": {
+            "left": "0.041810",
+            "right": "0.041810",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "7": {
+            "left": "0.0418105",
+            "right": "0.0418105",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "8": {
+            "left": "0.04181046",
+            "right": "0.04181047",
+            "passed": false,
+            "left_to_right": "1.277511605E-9",
+            "right_to_left": "2.72609154E-9"
+          }
+        }
+      },
+      "ICIR": {
+        "left": "0.3227797141260374",
+        "right": "0.3227797275054545",
+        "left_minus_right": "-1.33794171E-8",
+        "absolute": "1.33794171E-8",
+        "digits": {
+          "6": {
+            "left": "0.322780",
+            "right": "0.322780",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "7": {
+            "left": "0.3227797",
+            "right": "0.3227797",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "8": {
+            "left": "0.32277971",
+            "right": "0.32277973",
+            "passed": false,
+            "left_to_right": "1.08739626E-8",
+            "right_to_left": "1.25054545E-8"
+          }
+        }
+      },
+      "Rank IC": {
+        "left": "0.051097000566603906",
+        "right": "0.0510965889113578",
+        "left_minus_right": "4.11655246106E-7",
+        "absolute": "4.11655246106E-7",
+        "digits": {
+          "6": {
+            "left": "0.051097",
+            "right": "0.051097",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "7": {
+            "left": "0.0510970",
+            "right": "0.0510966",
+            "passed": false,
+            "left_to_right": "3.50566603906E-7",
+            "right_to_left": "3.610886422E-7"
+          },
+          "8": {
+            "left": "0.05109700",
+            "right": "0.05109659",
+            "passed": false,
+            "left_to_right": "4.05566603906E-7",
+            "right_to_left": "4.060886422E-7"
+          }
+        }
+      },
+      "Rank ICIR": {
+        "left": "0.417180221983383",
+        "right": "0.4171777997542542",
+        "left_minus_right": "0.0000024222291288",
+        "absolute": "0.0000024222291288",
+        "digits": {
+          "6": {
+            "left": "0.417180",
+            "right": "0.417178",
+            "passed": false,
+            "left_to_right": "0.000001721983383",
+            "right_to_left": "0.0000017002457458"
+          },
+          "7": {
+            "left": "0.4171802",
+            "right": "0.4171778",
+            "passed": false,
+            "left_to_right": "0.000002371983383",
+            "right_to_left": "0.0000023502457458"
+          },
+          "8": {
+            "left": "0.41718022",
+            "right": "0.41717780",
+            "passed": false,
+            "left_to_right": "0.000002416983383",
+            "right_to_left": "0.0000024152457458"
+          }
+        }
+      },
+      "1day.excess_return_without_cost.mean": {
+        "left": "0.0003389130013086991",
+        "right": "0.0003389130013086991",
+        "left_minus_right": "0E-19",
+        "absolute": "0E-19",
+        "digits": {
+          "6": {
+            "left": "0.000339",
+            "right": "0.000339",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "7": {
+            "left": "0.0003389",
+            "right": "0.0003389",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "8": {
+            "left": "0.00033891",
+            "right": "0.00033891",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          }
+        }
+      },
+      "1day.excess_return_without_cost.std": {
+        "left": "0.00406881846063108",
+        "right": "0.00406881846063108",
+        "left_minus_right": "0E-17",
+        "absolute": "0E-17",
+        "digits": {
+          "6": {
+            "left": "0.004069",
+            "right": "0.004069",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "7": {
+            "left": "0.0040688",
+            "right": "0.0040688",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "8": {
+            "left": "0.00406882",
+            "right": "0.00406882",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          }
+        }
+      },
+      "1day.excess_return_without_cost.annualized_return": {
+        "left": "0.08066129431147039",
+        "right": "0.08066129431147039",
+        "left_minus_right": "0E-17",
+        "absolute": "0E-17",
+        "digits": {
+          "6": {
+            "left": "0.080661",
+            "right": "0.080661",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "7": {
+            "left": "0.0806613",
+            "right": "0.0806613",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "8": {
+            "left": "0.08066129",
+            "right": "0.08066129",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          }
+        }
+      },
+      "1day.excess_return_without_cost.information_ratio": {
+        "left": "1.2850155843798112",
+        "right": "1.2850155843798112",
+        "left_minus_right": "0E-16",
+        "absolute": "0E-16",
+        "digits": {
+          "6": {
+            "left": "1.285016",
+            "right": "1.285016",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "7": {
+            "left": "1.2850156",
+            "right": "1.2850156",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "8": {
+            "left": "1.28501558",
+            "right": "1.28501558",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          }
+        }
+      },
+      "1day.excess_return_without_cost.max_drawdown": {
+        "left": "-0.0623309857498788",
+        "right": "-0.0623309857498788",
+        "left_minus_right": "0E-16",
+        "absolute": "0E-16",
+        "digits": {
+          "6": {
+            "left": "-0.062331",
+            "right": "-0.062331",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "7": {
+            "left": "-0.0623310",
+            "right": "-0.0623310",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "8": {
+            "left": "-0.06233099",
+            "right": "-0.06233099",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          }
+        }
+      },
+      "1day.excess_return_with_cost.mean": {
+        "left": "0.00016156702218885058",
+        "right": "0.00016156702218885058",
+        "left_minus_right": "0E-20",
+        "absolute": "0E-20",
+        "digits": {
+          "6": {
+            "left": "0.000162",
+            "right": "0.000162",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "7": {
+            "left": "0.0001616",
+            "right": "0.0001616",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "8": {
+            "left": "0.00016157",
+            "right": "0.00016157",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          }
+        }
+      },
+      "1day.excess_return_with_cost.std": {
+        "left": "0.004068426937619168",
+        "right": "0.004068426937619168",
+        "left_minus_right": "0E-18",
+        "absolute": "0E-18",
+        "digits": {
+          "6": {
+            "left": "0.004068",
+            "right": "0.004068",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "7": {
+            "left": "0.0040684",
+            "right": "0.0040684",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "8": {
+            "left": "0.00406843",
+            "right": "0.00406843",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          }
+        }
+      },
+      "1day.excess_return_with_cost.annualized_return": {
+        "left": "0.03845295128094644",
+        "right": "0.03845295128094644",
+        "left_minus_right": "0E-17",
+        "absolute": "0E-17",
+        "digits": {
+          "6": {
+            "left": "0.038453",
+            "right": "0.038453",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "7": {
+            "left": "0.0384530",
+            "right": "0.0384530",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "8": {
+            "left": "0.03845295",
+            "right": "0.03845295",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          }
+        }
+      },
+      "1day.excess_return_with_cost.information_ratio": {
+        "left": "0.6126531601539756",
+        "right": "0.6126531601539756",
+        "left_minus_right": "0E-16",
+        "absolute": "0E-16",
+        "digits": {
+          "6": {
+            "left": "0.612653",
+            "right": "0.612653",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "7": {
+            "left": "0.6126532",
+            "right": "0.6126532",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "8": {
+            "left": "0.61265316",
+            "right": "0.61265316",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          }
+        }
+      },
+      "1day.excess_return_with_cost.max_drawdown": {
+        "left": "-0.08151953250062394",
+        "right": "-0.08151953250062394",
+        "left_minus_right": "0E-17",
+        "absolute": "0E-17",
+        "digits": {
+          "6": {
+            "left": "-0.081520",
+            "right": "-0.081520",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "7": {
+            "left": "-0.0815195",
+            "right": "-0.0815195",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "8": {
+            "left": "-0.08151953",
+            "right": "-0.08151953",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          }
+        }
+      },
+      "1day.benchmark.mean": {
+        "left": "0.000477148947538808",
+        "right": "0.000477148947538808",
+        "left_minus_right": "0E-18",
+        "absolute": "0E-18",
+        "digits": {
+          "6": {
+            "left": "0.000477",
+            "right": "0.000477",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "7": {
+            "left": "0.0004771",
+            "right": "0.0004771",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "8": {
+            "left": "0.00047715",
+            "right": "0.00047715",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          }
+        }
+      },
+      "1day.benchmark.std": {
+        "left": "0.012295153923332691",
+        "right": "0.012295153923332691",
+        "left_minus_right": "0E-18",
+        "absolute": "0E-18",
+        "digits": {
+          "6": {
+            "left": "0.012295",
+            "right": "0.012295",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "7": {
+            "left": "0.0122952",
+            "right": "0.0122952",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "8": {
+            "left": "0.01229515",
+            "right": "0.01229515",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          }
+        }
+      },
+      "1day.benchmark.annualized_return": {
+        "left": "0.11356145143508911",
+        "right": "0.11356145143508911",
+        "left_minus_right": "0E-17",
+        "absolute": "0E-17",
+        "digits": {
+          "6": {
+            "left": "0.113561",
+            "right": "0.113561",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "7": {
+            "left": "0.1135615",
+            "right": "0.1135615",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "8": {
+            "left": "0.11356145",
+            "right": "0.11356145",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          }
+        }
+      },
+      "1day.benchmark.information_ratio": {
+        "left": "0.598698930195947",
+        "right": "0.598698930195947",
+        "left_minus_right": "0E-15",
+        "absolute": "0E-15",
+        "digits": {
+          "6": {
+            "left": "0.598699",
+            "right": "0.598699",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "7": {
+            "left": "0.5986989",
+            "right": "0.5986989",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "8": {
+            "left": "0.59869893",
+            "right": "0.59869893",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          }
+        }
+      },
+      "1day.benchmark.max_drawdown": {
+        "left": "-0.37047892808914185",
+        "right": "-0.37047892808914185",
+        "left_minus_right": "0E-17",
+        "absolute": "0E-17",
+        "digits": {
+          "6": {
+            "left": "-0.370479",
+            "right": "-0.370479",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "7": {
+            "left": "-0.3704789",
+            "right": "-0.3704789",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "8": {
+            "left": "-0.37047893",
+            "right": "-0.37047893",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          }
+        }
+      },
+      "1day.ffr": {
+        "left": "1.0",
+        "right": "1.0",
+        "left_minus_right": "0.0",
+        "absolute": "0.0",
+        "digits": {
+          "6": {
+            "left": "1.000000",
+            "right": "1.000000",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "7": {
+            "left": "1.0000000",
+            "right": "1.0000000",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "8": {
+            "left": "1.00000000",
+            "right": "1.00000000",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          }
+        }
+      },
+      "1day.pa": {
+        "left": "0.0",
+        "right": "0.0",
+        "left_minus_right": "0.0",
+        "absolute": "0.0",
+        "digits": {
+          "6": {
+            "left": "0.000000",
+            "right": "0.000000",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "7": {
+            "left": "0E-7",
+            "right": "0E-7",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "8": {
+            "left": "0E-8",
+            "right": "0E-8",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          }
+        }
+      },
+      "1day.pos": {
+        "left": "0.0",
+        "right": "0.0",
+        "left_minus_right": "0.0",
+        "absolute": "0.0",
+        "digits": {
+          "6": {
+            "left": "0.000000",
+            "right": "0.000000",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "7": {
+            "left": "0E-7",
+            "right": "0E-7",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "8": {
+            "left": "0E-8",
+            "right": "0E-8",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          }
+        }
+      }
+    },
+    "exact_values": 18
+  },
+  "npu2 vs NPU_B": {
+    "counts": {
+      "overall": [
+        20,
+        19,
+        19
+      ],
+      "model": [
+        12,
+        11,
+        11
+      ],
+      "signal": [
+        2,
+        1,
+        1
+      ],
+      "backtest": [
+        10,
+        10,
+        10
+      ],
+      "benchmark": [
+        5,
+        5,
+        5
+      ],
+      "trade": [
+        3,
+        3,
+        3
+      ]
+    },
+    "baseline_passes_lost": [],
+    "metrics": {
+      "IC": {
+        "left": "0.04181046772609154",
+        "right": "0.041810470771296425",
+        "left_minus_right": "-3.045204885E-9",
+        "absolute": "3.045204885E-9",
+        "digits": {
+          "6": {
+            "left": "0.041810",
+            "right": "0.041810",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "7": {
+            "left": "0.0418105",
+            "right": "0.0418105",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "8": {
+            "left": "0.04181047",
+            "right": "0.04181047",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          }
+        }
+      },
+      "ICIR": {
+        "left": "0.3227797275054545",
+        "right": "0.32277976711557693",
+        "left_minus_right": "-3.961012243E-8",
+        "absolute": "3.961012243E-8",
+        "digits": {
+          "6": {
+            "left": "0.322780",
+            "right": "0.322780",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "7": {
+            "left": "0.3227797",
+            "right": "0.3227798",
+            "passed": false,
+            "left_to_right": "2.24945455E-8",
+            "right_to_left": "1.711557693E-8"
+          },
+          "8": {
+            "left": "0.32277973",
+            "right": "0.32277977",
+            "passed": false,
+            "left_to_right": "3.74945455E-8",
+            "right_to_left": "3.211557693E-8"
+          }
+        }
+      },
+      "Rank IC": {
+        "left": "0.0510965889113578",
+        "right": "0.051096425251926966",
+        "left_minus_right": "1.63659430834E-7",
+        "absolute": "1.63659430834E-7",
+        "digits": {
+          "6": {
+            "left": "0.051097",
+            "right": "0.051096",
+            "passed": false,
+            "left_to_right": "8.89113578E-8",
+            "right_to_left": "7.4748073034E-8"
+          },
+          "7": {
+            "left": "0.0510966",
+            "right": "0.0510964",
+            "passed": false,
+            "left_to_right": "1.389113578E-7",
+            "right_to_left": "1.24748073034E-7"
+          },
+          "8": {
+            "left": "0.05109659",
+            "right": "0.05109643",
+            "passed": false,
+            "left_to_right": "1.539113578E-7",
+            "right_to_left": "1.59748073034E-7"
+          }
+        }
+      },
+      "Rank ICIR": {
+        "left": "0.4171777997542542",
+        "right": "0.4171769322089922",
+        "left_minus_right": "8.675452620E-7",
+        "absolute": "8.675452620E-7",
+        "digits": {
+          "6": {
+            "left": "0.417178",
+            "right": "0.417177",
+            "passed": false,
+            "left_to_right": "2.997542542E-7",
+            "right_to_left": "5.677910078E-7"
+          },
+          "7": {
+            "left": "0.4171778",
+            "right": "0.4171769",
+            "passed": false,
+            "left_to_right": "8.497542542E-7",
+            "right_to_left": "8.177910078E-7"
+          },
+          "8": {
+            "left": "0.41717780",
+            "right": "0.41717693",
+            "passed": false,
+            "left_to_right": "8.647542542E-7",
+            "right_to_left": "8.627910078E-7"
+          }
+        }
+      },
+      "1day.excess_return_without_cost.mean": {
+        "left": "0.0003389130013086991",
+        "right": "0.0003389130013086991",
+        "left_minus_right": "0E-19",
+        "absolute": "0E-19",
+        "digits": {
+          "6": {
+            "left": "0.000339",
+            "right": "0.000339",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "7": {
+            "left": "0.0003389",
+            "right": "0.0003389",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "8": {
+            "left": "0.00033891",
+            "right": "0.00033891",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          }
+        }
+      },
+      "1day.excess_return_without_cost.std": {
+        "left": "0.00406881846063108",
+        "right": "0.00406881846063108",
+        "left_minus_right": "0E-17",
+        "absolute": "0E-17",
+        "digits": {
+          "6": {
+            "left": "0.004069",
+            "right": "0.004069",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "7": {
+            "left": "0.0040688",
+            "right": "0.0040688",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "8": {
+            "left": "0.00406882",
+            "right": "0.00406882",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          }
+        }
+      },
+      "1day.excess_return_without_cost.annualized_return": {
+        "left": "0.08066129431147039",
+        "right": "0.08066129431147039",
+        "left_minus_right": "0E-17",
+        "absolute": "0E-17",
+        "digits": {
+          "6": {
+            "left": "0.080661",
+            "right": "0.080661",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "7": {
+            "left": "0.0806613",
+            "right": "0.0806613",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "8": {
+            "left": "0.08066129",
+            "right": "0.08066129",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          }
+        }
+      },
+      "1day.excess_return_without_cost.information_ratio": {
+        "left": "1.2850155843798112",
+        "right": "1.2850155843798112",
+        "left_minus_right": "0E-16",
+        "absolute": "0E-16",
+        "digits": {
+          "6": {
+            "left": "1.285016",
+            "right": "1.285016",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "7": {
+            "left": "1.2850156",
+            "right": "1.2850156",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "8": {
+            "left": "1.28501558",
+            "right": "1.28501558",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          }
+        }
+      },
+      "1day.excess_return_without_cost.max_drawdown": {
+        "left": "-0.0623309857498788",
+        "right": "-0.0623309857498788",
+        "left_minus_right": "0E-16",
+        "absolute": "0E-16",
+        "digits": {
+          "6": {
+            "left": "-0.062331",
+            "right": "-0.062331",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "7": {
+            "left": "-0.0623310",
+            "right": "-0.0623310",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "8": {
+            "left": "-0.06233099",
+            "right": "-0.06233099",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          }
+        }
+      },
+      "1day.excess_return_with_cost.mean": {
+        "left": "0.00016156702218885058",
+        "right": "0.00016156702218885058",
+        "left_minus_right": "0E-20",
+        "absolute": "0E-20",
+        "digits": {
+          "6": {
+            "left": "0.000162",
+            "right": "0.000162",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "7": {
+            "left": "0.0001616",
+            "right": "0.0001616",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "8": {
+            "left": "0.00016157",
+            "right": "0.00016157",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          }
+        }
+      },
+      "1day.excess_return_with_cost.std": {
+        "left": "0.004068426937619168",
+        "right": "0.004068426937619168",
+        "left_minus_right": "0E-18",
+        "absolute": "0E-18",
+        "digits": {
+          "6": {
+            "left": "0.004068",
+            "right": "0.004068",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "7": {
+            "left": "0.0040684",
+            "right": "0.0040684",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "8": {
+            "left": "0.00406843",
+            "right": "0.00406843",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          }
+        }
+      },
+      "1day.excess_return_with_cost.annualized_return": {
+        "left": "0.03845295128094644",
+        "right": "0.03845295128094644",
+        "left_minus_right": "0E-17",
+        "absolute": "0E-17",
+        "digits": {
+          "6": {
+            "left": "0.038453",
+            "right": "0.038453",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "7": {
+            "left": "0.0384530",
+            "right": "0.0384530",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "8": {
+            "left": "0.03845295",
+            "right": "0.03845295",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          }
+        }
+      },
+      "1day.excess_return_with_cost.information_ratio": {
+        "left": "0.6126531601539756",
+        "right": "0.6126531601539756",
+        "left_minus_right": "0E-16",
+        "absolute": "0E-16",
+        "digits": {
+          "6": {
+            "left": "0.612653",
+            "right": "0.612653",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "7": {
+            "left": "0.6126532",
+            "right": "0.6126532",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "8": {
+            "left": "0.61265316",
+            "right": "0.61265316",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          }
+        }
+      },
+      "1day.excess_return_with_cost.max_drawdown": {
+        "left": "-0.08151953250062394",
+        "right": "-0.08151953250062394",
+        "left_minus_right": "0E-17",
+        "absolute": "0E-17",
+        "digits": {
+          "6": {
+            "left": "-0.081520",
+            "right": "-0.081520",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "7": {
+            "left": "-0.0815195",
+            "right": "-0.0815195",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "8": {
+            "left": "-0.08151953",
+            "right": "-0.08151953",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          }
+        }
+      },
+      "1day.ffr": {
+        "left": "1.0",
+        "right": "1.0",
+        "left_minus_right": "0.0",
+        "absolute": "0.0",
+        "digits": {
+          "6": {
+            "left": "1.000000",
+            "right": "1.000000",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "7": {
+            "left": "1.0000000",
+            "right": "1.0000000",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "8": {
+            "left": "1.00000000",
+            "right": "1.00000000",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          }
+        }
+      },
+      "1day.pa": {
+        "left": "0.0",
+        "right": "0.0",
+        "left_minus_right": "0.0",
+        "absolute": "0.0",
+        "digits": {
+          "6": {
+            "left": "0.000000",
+            "right": "0.000000",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "7": {
+            "left": "0E-7",
+            "right": "0E-7",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "8": {
+            "left": "0E-8",
+            "right": "0E-8",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          }
+        }
+      },
+      "1day.pos": {
+        "left": "0.0",
+        "right": "0.0",
+        "left_minus_right": "0.0",
+        "absolute": "0.0",
+        "digits": {
+          "6": {
+            "left": "0.000000",
+            "right": "0.000000",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "7": {
+            "left": "0E-7",
+            "right": "0E-7",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "8": {
+            "left": "0E-8",
+            "right": "0E-8",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          }
+        }
+      },
+      "1day.benchmark.mean": {
+        "left": "0.000477148947538808",
+        "right": "0.000477148947538808",
+        "left_minus_right": "0E-18",
+        "absolute": "0E-18",
+        "digits": {
+          "6": {
+            "left": "0.000477",
+            "right": "0.000477",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "7": {
+            "left": "0.0004771",
+            "right": "0.0004771",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "8": {
+            "left": "0.00047715",
+            "right": "0.00047715",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          }
+        }
+      },
+      "1day.benchmark.std": {
+        "left": "0.012295153923332691",
+        "right": "0.012295153923332691",
+        "left_minus_right": "0E-18",
+        "absolute": "0E-18",
+        "digits": {
+          "6": {
+            "left": "0.012295",
+            "right": "0.012295",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "7": {
+            "left": "0.0122952",
+            "right": "0.0122952",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "8": {
+            "left": "0.01229515",
+            "right": "0.01229515",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          }
+        }
+      },
+      "1day.benchmark.annualized_return": {
+        "left": "0.11356145143508911",
+        "right": "0.11356145143508911",
+        "left_minus_right": "0E-17",
+        "absolute": "0E-17",
+        "digits": {
+          "6": {
+            "left": "0.113561",
+            "right": "0.113561",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "7": {
+            "left": "0.1135615",
+            "right": "0.1135615",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "8": {
+            "left": "0.11356145",
+            "right": "0.11356145",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          }
+        }
+      },
+      "1day.benchmark.information_ratio": {
+        "left": "0.598698930195947",
+        "right": "0.598698930195947",
+        "left_minus_right": "0E-15",
+        "absolute": "0E-15",
+        "digits": {
+          "6": {
+            "left": "0.598699",
+            "right": "0.598699",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "7": {
+            "left": "0.5986989",
+            "right": "0.5986989",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "8": {
+            "left": "0.59869893",
+            "right": "0.59869893",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          }
+        }
+      },
+      "1day.benchmark.max_drawdown": {
+        "left": "-0.37047892808914185",
+        "right": "-0.37047892808914185",
+        "left_minus_right": "0E-17",
+        "absolute": "0E-17",
+        "digits": {
+          "6": {
+            "left": "-0.370479",
+            "right": "-0.370479",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "7": {
+            "left": "-0.3704789",
+            "right": "-0.3704789",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "8": {
+            "left": "-0.37047893",
+            "right": "-0.37047893",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          }
+        }
+      }
+    },
+    "exact_values": 18
+  },
+  "npu2 vs A100_B": {
+    "counts": {
+      "overall": [
+        21,
+        20,
+        18
+      ],
+      "model": [
+        13,
+        12,
+        10
+      ],
+      "signal": [
+        3,
+        2,
+        0
+      ],
+      "backtest": [
+        10,
+        10,
+        10
+      ],
+      "benchmark": [
+        5,
+        5,
+        5
+      ],
+      "trade": [
+        3,
+        3,
+        3
+      ]
+    },
+    "baseline_passes_lost": [],
+    "metrics": {
+      "IC": {
+        "left": "0.04181046772609154",
+        "right": "0.04181045899172724",
+        "left_minus_right": "8.73436430E-9",
+        "absolute": "8.73436430E-9",
+        "digits": {
+          "6": {
+            "left": "0.041810",
+            "right": "0.041810",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "7": {
+            "left": "0.0418105",
+            "right": "0.0418105",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "8": {
+            "left": "0.04181047",
+            "right": "0.04181046",
+            "passed": false,
+            "left_to_right": "2.72609154E-9",
+            "right_to_left": "6.00827276E-9"
+          }
+        }
+      },
+      "ICIR": {
+        "left": "0.3227797275054545",
+        "right": "0.32277965282860327",
+        "left_minus_right": "7.467685123E-8",
+        "absolute": "7.467685123E-8",
+        "digits": {
+          "6": {
+            "left": "0.322780",
+            "right": "0.322780",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "7": {
+            "left": "0.3227797",
+            "right": "0.3227797",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "8": {
+            "left": "0.32277973",
+            "right": "0.32277965",
+            "passed": false,
+            "left_to_right": "7.25054545E-8",
+            "right_to_left": "7.217139673E-8"
+          }
+        }
+      },
+      "Rank IC": {
+        "left": "0.0510965889113578",
+        "right": "0.05109705060989486",
+        "left_minus_right": "-4.6169853706E-7",
+        "absolute": "4.6169853706E-7",
+        "digits": {
+          "6": {
+            "left": "0.051097",
+            "right": "0.051097",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "7": {
+            "left": "0.0510966",
+            "right": "0.0510971",
+            "passed": false,
+            "left_to_right": "4.610886422E-7",
+            "right_to_left": "4.0060989486E-7"
+          },
+          "8": {
+            "left": "0.05109659",
+            "right": "0.05109705",
+            "passed": false,
+            "left_to_right": "4.560886422E-7",
+            "right_to_left": "4.5560989486E-7"
+          }
+        }
+      },
+      "Rank ICIR": {
+        "left": "0.4171777997542542",
+        "right": "0.4171816876298067",
+        "left_minus_right": "-0.0000038878755525",
+        "absolute": "0.0000038878755525",
+        "digits": {
+          "6": {
+            "left": "0.417178",
+            "right": "0.417182",
+            "passed": false,
+            "left_to_right": "0.0000037002457458",
+            "right_to_left": "0.0000031876298067"
+          },
+          "7": {
+            "left": "0.4171778",
+            "right": "0.4171817",
+            "passed": false,
+            "left_to_right": "0.0000038502457458",
+            "right_to_left": "0.0000038376298067"
+          },
+          "8": {
+            "left": "0.41717780",
+            "right": "0.41718169",
+            "passed": false,
+            "left_to_right": "0.0000038852457458",
+            "right_to_left": "0.0000038826298067"
+          }
+        }
+      },
+      "1day.excess_return_without_cost.mean": {
+        "left": "0.0003389130013086991",
+        "right": "0.0003389130013086991",
+        "left_minus_right": "0E-19",
+        "absolute": "0E-19",
+        "digits": {
+          "6": {
+            "left": "0.000339",
+            "right": "0.000339",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "7": {
+            "left": "0.0003389",
+            "right": "0.0003389",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "8": {
+            "left": "0.00033891",
+            "right": "0.00033891",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          }
+        }
+      },
+      "1day.excess_return_without_cost.std": {
+        "left": "0.00406881846063108",
+        "right": "0.00406881846063108",
+        "left_minus_right": "0E-17",
+        "absolute": "0E-17",
+        "digits": {
+          "6": {
+            "left": "0.004069",
+            "right": "0.004069",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "7": {
+            "left": "0.0040688",
+            "right": "0.0040688",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "8": {
+            "left": "0.00406882",
+            "right": "0.00406882",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          }
+        }
+      },
+      "1day.excess_return_without_cost.annualized_return": {
+        "left": "0.08066129431147039",
+        "right": "0.08066129431147039",
+        "left_minus_right": "0E-17",
+        "absolute": "0E-17",
+        "digits": {
+          "6": {
+            "left": "0.080661",
+            "right": "0.080661",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "7": {
+            "left": "0.0806613",
+            "right": "0.0806613",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "8": {
+            "left": "0.08066129",
+            "right": "0.08066129",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          }
+        }
+      },
+      "1day.excess_return_without_cost.information_ratio": {
+        "left": "1.2850155843798112",
+        "right": "1.2850155843798112",
+        "left_minus_right": "0E-16",
+        "absolute": "0E-16",
+        "digits": {
+          "6": {
+            "left": "1.285016",
+            "right": "1.285016",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "7": {
+            "left": "1.2850156",
+            "right": "1.2850156",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "8": {
+            "left": "1.28501558",
+            "right": "1.28501558",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          }
+        }
+      },
+      "1day.excess_return_without_cost.max_drawdown": {
+        "left": "-0.0623309857498788",
+        "right": "-0.0623309857498788",
+        "left_minus_right": "0E-16",
+        "absolute": "0E-16",
+        "digits": {
+          "6": {
+            "left": "-0.062331",
+            "right": "-0.062331",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "7": {
+            "left": "-0.0623310",
+            "right": "-0.0623310",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "8": {
+            "left": "-0.06233099",
+            "right": "-0.06233099",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          }
+        }
+      },
+      "1day.excess_return_with_cost.mean": {
+        "left": "0.00016156702218885058",
+        "right": "0.00016156702218885058",
+        "left_minus_right": "0E-20",
+        "absolute": "0E-20",
+        "digits": {
+          "6": {
+            "left": "0.000162",
+            "right": "0.000162",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "7": {
+            "left": "0.0001616",
+            "right": "0.0001616",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "8": {
+            "left": "0.00016157",
+            "right": "0.00016157",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          }
+        }
+      },
+      "1day.excess_return_with_cost.std": {
+        "left": "0.004068426937619168",
+        "right": "0.004068426937619168",
+        "left_minus_right": "0E-18",
+        "absolute": "0E-18",
+        "digits": {
+          "6": {
+            "left": "0.004068",
+            "right": "0.004068",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "7": {
+            "left": "0.0040684",
+            "right": "0.0040684",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "8": {
+            "left": "0.00406843",
+            "right": "0.00406843",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          }
+        }
+      },
+      "1day.excess_return_with_cost.annualized_return": {
+        "left": "0.03845295128094644",
+        "right": "0.03845295128094644",
+        "left_minus_right": "0E-17",
+        "absolute": "0E-17",
+        "digits": {
+          "6": {
+            "left": "0.038453",
+            "right": "0.038453",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "7": {
+            "left": "0.0384530",
+            "right": "0.0384530",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "8": {
+            "left": "0.03845295",
+            "right": "0.03845295",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          }
+        }
+      },
+      "1day.excess_return_with_cost.information_ratio": {
+        "left": "0.6126531601539756",
+        "right": "0.6126531601539756",
+        "left_minus_right": "0E-16",
+        "absolute": "0E-16",
+        "digits": {
+          "6": {
+            "left": "0.612653",
+            "right": "0.612653",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "7": {
+            "left": "0.6126532",
+            "right": "0.6126532",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "8": {
+            "left": "0.61265316",
+            "right": "0.61265316",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          }
+        }
+      },
+      "1day.excess_return_with_cost.max_drawdown": {
+        "left": "-0.08151953250062394",
+        "right": "-0.08151953250062394",
+        "left_minus_right": "0E-17",
+        "absolute": "0E-17",
+        "digits": {
+          "6": {
+            "left": "-0.081520",
+            "right": "-0.081520",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "7": {
+            "left": "-0.0815195",
+            "right": "-0.0815195",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "8": {
+            "left": "-0.08151953",
+            "right": "-0.08151953",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          }
+        }
+      },
+      "1day.ffr": {
+        "left": "1.0",
+        "right": "1.0",
+        "left_minus_right": "0.0",
+        "absolute": "0.0",
+        "digits": {
+          "6": {
+            "left": "1.000000",
+            "right": "1.000000",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "7": {
+            "left": "1.0000000",
+            "right": "1.0000000",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "8": {
+            "left": "1.00000000",
+            "right": "1.00000000",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          }
+        }
+      },
+      "1day.pa": {
+        "left": "0.0",
+        "right": "0.0",
+        "left_minus_right": "0.0",
+        "absolute": "0.0",
+        "digits": {
+          "6": {
+            "left": "0.000000",
+            "right": "0.000000",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "7": {
+            "left": "0E-7",
+            "right": "0E-7",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "8": {
+            "left": "0E-8",
+            "right": "0E-8",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          }
+        }
+      },
+      "1day.pos": {
+        "left": "0.0",
+        "right": "0.0",
+        "left_minus_right": "0.0",
+        "absolute": "0.0",
+        "digits": {
+          "6": {
+            "left": "0.000000",
+            "right": "0.000000",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "7": {
+            "left": "0E-7",
+            "right": "0E-7",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "8": {
+            "left": "0E-8",
+            "right": "0E-8",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          }
+        }
+      },
+      "1day.benchmark.mean": {
+        "left": "0.000477148947538808",
+        "right": "0.000477148947538808",
+        "left_minus_right": "0E-18",
+        "absolute": "0E-18",
+        "digits": {
+          "6": {
+            "left": "0.000477",
+            "right": "0.000477",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "7": {
+            "left": "0.0004771",
+            "right": "0.0004771",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "8": {
+            "left": "0.00047715",
+            "right": "0.00047715",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          }
+        }
+      },
+      "1day.benchmark.std": {
+        "left": "0.012295153923332691",
+        "right": "0.012295153923332691",
+        "left_minus_right": "0E-18",
+        "absolute": "0E-18",
+        "digits": {
+          "6": {
+            "left": "0.012295",
+            "right": "0.012295",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "7": {
+            "left": "0.0122952",
+            "right": "0.0122952",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "8": {
+            "left": "0.01229515",
+            "right": "0.01229515",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          }
+        }
+      },
+      "1day.benchmark.annualized_return": {
+        "left": "0.11356145143508911",
+        "right": "0.11356145143508911",
+        "left_minus_right": "0E-17",
+        "absolute": "0E-17",
+        "digits": {
+          "6": {
+            "left": "0.113561",
+            "right": "0.113561",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "7": {
+            "left": "0.1135615",
+            "right": "0.1135615",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "8": {
+            "left": "0.11356145",
+            "right": "0.11356145",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          }
+        }
+      },
+      "1day.benchmark.information_ratio": {
+        "left": "0.598698930195947",
+        "right": "0.598698930195947",
+        "left_minus_right": "0E-15",
+        "absolute": "0E-15",
+        "digits": {
+          "6": {
+            "left": "0.598699",
+            "right": "0.598699",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "7": {
+            "left": "0.5986989",
+            "right": "0.5986989",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "8": {
+            "left": "0.59869893",
+            "right": "0.59869893",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          }
+        }
+      },
+      "1day.benchmark.max_drawdown": {
+        "left": "-0.37047892808914185",
+        "right": "-0.37047892808914185",
+        "left_minus_right": "0E-17",
+        "absolute": "0E-17",
+        "digits": {
+          "6": {
+            "left": "-0.370479",
+            "right": "-0.370479",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "7": {
+            "left": "-0.3704789",
+            "right": "-0.3704789",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "8": {
+            "left": "-0.37047893",
+            "right": "-0.37047893",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          }
+        }
+      }
+    },
+    "exact_values": 18
+  },
+  "A100_B vs NPU_B": {
+    "counts": {
+      "overall": [
+        20,
+        19,
+        18
+      ],
+      "model": [
+        12,
+        11,
+        10
+      ],
+      "signal": [
+        2,
+        1,
+        0
+      ],
+      "backtest": [
+        10,
+        10,
+        10
+      ],
+      "benchmark": [
+        5,
+        5,
+        5
+      ],
+      "trade": [
+        3,
+        3,
+        3
+      ]
+    },
+    "baseline_passes_lost": [],
+    "metrics": {
+      "IC": {
+        "left": "0.04181045899172724",
+        "right": "0.041810470771296425",
+        "left_minus_right": "-1.1779569185E-8",
+        "absolute": "1.1779569185E-8",
+        "digits": {
+          "6": {
+            "left": "0.041810",
+            "right": "0.041810",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "7": {
+            "left": "0.0418105",
+            "right": "0.0418105",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "8": {
+            "left": "0.04181046",
+            "right": "0.04181047",
+            "passed": false,
+            "left_to_right": "6.00827276E-9",
+            "right_to_left": "5.771296425E-9"
+          }
+        }
+      },
+      "ICIR": {
+        "left": "0.32277965282860327",
+        "right": "0.32277976711557693",
+        "left_minus_right": "-1.1428697366E-7",
+        "absolute": "1.1428697366E-7",
+        "digits": {
+          "6": {
+            "left": "0.322780",
+            "right": "0.322780",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "7": {
+            "left": "0.3227797",
+            "right": "0.3227798",
+            "passed": false,
+            "left_to_right": "9.717139673E-8",
+            "right_to_left": "1.711557693E-8"
+          },
+          "8": {
+            "left": "0.32277965",
+            "right": "0.32277977",
+            "passed": false,
+            "left_to_right": "1.1217139673E-7",
+            "right_to_left": "1.1211557693E-7"
+          }
+        }
+      },
+      "Rank IC": {
+        "left": "0.05109705060989486",
+        "right": "0.051096425251926966",
+        "left_minus_right": "6.25357967894E-7",
+        "absolute": "6.25357967894E-7",
+        "digits": {
+          "6": {
+            "left": "0.051097",
+            "right": "0.051096",
+            "passed": false,
+            "left_to_right": "5.5060989486E-7",
+            "right_to_left": "7.4748073034E-8"
+          },
+          "7": {
+            "left": "0.0510971",
+            "right": "0.0510964",
+            "passed": false,
+            "left_to_right": "6.0060989486E-7",
+            "right_to_left": "6.24748073034E-7"
+          },
+          "8": {
+            "left": "0.05109705",
+            "right": "0.05109643",
+            "passed": false,
+            "left_to_right": "6.1560989486E-7",
+            "right_to_left": "6.19748073034E-7"
+          }
+        }
+      },
+      "Rank ICIR": {
+        "left": "0.4171816876298067",
+        "right": "0.4171769322089922",
+        "left_minus_right": "0.0000047554208145",
+        "absolute": "0.0000047554208145",
+        "digits": {
+          "6": {
+            "left": "0.417182",
+            "right": "0.417177",
+            "passed": false,
+            "left_to_right": "0.0000041876298067",
+            "right_to_left": "0.0000045677910078"
+          },
+          "7": {
+            "left": "0.4171817",
+            "right": "0.4171769",
+            "passed": false,
+            "left_to_right": "0.0000047376298067",
+            "right_to_left": "0.0000047177910078"
+          },
+          "8": {
+            "left": "0.41718169",
+            "right": "0.41717693",
+            "passed": false,
+            "left_to_right": "0.0000047526298067",
+            "right_to_left": "0.0000047527910078"
+          }
+        }
+      },
+      "1day.excess_return_without_cost.mean": {
+        "left": "0.0003389130013086991",
+        "right": "0.0003389130013086991",
+        "left_minus_right": "0E-19",
+        "absolute": "0E-19",
+        "digits": {
+          "6": {
+            "left": "0.000339",
+            "right": "0.000339",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "7": {
+            "left": "0.0003389",
+            "right": "0.0003389",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "8": {
+            "left": "0.00033891",
+            "right": "0.00033891",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          }
+        }
+      },
+      "1day.excess_return_without_cost.std": {
+        "left": "0.00406881846063108",
+        "right": "0.00406881846063108",
+        "left_minus_right": "0E-17",
+        "absolute": "0E-17",
+        "digits": {
+          "6": {
+            "left": "0.004069",
+            "right": "0.004069",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "7": {
+            "left": "0.0040688",
+            "right": "0.0040688",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "8": {
+            "left": "0.00406882",
+            "right": "0.00406882",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          }
+        }
+      },
+      "1day.excess_return_without_cost.annualized_return": {
+        "left": "0.08066129431147039",
+        "right": "0.08066129431147039",
+        "left_minus_right": "0E-17",
+        "absolute": "0E-17",
+        "digits": {
+          "6": {
+            "left": "0.080661",
+            "right": "0.080661",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "7": {
+            "left": "0.0806613",
+            "right": "0.0806613",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "8": {
+            "left": "0.08066129",
+            "right": "0.08066129",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          }
+        }
+      },
+      "1day.excess_return_without_cost.information_ratio": {
+        "left": "1.2850155843798112",
+        "right": "1.2850155843798112",
+        "left_minus_right": "0E-16",
+        "absolute": "0E-16",
+        "digits": {
+          "6": {
+            "left": "1.285016",
+            "right": "1.285016",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "7": {
+            "left": "1.2850156",
+            "right": "1.2850156",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "8": {
+            "left": "1.28501558",
+            "right": "1.28501558",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          }
+        }
+      },
+      "1day.excess_return_without_cost.max_drawdown": {
+        "left": "-0.0623309857498788",
+        "right": "-0.0623309857498788",
+        "left_minus_right": "0E-16",
+        "absolute": "0E-16",
+        "digits": {
+          "6": {
+            "left": "-0.062331",
+            "right": "-0.062331",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "7": {
+            "left": "-0.0623310",
+            "right": "-0.0623310",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "8": {
+            "left": "-0.06233099",
+            "right": "-0.06233099",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          }
+        }
+      },
+      "1day.excess_return_with_cost.mean": {
+        "left": "0.00016156702218885058",
+        "right": "0.00016156702218885058",
+        "left_minus_right": "0E-20",
+        "absolute": "0E-20",
+        "digits": {
+          "6": {
+            "left": "0.000162",
+            "right": "0.000162",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "7": {
+            "left": "0.0001616",
+            "right": "0.0001616",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "8": {
+            "left": "0.00016157",
+            "right": "0.00016157",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          }
+        }
+      },
+      "1day.excess_return_with_cost.std": {
+        "left": "0.004068426937619168",
+        "right": "0.004068426937619168",
+        "left_minus_right": "0E-18",
+        "absolute": "0E-18",
+        "digits": {
+          "6": {
+            "left": "0.004068",
+            "right": "0.004068",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "7": {
+            "left": "0.0040684",
+            "right": "0.0040684",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "8": {
+            "left": "0.00406843",
+            "right": "0.00406843",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          }
+        }
+      },
+      "1day.excess_return_with_cost.annualized_return": {
+        "left": "0.03845295128094644",
+        "right": "0.03845295128094644",
+        "left_minus_right": "0E-17",
+        "absolute": "0E-17",
+        "digits": {
+          "6": {
+            "left": "0.038453",
+            "right": "0.038453",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "7": {
+            "left": "0.0384530",
+            "right": "0.0384530",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "8": {
+            "left": "0.03845295",
+            "right": "0.03845295",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          }
+        }
+      },
+      "1day.excess_return_with_cost.information_ratio": {
+        "left": "0.6126531601539756",
+        "right": "0.6126531601539756",
+        "left_minus_right": "0E-16",
+        "absolute": "0E-16",
+        "digits": {
+          "6": {
+            "left": "0.612653",
+            "right": "0.612653",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "7": {
+            "left": "0.6126532",
+            "right": "0.6126532",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "8": {
+            "left": "0.61265316",
+            "right": "0.61265316",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          }
+        }
+      },
+      "1day.excess_return_with_cost.max_drawdown": {
+        "left": "-0.08151953250062394",
+        "right": "-0.08151953250062394",
+        "left_minus_right": "0E-17",
+        "absolute": "0E-17",
+        "digits": {
+          "6": {
+            "left": "-0.081520",
+            "right": "-0.081520",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "7": {
+            "left": "-0.0815195",
+            "right": "-0.0815195",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "8": {
+            "left": "-0.08151953",
+            "right": "-0.08151953",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          }
+        }
+      },
+      "1day.benchmark.mean": {
+        "left": "0.000477148947538808",
+        "right": "0.000477148947538808",
+        "left_minus_right": "0E-18",
+        "absolute": "0E-18",
+        "digits": {
+          "6": {
+            "left": "0.000477",
+            "right": "0.000477",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "7": {
+            "left": "0.0004771",
+            "right": "0.0004771",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "8": {
+            "left": "0.00047715",
+            "right": "0.00047715",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          }
+        }
+      },
+      "1day.benchmark.std": {
+        "left": "0.012295153923332691",
+        "right": "0.012295153923332691",
+        "left_minus_right": "0E-18",
+        "absolute": "0E-18",
+        "digits": {
+          "6": {
+            "left": "0.012295",
+            "right": "0.012295",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "7": {
+            "left": "0.0122952",
+            "right": "0.0122952",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "8": {
+            "left": "0.01229515",
+            "right": "0.01229515",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          }
+        }
+      },
+      "1day.benchmark.annualized_return": {
+        "left": "0.11356145143508911",
+        "right": "0.11356145143508911",
+        "left_minus_right": "0E-17",
+        "absolute": "0E-17",
+        "digits": {
+          "6": {
+            "left": "0.113561",
+            "right": "0.113561",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "7": {
+            "left": "0.1135615",
+            "right": "0.1135615",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "8": {
+            "left": "0.11356145",
+            "right": "0.11356145",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          }
+        }
+      },
+      "1day.benchmark.information_ratio": {
+        "left": "0.598698930195947",
+        "right": "0.598698930195947",
+        "left_minus_right": "0E-15",
+        "absolute": "0E-15",
+        "digits": {
+          "6": {
+            "left": "0.598699",
+            "right": "0.598699",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "7": {
+            "left": "0.5986989",
+            "right": "0.5986989",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "8": {
+            "left": "0.59869893",
+            "right": "0.59869893",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          }
+        }
+      },
+      "1day.benchmark.max_drawdown": {
+        "left": "-0.37047892808914185",
+        "right": "-0.37047892808914185",
+        "left_minus_right": "0E-17",
+        "absolute": "0E-17",
+        "digits": {
+          "6": {
+            "left": "-0.370479",
+            "right": "-0.370479",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "7": {
+            "left": "-0.3704789",
+            "right": "-0.3704789",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "8": {
+            "left": "-0.37047893",
+            "right": "-0.37047893",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          }
+        }
+      },
+      "1day.ffr": {
+        "left": "1.0",
+        "right": "1.0",
+        "left_minus_right": "0.0",
+        "absolute": "0.0",
+        "digits": {
+          "6": {
+            "left": "1.000000",
+            "right": "1.000000",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "7": {
+            "left": "1.0000000",
+            "right": "1.0000000",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "8": {
+            "left": "1.00000000",
+            "right": "1.00000000",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          }
+        }
+      },
+      "1day.pa": {
+        "left": "0.0",
+        "right": "0.0",
+        "left_minus_right": "0.0",
+        "absolute": "0.0",
+        "digits": {
+          "6": {
+            "left": "0.000000",
+            "right": "0.000000",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "7": {
+            "left": "0E-7",
+            "right": "0E-7",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "8": {
+            "left": "0E-8",
+            "right": "0E-8",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          }
+        }
+      },
+      "1day.pos": {
+        "left": "0.0",
+        "right": "0.0",
+        "left_minus_right": "0.0",
+        "absolute": "0.0",
+        "digits": {
+          "6": {
+            "left": "0.000000",
+            "right": "0.000000",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "7": {
+            "left": "0E-7",
+            "right": "0E-7",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "8": {
+            "left": "0E-8",
+            "right": "0E-8",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          }
+        }
+      }
+    },
+    "exact_values": 18
+  },
+  "a1001 vs npu2": {
+    "counts": {
+      "overall": [
+        21,
+        20,
+        18
+      ],
+      "model": [
+        13,
+        12,
+        10
+      ],
+      "signal": [
+        3,
+        2,
+        0
+      ],
+      "backtest": [
+        10,
+        10,
+        10
+      ],
+      "benchmark": [
+        5,
+        5,
+        5
+      ],
+      "trade": [
+        3,
+        3,
+        3
+      ]
+    },
+    "baseline_passes_lost": [],
+    "metrics": {
+      "IC": {
+        "left": "0.041810463722488395",
+        "right": "0.04181046772609154",
+        "left_minus_right": "-4.003603145E-9",
+        "absolute": "4.003603145E-9",
+        "digits": {
+          "6": {
+            "left": "0.041810",
+            "right": "0.041810",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "7": {
+            "left": "0.0418105",
+            "right": "0.0418105",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "8": {
+            "left": "0.04181046",
+            "right": "0.04181047",
+            "passed": false,
+            "left_to_right": "1.277511605E-9",
+            "right_to_left": "2.72609154E-9"
+          }
+        }
+      },
+      "ICIR": {
+        "left": "0.3227797141260374",
+        "right": "0.3227797275054545",
+        "left_minus_right": "-1.33794171E-8",
+        "absolute": "1.33794171E-8",
+        "digits": {
+          "6": {
+            "left": "0.322780",
+            "right": "0.322780",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "7": {
+            "left": "0.3227797",
+            "right": "0.3227797",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "8": {
+            "left": "0.32277971",
+            "right": "0.32277973",
+            "passed": false,
+            "left_to_right": "1.08739626E-8",
+            "right_to_left": "1.25054545E-8"
+          }
+        }
+      },
+      "Rank IC": {
+        "left": "0.051097000566603906",
+        "right": "0.0510965889113578",
+        "left_minus_right": "4.11655246106E-7",
+        "absolute": "4.11655246106E-7",
+        "digits": {
+          "6": {
+            "left": "0.051097",
+            "right": "0.051097",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "7": {
+            "left": "0.0510970",
+            "right": "0.0510966",
+            "passed": false,
+            "left_to_right": "3.50566603906E-7",
+            "right_to_left": "3.610886422E-7"
+          },
+          "8": {
+            "left": "0.05109700",
+            "right": "0.05109659",
+            "passed": false,
+            "left_to_right": "4.05566603906E-7",
+            "right_to_left": "4.060886422E-7"
+          }
+        }
+      },
+      "Rank ICIR": {
+        "left": "0.417180221983383",
+        "right": "0.4171777997542542",
+        "left_minus_right": "0.0000024222291288",
+        "absolute": "0.0000024222291288",
+        "digits": {
+          "6": {
+            "left": "0.417180",
+            "right": "0.417178",
+            "passed": false,
+            "left_to_right": "0.000001721983383",
+            "right_to_left": "0.0000017002457458"
+          },
+          "7": {
+            "left": "0.4171802",
+            "right": "0.4171778",
+            "passed": false,
+            "left_to_right": "0.000002371983383",
+            "right_to_left": "0.0000023502457458"
+          },
+          "8": {
+            "left": "0.41718022",
+            "right": "0.41717780",
+            "passed": false,
+            "left_to_right": "0.000002416983383",
+            "right_to_left": "0.0000024152457458"
+          }
+        }
+      },
+      "1day.excess_return_without_cost.mean": {
+        "left": "0.0003389130013086991",
+        "right": "0.0003389130013086991",
+        "left_minus_right": "0E-19",
+        "absolute": "0E-19",
+        "digits": {
+          "6": {
+            "left": "0.000339",
+            "right": "0.000339",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "7": {
+            "left": "0.0003389",
+            "right": "0.0003389",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "8": {
+            "left": "0.00033891",
+            "right": "0.00033891",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          }
+        }
+      },
+      "1day.excess_return_without_cost.std": {
+        "left": "0.00406881846063108",
+        "right": "0.00406881846063108",
+        "left_minus_right": "0E-17",
+        "absolute": "0E-17",
+        "digits": {
+          "6": {
+            "left": "0.004069",
+            "right": "0.004069",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "7": {
+            "left": "0.0040688",
+            "right": "0.0040688",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "8": {
+            "left": "0.00406882",
+            "right": "0.00406882",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          }
+        }
+      },
+      "1day.excess_return_without_cost.annualized_return": {
+        "left": "0.08066129431147039",
+        "right": "0.08066129431147039",
+        "left_minus_right": "0E-17",
+        "absolute": "0E-17",
+        "digits": {
+          "6": {
+            "left": "0.080661",
+            "right": "0.080661",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "7": {
+            "left": "0.0806613",
+            "right": "0.0806613",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "8": {
+            "left": "0.08066129",
+            "right": "0.08066129",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          }
+        }
+      },
+      "1day.excess_return_without_cost.information_ratio": {
+        "left": "1.2850155843798112",
+        "right": "1.2850155843798112",
+        "left_minus_right": "0E-16",
+        "absolute": "0E-16",
+        "digits": {
+          "6": {
+            "left": "1.285016",
+            "right": "1.285016",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "7": {
+            "left": "1.2850156",
+            "right": "1.2850156",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "8": {
+            "left": "1.28501558",
+            "right": "1.28501558",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          }
+        }
+      },
+      "1day.excess_return_without_cost.max_drawdown": {
+        "left": "-0.0623309857498788",
+        "right": "-0.0623309857498788",
+        "left_minus_right": "0E-16",
+        "absolute": "0E-16",
+        "digits": {
+          "6": {
+            "left": "-0.062331",
+            "right": "-0.062331",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "7": {
+            "left": "-0.0623310",
+            "right": "-0.0623310",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "8": {
+            "left": "-0.06233099",
+            "right": "-0.06233099",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          }
+        }
+      },
+      "1day.excess_return_with_cost.mean": {
+        "left": "0.00016156702218885058",
+        "right": "0.00016156702218885058",
+        "left_minus_right": "0E-20",
+        "absolute": "0E-20",
+        "digits": {
+          "6": {
+            "left": "0.000162",
+            "right": "0.000162",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "7": {
+            "left": "0.0001616",
+            "right": "0.0001616",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "8": {
+            "left": "0.00016157",
+            "right": "0.00016157",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          }
+        }
+      },
+      "1day.excess_return_with_cost.std": {
+        "left": "0.004068426937619168",
+        "right": "0.004068426937619168",
+        "left_minus_right": "0E-18",
+        "absolute": "0E-18",
+        "digits": {
+          "6": {
+            "left": "0.004068",
+            "right": "0.004068",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "7": {
+            "left": "0.0040684",
+            "right": "0.0040684",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "8": {
+            "left": "0.00406843",
+            "right": "0.00406843",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          }
+        }
+      },
+      "1day.excess_return_with_cost.annualized_return": {
+        "left": "0.03845295128094644",
+        "right": "0.03845295128094644",
+        "left_minus_right": "0E-17",
+        "absolute": "0E-17",
+        "digits": {
+          "6": {
+            "left": "0.038453",
+            "right": "0.038453",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "7": {
+            "left": "0.0384530",
+            "right": "0.0384530",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "8": {
+            "left": "0.03845295",
+            "right": "0.03845295",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          }
+        }
+      },
+      "1day.excess_return_with_cost.information_ratio": {
+        "left": "0.6126531601539756",
+        "right": "0.6126531601539756",
+        "left_minus_right": "0E-16",
+        "absolute": "0E-16",
+        "digits": {
+          "6": {
+            "left": "0.612653",
+            "right": "0.612653",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "7": {
+            "left": "0.6126532",
+            "right": "0.6126532",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "8": {
+            "left": "0.61265316",
+            "right": "0.61265316",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          }
+        }
+      },
+      "1day.excess_return_with_cost.max_drawdown": {
+        "left": "-0.08151953250062394",
+        "right": "-0.08151953250062394",
+        "left_minus_right": "0E-17",
+        "absolute": "0E-17",
+        "digits": {
+          "6": {
+            "left": "-0.081520",
+            "right": "-0.081520",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "7": {
+            "left": "-0.0815195",
+            "right": "-0.0815195",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "8": {
+            "left": "-0.08151953",
+            "right": "-0.08151953",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          }
+        }
+      },
+      "1day.benchmark.mean": {
+        "left": "0.000477148947538808",
+        "right": "0.000477148947538808",
+        "left_minus_right": "0E-18",
+        "absolute": "0E-18",
+        "digits": {
+          "6": {
+            "left": "0.000477",
+            "right": "0.000477",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "7": {
+            "left": "0.0004771",
+            "right": "0.0004771",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "8": {
+            "left": "0.00047715",
+            "right": "0.00047715",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          }
+        }
+      },
+      "1day.benchmark.std": {
+        "left": "0.012295153923332691",
+        "right": "0.012295153923332691",
+        "left_minus_right": "0E-18",
+        "absolute": "0E-18",
+        "digits": {
+          "6": {
+            "left": "0.012295",
+            "right": "0.012295",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "7": {
+            "left": "0.0122952",
+            "right": "0.0122952",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "8": {
+            "left": "0.01229515",
+            "right": "0.01229515",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          }
+        }
+      },
+      "1day.benchmark.annualized_return": {
+        "left": "0.11356145143508911",
+        "right": "0.11356145143508911",
+        "left_minus_right": "0E-17",
+        "absolute": "0E-17",
+        "digits": {
+          "6": {
+            "left": "0.113561",
+            "right": "0.113561",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "7": {
+            "left": "0.1135615",
+            "right": "0.1135615",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "8": {
+            "left": "0.11356145",
+            "right": "0.11356145",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          }
+        }
+      },
+      "1day.benchmark.information_ratio": {
+        "left": "0.598698930195947",
+        "right": "0.598698930195947",
+        "left_minus_right": "0E-15",
+        "absolute": "0E-15",
+        "digits": {
+          "6": {
+            "left": "0.598699",
+            "right": "0.598699",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "7": {
+            "left": "0.5986989",
+            "right": "0.5986989",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "8": {
+            "left": "0.59869893",
+            "right": "0.59869893",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          }
+        }
+      },
+      "1day.benchmark.max_drawdown": {
+        "left": "-0.37047892808914185",
+        "right": "-0.37047892808914185",
+        "left_minus_right": "0E-17",
+        "absolute": "0E-17",
+        "digits": {
+          "6": {
+            "left": "-0.370479",
+            "right": "-0.370479",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "7": {
+            "left": "-0.3704789",
+            "right": "-0.3704789",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "8": {
+            "left": "-0.37047893",
+            "right": "-0.37047893",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          }
+        }
+      },
+      "1day.ffr": {
+        "left": "1.0",
+        "right": "1.0",
+        "left_minus_right": "0.0",
+        "absolute": "0.0",
+        "digits": {
+          "6": {
+            "left": "1.000000",
+            "right": "1.000000",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "7": {
+            "left": "1.0000000",
+            "right": "1.0000000",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "8": {
+            "left": "1.00000000",
+            "right": "1.00000000",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          }
+        }
+      },
+      "1day.pa": {
+        "left": "0.0",
+        "right": "0.0",
+        "left_minus_right": "0.0",
+        "absolute": "0.0",
+        "digits": {
+          "6": {
+            "left": "0.000000",
+            "right": "0.000000",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "7": {
+            "left": "0E-7",
+            "right": "0E-7",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "8": {
+            "left": "0E-8",
+            "right": "0E-8",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          }
+        }
+      },
+      "1day.pos": {
+        "left": "0.0",
+        "right": "0.0",
+        "left_minus_right": "0.0",
+        "absolute": "0.0",
+        "digits": {
+          "6": {
+            "left": "0.000000",
+            "right": "0.000000",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "7": {
+            "left": "0E-7",
+            "right": "0E-7",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          },
+          "8": {
+            "left": "0E-8",
+            "right": "0E-8",
+            "passed": true,
+            "left_to_right": "0",
+            "right_to_left": "0"
+          }
+        }
+      }
+    },
+    "exact_values": 18
+  }
+}

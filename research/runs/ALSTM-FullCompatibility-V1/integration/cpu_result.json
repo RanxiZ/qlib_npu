@@ -1,0 +1,133 @@
+{
+  "full_model": {
+    "scope": "Synthetic CPU complete ALSTM B800x20x20, ordinary-cell surrogate, not NativeAct AscendC execution or device precision",
+    "fixedU": [
+      {
+        "role": "rnn.weight_ih_l1",
+        "source_shape": [
+          16000,
+          64
+        ],
+        "gate_shape": [
+          16000,
+          192
+        ],
+        "max_error": 0.0,
+        "pointer": 94914706337152,
+        "sha": "e10dc8d3a7c7e6c8502667cda9a6ad60215f55264c2a29a4822c047e68c6586d"
+      },
+      {
+        "role": "rnn.weight_hh_l1",
+        "source_shape": [
+          16000,
+          64
+        ],
+        "gate_shape": [
+          16000,
+          192
+        ],
+        "max_error": 0.0,
+        "pointer": 94914682863936,
+        "sha": "5af2ee91b3f034071803a2474b5c1a2ee575aacc6a3b2b9abb7721a3f3d901aa"
+      }
+    ],
+    "unchanged_non_L1_weight_groups": [
+      "net.fc_in.weight",
+      "net.fc_in.bias",
+      "rnn.weight_ih_l0",
+      "rnn.weight_hh_l0",
+      "rnn.bias_ih_l0",
+      "rnn.bias_hh_l0",
+      "rnn.bias_ih_l1",
+      "rnn.bias_hh_l1",
+      "fc_out.weight",
+      "fc_out.bias",
+      "att_net.att_fc_in.weight",
+      "att_net.att_fc_in.bias",
+      "att_net.att_fc_out.weight"
+    ],
+    "dX_max_error": 0,
+    "updates": [
+      {
+        "step": 1,
+        "loss": 0.9188704601255995,
+        "roles": [
+          {
+            "role": "rnn.weight_ih_l1",
+            "source_shape": [
+              16000,
+              64
+            ],
+            "gate_shape": [
+              16000,
+              192
+            ],
+            "max_error": 0.0,
+            "pointer": 94914838800384,
+            "sha": "e5a54e060b9745cd842441a4aadfdd41517f5c2ce9b4a9365bc67bb7ac04a0c5"
+          },
+          {
+            "role": "rnn.weight_hh_l1",
+            "source_shape": [
+              16000,
+              64
+            ],
+            "gate_shape": [
+              16000,
+              192
+            ],
+            "max_error": 0.0,
+            "pointer": 94914711852608,
+            "sha": "de0c948de22e1f83367d240d2d8b3bb70e65068d8a4190820e06308c76f75bdf"
+          }
+        ],
+        "valid_gradient_groups": 15,
+        "adam_states": 15,
+        "seconds": 0.19367348589003086
+      },
+      {
+        "step": 2,
+        "loss": 1.0509379123491787,
+        "roles": [
+          {
+            "role": "rnn.weight_ih_l1",
+            "source_shape": [
+              16000,
+              64
+            ],
+            "gate_shape": [
+              16000,
+              192
+            ],
+            "max_error": 0.0,
+            "pointer": 94914952620864,
+            "sha": "fbbbe4ae6279de5ec6bae43a04c949e82392ce348e51fbf0500dc409887e707e"
+          },
+          {
+            "role": "rnn.weight_hh_l1",
+            "source_shape": [
+              16000,
+              64
+            ],
+            "gate_shape": [
+              16000,
+              192
+            ],
+            "max_error": 0.0,
+            "pointer": 94914711794880,
+            "sha": "6b3e385987a1382a2f22a987904c0464012533880bfdcff6ca6479ac01af6c38"
+          }
+        ],
+        "valid_gradient_groups": 15,
+        "adam_states": 15,
+        "seconds": 0.1876489333808422
+      }
+    ],
+    "pass_all": true
+  },
+  "installer": {
+    "actual_installer_cpu_route_passed": true,
+    "scope": "CPU policy facade only, no device kernel",
+    "hooks_cleaned": true
+  }
+}

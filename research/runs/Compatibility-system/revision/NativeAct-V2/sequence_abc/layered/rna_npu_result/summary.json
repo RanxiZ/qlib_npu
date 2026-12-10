@@ -1,0 +1,55 @@
+{
+  "completed": false,
+  "lease": {
+    "event": "lease_acquired",
+    "utc": "2026-12-01T06:33:35.729707+00:00",
+    "ticket": 109,
+    "queue_wait_seconds": 1.4225116726011038,
+    "pid": 129135,
+    "started_proc": "502569421",
+    "model": "ALSTM",
+    "task": "ALSTM-L1InputRNA-real-two"
+  },
+  "exit": {
+    "event": "task_exit",
+    "utc": "2026-12-01T06:33:42.494878+00:00",
+    "code": 1,
+    "task_seconds": 6.079843048937619,
+    "tainted": false,
+    "timed_out": false
+  },
+  "release": {
+    "event": "lease_released",
+    "utc": "2026-12-01T06:33:43.192158+00:00",
+    "ticket": 109
+  },
+  "controlled": null,
+  "real_first_endpoints": {
+    "scope": "real first batch endpoint samples from common initial parameters; real X and U not cross-device identical",
+    "paired": {}
+  },
+  "steps": [],
+  "full_same_device_tensor_differences": [],
+  "stdout_tail": [
+    "/workspace/.model_device_queue/v1/run.py: OK",
+    "{\"event\": \"inspect\", \"utc\": \"2026-12-01T06:33:33.589673+00:00\", \"root\": \"/workspace/.model_device_queue/v1/npu-0000_91_00.0\", \"inventory\": {\"physical\": \"0000:91:00.0\", \"health\": \"OK\", \"util_percent\": 0, \"used_mib\": 5242, \"total_mib\": 131072, \"pids\": []}, \"active\": null, \"queue\": []}",
+    "{\"event\": \"enqueued\", \"utc\": \"2026-12-01T06:33:34.307739+00:00\", \"ticket\": 109, \"root\": \"/workspace/.model_device_queue/v1/npu-0000_91_00.0\", \"pid\": 129135, \"started_proc\": \"502569421\", \"model\": \"ALSTM\", \"task\": \"ALSTM-L1InputRNA-real-two\"}",
+    "{\"event\": \"queue_check\", \"utc\": \"2026-12-01T06:33:35.037769+00:00\", \"head\": {\"ticket\": 109, \"pid\": 129135, \"started_proc\": \"502569421\", \"model\": \"ALSTM\", \"task\": \"ALSTM-L1InputRNA-real-two\"}, \"active\": null, \"inventory\": {\"physical\": \"0000:91:00.0\", \"health\": \"OK\", \"util_percent\": 0, \"used_mib\": 5242, \"total_mib\": 131072, \"pids\": []}}",
+    "{\"event\": \"lease_acquired\", \"utc\": \"2026-12-01T06:33:35.729707+00:00\", \"ticket\": 109, \"queue_wait_seconds\": 1.4225116726011038, \"pid\": 129135, \"started_proc\": \"502569421\", \"model\": \"ALSTM\", \"task\": \"ALSTM-L1InputRNA-real-two\"}",
+    "{\"event\": \"device_start\", \"utc\": \"2026-12-01T06:33:36.414990+00:00\", \"inventory\": {\"physical\": \"0000:91:00.0\", \"health\": \"OK\", \"util_percent\": 0, \"used_mib\": 5242, \"total_mib\": 131072, \"pids\": []}, \"command_name\": \"bash\"}",
+    "ModuleNotFoundError. CatBoostModel are skipped. (optional: maybe installing CatBoostModel can fix it.)",
+    "Traceback (most recent call last):",
+    "  File \"/workspace/alstm_nativeact_v2.GvoSwm/l1_rna.EGQCPK/rna_system_regression.py\", line 136, in <module>",
+    "    main()",
+    "  File \"/workspace/alstm_nativeact_v2.GvoSwm/l1_rna.EGQCPK/rna_system_regression.py\", line 116, in main",
+    "    import train_step as step",
+    "  File \"/workspace/alstm_nativeact_v2.GvoSwm/train_step.py\", line 15, in <module>",
+    "    assert sha(open(first_layer_path := 'first_layer.py', 'rb').read()) == (",
+    "               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^",
+    "FileNotFoundError: [Errno 2] No such file or directory: 'first_layer.py'",
+    "[ERROR] 2026-12-01-06:33:41 (PID:129251, Device:-1, RankID:-1) ERR99999 UNKNOWN applicaiton exception",
+    "{\"event\": \"task_exit\", \"utc\": \"2026-12-01T06:33:42.494878+00:00\", \"code\": 1, \"task_seconds\": 6.079843048937619, \"tainted\": false, \"timed_out\": false}",
+    "{\"event\": \"release_check\", \"utc\": \"2026-12-01T06:33:43.191937+00:00\", \"inventory\": {\"physical\": \"0000:91:00.0\", \"health\": \"OK\", \"util_percent\": 0, \"used_mib\": 5242, \"total_mib\": 131072, \"pids\": []}}",
+    "{\"event\": \"lease_released\", \"utc\": \"2026-12-01T06:33:43.192158+00:00\", \"ticket\": 109}"
+  ]
+}

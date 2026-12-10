@@ -1,0 +1,113 @@
+{
+  "manifest_sha": "73f039b518dcf61f3e7413acb9b70ceea4f3740b66ce470322cb0de9537852ce",
+  "manifest": {
+    "schema": 1,
+    "scope": "aten-gru-cell-fp32-h64",
+    "version": "NativeAct-V2",
+    "wrapper": "cell.py",
+    "files": {
+      "activation.h": "b2eb3b294d9db4dcc13f70288653903efad6fe1b93942b6486636bbd15d9db7e",
+      "activation_tables.py": "3ba17eecb9539d8b5b6bba85535c10b786c097a2f2d52e908fcf4e4413e6383e",
+      "aligned_gru.asc": "9bd1b935094d71e9940126068d33e1aad4cec2567a4932e540ab24aa1d01e1b8",
+      "bias_sum.h": "a36e8961d07653e5ef418d708f0cefe75416129a145791383c205e73fdbc5162",
+      "cell.py": "294add41787b4392c4fcc3dcc7d70aee6d8d6e7cd22def2ea6b330bb6985b380",
+      "ex2_tables.h": "633ca77de17e9d83ac86980df6f7b5ebdcf24690b41e9d24fb72dae4fa538554",
+      "libaligned_gru.so": "e2effbf4ac7f79fa17160e92e002c4f322d4562eef20325b3e2ce3e14e8ba5ed",
+      "rcp_tables.h": "ceb11d890b71f9ba4f6135b6e224ed2b8b1b043c0153afa20670f60d991775d8",
+      "sigmoid.h": "2a3b23c69f6a318a7bc627a28d40b38985c06eb87e7f9da87a64683c37df0725",
+      "sm80_small_tanh.h": "afe152bc58a0db4f54a906df0ef9c2cd0846aa7c5a27203fb9fcca32fa1fc921"
+    },
+    "implementation": "manual-ascendc",
+    "changed_mechanism": "Full Tanh, reset/update Sigmoid, and shape-specific ordered dual bias sums; elementwise VJP retained",
+    "native_evidence": "SM80 GRU SASS 4cd31d154d11ae765815b140bcdf9794bacd517125cc5fb325b624bab2905c40 and frozen ATen comparison",
+    "execution_evidence": "FIFO 32 and 38: 7 full output SHA matches for each B800, 16000, 5207 after ordered reduction. Ticket 38 late training identity error was before updates.",
+    "unknown": "ALSTM paired execution, full user metric and A100 cuDNN sequence performance; general input and shape bit equality"
+  },
+  "GRU_events": [
+    {
+      "event_id": "GRU-NativeActV2-Sigmoid-VJP-20261130",
+      "receiver": "ALSTM",
+      "received_at": "2026-12-01T09:44:57.817870+08:00",
+      "evidence_verified": true,
+      "evidence_checked": {
+        "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/AlignedGRUCell/cannbot_native/native_act_v2/a100_sigmoid_backward_receipt.log": "bdef85a951029b6e4f386d50fcd432b19dc412b7726a4651644f0459e954466a",
+        "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/AlignedGRUCell/cannbot_native/native_act_v2/native_sigmoid/sigmoid.h": "2a3b23c69f6a318a7bc627a28d40b38985c06eb87e7f9da87a64683c37df0725",
+        "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/AlignedGRUCell/cannbot_native/native_act_v2/native_sigmoid/device_regression.json": "47ee6d2ed055a177d9683ac137bdc8d9ccb63662c459f393544bf6725ece110b",
+        "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/AlignedGRUCell/cannbot_native/native_act_v2/native_sigmoid/npu_receipt.log": "9d4cf9bdfe146e3f2213b22f08194b867b8a1a972fe83730ec641eafa9f5c848",
+        "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/AlignedGRUCell/cannbot_native/native_act_v2/native_bias/bias_sum.h": "a36e8961d07653e5ef418d708f0cefe75416129a145791383c205e73fdbc5162",
+        "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/AlignedGRUCell/cannbot_native/native_act_v2/native_bias/cannbot_intake.log": "b010d78d4bee3a635eac41486627feedd170c8dc89471f90f3312f1963c8d834"
+      },
+      "decision": "采用联合版，保留分项作为出处",
+      "plan_impact": "使用联合包固定 SHA 与现有 ALSTM 四臂入口独立验证，保持自身投影和外部 Tanh/Attention。",
+      "duplicate_experiments_cancelled": "不重复中间激活组件、GRU 两步或任何 A100 采集。",
+      "follow_up": "ALSTM 同参前反向有收益才进入两层两批整步。"
+    },
+    {
+      "event_id": "GRU-NativeActV2-TwoSteps-QrunRequest-20261130",
+      "receiver": "ALSTM",
+      "received_at": "2026-12-01T09:44:57.819041+08:00",
+      "evidence_verified": true,
+      "evidence_checked": {
+        "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/AlignedGRUCell/cannbot_native/native_act_v2/native_bias/combined_regression.json": "51f75cf12d4342b2276a2668233d28ccf62fa92fcec2c87ec0a3b90f58ef80d6",
+        "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/AlignedGRUCell/cannbot_native/native_act_v2/native_bias/steps_frozen_receipt.log": "74576b056df46d9bd81de131a78c49890d520a2139d7e29e64c58587abbebc94",
+        "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/AlignedGRUCell/cannbot_native/native_act_v2/native_bias/qrun_request.json": "6ed9b029151877e96599d6bedb71f27a52d8afb0cd88001230c46b43a01186a0",
+        "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/AlignedGRUCell/cannbot_native/native_act_v2/native_bias/alstm_package.log": "9e11ceaaa0d3c084b80f9009b734f1ebbcd0d8297409baf69e5b25b608da7a92"
+      },
+      "decision": "采用联合版，保留分项作为出处",
+      "plan_impact": "使用联合包固定 SHA 与现有 ALSTM 四臂入口独立验证，保持自身投影和外部 Tanh/Attention。",
+      "duplicate_experiments_cancelled": "不重复中间激活组件、GRU 两步或任何 A100 采集。",
+      "follow_up": "ALSTM 同参前反向有收益才进入两层两批整步。"
+    },
+    {
+      "event_id": "GRU-NativeActV2-FullTanh-Package-20261130",
+      "receiver": "ALSTM",
+      "received_at": "2026-12-01T09:44:57.819737+08:00",
+      "evidence_verified": true,
+      "evidence_checked": {
+        "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/AlignedGRUCell/cannbot_native/native_act_v2/full_tanh/alstm_package.log": "62f42a9921830c65e8193e9c49b3ce0f5acb310184b07048fef42e3e6692a17b",
+        "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/AlignedGRUCell/cannbot_native/native_act_v2/full_tanh/device_regression.json": "c42d5f053ba9fcbeea23bdd1b48d40470fbbe655e81ad3038b1a66594414e237"
+      },
+      "decision": "采用联合版，保留分项作为出处",
+      "plan_impact": "使用联合包固定 SHA 与现有 ALSTM 四臂入口独立验证，保持自身投影和外部 Tanh/Attention。",
+      "duplicate_experiments_cancelled": "不重复中间激活组件、GRU 两步或任何 A100 采集。",
+      "follow_up": "ALSTM 同参前反向有收益才进入两层两批整步。"
+    },
+    {
+      "event_id": "GRU-NativeActV2-FullTanh-NPU-20261130",
+      "receiver": "ALSTM",
+      "received_at": "2026-12-01T09:44:57.821022+08:00",
+      "evidence_verified": true,
+      "evidence_checked": {
+        "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/AlignedGRUCell/cannbot_native/native_act_v2/full_tanh/activation.h": "b2eb3b294d9db4dcc13f70288653903efad6fe1b93942b6486636bbd15d9db7e",
+        "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/AlignedGRUCell/cannbot_native/native_act_v2/full_tanh/activation_tables.py": "3ba17eecb9539d8b5b6bba85535c10b786c097a2f2d52e908fcf4e4413e6383e",
+        "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/AlignedGRUCell/cannbot_native/native_act_v2/full_tanh/aligned_gru.asc": "38da90148a6e3709754754e926bd2cca0e5db0f118af834cd71f011281e57771",
+        "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/AlignedGRUCell/cannbot_native/native_act_v2/full_tanh/cell.py": "c307240075b8bcabfd60cc684942c6cf25720187049124526f36da0aab3971d3",
+        "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/AlignedGRUCell/cannbot_native/native_act_v2/full_tanh/device_regression.json": "c42d5f053ba9fcbeea23bdd1b48d40470fbbe655e81ad3038b1a66594414e237",
+        "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/AlignedGRUCell/cannbot_native/native_act_v2/full_tanh/npu_receipt.log": "c28e104f8d867357dcd8f6bb5ef0cb6e19c91aa7548f397238feb15ee5cb6065",
+        "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/AlignedGRUCell/cannbot_native/native_act_v2/full_tanh/cannbot_intake.log": "43ef9c3e681857461fec309a14a73d9f59ceba5d3145bb1e557085cc19e779d8"
+      },
+      "decision": "采用联合版，保留分项作为出处",
+      "plan_impact": "使用联合包固定 SHA 与现有 ALSTM 四臂入口独立验证，保持自身投影和外部 Tanh/Attention。",
+      "duplicate_experiments_cancelled": "不重复中间激活组件、GRU 两步或任何 A100 采集。",
+      "follow_up": "ALSTM 同参前反向有收益才进入两层两批整步。"
+    },
+    {
+      "event_id": "GRU-NativeActV2-Combined-ALSTM-20261130",
+      "receiver": "ALSTM",
+      "received_at": "2026-12-01T09:44:57.821650+08:00",
+      "evidence_verified": true,
+      "evidence_checked": {
+        "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/AlignedGRUCell/cannbot_native/native_act_v2/native_bias/alstm_package.log": "9e11ceaaa0d3c084b80f9009b734f1ebbcd0d8297409baf69e5b25b608da7a92",
+        "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/AlignedGRUCell/cannbot_native/native_act_v2/native_bias/npu_receipt.log": "ba1d0d061f16bef12988811a3f9f56f23db50e99d7df0ac55cbd1b50be25a69c",
+        "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/AlignedGRUCell/cannbot_native/native_act_v2/native_bias/bias_sum.h": "a36e8961d07653e5ef418d708f0cefe75416129a145791383c205e73fdbc5162",
+        "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/AlignedGRUCell/cannbot_native/native_act_v2/native_sigmoid/device_regression.json": "47ee6d2ed055a177d9683ac137bdc8d9ccb63662c459f393544bf6725ece110b"
+      },
+      "decision": "采用联合版，保留分项作为出处",
+      "plan_impact": "使用联合包固定 SHA 与现有 ALSTM 四臂入口独立验证，保持自身投影和外部 Tanh/Attention。",
+      "duplicate_experiments_cancelled": "不重复中间激活组件、GRU 两步或任何 A100 采集。",
+      "follow_up": "ALSTM 同参前反向有收益才进入两层两批整步。"
+    }
+  ],
+  "ALSTM_npu_ticket": 45,
+  "A100_new_runs": 0
+}

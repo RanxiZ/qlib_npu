@@ -1,0 +1,64 @@
+{
+  "id": "6a6385578a6b46b69c3ddfed80dcbd58",
+  "path": "/home/h60072769/alstm_phase2_evidence/native_seed_20261123/run01/qrun.log",
+  "log_sha256": "970210c122a8070f6b8165712ce85002c86132c15e66a865ecfef3c531cd7589",
+  "epochs": 13,
+  "best_epoch": 2,
+  "recorded_mse": [
+    [
+      "0.992361",
+      "0.995014"
+    ],
+    [
+      "0.988058",
+      "0.994384"
+    ],
+    [
+      "0.983710",
+      "0.993116"
+    ],
+    [
+      "0.980261",
+      "0.998334"
+    ],
+    [
+      "0.976013",
+      "0.997789"
+    ],
+    [
+      "0.970005",
+      "1.000354"
+    ],
+    [
+      "0.964658",
+      "1.005881"
+    ],
+    [
+      "0.958428",
+      "1.008226"
+    ],
+    [
+      "0.950094",
+      "1.014862"
+    ],
+    [
+      "0.943410",
+      "1.021126"
+    ],
+    [
+      "0.936226",
+      "1.030049"
+    ],
+    [
+      "0.929214",
+      "1.030344"
+    ],
+    [
+      "0.920596",
+      "1.040233"
+    ]
+  ],
+  "scope": "existing log only; unrounded MSE UNKNOWN",
+  "outer_exit_status": 0,
+  "provenance": "user returned original A100 read-only log summary; hash supplied, full A100 log not transferred"
+}

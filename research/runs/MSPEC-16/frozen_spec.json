@@ -1,0 +1,26 @@
+{
+  "candidate": "FirstInputHF32-L1InputHF32TrainOnly",
+  "base": "MSPEC-07",
+  "seed": 20261123,
+  "training_forward": {
+    "L0_input": true,
+    "L1_input": true,
+    "L0_recurrent": false,
+    "L1_recurrent": false
+  },
+  "training_evaluation_validation_prediction": {
+    "L0_input": true,
+    "L1_input": false,
+    "L0_recurrent": false,
+    "L1_recurrent": false
+  },
+  "backward_hf32": false,
+  "selection": "original validation MSE; natural early stop",
+  "initialization": "original common initial state, verified complete manifest and first batch",
+  "authorization": {
+    "full_qrun": 1,
+    "wall_limit_seconds": 840,
+    "additional_a100": 0
+  },
+  "historical_distinction": "MSPEC15 was fixed-weight inference both inputs; MSPEC07 L0-only every stage; MSPEC09 native train and L0-only production. None applies L1 HF32 only in real gradient train_epoch."
+}

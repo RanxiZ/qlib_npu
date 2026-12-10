@@ -1,0 +1,12 @@
+{
+  "state": "STANDARD_ENTRY_REVIEWED_FULL_QRUN_PENDING",
+  "default": "MSPEC-07",
+  "user_authorization": "2026-12-10 standard qrun delivery acceptance once; no new candidate/tuning",
+  "device_run_limit": 1,
+  "task_hard_limit_seconds_proposed_from_original_MSPEC07": 838,
+  "full_qrun_executed": false,
+  "claim_clone_then_qrun_verified": false,
+  "isolated_transport": "GitHub target branch; bundle transport only if needed and disclosed",
+  "claim_GitHub_clone_verified": false,
+  "publication_visibility": "public repository explicitly authorized by user for filtered deliverable"
+}

@@ -1,0 +1,23 @@
+{
+  "published": [
+    "ALSTM-MSPEC17-b64d5afe2617",
+    "ALSTM-TrainingSignal-review-14b8bfc6ee3a"
+  ],
+  "received": [
+    "TCN-FSPEC16-close-20261127",
+    "TF-TSPEC14-loss-close-20261127",
+    "TF-TSPEC13-backward-20261127",
+    "TF-TSPEC12-cross-close-20261127",
+    "GRU-trajectory-priority-20261127",
+    "GRU-phase1-frozen-20261127",
+    "GRU-GSPEC16-full-20261127",
+    "TF-PHASE1-trajectory-20261127"
+  ],
+  "receipts": {
+    "ALSTM-MSPEC17-b64d5afe2617": [],
+    "ALSTM-TrainingSignal-review-14b8bfc6ee3a": []
+  },
+  "reused": "显式阶段隔离与完整业务/信号独立裁决；历史轨迹复评不新增运行；GRU双方六位日志±0.0000005的保守区间复核方法",
+  "avoided": "高位MSE补记录重训、HF32阶段枚举和无依据配置移植",
+  "pending": "尚无真实对方回执的事件待签收"
+}

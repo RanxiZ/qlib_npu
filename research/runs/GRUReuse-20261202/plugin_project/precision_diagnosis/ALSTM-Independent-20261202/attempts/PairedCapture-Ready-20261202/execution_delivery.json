@@ -1,0 +1,27 @@
+{
+  "time": "2026-12-02T16:39:07.797914+08:00",
+  "state": "NPU_EXECUTION_REVIEWED_A100_HANDOFF_PENDING",
+  "fifo_ticket": 160,
+  "queue_seconds": 1.3838095683604479,
+  "task_seconds": 23.95045618992299,
+  "exit_code": 0,
+  "tainted": false,
+  "timed_out": false,
+  "single_execution_counts": {
+    "enqueued": 1,
+    "lease_acquired": 1,
+    "task_exit": 1,
+    "lease_released": 1
+  },
+  "upload_files": 3,
+  "upload_bytes": 8657,
+  "NPU_executions": 1,
+  "A100_executions_confirmed": 0,
+  "updates": 0,
+  "core_compile": 0,
+  "qrun": 0,
+  "source_sha_unchanged": true,
+  "parent_files_preserved": 21,
+  "professional_verdict": "execution_reviewer_report.md; NPU observed path only, no A100 precision/root verdict",
+  "next": "User approved A100 original-console paste pending actualreceipt; no NPU retry"
+}

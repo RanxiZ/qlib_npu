@@ -1,0 +1,10 @@
+{
+  "state": "NPU_EXECUTION_REVIEWED_A100_HANDOFF_PENDING",
+  "route": "E01 scoped archive + new controlled pairing preparation",
+  "live_execution": "not authorized",
+  "old_scope": "inherited; new scope_handoff pending",
+  "Numerical": "complete_with_reviewer_revisions",
+  "Reviewer": "complete",
+  "device_execution": "one approved NPU FIFO160 completed clean; A100 user handoff pending",
+  "execution_reviewer": "complete_scoped_correctness"
+}

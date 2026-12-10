@@ -1,0 +1,23 @@
+{
+  "time": "2026-12-02T16:04:15.438724+08:00",
+  "scope": "One bounded original-archive access pass; ALSTM A0/MSPEC07/141 only",
+  "read_remote_files": 0,
+  "remote_changes": 0,
+  "device_actions": 0,
+  "connections": [
+    {
+      "route": "existing known target direct SSH strict key checking",
+      "target": "root@179.67.57.132",
+      "result": "connect timeout after8s"
+    },
+    {
+      "route": "existing known_hosts jump113.47.8.48:2234 -> same known target, strict key checking",
+      "result": "jump closed connection"
+    }
+  ],
+  "browser": "Browser inventory host unavailable; Safari app access not approved; no page entered or remote command",
+  "formalA0": "No A100 SSH alias or reachable authorized browser terminal established; no guessed host or home scan",
+  "archive_availability": "NOT_ESTABLISHED_ACCESS_BLOCKED; not proven missing on original host",
+  "previous_local_evidence": "Prior6NPZ ProtocolB-only, prior153 file index and original logs preserved",
+  "next": "End this archive pass; professional owner prepares new distinctly identified controlled-real-state paired capture using existing source/identity archives; no device authorization"
+}

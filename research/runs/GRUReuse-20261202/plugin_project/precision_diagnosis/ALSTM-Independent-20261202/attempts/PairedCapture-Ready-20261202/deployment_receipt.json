@@ -1,0 +1,21 @@
+{
+  "time": "2026-12-02T16:35:12.434681+08:00",
+  "authorized_upload_count": 3,
+  "uploaded_count": 3,
+  "total_bytes": 8657,
+  "identity_verification": "PASS deployment_verified.log",
+  "target": "/workspace/alstm_paired_capture_20261202",
+  "transport": "scp -O via existing openlibing-DevEnv-446572 alias; default SCP failed before file created",
+  "guard": {
+    "current_sha": "afb11c083f4daa4fd1844003d3ef3fa99241ea7b7d6f9bc999e359be1208f1d6",
+    "diff": "only --model choices adds XGBoost; FIFO/exclusive/exit code unchanged",
+    "modified_by_ALSTM": false
+  },
+  "physical": "0000:91:00.0",
+  "last_prelaunch_inventory": "healthOK pids[] active=null queue[]",
+  "NPU_execute_owner": "official Numerical through frozen Primary; GO delivered once",
+  "A100": "paste script provided to user, no execution receipt yet",
+  "updates": 0,
+  "core_compile": 0,
+  "qrun": 0
+}

@@ -1,0 +1,33 @@
+{
+  "plugin": "model-train-precision-diagnose@1.0.0",
+  "bridge": "actual genericCodex collaboration agents loading installed unchanged official roles; prompt-constrained not native hooks",
+  "Primary": "/root",
+  "role_sha": {
+    "model-train-precision-reviewer-agent.md": "56e6e579d1a64f0657a04057a1a74d4e9308838cbd6c8a99d5b07573b311f15c",
+    "model-train-precision-numerical-mismatch-agent.md": "2813e0eeeb23f8ff1c54eaa0f2048f15e392d6a07b40b4f24fccc6de293e6d60",
+    "model-train-precision-scope-reducer-agent.md": "78f75d368980c12f5275a7d7a14e4a78daa039971c059d50b806df38b59da45c",
+    "model-train-precision-nonfinite-agent.md": "2fd30a0d2ad909b6bba8fd80289745a2ceeec88d7a3c9c05d96ca2986a67a2b0",
+    "model-train-precision-determinism-agent.md": "9d0a692d80bf70af34ae1d85fc42e0c95ce0115d849038ee0273e342b7fd7a86"
+  },
+  "dispatch": [
+    {
+      "stage": "ScopeReducer",
+      "task": "/root/official_scope",
+      "receipt": "scope_receipt.json",
+      "state": "complete_offline_assessment"
+    },
+    {
+      "stage": "Numerical",
+      "task": "/root/official_numerical",
+      "route": "E01scoped",
+      "state": "complete_offline",
+      "receipt": "numerical_role_receipt.json"
+    },
+    {
+      "stage": "Reviewer",
+      "state": "complete_independent",
+      "task": "/root/official_reviewer",
+      "receipt": "reviewer_receipt.json"
+    }
+  ]
+}

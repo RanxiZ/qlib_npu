@@ -1,0 +1,21 @@
+{
+  "published": [
+    "ALSTM-Truncation-rule-e62ed08cc9ea"
+  ],
+  "received": [
+    "GRU-GSPEC16-phase2-freeze-20261127",
+    "GRU-phase2-resource-policy-20261127",
+    "GRU-truncation-rescore-20261127",
+    "TCN-PHASE1-fullnative-preflight-20261127",
+    "TCN-TRUNCATION-stage1-20261127",
+    "TF-TRUNCATION-layout-20261127",
+    "TF-TSPEC16-r3math-close-20261127"
+  ],
+  "received_peer_receipts": [
+    "ALSTM-Truncation-rule-e62ed08cc9ea__Transformer.json",
+    "ALSTM-Truncation-rule-e62ed08cc9ea__GRU.json"
+  ],
+  "reused": "Decimal ROUND_DOWN统一规则、双侧日志可能区间复核",
+  "avoided": "ICIR旧缺口修复、模型重跑、浮点格式化代替原值、业务成绩拼接",
+  "pending": "新事件无对方真实回执时仅已发布待接收"
+}

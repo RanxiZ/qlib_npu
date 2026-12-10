@@ -1,0 +1,13 @@
+{
+  "z30084427/alstm_phase2/runs/MSPEC-07/run.py": "ccc16781666aedac865de1986d81a6065b23653ced7fc44396af086e915ae45d",
+  "z30084427/alstm_phase2/runs/MSPEC-07/first_layer.py": "not stored here; frozen first_layer guard36de0397a4bcc0c418626f508eb05af73776164066e5760bd7a27a4ab22748fe",
+  "z30084427/alstm_phase2/runs/MSPEC-07/launch.sh": "ba5b413e8a5efa21aefc665b8974325d3c3041b24a074f68f8f754d5683c4854",
+  "config_sha": "5d3cace4c247e74e5bca0c10f18effba0b5472cad6cca0effb36145badc6c601",
+  "model_sha": "24a7f59fbe7c97e006b06bc9fc3628c3197c30abc2073fdbf076d0435680c897",
+  "npu_rnn_sha": "c7ea94b3293ea04b390befa15f86eac1ee13ad0f381879ba021a63c59f4610eb",
+  "local_git_HEAD": "NOT_A_GIT_REPOSITORY",
+  "recorded_upstream_commit": "1902eb308103d27426fe475b7464ec0e86d1813a; historical source provenance, not current runtime HEAD",
+  "MSPEC07_recorder": "d30f002d168c499494bbe4732576049c",
+  "A0_recorder": "6a6385578a6b46b69c3ddfed80dcbd58",
+  "latest_recorder": "c9197dfcb75e4b2e85d77e5a76ece955"
+}

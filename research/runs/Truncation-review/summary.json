@@ -1,0 +1,451 @@
+{
+  "rule": "Decimal ROUND_DOWN truncation; sign and integer match; no rounding",
+  "records_rescored": 36,
+  "independent_training_records": 28,
+  "new_training": 0,
+  "new_predictions": 0,
+  "new_backtests": 0,
+  "main_base": "MSPEC-07",
+  "main_counts": {
+    "signal": [
+      4,
+      2,
+      0,
+      0,
+      0
+    ],
+    "model_backtest": [
+      4,
+      1,
+      0,
+      0,
+      0
+    ],
+    "benchmark_derived": [
+      5,
+      5,
+      5,
+      5,
+      5
+    ],
+    "trade": [
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    "model": [
+      8,
+      3,
+      0,
+      0,
+      0
+    ],
+    "all": [
+      16,
+      11,
+      8,
+      8,
+      8
+    ]
+  },
+  "phase1_complete": false,
+  "train_mse_confirmed_counts": {
+    "4": {
+      "PASS": 13,
+      "FAIL": 0,
+      "UNKNOWN": 0
+    },
+    "5": {
+      "PASS": 8,
+      "FAIL": 3,
+      "UNKNOWN": 2
+    },
+    "6": {
+      "PASS": 0,
+      "FAIL": 6,
+      "UNKNOWN": 7
+    },
+    "7": {
+      "PASS": 0,
+      "FAIL": 0,
+      "UNKNOWN": 13
+    },
+    "8": {
+      "PASS": 0,
+      "FAIL": 0,
+      "UNKNOWN": 13
+    }
+  },
+  "valid_mse_confirmed_counts": {
+    "4": {
+      "PASS": 12,
+      "FAIL": 1,
+      "UNKNOWN": 0
+    },
+    "5": {
+      "PASS": 9,
+      "FAIL": 4,
+      "UNKNOWN": 0
+    },
+    "6": {
+      "PASS": 0,
+      "FAIL": 6,
+      "UNKNOWN": 7
+    },
+    "7": {
+      "PASS": 0,
+      "FAIL": 0,
+      "UNKNOWN": 13
+    },
+    "8": {
+      "PASS": 0,
+      "FAIL": 0,
+      "UNKNOWN": 13
+    }
+  },
+  "epochs": 13,
+  "best_epoch": 2,
+  "remaining_phase1": [
+    "epoch12 validation MSE truncates 1.0401 vs A0 1.0402"
+  ],
+  "validation_witness": {
+    "epoch": 12,
+    "candidate_log": "1.040191",
+    "reference_log": "1.040233",
+    "candidate_possible": [
+      "1.0401905",
+      "1.0401915"
+    ],
+    "reference_possible": [
+      "1.0402325",
+      "1.0402335"
+    ],
+    "reference_target_four": "[1.0402, 1.0403)",
+    "candidate_point_distance_to_target": "0.000009"
+  },
+  "signals": {
+    "IC": {
+      "raw": "0.04180972834529634",
+      "reference": "0.04180606584538365",
+      "status": "VALID",
+      "signed": "0.00000366249991269",
+      "absolute": "0.00000366249991269",
+      "relative": "0.00008760690198009684572976435844",
+      "passes": {
+        "4": true,
+        "5": true,
+        "6": false,
+        "7": false,
+        "8": false
+      },
+      "targets": {
+        "4": {
+          "lower": "0.0418",
+          "upper": "0.0419",
+          "lower_closed": true,
+          "upper_closed": false,
+          "negative": false,
+          "token": "0.0418",
+          "distance": "0",
+          "sign_match": true,
+          "at_excluded_boundary": false,
+          "margin": "0.00000972834529634"
+        },
+        "5": {
+          "lower": "0.04180",
+          "upper": "0.04181",
+          "lower_closed": true,
+          "upper_closed": false,
+          "negative": false,
+          "token": "0.04180",
+          "distance": "0",
+          "sign_match": true,
+          "at_excluded_boundary": false,
+          "margin": "2.7165470366E-7"
+        },
+        "6": {
+          "lower": "0.041806",
+          "upper": "0.041807",
+          "lower_closed": true,
+          "upper_closed": false,
+          "negative": false,
+          "token": "0.041806",
+          "distance": "0.00000272834529634",
+          "sign_match": true,
+          "at_excluded_boundary": false,
+          "margin": null
+        },
+        "7": {
+          "lower": "0.0418060",
+          "upper": "0.0418061",
+          "lower_closed": true,
+          "upper_closed": false,
+          "negative": false,
+          "token": "0.0418060",
+          "distance": "0.00000362834529634",
+          "sign_match": true,
+          "at_excluded_boundary": false,
+          "margin": null
+        },
+        "8": {
+          "lower": "0.04180606",
+          "upper": "0.04180607",
+          "lower_closed": true,
+          "upper_closed": false,
+          "negative": false,
+          "token": "0.04180606",
+          "distance": "0.00000365834529634",
+          "sign_match": true,
+          "at_excluded_boundary": false,
+          "margin": null
+        }
+      }
+    },
+    "ICIR": {
+      "raw": "0.32277822281099633",
+      "reference": "0.3227357231726083",
+      "status": "VALID",
+      "signed": "0.00004249963838803",
+      "absolute": "0.00004249963838803",
+      "relative": "0.0001316855722392403931103019620",
+      "passes": {
+        "4": true,
+        "5": false,
+        "6": false,
+        "7": false,
+        "8": false
+      },
+      "targets": {
+        "4": {
+          "lower": "0.3227",
+          "upper": "0.3228",
+          "lower_closed": true,
+          "upper_closed": false,
+          "negative": false,
+          "token": "0.3227",
+          "distance": "0",
+          "sign_match": true,
+          "at_excluded_boundary": false,
+          "margin": "0.00002177718900367"
+        },
+        "5": {
+          "lower": "0.32273",
+          "upper": "0.32274",
+          "lower_closed": true,
+          "upper_closed": false,
+          "negative": false,
+          "token": "0.32273",
+          "distance": "0.00003822281099633",
+          "sign_match": true,
+          "at_excluded_boundary": false,
+          "margin": null
+        },
+        "6": {
+          "lower": "0.322735",
+          "upper": "0.322736",
+          "lower_closed": true,
+          "upper_closed": false,
+          "negative": false,
+          "token": "0.322735",
+          "distance": "0.00004222281099633",
+          "sign_match": true,
+          "at_excluded_boundary": false,
+          "margin": null
+        },
+        "7": {
+          "lower": "0.3227357",
+          "upper": "0.3227358",
+          "lower_closed": true,
+          "upper_closed": false,
+          "negative": false,
+          "token": "0.3227357",
+          "distance": "0.00004242281099633",
+          "sign_match": true,
+          "at_excluded_boundary": false,
+          "margin": null
+        },
+        "8": {
+          "lower": "0.32273572",
+          "upper": "0.32273573",
+          "lower_closed": true,
+          "upper_closed": false,
+          "negative": false,
+          "token": "0.32273572",
+          "distance": "0.00004249281099633",
+          "sign_match": true,
+          "at_excluded_boundary": false,
+          "margin": null
+        }
+      }
+    },
+    "Rank IC": {
+      "raw": "0.05109445018442835",
+      "reference": "0.05109123076346863",
+      "status": "VALID",
+      "signed": "0.00000321942095972",
+      "absolute": "0.00000321942095972",
+      "relative": "0.00006301318076725522575364311905",
+      "passes": {
+        "4": true,
+        "5": true,
+        "6": false,
+        "7": false,
+        "8": false
+      },
+      "targets": {
+        "4": {
+          "lower": "0.0510",
+          "upper": "0.0511",
+          "lower_closed": true,
+          "upper_closed": false,
+          "negative": false,
+          "token": "0.0510",
+          "distance": "0",
+          "sign_match": true,
+          "at_excluded_boundary": false,
+          "margin": "0.00000554981557165"
+        },
+        "5": {
+          "lower": "0.05109",
+          "upper": "0.05110",
+          "lower_closed": true,
+          "upper_closed": false,
+          "negative": false,
+          "token": "0.05109",
+          "distance": "0",
+          "sign_match": true,
+          "at_excluded_boundary": false,
+          "margin": "0.00000445018442835"
+        },
+        "6": {
+          "lower": "0.051091",
+          "upper": "0.051092",
+          "lower_closed": true,
+          "upper_closed": false,
+          "negative": false,
+          "token": "0.051091",
+          "distance": "0.00000245018442835",
+          "sign_match": true,
+          "at_excluded_boundary": false,
+          "margin": null
+        },
+        "7": {
+          "lower": "0.0510912",
+          "upper": "0.0510913",
+          "lower_closed": true,
+          "upper_closed": false,
+          "negative": false,
+          "token": "0.0510912",
+          "distance": "0.00000315018442835",
+          "sign_match": true,
+          "at_excluded_boundary": false,
+          "margin": null
+        },
+        "8": {
+          "lower": "0.05109123",
+          "upper": "0.05109124",
+          "lower_closed": true,
+          "upper_closed": false,
+          "negative": false,
+          "token": "0.05109123",
+          "distance": "0.00000321018442835",
+          "sign_match": true,
+          "at_excluded_boundary": false,
+          "margin": null
+        }
+      }
+    },
+    "Rank ICIR": {
+      "raw": "0.4171484176835352",
+      "reference": "0.4171107223356375",
+      "status": "VALID",
+      "signed": "0.0000376953478977",
+      "absolute": "0.0000376953478977",
+      "relative": "0.00009037252192085245095615136331",
+      "passes": {
+        "4": true,
+        "5": false,
+        "6": false,
+        "7": false,
+        "8": false
+      },
+      "targets": {
+        "4": {
+          "lower": "0.4171",
+          "upper": "0.4172",
+          "lower_closed": true,
+          "upper_closed": false,
+          "negative": false,
+          "token": "0.4171",
+          "distance": "0",
+          "sign_match": true,
+          "at_excluded_boundary": false,
+          "margin": "0.0000484176835352"
+        },
+        "5": {
+          "lower": "0.41711",
+          "upper": "0.41712",
+          "lower_closed": true,
+          "upper_closed": false,
+          "negative": false,
+          "token": "0.41711",
+          "distance": "0.0000284176835352",
+          "sign_match": true,
+          "at_excluded_boundary": false,
+          "margin": null
+        },
+        "6": {
+          "lower": "0.417110",
+          "upper": "0.417111",
+          "lower_closed": true,
+          "upper_closed": false,
+          "negative": false,
+          "token": "0.417110",
+          "distance": "0.0000374176835352",
+          "sign_match": true,
+          "at_excluded_boundary": false,
+          "margin": null
+        },
+        "7": {
+          "lower": "0.4171107",
+          "upper": "0.4171108",
+          "lower_closed": true,
+          "upper_closed": false,
+          "negative": false,
+          "token": "0.4171107",
+          "distance": "0.0000376176835352",
+          "sign_match": true,
+          "at_excluded_boundary": false,
+          "margin": null
+        },
+        "8": {
+          "lower": "0.41711072",
+          "upper": "0.41711073",
+          "lower_closed": true,
+          "upper_closed": false,
+          "negative": false,
+          "token": "0.41711072",
+          "distance": "0.0000376876835352",
+          "sign_match": true,
+          "at_excluded_boundary": false,
+          "margin": null
+        }
+      }
+    }
+  },
+  "trajectory_best": "MSPEC-16: train/valid 13/13 each at four; signal2/4; 441.70sec, no promotion",
+  "signal_best": "MSPEC-07: 4/2/0/0/0; preserve other 4/4 candidates",
+  "business_best": "MSPEC07/09/17 etc tied16/11/8/8/8, no combined score; fixed ISPEC-C has9/22 at six but is not independent training",
+  "model_four_failures": [
+    "1day.excess_return_with_cost.information_ratio",
+    "1day.excess_return_without_cost.max_drawdown",
+    "1day.excess_return_with_cost.max_drawdown",
+    "1day.excess_return_with_cost.annualized_return",
+    "1day.excess_return_without_cost.annualized_return",
+    "1day.excess_return_without_cost.information_ratio"
+  ],
+  "formal_full_six_remaining": 14,
+  "next_action": "停止ICIR四位专用修复；保留07主底座、16轨迹对照。只研究能改善完整有效训练轨迹且保护四项信号的实质不同低成本机制，无新候选或运行授权。"
+}

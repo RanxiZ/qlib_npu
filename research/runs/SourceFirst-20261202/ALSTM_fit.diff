@@ -1,0 +1,10 @@
+--- official
+
++++ frozen_NPU
+
+@@ -49,3 +49,3 @@
+
+     torch.save(best_param, save_path)
+     if self.use_gpu:
+-        torch.cuda.empty_cache()
++        empty_torch_cache(self.device)

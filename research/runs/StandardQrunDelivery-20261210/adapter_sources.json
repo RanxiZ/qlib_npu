@@ -1,0 +1,18 @@
+{
+  "qlib/contrib/model/alstm_mspec07.py": {
+    "sha256": "eb0c3ca6b6ddc1e56d8f36dd1d5ea86a2c6861c007c9977e29adbc7a3b6a6dc5",
+    "bytes": 1337
+  },
+  "qlib/contrib/model/alstm_mspec07_projection.py": {
+    "sha256": "36de0397a4bcc0c418626f508eb05af73776164066e5760bd7a27a4ab22748fe",
+    "bytes": 1177
+  },
+  "examples/benchmarks/ALSTM/workflow_config_alstm_Alpha158.yaml": {
+    "sha256": "ed91e2421e49e2575a59c0d30b10f815aab98ce0d6b1a73b725a9579d4edf1fc",
+    "bytes": 2244
+  },
+  "tools/delivery_validation/check_mspec07_adapter.py": {
+    "sha256": "382e28bfb64c65c2597840d5d574687a6bd746e6d959417c68f88f1e27d7e1bf",
+    "bytes": 3567
+  }
+}

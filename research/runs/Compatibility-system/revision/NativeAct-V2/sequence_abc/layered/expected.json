@@ -1,0 +1,231 @@
+{
+  "shape": [
+    800,
+    20,
+    64
+  ],
+  "zero_h0": true,
+  "gates": "r=z=0.5; use n-only stimulus and measured same-dispatch bias-only anchors.",
+  "value_format": "exact rational affine n logits; compare native output using measured anchors",
+  "rows": [
+    {
+      "row": 0,
+      "kind": "halfway",
+      "side": "x",
+      "sign": 1,
+      "lower_magnitude_retained_lsb": 0,
+      "k": 0,
+      "x_bits": 1065357312,
+      "w_bits": 1040187392,
+      "logits": {
+        "RNA": "1025/8192",
+        "RNE": "1/8",
+        "RTZ": "1/8",
+        "full_fp32": "2049/16384"
+      }
+    },
+    {
+      "row": 1,
+      "kind": "halfway",
+      "side": "x",
+      "sign": 1,
+      "lower_magnitude_retained_lsb": 1,
+      "k": 0,
+      "x_bits": 1065365504,
+      "w_bits": 1040187392,
+      "logits": {
+        "RNA": "513/4096",
+        "RNE": "513/4096",
+        "RTZ": "1025/8192",
+        "full_fp32": "2051/16384"
+      }
+    },
+    {
+      "row": 2,
+      "kind": "halfway",
+      "side": "x",
+      "sign": -1,
+      "lower_magnitude_retained_lsb": 0,
+      "k": 0,
+      "x_bits": 3212840960,
+      "w_bits": 1040187392,
+      "logits": {
+        "RNA": "-1025/8192",
+        "RNE": "-1/8",
+        "RTZ": "-1/8",
+        "full_fp32": "-2049/16384"
+      }
+    },
+    {
+      "row": 3,
+      "kind": "halfway",
+      "side": "x",
+      "sign": -1,
+      "lower_magnitude_retained_lsb": 1,
+      "k": 0,
+      "x_bits": 3212849152,
+      "w_bits": 1040187392,
+      "logits": {
+        "RNA": "-513/4096",
+        "RNE": "-513/4096",
+        "RTZ": "-1025/8192",
+        "full_fp32": "-2051/16384"
+      }
+    },
+    {
+      "row": 4,
+      "kind": "halfway",
+      "side": "w",
+      "sign": 1,
+      "lower_magnitude_retained_lsb": 0,
+      "k": 0,
+      "x_bits": 1040187392,
+      "w_bits": 1065357312,
+      "logits": {
+        "RNA": "1025/8192",
+        "RNE": "1/8",
+        "RTZ": "1/8",
+        "full_fp32": "2049/16384"
+      }
+    },
+    {
+      "row": 5,
+      "kind": "halfway",
+      "side": "w",
+      "sign": 1,
+      "lower_magnitude_retained_lsb": 1,
+      "k": 0,
+      "x_bits": 1040187392,
+      "w_bits": 1065365504,
+      "logits": {
+        "RNA": "513/4096",
+        "RNE": "513/4096",
+        "RTZ": "1025/8192",
+        "full_fp32": "2051/16384"
+      }
+    },
+    {
+      "row": 6,
+      "kind": "halfway",
+      "side": "w",
+      "sign": -1,
+      "lower_magnitude_retained_lsb": 0,
+      "k": 0,
+      "x_bits": 1040187392,
+      "w_bits": 3212840960,
+      "logits": {
+        "RNA": "-1025/8192",
+        "RNE": "-1/8",
+        "RTZ": "-1/8",
+        "full_fp32": "-2049/16384"
+      }
+    },
+    {
+      "row": 7,
+      "kind": "halfway",
+      "side": "w",
+      "sign": -1,
+      "lower_magnitude_retained_lsb": 1,
+      "k": 0,
+      "x_bits": 1040187392,
+      "w_bits": 3212849152,
+      "logits": {
+        "RNA": "-513/4096",
+        "RNE": "-513/4096",
+        "RTZ": "-1025/8192",
+        "full_fp32": "-2051/16384"
+      }
+    },
+    {
+      "row": 8,
+      "kind": "dot_group",
+      "k": [
+        0,
+        1,
+        2
+      ],
+      "x_bits": [
+        1065353216,
+        964689920,
+        3212836864
+      ],
+      "w_bits": [
+        1065353216,
+        964689920,
+        1065353216
+      ],
+      "logits": {
+        "serial_fp32": "0",
+        "exact_then_fp32": "1/16777216"
+      }
+    },
+    {
+      "row": 9,
+      "kind": "dot_group",
+      "k": [
+        0,
+        4,
+        8
+      ],
+      "x_bits": [
+        1065353216,
+        964689920,
+        3212836864
+      ],
+      "w_bits": [
+        1065353216,
+        964689920,
+        1065353216
+      ],
+      "logits": {
+        "serial_fp32": "0",
+        "exact_then_fp32": "1/16777216"
+      }
+    },
+    {
+      "row": 10,
+      "kind": "dot_group",
+      "k": [
+        0,
+        15,
+        16
+      ],
+      "x_bits": [
+        1065353216,
+        964689920,
+        3212836864
+      ],
+      "w_bits": [
+        1065353216,
+        964689920,
+        1065353216
+      ],
+      "logits": {
+        "serial_fp32": "0",
+        "exact_then_fp32": "1/16777216"
+      }
+    },
+    {
+      "row": 11,
+      "kind": "projection_writeback_before_bias",
+      "k": [
+        0,
+        1
+      ],
+      "x_bits": [
+        1065353216,
+        964689920
+      ],
+      "w_bits": [
+        1065353216,
+        964689920
+      ],
+      "bias_ih_bits": 3212836864,
+      "logits": {
+        "fp32_projection_then_bias": "0",
+        "sum_retained_through_bias": "1/16777216"
+      }
+    }
+  ],
+  "matrix_bits_sha256": "2143e43314e6b727859addf46d9f4da621d0acaf5e0af570136d5518fbb21b70"
+}

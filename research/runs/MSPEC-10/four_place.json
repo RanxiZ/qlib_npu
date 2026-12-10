@@ -1,0 +1,358 @@
+{
+  "07": {
+    "1day.excess_return_without_cost.std": {
+      "raw": "0.004065165231387343",
+      "reference": "0.004052842041045352",
+      "target": "0.0041",
+      "passed": true,
+      "distance": "0",
+      "headroom": "0.000015165231387343"
+    },
+    "1day.excess_return_with_cost.std": {
+      "raw": "0.00406477930899767",
+      "reference": "0.00405235967719563",
+      "target": "0.0041",
+      "passed": true,
+      "distance": "0",
+      "headroom": "0.00001477930899767"
+    },
+    "1day.ffr": {
+      "raw": "1.0",
+      "reference": "1.0",
+      "target": "1.0000",
+      "passed": true,
+      "distance": "0",
+      "headroom": "0.00005"
+    },
+    "1day.pos": {
+      "raw": "0.0",
+      "reference": "0.0",
+      "target": "0.0000",
+      "passed": true,
+      "distance": "0",
+      "headroom": "0.00005"
+    },
+    "1day.excess_return_with_cost.information_ratio": {
+      "raw": "0.5976614833248558",
+      "reference": "0.6113864404021587",
+      "target": "0.6114",
+      "passed": false,
+      "distance": "0.0136885166751442",
+      "headroom": null
+    },
+    "1day.excess_return_without_cost.max_drawdown": {
+      "raw": "-0.06233098574987889",
+      "reference": "-0.062419967634753715",
+      "target": "-0.0624",
+      "passed": false,
+      "distance": "0.00001901425012111",
+      "headroom": null
+    },
+    "Rank IC": {
+      "raw": "0.05109445018442835",
+      "reference": "0.05109123076346863",
+      "target": "0.0511",
+      "passed": true,
+      "distance": "0",
+      "headroom": "0.00004445018442835"
+    },
+    "1day.excess_return_without_cost.mean": {
+      "raw": "0.00033474339164718054",
+      "reference": "0.0003379922442083021",
+      "target": "0.0003",
+      "passed": true,
+      "distance": "0",
+      "headroom": "0.00001525660835281946"
+    },
+    "1day.excess_return_with_cost.max_drawdown": {
+      "raw": "-0.08506257302913593",
+      "reference": "-0.08369247274485625",
+      "target": "-0.0837",
+      "passed": false,
+      "distance": "0.00131257302913593",
+      "headroom": null
+    },
+    "1day.excess_return_with_cost.mean": {
+      "raw": "0.0001574721514482507",
+      "reference": "0.00016059621642260875",
+      "target": "0.0002",
+      "passed": true,
+      "distance": "0",
+      "headroom": "0.0000074721514482507"
+    },
+    "1day.excess_return_with_cost.annualized_return": {
+      "raw": "0.03747837204468366",
+      "reference": "0.03822189950858088",
+      "target": "0.0382",
+      "passed": false,
+      "distance": "0.00067162795531634",
+      "headroom": null
+    },
+    "1day.pa": {
+      "raw": "0.0",
+      "reference": "0.0",
+      "target": "0.0000",
+      "passed": true,
+      "distance": "0",
+      "headroom": "0.00005"
+    },
+    "ICIR": {
+      "raw": "0.32277822281099633",
+      "reference": "0.3227357231726083",
+      "target": "0.3227",
+      "passed": false,
+      "distance": "0.00002822281099633",
+      "headroom": null
+    },
+    "Rank ICIR": {
+      "raw": "0.4171484176835352",
+      "reference": "0.4171107223356375",
+      "target": "0.4171",
+      "passed": true,
+      "distance": "0",
+      "headroom": "0.0000015823164648"
+    },
+    "1day.excess_return_without_cost.annualized_return": {
+      "raw": "0.07966892721202896",
+      "reference": "0.08044215412157589",
+      "target": "0.0804",
+      "passed": false,
+      "distance": "0.00068107278797104",
+      "headroom": null
+    },
+    "1day.excess_return_without_cost.information_ratio": {
+      "raw": "1.2703467714304804",
+      "reference": "1.2865762668291245",
+      "target": "1.2866",
+      "passed": false,
+      "distance": "0.0162032285695196",
+      "headroom": null
+    },
+    "IC": {
+      "raw": "0.04180972834529634",
+      "reference": "0.04180606584538365",
+      "target": "0.0418",
+      "passed": true,
+      "distance": "0",
+      "headroom": "0.00004027165470366"
+    },
+    "1day.benchmark.mean": {
+      "raw": "0.000477148947538808",
+      "reference": "0.000477148947538808",
+      "target": "0.0005",
+      "passed": true,
+      "distance": "0",
+      "headroom": "0.000027148947538808"
+    },
+    "1day.benchmark.std": {
+      "raw": "0.012295153923332691",
+      "reference": "0.012295153923332691",
+      "target": "0.0123",
+      "passed": true,
+      "distance": "0",
+      "headroom": "0.000045153923332691"
+    },
+    "1day.benchmark.annualized_return": {
+      "raw": "0.11356145143508911",
+      "reference": "0.11356145143508911",
+      "target": "0.1136",
+      "passed": true,
+      "distance": "0",
+      "headroom": "0.00001145143508911"
+    },
+    "1day.benchmark.information_ratio": {
+      "raw": "0.598698930195947",
+      "reference": "0.598698930195947",
+      "target": "0.5987",
+      "passed": true,
+      "distance": "0",
+      "headroom": "0.000048930195947"
+    },
+    "1day.benchmark.max_drawdown": {
+      "raw": "-0.37047892808914185",
+      "reference": "-0.37047892808914185",
+      "target": "-0.3705",
+      "passed": true,
+      "distance": "0",
+      "headroom": "0.00002892808914185"
+    }
+  },
+  "09": {
+    "1day.excess_return_without_cost.std": {
+      "raw": "0.004072277070621572",
+      "reference": "0.004052842041045352",
+      "target": "0.0041",
+      "passed": true,
+      "distance": "0",
+      "headroom": "0.000022277070621572"
+    },
+    "1day.excess_return_with_cost.std": {
+      "raw": "0.0040719611521740345",
+      "reference": "0.00405235967719563",
+      "target": "0.0041",
+      "passed": true,
+      "distance": "0",
+      "headroom": "0.0000219611521740345"
+    },
+    "1day.ffr": {
+      "raw": "1.0",
+      "reference": "1.0",
+      "target": "1.0000",
+      "passed": true,
+      "distance": "0",
+      "headroom": "0.00005"
+    },
+    "1day.pos": {
+      "raw": "0.0",
+      "reference": "0.0",
+      "target": "0.0000",
+      "passed": true,
+      "distance": "0",
+      "headroom": "0.00005"
+    },
+    "1day.excess_return_with_cost.information_ratio": {
+      "raw": "0.6100658648440597",
+      "reference": "0.6113864404021587",
+      "target": "0.6114",
+      "passed": false,
+      "distance": "0.0012841351559403",
+      "headroom": null
+    },
+    "1day.excess_return_without_cost.max_drawdown": {
+      "raw": "-0.06233098574987889",
+      "reference": "-0.062419967634753715",
+      "target": "-0.0624",
+      "passed": false,
+      "distance": "0.00001901425012111",
+      "headroom": null
+    },
+    "Rank IC": {
+      "raw": "0.05109628759525362",
+      "reference": "0.05109123076346863",
+      "target": "0.0511",
+      "passed": true,
+      "distance": "0",
+      "headroom": "0.00004628759525362"
+    },
+    "1day.excess_return_without_cost.mean": {
+      "raw": "0.00033833658472406366",
+      "reference": "0.0003379922442083021",
+      "target": "0.0003",
+      "passed": true,
+      "distance": "0",
+      "headroom": "0.00001166341527593634"
+    },
+    "1day.excess_return_with_cost.max_drawdown": {
+      "raw": "-0.081519532500624",
+      "reference": "-0.08369247274485625",
+      "target": "-0.0837",
+      "passed": false,
+      "distance": "0.002130467499376",
+      "headroom": null
+    },
+    "1day.excess_return_with_cost.mean": {
+      "raw": "0.00016102446800557685",
+      "reference": "0.00016059621642260875",
+      "target": "0.0002",
+      "passed": true,
+      "distance": "0",
+      "headroom": "0.00001102446800557685"
+    },
+    "1day.excess_return_with_cost.annualized_return": {
+      "raw": "0.03832382338532729",
+      "reference": "0.03822189950858088",
+      "target": "0.0382",
+      "passed": false,
+      "distance": "0.00007382338532729",
+      "headroom": null
+    },
+    "1day.pa": {
+      "raw": "0.0",
+      "reference": "0.0",
+      "target": "0.0000",
+      "passed": true,
+      "distance": "0",
+      "headroom": "0.00005"
+    },
+    "ICIR": {
+      "raw": "0.3227817275153155",
+      "reference": "0.3227357231726083",
+      "target": "0.3227",
+      "passed": false,
+      "distance": "0.0000317275153155",
+      "headroom": null
+    },
+    "Rank ICIR": {
+      "raw": "0.4171757702422737",
+      "reference": "0.4171107223356375",
+      "target": "0.4171",
+      "passed": false,
+      "distance": "0.0000257702422737",
+      "headroom": null
+    },
+    "1day.excess_return_without_cost.annualized_return": {
+      "raw": "0.08052410716432715",
+      "reference": "0.08044215412157589",
+      "target": "0.0804",
+      "passed": false,
+      "distance": "0.00007410716432715",
+      "headroom": null
+    },
+    "1day.excess_return_without_cost.information_ratio": {
+      "raw": "1.281740539615676",
+      "reference": "1.2865762668291245",
+      "target": "1.2866",
+      "passed": false,
+      "distance": "0.004809460384324",
+      "headroom": null
+    },
+    "IC": {
+      "raw": "0.041810786731013946",
+      "reference": "0.04180606584538365",
+      "target": "0.0418",
+      "passed": true,
+      "distance": "0",
+      "headroom": "0.000039213268986054"
+    },
+    "1day.benchmark.mean": {
+      "raw": "0.000477148947538808",
+      "reference": "0.000477148947538808",
+      "target": "0.0005",
+      "passed": true,
+      "distance": "0",
+      "headroom": "0.000027148947538808"
+    },
+    "1day.benchmark.std": {
+      "raw": "0.012295153923332691",
+      "reference": "0.012295153923332691",
+      "target": "0.0123",
+      "passed": true,
+      "distance": "0",
+      "headroom": "0.000045153923332691"
+    },
+    "1day.benchmark.annualized_return": {
+      "raw": "0.11356145143508911",
+      "reference": "0.11356145143508911",
+      "target": "0.1136",
+      "passed": true,
+      "distance": "0",
+      "headroom": "0.00001145143508911"
+    },
+    "1day.benchmark.information_ratio": {
+      "raw": "0.598698930195947",
+      "reference": "0.598698930195947",
+      "target": "0.5987",
+      "passed": true,
+      "distance": "0",
+      "headroom": "0.000048930195947"
+    },
+    "1day.benchmark.max_drawdown": {
+      "raw": "-0.37047892808914185",
+      "reference": "-0.37047892808914185",
+      "target": "-0.3705",
+      "passed": true,
+      "distance": "0",
+      "headroom": "0.00002892808914185"
+    }
+  }
+}

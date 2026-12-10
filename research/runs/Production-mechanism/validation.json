@@ -1,0 +1,9 @@
+{
+  "shell_syntax": "bash -n PASS",
+  "python_syntax": "compile PASS",
+  "A100_execution": "not executed by agent; manual native receipt required",
+  "script_lines": 50,
+  "NPU_probe_exit": 0,
+  "formal_reference_unchanged": true,
+  "full_tensor_exchange": false
+}

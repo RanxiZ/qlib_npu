@@ -1,0 +1,100 @@
+{
+  "status": "UNKNOWN_DISPATCH_OR_CARRIER",
+  "counts": {
+    "fp32": {
+      "ih": 8,
+      "hh": 8
+    },
+    "rne": {
+      "ih": 16,
+      "hh": 16
+    },
+    "rna": {
+      "ih": 20,
+      "hh": 20
+    }
+  },
+  "time_rows": [
+    {
+      "coordinate": [
+        148,
+        1
+      ],
+      "kind": "time",
+      "terms_hh": [
+        1.0,
+        2.9802322387695312e-08,
+        -1.0
+      ],
+      "observed_hh": 0.0,
+      "observed_ih": 0.0,
+      "observed_db_hh": -524287.0,
+      "observed_db_ih": -1048574.0,
+      "exact_hh": 2.9802322387695312e-08,
+      "exact_ih": 5.960464477539063e-08,
+      "chronological_hh": 0.0,
+      "reverse_hh": 0.0
+    },
+    {
+      "coordinate": [
+        149,
+        1
+      ],
+      "kind": "time",
+      "terms_hh": [
+        1.0,
+        -1.0,
+        2.9802322387695312e-08
+      ],
+      "observed_hh": 0.0,
+      "observed_ih": 5.960464477539063e-08,
+      "observed_db_hh": -62.984375,
+      "observed_db_ih": -125.96875,
+      "exact_hh": 2.9802322387695312e-08,
+      "exact_ih": 5.960464477539063e-08,
+      "chronological_hh": 2.9802322387695312e-08,
+      "reverse_hh": 0.0
+    },
+    {
+      "coordinate": [
+        150,
+        1
+      ],
+      "kind": "time",
+      "terms_hh": [
+        2.9802322387695312e-08,
+        1.0,
+        -1.0
+      ],
+      "observed_hh": 2.9802322387695312e-08,
+      "observed_ih": 0.0,
+      "observed_db_hh": -524224.0,
+      "observed_db_ih": -1048448.0,
+      "exact_hh": 2.9802322387695312e-08,
+      "exact_ih": 5.960464477539063e-08,
+      "chronological_hh": 0.0,
+      "reverse_hh": 2.9802322387695312e-08
+    },
+    {
+      "coordinate": [
+        151,
+        1
+      ],
+      "kind": "time",
+      "terms_hh": [
+        1.0,
+        2.9802322387695312e-08,
+        -1.0
+      ],
+      "observed_hh": 0.0,
+      "observed_ih": 0.0,
+      "observed_db_hh": -131068.0,
+      "observed_db_ih": -262136.0,
+      "exact_hh": 2.9802322387695312e-08,
+      "exact_ih": 5.960464477539063e-08,
+      "chronological_hh": 0.0,
+      "reverse_hh": 0.0
+    }
+  ],
+  "limitations": "No full cuDNN internal G or GEMM partition reconstruction; no epoch0..2 update proof"
+}

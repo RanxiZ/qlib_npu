@@ -1,0 +1,39 @@
+{
+  "candidate": "ALSTM-FullCompatibility-V1-linked-L1-forward-and-dual-dW",
+  "status": "CPU_PASSED_DEVICE_NOT_AUTHORIZED_NOT_STARTED",
+  "device": "950PR physical0000:91:00.0",
+  "fifo": "/workspace/.model_device_queue/v1/run.py",
+  "task_seconds": 240,
+  "queue_wait": "separate",
+  "authorized_runs": 0,
+  "updates": "Two real candidate updates from shared initial state, preceded by one fixed-U backward on separate clone with zero optimizer updates",
+  "baseline_runs": 0,
+  "source": {
+    "pytorch_alstm_ts.py": "24a7f59fbe7c97e006b06bc9fc3628c3197c30abc2073fdbf076d0435680c897",
+    "run_fifo.sh": "69005f8f18b1d04a2bc9bbeaaaca0e561aa320f79a37309cc8735efabd93bdb1",
+    "mature_l1_dw.py": "43e8a386b6723d980d27625ac8f11d6ccc8ce2125a4dc9336ea5eed4215c2b6c",
+    "full_path.py": "534b577f485d57895e76e8c5e4c7174081624af089aebb3a27242c4e381b7275",
+    "l1_input_rna.py": "4e3878997386dce8daa31451c4c26cdd0fd5a284066be7139480bebc94d3b0e5",
+    "linked_layer.py": "7e78cb6c480ec2748a311c2d23092310a556338e3e6c25b5d9cfceb59d2d1521",
+    "first_layer.py": "36de0397a4bcc0c418626f508eb05af73776164066e5760bd7a27a4ab22748fe",
+    "cpu_check.py": "6c5cf53e0efb27ddcdce9c6844cbf52dd9204b7b34736c21e2a9529348764bf3",
+    "run_two.py": "d999b2c3796b966996090222553ca6d93ca84551161e12ef7a6fc37eb9dbc892"
+  },
+  "components": "Restored complete model organization; NativeActV2 both cells; original L0 input HF32; L1 RNA input forward; two L1 dW RNA operands; original dX/db, Attention/output, Loss,clip3,Adam,seed/loaders",
+  "scope": "Training only linked path. Original evaluation/validation/prediction retained for future qrun, not executed in two-update validation.",
+  "references": "FIFO110 archived baselines reused; A0 initial prediction -0.0039338618516922 and Loss1.0192515843997432; controlled native L1 Golden. Full cross-device vector error UNKNOWN.",
+  "checks": [
+    "Initial and two batch identities",
+    "FixedU correct returned roles and retained results across reverse calls",
+    "Both real dW vs independent numerical CPU conversion plus local mature FP32 MatMul",
+    "Full hidden sequences/prediction/Loss/15 gradients saved locally",
+    "Raw zero original-dW branch and unique replacement",
+    "Storage nonoverlap; clip/Adam1/2; CPU/NPU RNG",
+    "Audited elapsed seconds and FIFO task/wait/taint"
+  ],
+  "gate": "Any role/reference/storage/gradient failure stops; no hidden clone/sync repair. No whole native accumulation-tree emulation.",
+  "execution_preflight": "Verify deployed source, release library and queue hashes; actual imports/workdir/CPU dependencies before FIFO; check physical identity and lease. If shared queue hash changed, stop and review through normal maintenance.",
+  "transfer": "Only declared source files to new isolated HiDeVLab directory; artifacts and tensors remain there; return approved logs/statistics only.",
+  "full_qruns": 0,
+  "A100_runs": 0
+}

@@ -1,0 +1,240 @@
+{
+  "nodes": {
+    "P": {
+      "input_hash": "2372338429881d7c585841ef221ee89276c38c2591346cf9a8adaa22cd78bd56",
+      "input_shape": [
+        800,
+        20,
+        20
+      ],
+      "input_stride": [
+        400,
+        20,
+        1
+      ],
+      "parameter_hashes": {
+        "weight": "d0b945d72ab226df78b3b05dc12373e1545c3d3907726184855b0a8d456303bd",
+        "bias": "4cb7990eb5ac67ff8ed5d8b7c74e081501de032e25e8d4e78200e809339e2d9f"
+      }
+    },
+    "X": {
+      "input_hash": "86b9a30f90d6b64fbe49bac00abf16e6e4c8bd47871c57024144cb51150ca69d",
+      "input_shape": [
+        800,
+        20,
+        64
+      ],
+      "input_stride": [
+        1280,
+        64,
+        1
+      ],
+      "parameter_hashes": {}
+    }
+  },
+  "cpu_nodes": {
+    "P": {
+      "input_hash": "2372338429881d7c585841ef221ee89276c38c2591346cf9a8adaa22cd78bd56",
+      "input_shape": [
+        800,
+        20,
+        20
+      ],
+      "input_stride": [
+        400,
+        20,
+        1
+      ],
+      "parameter_hashes": {
+        "weight": "d0b945d72ab226df78b3b05dc12373e1545c3d3907726184855b0a8d456303bd",
+        "bias": "4cb7990eb5ac67ff8ed5d8b7c74e081501de032e25e8d4e78200e809339e2d9f"
+      }
+    },
+    "X": {
+      "input_hash": "7ebf1e1fe3416c9c2600f1298fe6ac3a9e24ca65784d04df832e92b3518bfcde",
+      "input_shape": [
+        800,
+        20,
+        64
+      ],
+      "input_stride": [
+        1280,
+        64,
+        1
+      ],
+      "parameter_hashes": {}
+    }
+  },
+  "Tanh_independent_cause": "UNKNOWN: P may differ",
+  "cpu_preflight": "actual same-state full Loss backward15grads finite passed before native",
+  "identity": {
+    "run_id": "fresh-controlled-pair",
+    "model_source_sha256": "24a7f59fbe7c97e006b06bc9fc3628c3197c30abc2073fdbf076d0435680c897",
+    "checkpoint_tensor_manifest": {
+      "parameters": {
+        "net.fc_in.weight": [
+          "torch.float32",
+          [
+            64,
+            20
+          ],
+          "d0b945d72ab226df78b3b05dc12373e1545c3d3907726184855b0a8d456303bd"
+        ],
+        "net.fc_in.bias": [
+          "torch.float32",
+          [
+            64
+          ],
+          "4cb7990eb5ac67ff8ed5d8b7c74e081501de032e25e8d4e78200e809339e2d9f"
+        ],
+        "rnn.weight_ih_l0": [
+          "torch.float32",
+          [
+            192,
+            64
+          ],
+          "0ccb386f78c8560e87355e311d734e446745fb64d86d43ab22bac89a71e2a1ac"
+        ],
+        "rnn.weight_hh_l0": [
+          "torch.float32",
+          [
+            192,
+            64
+          ],
+          "5b79bda79b0814cb4619d4315fd21c6186567a3d5e2370677e063527c2b8f2c1"
+        ],
+        "rnn.bias_ih_l0": [
+          "torch.float32",
+          [
+            192
+          ],
+          "ae314071173a79dd06d758c17ce86ed103227da045782ee7f77b5b29178c384b"
+        ],
+        "rnn.bias_hh_l0": [
+          "torch.float32",
+          [
+            192
+          ],
+          "1e2dc12c3fa9f68d6b585fcbaa208c4f5013899f3f23c4720cf63b153613dc7d"
+        ],
+        "rnn.weight_ih_l1": [
+          "torch.float32",
+          [
+            192,
+            64
+          ],
+          "f830060fafc10dc727c97317f19a2f500fccbb44c6d0e4778a84ff263921466b"
+        ],
+        "rnn.weight_hh_l1": [
+          "torch.float32",
+          [
+            192,
+            64
+          ],
+          "a2401a02942f9a39dee8d95dcaaf29bdbac25d942b7fa1489ef013e4930f640f"
+        ],
+        "rnn.bias_ih_l1": [
+          "torch.float32",
+          [
+            192
+          ],
+          "a152365f31fb35fc1355c0f9f38301af9c3387b8cf2d9a417b42146990c90405"
+        ],
+        "rnn.bias_hh_l1": [
+          "torch.float32",
+          [
+            192
+          ],
+          "e0cf85ba09f4782062f199b66a380047bf57d3b2c6eadd7ea04140ae8068c0a7"
+        ],
+        "fc_out.weight": [
+          "torch.float32",
+          [
+            1,
+            128
+          ],
+          "0467951eaa2d6fc88b0ed9945e5e77a556c89f7c72e06c6ebc0f6bdb71674b59"
+        ],
+        "fc_out.bias": [
+          "torch.float32",
+          [
+            1
+          ],
+          "63af612e161f826937ba3ddc8bd57fdcc2df9c214427da38b3c3000930e934ef"
+        ],
+        "att_net.att_fc_in.weight": [
+          "torch.float32",
+          [
+            32,
+            64
+          ],
+          "005a7ff26a062030c197248f1b7204f59dd513735ada28763ed37e3844dc256d"
+        ],
+        "att_net.att_fc_in.bias": [
+          "torch.float32",
+          [
+            32
+          ],
+          "a865d8499796a87baa8b987f24618f32e6c1bca6f9ae15a3e13f54ad3fd1096f"
+        ],
+        "att_net.att_fc_out.weight": [
+          "torch.float32",
+          [
+            1,
+            32
+          ],
+          "ba4cc299919409264e1477201d97fcfb4b318ec9362cc5edd57eb3239b261101"
+        ]
+      },
+      "buffers": {}
+    },
+    "input_manifest": [
+      "4f017d79509eebe650c60dc35d298c77011071359d4a8903520184f8ae107400",
+      "e6b8b8a54e4eff0e6eac5d5ba655608355c51ab266ca8247c9c31f27b5a08c5c"
+    ],
+    "loss_source_sha256": "ef660d2c173e3a70713053f29d155ef25617a42d3d1b38bd107decc9816acf0f",
+    "runtime_manifest": {
+      "torch": "2.10.0+cpu",
+      "python": "/usr/local/python3.12.13/bin/python3.12",
+      "side": "npu"
+    },
+    "mode": "train"
+  },
+  "initial": "2f5d7fa4f1522821ee8280d14c333038ae90bcb6137431a961d1726cb926a4c3",
+  "input_shape": [
+    800,
+    20,
+    20
+  ],
+  "input_stride": [
+    400,
+    20,
+    1
+  ],
+  "stats": {
+    "P": {
+      "rms": 5.257831261031015e-08,
+      "max": 7.152557373046875e-07
+    },
+    "X": {
+      "rms": 4.270489276954848e-08,
+      "max": 3.5762786865234375e-07
+    },
+    "prediction": {
+      "rms": 2.284814227209666e-08,
+      "max": 8.940696716308594e-08
+    },
+    "H": {
+      "rms": 2.614838128055019e-08,
+      "max": 1.7881393432617188e-07
+    },
+    "U_total": {
+      "rms": 1.4413243222024655e-12,
+      "max": 5.820766091346741e-11
+    }
+  },
+  "loss": "1.0192521931183887",
+  "branch_U": "UNKNOWN",
+  "updates": 0,
+  "scope": "fresh initial installed native ALSTM, not FIFO141 candidate; observer+local CPU reference, not A100/NPU direct comparison"
+}

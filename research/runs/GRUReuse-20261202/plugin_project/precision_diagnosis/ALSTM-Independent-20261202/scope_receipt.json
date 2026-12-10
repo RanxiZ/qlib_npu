@@ -1,0 +1,19 @@
+{
+  "role": "model-train-precision-scope-reducer-agent",
+  "version": "1.0.0",
+  "role_sha256": "78f75d368980c12f5275a7d7a14e4a78daa039971c059d50b806df38b59da45c",
+  "status": "SCOPE_ASSESSMENT_COMPLETE_EXPERIMENTS_SKIPPED",
+  "execution_mode": "offline",
+  "experiments_executed": 0,
+  "source_record": "scope_record.md",
+  "matrix": "experiment_matrix.md",
+  "route": "E01 Primary-selected scoped forward finite differences; fullstabilityUNKNOWN",
+  "handoff": "Numerical role: audit pairing, source-backed jointLoss branch specification; no device/remote/qrun or hash-to-stat inference",
+  "limitations": [
+    "No original stable repeated fullR0 proof",
+    "No all-runtime Preflight certification",
+    "No raw tensors inferred absent on original hosts",
+    "No rootcause claim"
+  ],
+  "prepared_probe_review": "Primary joint_loss_probe.py compile-only, NOT EXECUTED; numerical role must review true-Loss dZ branches and one parameter traversal; directLoss paired parameter comparison UNKNOWN"
+}

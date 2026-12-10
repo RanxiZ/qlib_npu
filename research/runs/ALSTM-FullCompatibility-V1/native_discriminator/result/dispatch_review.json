@@ -1,0 +1,10 @@
+{
+  "frozen_gate": false,
+  "reason": "real collector includes Memset; controlled collector selects only compute-family names",
+  "real_only": [
+    "Memset (Device)"
+  ],
+  "controlled_only": [],
+  "compute_names_equal": true,
+  "limitation": "Same compute names is scope evidence, not numeric/kernel parameter equivalence. Frozen gate and result remain unchanged."
+}

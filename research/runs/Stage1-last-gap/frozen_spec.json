@@ -1,0 +1,19 @@
+{
+  "training_checkpoint": "MSPEC16 natural best, fixed and unchanged",
+  "new_mechanism": "original native production inference, four original projection permissions off; original Attention/readout unchanged",
+  "history_difference": "MSPEC08 native inference used MSPEC07 checkpoint; MSPEC16 archived inference used FirstInputHF32. No native-inference full replay on this checkpoint found.",
+  "basis": "existing native production implementation executable and identity-verified; MSPEC08 same-weight cross shows nontrivial signal changes under this exact native inference path. Direction for16 unknown, no test-dependent adjustment.",
+  "authorization": {
+    "fixed_weight_signal_full": 1,
+    "backtest": 0,
+    "training": 0,
+    "A100": 0
+  },
+  "samples": 261207,
+  "days": 871,
+  "prediction_batches": [
+    16000,
+    5207
+  ],
+  "promotion": "only if all four signals pass4, request separate independent qrun; never splice scores"
+}

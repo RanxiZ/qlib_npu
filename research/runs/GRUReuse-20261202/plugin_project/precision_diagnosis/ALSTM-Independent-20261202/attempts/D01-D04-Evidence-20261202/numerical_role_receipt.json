@@ -1,0 +1,18 @@
+{
+  "role": "model-train-precision-numerical-mismatch-agent",
+  "skill": "model-train-precision-numerical-mismatch",
+  "route": "E01 scoped existing evidence",
+  "status": "OFFLINE_COMPLETE_REVIEWER_REQUIRED",
+  "new_evidence": [
+    "six real NPZ member/header/payloadSHA inspection excludes checkpoint use",
+    "source generator ProtocolB identity binding"
+  ],
+  "code_contribution": [
+    "archive_qualify.py",
+    "normal_loss_observer.py",
+    "test_local_entry.py"
+  ],
+  "tests": "6 actual archives and3 failure-contract CPU tests; syntax passed; no model/device",
+  "root": "insufficient evidence",
+  "request": "NOT_READY"
+}

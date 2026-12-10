@@ -1,0 +1,13 @@
+{
+  "published": [
+    "ALSTM-A0-trajectory-a242a3a6e121"
+  ],
+  "received": [
+    "TCN-FSPEC17-stage1-20261127",
+    "GRU-phase2-base-20261127"
+  ],
+  "receipts": [],
+  "reused": "六位日志区间复核，真实A0原机摘要；固定自然轮次",
+  "avoided": "重读同一A0日志、重训补高位、跨模型盲移植",
+  "pending": "本轮新事件尚无回执则待接收"
+}
