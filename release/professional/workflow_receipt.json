@@ -1,0 +1,51 @@
+{
+  "task": "GSPEC16 standard-qrun packaging 20261210",
+  "actual_roles": [
+    {
+      "role": "official standalone general-executor",
+      "task": "/root/p02_official_diagnosis/delivery_gspec_adapter",
+      "file": "z30084427/Transformer_remigration/toolchain/upstream/cannbot/plugins-official/ops-registry-invoke/skills/ops-registry-invoke/agents/general-executor.md",
+      "sha256": "76bbd9ced522c3a79449adc153427d01aac4531b83ea75dfcb15143bba910e7b"
+    },
+    {
+      "role": "official standalone general-verifier",
+      "task": "/root/p02_official_diagnosis/delivery_gspec_verifier",
+      "file": "z30084427/Transformer_remigration/toolchain/upstream/cannbot/plugins-official/ops-registry-invoke/skills/ops-registry-invoke/agents/general-verifier.md",
+      "sha256": "00064db1abbc8d0e6f2d645937e2551a55971cdd50c40581d8c58798119e217f"
+    }
+  ],
+  "capability_boundary": "Explicit frozen official engineering-role dispatch. Not complete ops-registry-invoke operator workflow, not E01/E02 training diagnosis, no nativeClaude hooks or kernel development claim. model-train-precision-diagnose remains1.0.0 unchanged.",
+  "state": "CORRECTED_STATIC_GATE_PASS_AWAIT_TARGET_WHEEL_AND_CONSOLE",
+  "actual_target_cpu": "FIRST_ROOT_CWD_PREFLIGHT_PASSED_BUT_INSUFFICIENT_FOR_CONSOLE_IMPORT",
+  "actual_newclone_qrun": "FIFO213_ENTRY_FAILURE_GLOBAL_QLIB_ZERO_TRAINING_UPDATES",
+  "npu_operator_compile": false,
+  "a100": false,
+  "runtime_gate": "Fresh real GitHub clone; complete verified wheel installed in new .venv; actual qrun --delivery-check-only from examples must pass, then independent runtime review before remaining893s guard.",
+  "evidence": [
+    "official_online_check_20261210.json",
+    "adapter-implementation.md",
+    "adapter-receipt.json",
+    "adapter-code-review.md",
+    "adapter-verifier-receipt.json",
+    "corrected-packaging-review.md",
+    "corrected-packaging-review-receipt.json"
+  ],
+  "failed_attempt": {
+    "fifo": 213,
+    "task_seconds": 6.3212542627,
+    "exit_code": 1,
+    "training_updates": 0,
+    "evidence": "../qrun_receipt.log",
+    "failure": "global site-packages qlib.cli.run loaded; gru_gspec16 unavailable"
+  },
+  "engineering_correction": {
+    "scope": "package discovery, complete wheel install, true console CPU gate only",
+    "authorization": "current standard-delivery autonomous engineering completion; no new numerical experiment",
+    "protected_guard_remaining_seconds": 893,
+    "frozen_model_math_changed": false,
+    "review_pending": false,
+    "signed_review": "corrected-packaging-review-receipt.json"
+  },
+  "actual_corrected_target_wheel": "NOT_RUN",
+  "actual_corrected_console_gate": "NOT_RUN"
+}

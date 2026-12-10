@@ -1,0 +1,16 @@
+{
+  "status": "FAILED_ENTRYPOINT_BEFORE_TRAINING",
+  "test_commit": "f3db8874d3820771ea30751504a0353900ffeb2f",
+  "max_runs": 1,
+  "hard_stop_seconds": 900,
+  "entry": "qrun benchmarks/GRU/workflow_config_gru_Alpha158.yaml",
+  "model": "GSPEC16",
+  "new_candidates": 0,
+  "ticket": 213,
+  "exit_code": 1,
+  "task_seconds": 6.321254262700677,
+  "parameter_updates": 0,
+  "error": "Global site-packages Qlib imported by venv qrun; missing branch gru_gspec16 module",
+  "device_released": true,
+  "complete_qrun": "NOT_COMPLETED"
+}

@@ -1,0 +1,11 @@
+{
+  "source_tool_chunk": "1a997c",
+  "push_exit": 0,
+  "remote_branch": "qlib_npu_GRU_wip_20261210",
+  "remote_sha": "f3db8874d3820771ea30751504a0353900ffeb2f",
+  "clone_command": "git clone --single-branch --branch qlib_npu_GRU_wip_20261210 https://github.com/RanxiZ/qlib_npu.git /workspace/gru_delivery_acceptance_20261210/qlib",
+  "clone_exit": 0,
+  "clone_sha": "f3db8874d3820771ea30751504a0353900ffeb2f",
+  "method": "actual GitHub clone; not bundle checkout",
+  "credentials": "transient authentication only; no secret persisted"
+}

@@ -1,0 +1,35 @@
+{
+  "status": "STATIC_GATE_PASS",
+  "scope": "corrected packaging and actual-console gate source review only",
+  "fifo213": "archived raw log independently read: global CLI, adapter missing, exit1 after6.321254s; earlier RUN_GATE_PASS insufficient",
+  "checks": [
+    "3 changed scripts compile",
+    "exact239 Python+2 Cython source inventory",
+    "all receipt hashes recomputed",
+    "qlib.* namespace discovery,43 entries",
+    "wheel verification exhaustive Python bytes, host extensions and entrypoint",
+    "real console branch no sys.path injection",
+    "all-loaded Qlib .py venv ownership+clone SHA final sweep; .so venv+hash; namespaces explicitly skipped",
+    "NPU uninitialized assertions retained"
+  ],
+  "source_sha256": {
+    "z30084427/gru_phase2/runs/GSPEC-16/formal.py": "cb4a1b424e4f79cd3dcaa17855a323f7bbd21407c2c3e9ff806ea066f3fee844",
+    "z30084427/gru_phase2/runs/Acceleration/candidates.py": "37137232966e97bb386e58d8d40c87c0a9c6c87bdf70e289cced2ae768c52304",
+    "delivery_gru_20261210/restore/npu.yaml": "26b44bcbf060a2a9dded8a3ccc482fbeb00f1df227a948f302c69d027b6407f5",
+    "delivery_gru_20261210/qlib/contrib/model/GRU_NPU.py": "c1493c69421f8ff71c1df706969b4b050675a6dc0e824fa3a72ff74f61531594",
+    "delivery_gru_20261210/qlib/contrib/model/npu_rnn.py": "c7ea94b3293ea04b390befa15f86eac1ee13ad0f381879ba021a63c59f4610eb",
+    "delivery_gru_20261210/qlib/contrib/model/gru_gspec16.py": "ab4ca9b43e37ac6dacfc8dedca073b999f24debec673517f0343ce1fff1e5e7e",
+    "delivery_gru_20261210/examples/benchmarks/GRU/workflow_config_gru_Alpha158.yaml": "3cb826bc0b938965cb6407c6d1cfdcfcb60fbc2b21b48136afdba2ee30c93757",
+    "delivery_gru_20261210/release/professional/cpu_preflight.py": "d989e1473fa58ab320e16d631bcb8c7823bece892534488bd7c05f842d7ababa",
+    "delivery_gru_20261210/release/professional/adapter-implementation.md": "64de3ec70058bc6b8f99a065c6071aacb1d7797e476d97d0c8453a51b8fa3a02",
+    "delivery_gru_20261210/pyproject.toml": "2a7b0bc6d356993f24739e73afd410d0cfb8cbabde629c45b38677243c183552",
+    "delivery_gru_20261210/qlib/cli/run.py": "310bcedf127b67e708050f334dd2718f104dd784c30bd6ee1604950a25dff149",
+    "delivery_gru_20261210/release/professional/verify_wheel.py": "8c67ecb203e7f8df1fa80d04938051492f8d7462a6c2cfcef047d9c213e645c8",
+    "delivery_gru_20261210/release/professional/package-source-inventory.txt": "7c8b6a497b9900986c245a0210fda03c07d66152a2cac03c618333320fe2f68c",
+    "delivery_gru_20261210/release/professional/discovered-packages.txt": "ea4f294d82bd80dd20153194c3d63639869bcce17eab977d3936c140b1270313"
+  },
+  "target_wheel": "NOT_RUN",
+  "target_actual_cli_gate": "NOT_RUN",
+  "remaining_seconds": 893,
+  "device_submission_owner": "root"
+}

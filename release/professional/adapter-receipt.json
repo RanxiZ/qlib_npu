@@ -30,8 +30,13 @@
     "delivery_gru_20261210/qlib/contrib/model/npu_rnn.py": "c7ea94b3293ea04b390befa15f86eac1ee13ad0f381879ba021a63c59f4610eb",
     "delivery_gru_20261210/qlib/contrib/model/gru_gspec16.py": "ab4ca9b43e37ac6dacfc8dedca073b999f24debec673517f0343ce1fff1e5e7e",
     "delivery_gru_20261210/examples/benchmarks/GRU/workflow_config_gru_Alpha158.yaml": "3cb826bc0b938965cb6407c6d1cfdcfcb60fbc2b21b48136afdba2ee30c93757",
-    "delivery_gru_20261210/release/professional/cpu_preflight.py": "e414ea1ca978796b7d1a9f4155d8314bcd4ba7ee5ca362cc2049920b2065d715",
-    "delivery_gru_20261210/release/professional/adapter-implementation.md": "6f5837637bddf9c0d3ca48ddc5d0832df3d45b0aa76210e9f7436d22f8001a5d"
+    "delivery_gru_20261210/release/professional/cpu_preflight.py": "d989e1473fa58ab320e16d631bcb8c7823bece892534488bd7c05f842d7ababa",
+    "delivery_gru_20261210/release/professional/adapter-implementation.md": "64de3ec70058bc6b8f99a065c6071aacb1d7797e476d97d0c8453a51b8fa3a02",
+    "delivery_gru_20261210/pyproject.toml": "2a7b0bc6d356993f24739e73afd410d0cfb8cbabde629c45b38677243c183552",
+    "delivery_gru_20261210/qlib/cli/run.py": "310bcedf127b67e708050f334dd2718f104dd784c30bd6ee1604950a25dff149",
+    "delivery_gru_20261210/release/professional/verify_wheel.py": "8c67ecb203e7f8df1fa80d04938051492f8d7462a6c2cfcef047d9c213e645c8",
+    "delivery_gru_20261210/release/professional/package-source-inventory.txt": "7c8b6a497b9900986c245a0210fda03c07d66152a2cac03c618333320fe2f68c",
+    "delivery_gru_20261210/release/professional/discovered-packages.txt": "ea4f294d82bd80dd20153194c3d63639869bcce17eab977d3936c140b1270313"
   },
   "verifier_requested_followup": {
     "status": "implemented; Python static compilation PASS; target runtime pending",
@@ -41,5 +46,21 @@
       "torch_npu import and NPU is_initialized false assertions"
     ],
     "device_execution": false
+  },
+  "packaging_repair": {
+    "failure_log": "release/qrun_receipt.log",
+    "fifo_ticket": 213,
+    "exit_code": 1,
+    "elapsed_seconds": 6.321254262700677,
+    "training_updates": 0,
+    "observed_cli": "/usr/local/python3.12.13/lib/python3.12/site-packages/qlib/cli/run.py",
+    "cause": "explicit package list omitted subpackages; editable/global import precedence masked by repo-root preflight",
+    "repair": "discover qlib.*; build+inventory+force-install complete regular wheel; actual console check-only gate from examples",
+    "local_static_compile": "PASS",
+    "local_wheel_build": "not run; numpy/Cython/setuptools_scm absent",
+    "target_dynamic_gate": "pending coordinator",
+    "adapter_math_changed": false,
+    "actual_setuptools_discovery_count": 43,
+    "all_loaded_qlib_modules_gate": "implemented: final sys.modules snapshot, .py ownership and clone SHA, .so venv ownership, explicit namespace skip records; static compilation PASS; target pending"
   }
 }

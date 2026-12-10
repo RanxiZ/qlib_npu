@@ -25,7 +25,14 @@ git clone --single-branch --branch qlib_npu_GRU_wip_20261210 https://github.com/
 cd /workspace/qlib
 python3.12 -m venv --system-site-packages .venv
 . .venv/bin/activate
-python -m pip install --no-deps --no-build-isolation -e .
+GRU_CLONE_ROOT="$PWD"
+python -m pip wheel . --no-deps --no-build-isolation --wheel-dir ../gru-wheelhouse
+python release/professional/verify_wheel.py ../gru-wheelhouse/*.whl
+python -m pip install --no-deps --no-index --force-reinstall ../gru-wheelhouse/*.whl
+unset PYTHONPATH
+cd examples
+qrun --delivery-check-only "$GRU_CLONE_ROOT"
+cd ..
 cd examples
 qrun benchmarks/GRU/workflow_config_gru_Alpha158.yaml
 ```

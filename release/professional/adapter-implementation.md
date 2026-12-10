@@ -22,19 +22,39 @@ Actual `/usr/bin/python3` is Python 3.9.6. Without additional path, torch import
 
 `release/professional/cpu_preflight.py` is the supplied actual runtime gate for the isolated, installed clone: clone ownership of Qlib/CLI/adapter/base/helper modules, `.venv` prefix and textual executable path, activated qrun location/shebang/console entrypoint, NPU uninitialized assertions after backend registration and at completion, frozen hashes, full parsed YAML equality, same parameter objects/order, untouched optimizer state, no wrapper RNG consumption, original CPU path equality, state restoration, phase exception restoration, no global function mutation and whole model pickle roundtrip with optimizer references. It must pass under the real target installed dependencies before acceptance. The provided runtime gate has not passed locally.
 
-## Unique new-clone acceptance entry
+## Packaging failure and repaired installation gate
 
-The coordinator owns the actual remote URL, new directory, installed frozen target dependencies, FIFO900s acquisition and single-run budget. From that authorized new clone only:
+The preserved `release/qrun_receipt.log` shows FIFO213 exiting with code 1 after 6.321254 seconds, before training updates. The actual traceback came from global `/usr/local/python3.12.13/lib/python3.12/site-packages/qlib/cli/run.py`, and the adapter could not be imported. The original `packages = ["qlib"]` omitted explicit subpackage discovery; an editable finder also competes with an already installed global regular package. Root-directory Python tests could mask this by importing the source checkout. Earlier installation acceptance was insufficient and is superseded by the following gate. Historical logs are retained.
+
+`pyproject.toml` now discovers `qlib` and `qlib.*` with namespaces enabled. Existing setup.py still builds both Cython host extensions. The complete source inventory (241 files, 43 Python-containing directories at inspection) is `package-source-inventory.txt`. This is source inventory, not proof a target wheel was built. `verify_wheel.py` verifies every source Python file exists byte-identically inside the real wheel, the five GRU/helper modules, both compiled rolling/expanding extensions, and console entrypoint; its JSON output supplies the complete built wheel member inventory.
+
+Actual `qrun --delivery-check-only <clone-root>` now follows the real console script's usual CLI import order, then takes an explicit nontraining branch in the loaded `qlib.cli.run.run`. It uses runpy without modifying sys.path. The gate requires all loaded Qlib/CLI/GRU/helper files inside this clone's `.venv`, hashes them against the clone, imports both host extensions from that venv, checks actual console sys.path[0], interpreter/shebang/entrypoint, and asserts torch NPU remains uninitialized. Default qrun workflow computation is unchanged. If the global package is loaded, this branch cannot silently pass. No PYTHONPATH, cwd source injection, wrapper, or alternate training entrypoint is used.
+
+Local static compilation passed for CLI and both verification scripts. A bounded build-dependency presence check found local numpy/Cython/setuptools_scm unavailable; no local wheel build or target dynamic success is claimed. Target dependencies already exist according to the coordinator. This repair does not modify the GRU adapter, frozen kernels, or YAML numerical settings.
+
+## Exact coordinator commands (new clone root)
+
+Use the already created isolated venv and frozen target dependencies. Do not perform another editable install. Build a complete wheel without dependency resolution or build isolation, inspect that artifact, then install that exact wheel into the venv with force replacement. Venv-local regular packages precede global system-site packages.
 
 ```sh
-python3 -m venv --system-site-packages .venv
-.venv/bin/python -m pip install -e . --no-deps --no-build-isolation
 . .venv/bin/activate
-python release/professional/cpu_preflight.py
+GRU_CLONE_ROOT="$PWD"
+GRU_WHEEL_DIR=$(mktemp -d /tmp/gru-gspec16-wheel.XXXXXX)
+python -m pip wheel . --no-deps --no-build-isolation --wheel-dir "$GRU_WHEEL_DIR"
+python release/professional/verify_wheel.py "$GRU_WHEEL_DIR"/*.whl > release/professional/wheel-inventory.json
+python -m pip install --no-deps --no-index --force-reinstall "$GRU_WHEEL_DIR"/*.whl
+unset PYTHONPATH
 cd examples
+qrun --delivery-check-only "$GRU_CLONE_ROOT" > ../release/professional/actual-cli-preflight.log 2>&1
+```
+
+Proceed only if every command exits zero and the independent Verifier accepts the actual raw CLI gate. Optionally repeat that same check from `/tmp` (the explicit clone root remains the same); it performs no device initialization or training. The coordinator then executes only the standard command below through the unchanged shared FIFO/exclusive guard, using the remaining cumulative allowance (893 seconds as dispatched after the failed 6.321-second attempt):
+
+```sh
+cd "$GRU_CLONE_ROOT/examples"
 qrun benchmarks/GRU/workflow_config_gru_Alpha158.yaml
 ```
 
-The final qrun command must be run only inside the coordinator's unchanged shared FIFO900s/exclusive device guard. This document does not prescribe an unverified guard syntax. No qrun, SSH/upload, build, push, A100 work or NPU evaluation was executed by this Executor. The independent Verifier must probe dispatch/identity and installed runtime before the coordinator's one authorized end-to-end acceptance.
+No second model entrypoint, path injection, kernel change, global installation, dependency upgrade, device execution, SSH/upload, build or push was performed by this Executor. Wheel verification and actual CLI gate must produce their own target evidence; source/static checks are not substitutes.
 
-Verifier-requested follow-up: only CPU gate/records were changed. The gate imports installed torch_npu and checks is_initialized without calling is_available/device_count or constructing the NPU-only model. New clone runtime remains pending; static compilation passed.
+Final CLI gate also enumerates every loaded `qlib` / `qlib.*` module after CPU execution, verifies every Python file is in the venv and byte-identical to the clone, separately records venv extension hashes, and explicitly lists namespaces without files as hash-skipped. Unexpected module formats fail closed. This covers late imports, beyond the seven initial identity modules. Static compilation passed; target execution remains pending.

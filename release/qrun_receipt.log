@@ -1,0 +1,62 @@
+Warning: Permanently added '[113.47.8.48]:2222' (ED25519) to the list of known hosts.
+Warning: Permanently added '179.67.57.132' (ED25519) to the list of known hosts.
+{"event": "enqueued", "utc": "2026-12-10T08:36:42.577849+00:00", "ticket": 213, "root": "/workspace/.model_device_queue/v1/npu-0000_91_00.0", "pid": 67994, "started_proc": "581068412", "model": "GRU", "task": "gru-gspec16-standard-qrun-delivery"}
+{"event": "queue_check", "utc": "2026-12-10T08:36:43.189652+00:00", "head": {"ticket": 213, "pid": 67994, "started_proc": "581068412", "model": "GRU", "task": "gru-gspec16-standard-qrun-delivery"}, "active": {"ticket": 212, "pid": 63091, "started_proc": "581057378", "model": "Transformer", "task": "Transformer-R3-standard-qrun-delivery-20261210"}, "inventory": {"physical": "0000:91:00.0", "health": "OK", "util_percent": 65, "used_mib": 12666, "total_mib": 131072, "pids": [63305]}}
+{"event": "queue_check", "utc": "2026-12-10T08:37:13.889120+00:00", "head": {"ticket": 213, "pid": 67994, "started_proc": "581068412", "model": "GRU", "task": "gru-gspec16-standard-qrun-delivery"}, "active": {"ticket": 212, "pid": 63091, "started_proc": "581057378", "model": "Transformer", "task": "Transformer-R3-standard-qrun-delivery-20261210"}, "inventory": {"physical": "0000:91:00.0", "health": "OK", "util_percent": 0, "used_mib": 12088, "total_mib": 131072, "pids": [63305]}}
+{"event": "queue_check", "utc": "2026-12-10T08:37:44.583140+00:00", "head": {"ticket": 213, "pid": 67994, "started_proc": "581068412", "model": "GRU", "task": "gru-gspec16-standard-qrun-delivery"}, "active": null, "inventory": {"physical": "0000:91:00.0", "health": "OK", "util_percent": 0, "used_mib": 5242, "total_mib": 131072, "pids": []}}
+{"event": "lease_acquired", "utc": "2026-12-10T08:37:45.393337+00:00", "ticket": 213, "queue_wait_seconds": 62.81586062628776, "pid": 67994, "started_proc": "581068412", "model": "GRU", "task": "gru-gspec16-standard-qrun-delivery"}
+{"event": "device_start", "utc": "2026-12-10T08:37:46.164354+00:00", "inventory": {"physical": "0000:91:00.0", "health": "OK", "util_percent": 0, "used_mib": 5243, "total_mib": 131072, "pids": []}, "command_name": "qrun"}
+[69618:MainThread](2026-12-10 08:37:47,533) INFO - qlib.qrun - [run.py:78] - Render the template with the context: {}
+[69618:MainThread](2026-12-10 08:37:47,542) INFO - qlib.Initialization - [config.py:478] - default_conf: client.
+[69618:MainThread](2026-12-10 08:37:47,543) INFO - qlib.Initialization - [__init__.py:82] - qlib successfully initialized based on client settings.
+[69618:MainThread](2026-12-10 08:37:47,543) INFO - qlib.Initialization - [__init__.py:84] - data_path={'__DEFAULT_FREQ': PosixPath('/root/.qlib/qlib_data/cn_data')}
+/usr/local/python3.12.13/lib/python3.12/site-packages/mlflow/tracking/_tracking_service/utils.py:184: FutureWarning: The filesystem tracking backend (e.g., './mlruns') is deprecated as of February 2026. Consider transitioning to a database backend (e.g., 'sqlite:///mlflow.db') to take advantage of the latest MLflow features. See https://mlflow.org/docs/latest/self-hosting/migrate-from-file-store for migration guidance.
+  return FileStore(store_uri, store_uri)
+[69618:MainThread](2026-12-10 08:37:47,550) WARNING - qlib.workflow - [expm.py:230] - No valid experiment found. Create a new experiment with name workflow.
+[69618:MainThread](2026-12-10 08:37:47,553) INFO - qlib.workflow - [exp.py:258] - Experiment 906502514181248637 starts running ...
+[69618:MainThread](2026-12-10 08:37:47,615) INFO - qlib.workflow - [recorder.py:355] - Recorder 2c0a25f3ae86429190e5bd6d8022fa4e starts running under Experiment 906502514181248637 ...
+[69618:MainThread](2026-12-10 08:37:51,239) INFO - qlib.timer - [log.py:127] - Time cost: 0.000s | waiting `async_log` Done
+ModuleNotFoundError. CatBoostModel are skipped. (optional: maybe installing CatBoostModel can fix it.)
+[69618:MainThread](2026-12-10 08:37:51,241) ERROR - qlib.workflow - [utils.py:41] - An exception has been raised[ModuleNotFoundError: No module named 'qlib.contrib.model.gru_gspec16'].
+  File "/workspace/gru_delivery_acceptance_20261210/qlib/.venv/bin/qrun", line 8, in <module>
+    sys.exit(run())
+             ^^^^^
+  File "/usr/local/python3.12.13/lib/python3.12/site-packages/qlib/cli/run.py", line 153, in run
+    fire.Fire(workflow)
+  File "/usr/local/python3.12.13/lib/python3.12/site-packages/fire/core.py", line 135, in Fire
+    component_trace = _Fire(component, args, parsed_flag_args, context, name)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ModuleNotFoundError: No module named 'qlib.contrib.model.gru_gspec16'
+[ERROR] 2026-12-10-08:37:51 (PID:69618, Device:-1, RankID:-1) ERR99999 UNKNOWN applicaiton exception
+  File "/usr/local/python3.12.13/lib/python3.12/site-packages/fire/core.py", line 468, in _Fire
+    component, remaining_args = _CallAndUpdateTrace(
+                                ^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/python3.12.13/lib/python3.12/site-packages/fire/core.py", line 684, in _CallAndUpdateTrace
+    component = fn(*varargs, **kwargs)
+                ^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/python3.12.13/lib/python3.12/site-packages/qlib/cli/run.py", line 147, in workflow
+    recorder = task_train(config.get("task"), experiment_name=experiment_name)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/python3.12.13/lib/python3.12/site-packages/qlib/model/trainer.py", line 141, in task_train
+    _exe_task(task_config)
+  File "/usr/local/python3.12.13/lib/python3.12/site-packages/qlib/model/trainer.py", line 56, in _exe_task
+    model: Model = init_instance_by_config(task_config["model"], accept_types=Model)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/python3.12.13/lib/python3.12/site-packages/qlib/utils/mod.py", line 235, in init_instance_by_config
+    klass, cls_kwargs = get_callable_kwargs(config, default_module=default_module)
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/python3.12.13/lib/python3.12/site-packages/qlib/utils/mod.py", line 154, in get_callable_kwargs
+    module = get_module_by_module_path(m_path, trusted=trusted)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/python3.12.13/lib/python3.12/site-packages/qlib/utils/mod.py", line 95, in get_module_by_module_path
+    module = importlib.import_module(module_path)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/python3.12.13/lib/python3.12/importlib/__init__.py", line 90, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen importlib._bootstrap>", line 1387, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 1360, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1324, in _find_and_load_unlocked
+{"event": "task_exit", "utc": "2026-12-10T08:37:52.485669+00:00", "code": 1, "task_seconds": 6.321254262700677, "tainted": false, "timed_out": false}
+{"event": "release_check", "utc": "2026-12-10T08:37:53.177766+00:00", "inventory": {"physical": "0000:91:00.0", "health": "OK", "util_percent": 0, "used_mib": 5242, "total_mib": 131072, "pids": []}}
+{"event": "lease_released", "utc": "2026-12-10T08:37:53.178030+00:00", "ticket": 213}

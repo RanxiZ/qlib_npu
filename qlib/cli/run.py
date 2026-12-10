@@ -150,6 +150,14 @@ def workflow(config_path, experiment_name="workflow", uri_folder="mlruns"):
 
 # function to run workflow by config
 def run():
+    # Explicit installation probe through this actual console entrypoint.
+    # Default workflow and import order are unchanged; no sys.path modification.
+    if len(sys.argv) == 3 and sys.argv[1] == "--delivery-check-only":
+        import runpy
+
+        root = Path(sys.argv[2]).resolve()
+        runpy.run_path(str(root / "release/professional/cpu_preflight.py"), run_name="__main__")
+        return
     fire.Fire(workflow)
 
 
