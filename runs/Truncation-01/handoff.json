@@ -1,0 +1,8 @@
+{
+  "published": "GRU-truncation-rescore-20261127",
+  "received": [
+    "ALSTM-A0-trajectory-a242a3a6e121",
+    "TCN-TRUNCATION-stage1-20261127"
+  ],
+  "other_receipts": []
+}

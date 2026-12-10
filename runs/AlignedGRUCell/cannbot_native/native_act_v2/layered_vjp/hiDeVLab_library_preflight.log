@@ -1,0 +1,2 @@
+cannbot_reg/build/libop_l1_dw_rna_reg.so: OK
+LIBRARY_LOAD_OK op_l1_dw_rna_reg::pack(Tensor source, Tensor gate) -> (Tensor, Tensor) False

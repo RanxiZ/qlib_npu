@@ -1,0 +1,3 @@
+Warning: Permanently added '[113.47.8.48]:2222' (ED25519) to the list of known hosts.
+Warning: Permanently added '179.67.57.132' (ED25519) to the list of known hosts.
+{"torch": "2.10.0+cpu", "torch_npu": "2.10.0.post4", "enum_values": {"KEEP_DTYPE": 0, "ALLOW_FP32_DOWN_PRECISION": 1, "USE_FP16": 2, "USE_HF32": 3, "FORCE_GRP_ACC_FOR_FP32": 4, "USE_FP32_ADD": 4}, "default_cube": null, "none_setter_rejected": true, "current_bool_assignment_and_restore": true, "npu_initialized": false}

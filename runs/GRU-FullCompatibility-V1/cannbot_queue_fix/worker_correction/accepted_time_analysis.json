@@ -1,0 +1,56 @@
+{
+  "time": "2026-12-02T11:19:55.811992+08:00",
+  "user_accepts_actual_task_seconds": 181.5541816279292,
+  "acceptance_basis": "User explicitly accepts181.554seconds and requests reuse of existing evidence",
+  "raw_supervisor_record_preserved": {
+    "timed_out": true,
+    "exit": -9,
+    "queue_exit": 124,
+    "tainted": false
+  },
+  "completed_case_acceptance": "20/20 retained as valid operator regression",
+  "groups": {
+    "normal_async/default_stream": {
+      "cases": 5,
+      "retained_outputs": 22,
+      "max_absolute_error_to_cpu_golden": 0,
+      "max_absolute_error_to_device_mature": 0,
+      "all_verified": true
+    },
+    "normal_async/custom_stream": {
+      "cases": 5,
+      "retained_outputs": 22,
+      "max_absolute_error_to_cpu_golden": 0,
+      "max_absolute_error_to_device_mature": 0,
+      "all_verified": true
+    },
+    "controlled_read/default_stream": {
+      "cases": 5,
+      "retained_outputs": 22,
+      "max_absolute_error_to_cpu_golden": 0,
+      "max_absolute_error_to_device_mature": 0,
+      "all_verified": true
+    },
+    "controlled_read/custom_stream": {
+      "cases": 5,
+      "retained_outputs": 22,
+      "max_absolute_error_to_cpu_golden": 0,
+      "max_absolute_error_to_device_mature": 0,
+      "all_verified": true
+    }
+  },
+  "retained_output_count": 88,
+  "role_output_counts": {
+    "input": 44,
+    "recurrent": 44
+  },
+  "all_retained_output_sha_and_sparse_values_equal_to_both_references": true,
+  "all_within_case_live_output_byte_ranges_disjoint": true,
+  "model_precision_inference": "UNKNOWN; synthetic dyadic production shapes do not prove real GRU VJP or training",
+  "fixed_u": "not measured inFIFO139",
+  "real_loss": "not measured inFIFO139",
+  "parameter_updates": 0,
+  "new_device_authorization": false,
+  "full_qrun_ready": false,
+  "next_work": "Reuse operator evidence and binary; only remaining fixedU/realLoss/two-update gates need separate authorization"
+}

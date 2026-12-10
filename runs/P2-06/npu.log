@@ -1,0 +1,61 @@
+Warning: Permanently added '[113.47.8.48]:2222' (ED25519) to the list of known hosts.
+Warning: Permanently added '179.67.57.132' (ED25519) to the list of known hosts.
+[160699:MainThread](2026-11-25 06:35:35,230) INFO - qlib.Initialization - [config.py:478] - default_conf: client.
+[160699:MainThread](2026-11-25 06:35:35,861) INFO - qlib.Initialization - [__init__.py:82] - qlib successfully initialized based on client settings.
+ModuleNotFoundError. CatBoostModel are skipped. (optional: maybe installing CatBoostModel can fix it.)
+[160699:MainThread](2026-11-25 06:35:35,861) INFO - qlib.Initialization - [__init__.py:84] - data_path={'__DEFAULT_FREQ': PosixPath('/root/.qlib/qlib_data/cn_data')}
+[160699:MainThread](2026-11-25 06:35:36,034) INFO - qlib.GRU_NPU - [GRU_NPU.py:75] - GRU_NPU pytorch version...
+[160699:MainThread](2026-11-25 06:35:36,034) INFO - qlib.GRU_NPU - [GRU_NPU.py:103] - GRU_NPU parameters setting:
+d_feat : 20
+hidden_size : 64
+num_layers : 2
+dropout : 0.0
+n_epochs : 200
+lr : 0.0002
+metric : loss
+batch_size : 800
+early_stop : 10
+optimizer : adam
+loss_type : mse
+device : npu:0
+n_jobs : 20
+use_GPU : True
+seed : 20261123
+[160699:MainThread](2026-11-25 06:35:36,037) INFO - qlib.GRU_NPU - [GRU_NPU.py:148] - model:
+GRUNPUModel(
+  (rnn): GRU(20, 64, num_layers=2, batch_first=True)
+  (fc_out): Linear(in_features=64, out_features=1, bias=True)
+)
+[160699:MainThread](2026-11-25 06:35:36,038) INFO - qlib.GRU_NPU - [GRU_NPU.py:149] - model size: 0.0396 MB
+[160699:MainThread](2026-11-25 06:35:49,582) INFO - qlib.timer - [log.py:127] - Time cost: 11.601s | Loading data Done
+[160699:MainThread](2026-11-25 06:35:49,726) INFO - qlib.timer - [log.py:127] - Time cost: 0.009s | FilterCol Done
+/workspace/gru_publish_20261124/qlib/data/dataset/processor.py:296: SettingWithCopyWarning: 
+A value is trying to be set on a copy of a slice from a DataFrame.
+Try using .loc[row_indexer,col_indexer] = value instead
+
+See the caveats in the documentation: https://pandas.pydata.org/pandas-docs/stable/user_guide/indexing.html#returning-a-view-versus-a-copy
+  df[self.cols] = X
+[160699:MainThread](2026-11-25 06:35:49,996) INFO - qlib.timer - [log.py:127] - Time cost: 0.270s | RobustZScoreNorm Done
+/workspace/gru_publish_20261124/qlib/data/dataset/processor.py:192: SettingWithCopyWarning: 
+A value is trying to be set on a copy of a slice from a DataFrame.
+Try using .loc[row_indexer,col_indexer] = value instead
+
+See the caveats in the documentation: https://pandas.pydata.org/pandas-docs/stable/user_guide/indexing.html#returning-a-view-versus-a-copy
+  df[self.fields_group] = df[self.fields_group].fillna(self.fill_value)
+[160699:MainThread](2026-11-25 06:35:50,068) INFO - qlib.timer - [log.py:127] - Time cost: 0.071s | Fillna Done
+[160699:MainThread](2026-11-25 06:35:50,114) INFO - qlib.timer - [log.py:127] - Time cost: 0.014s | DropnaLabel Done
+/workspace/gru_publish_20261124/qlib/data/dataset/processor.py:358: SettingWithCopyWarning: 
+A value is trying to be set on a copy of a slice from a DataFrame.
+Try using .loc[row_indexer,col_indexer] = value instead
+
+See the caveats in the documentation: https://pandas.pydata.org/pandas-docs/stable/user_guide/indexing.html#returning-a-view-versus-a-copy
+  df[cols] = t
+[160699:MainThread](2026-11-25 06:35:50,251) INFO - qlib.timer - [log.py:127] - Time cost: 0.137s | CSRankNorm Done
+[160699:MainThread](2026-11-25 06:35:50,252) INFO - qlib.timer - [log.py:127] - Time cost: 0.670s | fit & process data Done
+[160699:MainThread](2026-11-25 06:35:50,252) INFO - qlib.timer - [log.py:127] - Time cost: 12.272s | Init data Done
+[160699:MainThread](2026-11-25 06:35:51,552) INFO - qlib.GRU_NPU - [GRU_NPU.py:282] - training...
+[160699:MainThread](2026-11-25 06:35:51,552) INFO - qlib.GRU_NPU - [GRU_NPU.py:286] - Epoch0:
+[160699:MainThread](2026-11-25 06:35:51,552) INFO - qlib.GRU_NPU - [GRU_NPU.py:287] - training...
+probe 0 {"x": "598add0a9585efc275e1d91849d03e230901233908277e61c0550b09897809a5", "y": "1e1f5344a982b6e649461bebed11967b53be8f6017c3855c2da6ad82c0da90c1", "w": "e6b8b8a54e4eff0e6eac5d5ba655608355c51ab266ca8247c9c31f27b5a08c5c", "g": "076f642efadc88f709034a97ab84d5a1bd485f33b8f1c67faceec72cf41aaa45", "forward": 1.8119027905827423e-07, "upstream": 4.656612873077393e-10, "vjp": {"rnn.weight_ih_l0": 1.6535946299744975e-08, "rnn.weight_hh_l0": 2.0069684490697792e-09, "rnn.bias_ih_l0": 2.8727145107154684e-09, "rnn.bias_hh_l0": 1.151819009961863e-09, "rnn.weight_ih_l1": 5.35152496101976e-09, "rnn.weight_hh_l1": 3.738198203241672e-09, "rnn.bias_ih_l1": 1.845690520557719e-09, "rnn.bias_hh_l1": 2.1282233683694862e-09, "fc_out.weight": 6.30459393649585e-08, "fc_out.bias": 1.0406438377685845e-08}}
+probe 307 {"x": "e5481b622cdfe8a84bd1098ed760fe803fef3ada0646e0c2a1a9f4814d56df27", "y": "b617fc4c152c591745173fc5c383c8503eaf8eba43452764ca8eab9f5d028fb9", "w": "e6b8b8a54e4eff0e6eac5d5ba655608355c51ab266ca8247c9c31f27b5a08c5c", "g": "bcb54d61e0095629116327fa8e721727767eb366cc54d70dcbeeb53f7715a3fe", "forward": 1.4604122267058983e-07, "upstream": 4.656612873077393e-10, "vjp": {"rnn.weight_ih_l0": 7.337847944934375e-09, "rnn.weight_hh_l0": 1.927268090777534e-09, "rnn.bias_ih_l0": 2.0712374732001493e-09, "rnn.bias_hh_l0": 1.8646384818132855e-09, "rnn.weight_ih_l1": 4.3110813773006296e-09, "rnn.weight_hh_l1": 3.2531176988315202e-09, "rnn.bias_ih_l1": 3.826294309172695e-09, "rnn.bias_hh_l1": 5.469174550742917e-09, "fc_out.weight": 7.151611584876871e-08, "fc_out.bias": 1.7802449292503297e-08}}
+probe 613 {"x": "55d10554130c3b01844cb2490347a03ab1d76175ba77600ebd19cdcfefe81929", "y": "dd86cb2a4b1ae5a04f2479246889f0e4f12506e0b090dfc2dc4fd25f6dfb4f45", "w": "e6b8b8a54e4eff0e6eac5d5ba655608355c51ab266ca8247c9c31f27b5a08c5c", "g": "20bafeaceb370ee8cce670b53cd1181cbc150349d484b486e92d596ee992154d", "forward": 2.0751395973794828e-07, "upstream": 4.656612873077393e-10, "vjp": {"rnn.weight_ih_l0": 5.53000234319867e-09, "rnn.weight_hh_l0": 1.5601420476699102e-09, "rnn.bias_ih_l0": 1.6253303876390124e-09, "rnn.bias_hh_l0": 1.6382725870345283e-09, "rnn.weight_ih_l1": 5.258700070016886e-09, "rnn.weight_hh_l1": 2.929871203288803e-09, "rnn.bias_ih_l1": 2.1634255220615017e-09, "rnn.bias_hh_l1": 3.2606679370439373e-09, "fc_out.weight": 6.1855433150515e-08, "fc_out.bias": 9.872906048258301e-09}}

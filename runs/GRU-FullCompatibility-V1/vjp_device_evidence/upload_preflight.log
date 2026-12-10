@@ -1,0 +1,12 @@
+Warning: Permanently added '[113.47.8.48]:2222' (ED25519) to the list of known hosts.
+Warning: Permanently added '179.67.57.132' (ED25519) to the list of known hosts.
+ef091d8e1b562befb9c85a1b0fcd551afbb6c161c06f41e67b5f5dd526ef9329  evidence_entry.py
+93f9c566fa6b8e1d22f1a98ecb686f52ccba04161ba4217960638ca02e883cdd  pair_probe.py
+ModuleNotFoundError. CatBoostModel are skipped. (optional: maybe installing CatBoostModel can fix it.)
+Traceback (most recent call last):
+  File "/workspace/gru_alignment/fullcompat_vjp_evidence_20261201/evidence_entry.py", line 17, in <module>
+    import real_steps as h
+  File "/workspace/gru_alignment/fullcompat_effective_20261201_v1/real_steps.py", line 25, in <module>
+    from cell import AlignedGRUCell
+[ERROR] 2026-12-01-08:36:20 (PID:164520, Device:-1, RankID:-1) ERR99999 UNKNOWN applicaiton exception
+ModuleNotFoundError: No module named 'cell'

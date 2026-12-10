@@ -1,0 +1,21 @@
+{
+  "role": "official Scope Reducer",
+  "state": "POST_DEVICE_SCOPE_HANDOFF",
+  "date": "2026-12-02T15:28:18.696134+08:00",
+  "read_raw_receipt": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/GRU-FullCompatibility-V1/second_batch_evidence/receipt.log",
+  "receipt_sha256": "96d83e5a4bdee9cb8bd0299fac037b484f6eafc6f3ca2bd279dd64a48142ec38",
+  "result_sha256": "7e20b6b81c969886b55a27cffb0151edb30d55d752cb11c948ad872b36faad67",
+  "independent_checks": {
+    "receipt_grouped_payloads_equal_result": true,
+    "four_pairs_equal_whole_sha": true,
+    "per_step_F143_bridge": [
+      50,
+      50
+    ]
+  },
+  "specific_gap": "Observed step2 actual operand returned/raw to matureRNA filled, not fullA100 or unobserved allschedule",
+  "next_route": "Full E01; local realadjoint-effectivebackward evidence mapping, no repeatRNA before newfailure",
+  "next_actions_authorized": "Local existingevidence only; NumericalthenReviewer",
+  "new_experiments": 0,
+  "root_cause_claim": "insufficient evidence; not made"
+}

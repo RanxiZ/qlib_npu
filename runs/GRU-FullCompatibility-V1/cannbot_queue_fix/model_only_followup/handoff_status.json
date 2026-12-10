@@ -1,0 +1,21 @@
+{
+  "published": "GRU-P01M-FIFO143-P02I-Reviewed-20261202",
+  "received": [
+    "ALSTM-FullCompatibility-V1-Qrun141-Result-20261202",
+    "TF-Evolution-FIFO142-Profiler-PGID-Conflict-20261202",
+    "TF-Evolution-FIFOCompat-CPU22-IndependentReview-20261202"
+  ],
+  "peer_receipts": {
+    "ALSTM": false,
+    "Transformer": false,
+    "TCN": false
+  },
+  "reused": [
+    "FIFO13920/20,newlibrary,existingA100references,officialpluginroles"
+  ],
+  "avoided": [
+    "20tests repeat",
+    "RNA/CPU repeats",
+    "new compile/A100/qrun"
+  ]
+}

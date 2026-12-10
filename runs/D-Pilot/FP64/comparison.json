@@ -1,0 +1,4495 @@
+{
+  "protocol_C": {
+    "AC": {
+      "metrics": {
+        "IC": {
+          "left": "0.029288097285734255",
+          "right": "0.029288103739234385",
+          "signed": "-6.453500130E-9",
+          "absolute": "6.453500130E-9",
+          "checks": {
+            "6": {
+              "left": "0.029288",
+              "right": "0.029288",
+              "passed": true,
+              "distance": "0"
+            },
+            "7": {
+              "left": "0.0292881",
+              "right": "0.0292881",
+              "passed": true,
+              "distance": "0"
+            },
+            "8": {
+              "left": "0.02928810",
+              "right": "0.02928810",
+              "passed": true,
+              "distance": "0"
+            }
+          }
+        },
+        "ICIR": {
+          "left": "0.23321684453790978",
+          "right": "0.2332169055085696",
+          "signed": "-6.097065982E-8",
+          "absolute": "6.097065982E-8",
+          "checks": {
+            "6": {
+              "left": "0.233217",
+              "right": "0.233217",
+              "passed": true,
+              "distance": "0"
+            },
+            "7": {
+              "left": "0.2332168",
+              "right": "0.2332169",
+              "passed": false,
+              "distance": "5.46209022E-9"
+            },
+            "8": {
+              "left": "0.23321684",
+              "right": "0.23321691",
+              "passed": false,
+              "distance": "6.046209022E-8"
+            }
+          }
+        },
+        "Rank IC": {
+          "left": "0.04089020166625647",
+          "right": "0.040891080589377064",
+          "signed": "-8.78923120594E-7",
+          "absolute": "8.78923120594E-7",
+          "checks": {
+            "6": {
+              "left": "0.040890",
+              "right": "0.040891",
+              "passed": false,
+              "distance": "2.9833374353E-7"
+            },
+            "7": {
+              "left": "0.0408902",
+              "right": "0.0408911",
+              "passed": false,
+              "distance": "8.4833374353E-7"
+            },
+            "8": {
+              "left": "0.04089020",
+              "right": "0.04089108",
+              "passed": false,
+              "distance": "8.7333374353E-7"
+            }
+          }
+        },
+        "Rank ICIR": {
+          "left": "0.333664207264423",
+          "right": "0.3336727750050702",
+          "signed": "-0.0000085677406472",
+          "absolute": "0.0000085677406472",
+          "checks": {
+            "6": {
+              "left": "0.333664",
+              "right": "0.333673",
+              "passed": false,
+              "distance": "0.000008292735577"
+            },
+            "7": {
+              "left": "0.3336642",
+              "right": "0.3336728",
+              "passed": false,
+              "distance": "0.000008542735577"
+            },
+            "8": {
+              "left": "0.33366421",
+              "right": "0.33367278",
+              "passed": false,
+              "distance": "0.000008567735577"
+            }
+          }
+        },
+        "1day.excess_return_with_cost.mean": {
+          "left": "0.00015288737128863665",
+          "right": "0.00015288737128863665",
+          "signed": "0E-20",
+          "absolute": "0E-20",
+          "checks": {
+            "6": {
+              "left": "0.000153",
+              "right": "0.000153",
+              "passed": true,
+              "distance": "0"
+            },
+            "7": {
+              "left": "0.0001529",
+              "right": "0.0001529",
+              "passed": true,
+              "distance": "0"
+            },
+            "8": {
+              "left": "0.00015289",
+              "right": "0.00015289",
+              "passed": true,
+              "distance": "0"
+            }
+          }
+        },
+        "1day.excess_return_with_cost.std": {
+          "left": "0.004710199515981037",
+          "right": "0.004710199515981037",
+          "signed": "0E-18",
+          "absolute": "0E-18",
+          "checks": {
+            "6": {
+              "left": "0.004710",
+              "right": "0.004710",
+              "passed": true,
+              "distance": "0"
+            },
+            "7": {
+              "left": "0.0047102",
+              "right": "0.0047102",
+              "passed": true,
+              "distance": "0"
+            },
+            "8": {
+              "left": "0.00471020",
+              "right": "0.00471020",
+              "passed": true,
+              "distance": "0"
+            }
+          }
+        },
+        "1day.excess_return_with_cost.annualized_return": {
+          "left": "0.036387194366695526",
+          "right": "0.036387194366695526",
+          "signed": "0E-18",
+          "absolute": "0E-18",
+          "checks": {
+            "6": {
+              "left": "0.036387",
+              "right": "0.036387",
+              "passed": true,
+              "distance": "0"
+            },
+            "7": {
+              "left": "0.0363872",
+              "right": "0.0363872",
+              "passed": true,
+              "distance": "0"
+            },
+            "8": {
+              "left": "0.03638719",
+              "right": "0.03638719",
+              "passed": true,
+              "distance": "0"
+            }
+          }
+        },
+        "1day.excess_return_with_cost.information_ratio": {
+          "left": "0.5007498047181094",
+          "right": "0.5007498047181094",
+          "signed": "0E-16",
+          "absolute": "0E-16",
+          "checks": {
+            "6": {
+              "left": "0.500750",
+              "right": "0.500750",
+              "passed": true,
+              "distance": "0"
+            },
+            "7": {
+              "left": "0.5007498",
+              "right": "0.5007498",
+              "passed": true,
+              "distance": "0"
+            },
+            "8": {
+              "left": "0.50074980",
+              "right": "0.50074980",
+              "passed": true,
+              "distance": "0"
+            }
+          }
+        },
+        "1day.excess_return_with_cost.max_drawdown": {
+          "left": "-0.12958890361158812",
+          "right": "-0.12958890361158812",
+          "signed": "0E-17",
+          "absolute": "0E-17",
+          "checks": {
+            "6": {
+              "left": "-0.129589",
+              "right": "-0.129589",
+              "passed": true,
+              "distance": "0"
+            },
+            "7": {
+              "left": "-0.1295889",
+              "right": "-0.1295889",
+              "passed": true,
+              "distance": "0"
+            },
+            "8": {
+              "left": "-0.12958890",
+              "right": "-0.12958890",
+              "passed": true,
+              "distance": "0"
+            }
+          }
+        },
+        "1day.excess_return_without_cost.mean": {
+          "left": "0.00033630251683854935",
+          "right": "0.00033630251683854935",
+          "signed": "0E-20",
+          "absolute": "0E-20",
+          "checks": {
+            "6": {
+              "left": "0.000336",
+              "right": "0.000336",
+              "passed": true,
+              "distance": "0"
+            },
+            "7": {
+              "left": "0.0003363",
+              "right": "0.0003363",
+              "passed": true,
+              "distance": "0"
+            },
+            "8": {
+              "left": "0.00033630",
+              "right": "0.00033630",
+              "passed": true,
+              "distance": "0"
+            }
+          }
+        },
+        "1day.excess_return_without_cost.std": {
+          "left": "0.004710498589577238",
+          "right": "0.004710498589577238",
+          "signed": "0E-18",
+          "absolute": "0E-18",
+          "checks": {
+            "6": {
+              "left": "0.004710",
+              "right": "0.004710",
+              "passed": true,
+              "distance": "0"
+            },
+            "7": {
+              "left": "0.0047105",
+              "right": "0.0047105",
+              "passed": true,
+              "distance": "0"
+            },
+            "8": {
+              "left": "0.00471050",
+              "right": "0.00471050",
+              "passed": true,
+              "distance": "0"
+            }
+          }
+        },
+        "1day.excess_return_without_cost.annualized_return": {
+          "left": "0.08003999900757475",
+          "right": "0.08003999900757475",
+          "signed": "0E-17",
+          "absolute": "0E-17",
+          "checks": {
+            "6": {
+              "left": "0.080040",
+              "right": "0.080040",
+              "passed": true,
+              "distance": "0"
+            },
+            "7": {
+              "left": "0.0800400",
+              "right": "0.0800400",
+              "passed": true,
+              "distance": "0"
+            },
+            "8": {
+              "left": "0.08004000",
+              "right": "0.08004000",
+              "passed": true,
+              "distance": "0"
+            }
+          }
+        },
+        "1day.excess_return_without_cost.information_ratio": {
+          "left": "1.1014168543563423",
+          "right": "1.1014168543563423",
+          "signed": "0E-16",
+          "absolute": "0E-16",
+          "checks": {
+            "6": {
+              "left": "1.101417",
+              "right": "1.101417",
+              "passed": true,
+              "distance": "0"
+            },
+            "7": {
+              "left": "1.1014169",
+              "right": "1.1014169",
+              "passed": true,
+              "distance": "0"
+            },
+            "8": {
+              "left": "1.10141685",
+              "right": "1.10141685",
+              "passed": true,
+              "distance": "0"
+            }
+          }
+        },
+        "1day.excess_return_without_cost.max_drawdown": {
+          "left": "-0.10634137317468367",
+          "right": "-0.10634137317468367",
+          "signed": "0E-17",
+          "absolute": "0E-17",
+          "checks": {
+            "6": {
+              "left": "-0.106341",
+              "right": "-0.106341",
+              "passed": true,
+              "distance": "0"
+            },
+            "7": {
+              "left": "-0.1063414",
+              "right": "-0.1063414",
+              "passed": true,
+              "distance": "0"
+            },
+            "8": {
+              "left": "-0.10634137",
+              "right": "-0.10634137",
+              "passed": true,
+              "distance": "0"
+            }
+          }
+        }
+      },
+      "counts": [
+        12,
+        11,
+        11
+      ]
+    },
+    "AB": {
+      "metrics": {
+        "IC": {
+          "left": "0.029288097285734255",
+          "right": "0.029288105326165895",
+          "signed": "-8.040431640E-9",
+          "absolute": "8.040431640E-9",
+          "checks": {
+            "6": {
+              "left": "0.029288",
+              "right": "0.029288",
+              "passed": true,
+              "distance": "0"
+            },
+            "7": {
+              "left": "0.0292881",
+              "right": "0.0292881",
+              "passed": true,
+              "distance": "0"
+            },
+            "8": {
+              "left": "0.02928810",
+              "right": "0.02928811",
+              "passed": false,
+              "distance": "7.714265745E-9"
+            }
+          }
+        },
+        "ICIR": {
+          "left": "0.23321684453790978",
+          "right": "0.23321691834615815",
+          "signed": "-7.380824837E-8",
+          "absolute": "7.380824837E-8",
+          "checks": {
+            "6": {
+              "left": "0.233217",
+              "right": "0.233217",
+              "passed": true,
+              "distance": "0"
+            },
+            "7": {
+              "left": "0.2332168",
+              "right": "0.2332169",
+              "passed": false,
+              "distance": "5.46209022E-9"
+            },
+            "8": {
+              "left": "0.23321684",
+              "right": "0.23321692",
+              "passed": false,
+              "distance": "7.046209022E-8"
+            }
+          }
+        },
+        "Rank IC": {
+          "left": "0.04089020166625647",
+          "right": "0.040890893843367145",
+          "signed": "-6.92177110675E-7",
+          "absolute": "6.92177110675E-7",
+          "checks": {
+            "6": {
+              "left": "0.040890",
+              "right": "0.040891",
+              "passed": false,
+              "distance": "2.9833374353E-7"
+            },
+            "7": {
+              "left": "0.0408902",
+              "right": "0.0408909",
+              "passed": false,
+              "distance": "6.4833374353E-7"
+            },
+            "8": {
+              "left": "0.04089020",
+              "right": "0.04089089",
+              "passed": false,
+              "distance": "6.8333374353E-7"
+            }
+          }
+        },
+        "Rank ICIR": {
+          "left": "0.333664207264423",
+          "right": "0.33367165357381473",
+          "signed": "-0.00000744630939173",
+          "absolute": "0.00000744630939173",
+          "checks": {
+            "6": {
+              "left": "0.333664",
+              "right": "0.333672",
+              "passed": false,
+              "distance": "0.000007292735577"
+            },
+            "7": {
+              "left": "0.3336642",
+              "right": "0.3336717",
+              "passed": false,
+              "distance": "0.000007442735577"
+            },
+            "8": {
+              "left": "0.33366421",
+              "right": "0.33367165",
+              "passed": false,
+              "distance": "0.000007437735577"
+            }
+          }
+        },
+        "1day.excess_return_with_cost.mean": {
+          "left": "0.00015288737128863665",
+          "right": "0.00015288737128863733",
+          "signed": "-6.8E-19",
+          "absolute": "6.8E-19",
+          "checks": {
+            "6": {
+              "left": "0.000153",
+              "right": "0.000153",
+              "passed": true,
+              "distance": "0"
+            },
+            "7": {
+              "left": "0.0001529",
+              "right": "0.0001529",
+              "passed": true,
+              "distance": "0"
+            },
+            "8": {
+              "left": "0.00015289",
+              "right": "0.00015289",
+              "passed": true,
+              "distance": "0"
+            }
+          }
+        },
+        "1day.excess_return_with_cost.std": {
+          "left": "0.004710199515981037",
+          "right": "0.004710199515981019",
+          "signed": "1.8E-17",
+          "absolute": "1.8E-17",
+          "checks": {
+            "6": {
+              "left": "0.004710",
+              "right": "0.004710",
+              "passed": true,
+              "distance": "0"
+            },
+            "7": {
+              "left": "0.0047102",
+              "right": "0.0047102",
+              "passed": true,
+              "distance": "0"
+            },
+            "8": {
+              "left": "0.00471020",
+              "right": "0.00471020",
+              "passed": true,
+              "distance": "0"
+            }
+          }
+        },
+        "1day.excess_return_with_cost.annualized_return": {
+          "left": "0.036387194366695526",
+          "right": "0.036387194366695685",
+          "signed": "-1.59E-16",
+          "absolute": "1.59E-16",
+          "checks": {
+            "6": {
+              "left": "0.036387",
+              "right": "0.036387",
+              "passed": true,
+              "distance": "0"
+            },
+            "7": {
+              "left": "0.0363872",
+              "right": "0.0363872",
+              "passed": true,
+              "distance": "0"
+            },
+            "8": {
+              "left": "0.03638719",
+              "right": "0.03638719",
+              "passed": true,
+              "distance": "0"
+            }
+          }
+        },
+        "1day.excess_return_with_cost.information_ratio": {
+          "left": "0.5007498047181094",
+          "right": "0.5007498047181136",
+          "signed": "-4.2E-15",
+          "absolute": "4.2E-15",
+          "checks": {
+            "6": {
+              "left": "0.500750",
+              "right": "0.500750",
+              "passed": true,
+              "distance": "0"
+            },
+            "7": {
+              "left": "0.5007498",
+              "right": "0.5007498",
+              "passed": true,
+              "distance": "0"
+            },
+            "8": {
+              "left": "0.50074980",
+              "right": "0.50074980",
+              "passed": true,
+              "distance": "0"
+            }
+          }
+        },
+        "1day.excess_return_with_cost.max_drawdown": {
+          "left": "-0.12958890361158812",
+          "right": "-0.12958890361158773",
+          "signed": "-3.9E-16",
+          "absolute": "3.9E-16",
+          "checks": {
+            "6": {
+              "left": "-0.129589",
+              "right": "-0.129589",
+              "passed": true,
+              "distance": "0"
+            },
+            "7": {
+              "left": "-0.1295889",
+              "right": "-0.1295889",
+              "passed": true,
+              "distance": "0"
+            },
+            "8": {
+              "left": "-0.12958890",
+              "right": "-0.12958890",
+              "passed": true,
+              "distance": "0"
+            }
+          }
+        },
+        "1day.excess_return_without_cost.mean": {
+          "left": "0.00033630251683854935",
+          "right": "0.0003363025168385501",
+          "signed": "-7.5E-19",
+          "absolute": "7.5E-19",
+          "checks": {
+            "6": {
+              "left": "0.000336",
+              "right": "0.000336",
+              "passed": true,
+              "distance": "0"
+            },
+            "7": {
+              "left": "0.0003363",
+              "right": "0.0003363",
+              "passed": true,
+              "distance": "0"
+            },
+            "8": {
+              "left": "0.00033630",
+              "right": "0.00033630",
+              "passed": true,
+              "distance": "0"
+            }
+          }
+        },
+        "1day.excess_return_without_cost.std": {
+          "left": "0.004710498589577238",
+          "right": "0.00471049858957722",
+          "signed": "1.8E-17",
+          "absolute": "1.8E-17",
+          "checks": {
+            "6": {
+              "left": "0.004710",
+              "right": "0.004710",
+              "passed": true,
+              "distance": "0"
+            },
+            "7": {
+              "left": "0.0047105",
+              "right": "0.0047105",
+              "passed": true,
+              "distance": "0"
+            },
+            "8": {
+              "left": "0.00471050",
+              "right": "0.00471050",
+              "passed": true,
+              "distance": "0"
+            }
+          }
+        },
+        "1day.excess_return_without_cost.annualized_return": {
+          "left": "0.08003999900757475",
+          "right": "0.08003999900757493",
+          "signed": "-1.8E-16",
+          "absolute": "1.8E-16",
+          "checks": {
+            "6": {
+              "left": "0.080040",
+              "right": "0.080040",
+              "passed": true,
+              "distance": "0"
+            },
+            "7": {
+              "left": "0.0800400",
+              "right": "0.0800400",
+              "passed": true,
+              "distance": "0"
+            },
+            "8": {
+              "left": "0.08004000",
+              "right": "0.08004000",
+              "passed": true,
+              "distance": "0"
+            }
+          }
+        },
+        "1day.excess_return_without_cost.information_ratio": {
+          "left": "1.1014168543563423",
+          "right": "1.101416854356349",
+          "signed": "-6.7E-15",
+          "absolute": "6.7E-15",
+          "checks": {
+            "6": {
+              "left": "1.101417",
+              "right": "1.101417",
+              "passed": true,
+              "distance": "0"
+            },
+            "7": {
+              "left": "1.1014169",
+              "right": "1.1014169",
+              "passed": true,
+              "distance": "0"
+            },
+            "8": {
+              "left": "1.10141685",
+              "right": "1.10141685",
+              "passed": true,
+              "distance": "0"
+            }
+          }
+        },
+        "1day.excess_return_without_cost.max_drawdown": {
+          "left": "-0.10634137317468367",
+          "right": "-0.10634137317468359",
+          "signed": "-8E-17",
+          "absolute": "8E-17",
+          "checks": {
+            "6": {
+              "left": "-0.106341",
+              "right": "-0.106341",
+              "passed": true,
+              "distance": "0"
+            },
+            "7": {
+              "left": "-0.1063414",
+              "right": "-0.1063414",
+              "passed": true,
+              "distance": "0"
+            },
+            "8": {
+              "left": "-0.10634137",
+              "right": "-0.10634137",
+              "passed": true,
+              "distance": "0"
+            }
+          }
+        }
+      },
+      "counts": [
+        12,
+        11,
+        10
+      ]
+    },
+    "BD": {
+      "metrics": {
+        "IC": {
+          "left": "0.029288105326165895",
+          "right": "0.02928810439228971",
+          "signed": "9.33876185E-10",
+          "absolute": "9.33876185E-10",
+          "checks": {
+            "6": {
+              "left": "0.029288",
+              "right": "0.029288",
+              "passed": true,
+              "distance": "0"
+            },
+            "7": {
+              "left": "0.0292881",
+              "right": "0.0292881",
+              "passed": true,
+              "distance": "0"
+            },
+            "8": {
+              "left": "0.02928811",
+              "right": "0.02928810",
+              "passed": false,
+              "distance": "3.26165895E-10"
+            }
+          }
+        },
+        "ICIR": {
+          "left": "0.23321691834615815",
+          "right": "0.2332169101432292",
+          "signed": "8.20292895E-9",
+          "absolute": "8.20292895E-9",
+          "checks": {
+            "6": {
+              "left": "0.233217",
+              "right": "0.233217",
+              "passed": true,
+              "distance": "0"
+            },
+            "7": {
+              "left": "0.2332169",
+              "right": "0.2332169",
+              "passed": true,
+              "distance": "0"
+            },
+            "8": {
+              "left": "0.23321692",
+              "right": "0.23321691",
+              "passed": false,
+              "distance": "3.34615815E-9"
+            }
+          }
+        },
+        "Rank IC": {
+          "left": "0.040890893843367145",
+          "right": "0.040891102018792314",
+          "signed": "-2.08175425169E-7",
+          "absolute": "2.08175425169E-7",
+          "checks": {
+            "6": {
+              "left": "0.040891",
+              "right": "0.040891",
+              "passed": true,
+              "distance": "0"
+            },
+            "7": {
+              "left": "0.0408909",
+              "right": "0.0408911",
+              "passed": false,
+              "distance": "1.56156632855E-7"
+            },
+            "8": {
+              "left": "0.04089089",
+              "right": "0.04089110",
+              "passed": false,
+              "distance": "2.01156632855E-7"
+            }
+          }
+        },
+        "Rank ICIR": {
+          "left": "0.33367165357381473",
+          "right": "0.33367314860528946",
+          "signed": "-0.00000149503147473",
+          "absolute": "0.00000149503147473",
+          "checks": {
+            "6": {
+              "left": "0.333672",
+              "right": "0.333673",
+              "passed": false,
+              "distance": "8.4642618527E-7"
+            },
+            "7": {
+              "left": "0.3336717",
+              "right": "0.3336731",
+              "passed": false,
+              "distance": "0.00000139642618527"
+            },
+            "8": {
+              "left": "0.33367165",
+              "right": "0.33367315",
+              "passed": false,
+              "distance": "0.00000149142618527"
+            }
+          }
+        },
+        "1day.excess_return_with_cost.mean": {
+          "left": "0.00015288737128863733",
+          "right": "0.00015288737128863665",
+          "signed": "6.8E-19",
+          "absolute": "6.8E-19",
+          "checks": {
+            "6": {
+              "left": "0.000153",
+              "right": "0.000153",
+              "passed": true,
+              "distance": "0"
+            },
+            "7": {
+              "left": "0.0001529",
+              "right": "0.0001529",
+              "passed": true,
+              "distance": "0"
+            },
+            "8": {
+              "left": "0.00015289",
+              "right": "0.00015289",
+              "passed": true,
+              "distance": "0"
+            }
+          }
+        },
+        "1day.excess_return_with_cost.std": {
+          "left": "0.004710199515981019",
+          "right": "0.004710199515981037",
+          "signed": "-1.8E-17",
+          "absolute": "1.8E-17",
+          "checks": {
+            "6": {
+              "left": "0.004710",
+              "right": "0.004710",
+              "passed": true,
+              "distance": "0"
+            },
+            "7": {
+              "left": "0.0047102",
+              "right": "0.0047102",
+              "passed": true,
+              "distance": "0"
+            },
+            "8": {
+              "left": "0.00471020",
+              "right": "0.00471020",
+              "passed": true,
+              "distance": "0"
+            }
+          }
+        },
+        "1day.excess_return_with_cost.annualized_return": {
+          "left": "0.036387194366695685",
+          "right": "0.036387194366695526",
+          "signed": "1.59E-16",
+          "absolute": "1.59E-16",
+          "checks": {
+            "6": {
+              "left": "0.036387",
+              "right": "0.036387",
+              "passed": true,
+              "distance": "0"
+            },
+            "7": {
+              "left": "0.0363872",
+              "right": "0.0363872",
+              "passed": true,
+              "distance": "0"
+            },
+            "8": {
+              "left": "0.03638719",
+              "right": "0.03638719",
+              "passed": true,
+              "distance": "0"
+            }
+          }
+        },
+        "1day.excess_return_with_cost.information_ratio": {
+          "left": "0.5007498047181136",
+          "right": "0.5007498047181094",
+          "signed": "4.2E-15",
+          "absolute": "4.2E-15",
+          "checks": {
+            "6": {
+              "left": "0.500750",
+              "right": "0.500750",
+              "passed": true,
+              "distance": "0"
+            },
+            "7": {
+              "left": "0.5007498",
+              "right": "0.5007498",
+              "passed": true,
+              "distance": "0"
+            },
+            "8": {
+              "left": "0.50074980",
+              "right": "0.50074980",
+              "passed": true,
+              "distance": "0"
+            }
+          }
+        },
+        "1day.excess_return_with_cost.max_drawdown": {
+          "left": "-0.12958890361158773",
+          "right": "-0.12958890361158812",
+          "signed": "3.9E-16",
+          "absolute": "3.9E-16",
+          "checks": {
+            "6": {
+              "left": "-0.129589",
+              "right": "-0.129589",
+              "passed": true,
+              "distance": "0"
+            },
+            "7": {
+              "left": "-0.1295889",
+              "right": "-0.1295889",
+              "passed": true,
+              "distance": "0"
+            },
+            "8": {
+              "left": "-0.12958890",
+              "right": "-0.12958890",
+              "passed": true,
+              "distance": "0"
+            }
+          }
+        },
+        "1day.excess_return_without_cost.mean": {
+          "left": "0.0003363025168385501",
+          "right": "0.00033630251683854935",
+          "signed": "7.5E-19",
+          "absolute": "7.5E-19",
+          "checks": {
+            "6": {
+              "left": "0.000336",
+              "right": "0.000336",
+              "passed": true,
+              "distance": "0"
+            },
+            "7": {
+              "left": "0.0003363",
+              "right": "0.0003363",
+              "passed": true,
+              "distance": "0"
+            },
+            "8": {
+              "left": "0.00033630",
+              "right": "0.00033630",
+              "passed": true,
+              "distance": "0"
+            }
+          }
+        },
+        "1day.excess_return_without_cost.std": {
+          "left": "0.00471049858957722",
+          "right": "0.004710498589577238",
+          "signed": "-1.8E-17",
+          "absolute": "1.8E-17",
+          "checks": {
+            "6": {
+              "left": "0.004710",
+              "right": "0.004710",
+              "passed": true,
+              "distance": "0"
+            },
+            "7": {
+              "left": "0.0047105",
+              "right": "0.0047105",
+              "passed": true,
+              "distance": "0"
+            },
+            "8": {
+              "left": "0.00471050",
+              "right": "0.00471050",
+              "passed": true,
+              "distance": "0"
+            }
+          }
+        },
+        "1day.excess_return_without_cost.annualized_return": {
+          "left": "0.08003999900757493",
+          "right": "0.08003999900757475",
+          "signed": "1.8E-16",
+          "absolute": "1.8E-16",
+          "checks": {
+            "6": {
+              "left": "0.080040",
+              "right": "0.080040",
+              "passed": true,
+              "distance": "0"
+            },
+            "7": {
+              "left": "0.0800400",
+              "right": "0.0800400",
+              "passed": true,
+              "distance": "0"
+            },
+            "8": {
+              "left": "0.08004000",
+              "right": "0.08004000",
+              "passed": true,
+              "distance": "0"
+            }
+          }
+        },
+        "1day.excess_return_without_cost.information_ratio": {
+          "left": "1.101416854356349",
+          "right": "1.1014168543563423",
+          "signed": "6.7E-15",
+          "absolute": "6.7E-15",
+          "checks": {
+            "6": {
+              "left": "1.101417",
+              "right": "1.101417",
+              "passed": true,
+              "distance": "0"
+            },
+            "7": {
+              "left": "1.1014169",
+              "right": "1.1014169",
+              "passed": true,
+              "distance": "0"
+            },
+            "8": {
+              "left": "1.10141685",
+              "right": "1.10141685",
+              "passed": true,
+              "distance": "0"
+            }
+          }
+        },
+        "1day.excess_return_without_cost.max_drawdown": {
+          "left": "-0.10634137317468359",
+          "right": "-0.10634137317468367",
+          "signed": "8E-17",
+          "absolute": "8E-17",
+          "checks": {
+            "6": {
+              "left": "-0.106341",
+              "right": "-0.106341",
+              "passed": true,
+              "distance": "0"
+            },
+            "7": {
+              "left": "-0.1063414",
+              "right": "-0.1063414",
+              "passed": true,
+              "distance": "0"
+            },
+            "8": {
+              "left": "-0.10634137",
+              "right": "-0.10634137",
+              "passed": true,
+              "distance": "0"
+            }
+          }
+        }
+      },
+      "counts": [
+        13,
+        12,
+        10
+      ]
+    },
+    "DC": {
+      "metrics": {
+        "IC": {
+          "left": "0.02928810439228971",
+          "right": "0.029288103739234385",
+          "signed": "6.53055325E-10",
+          "absolute": "6.53055325E-10",
+          "checks": {
+            "6": {
+              "left": "0.029288",
+              "right": "0.029288",
+              "passed": true,
+              "distance": "0"
+            },
+            "7": {
+              "left": "0.0292881",
+              "right": "0.0292881",
+              "passed": true,
+              "distance": "0"
+            },
+            "8": {
+              "left": "0.02928810",
+              "right": "0.02928810",
+              "passed": true,
+              "distance": "0"
+            }
+          }
+        },
+        "ICIR": {
+          "left": "0.2332169101432292",
+          "right": "0.2332169055085696",
+          "signed": "4.6346596E-9",
+          "absolute": "4.6346596E-9",
+          "checks": {
+            "6": {
+              "left": "0.233217",
+              "right": "0.233217",
+              "passed": true,
+              "distance": "0"
+            },
+            "7": {
+              "left": "0.2332169",
+              "right": "0.2332169",
+              "passed": true,
+              "distance": "0"
+            },
+            "8": {
+              "left": "0.23321691",
+              "right": "0.23321691",
+              "passed": true,
+              "distance": "0"
+            }
+          }
+        },
+        "Rank IC": {
+          "left": "0.040891102018792314",
+          "right": "0.040891080589377064",
+          "signed": "2.1429415250E-8",
+          "absolute": "2.1429415250E-8",
+          "checks": {
+            "6": {
+              "left": "0.040891",
+              "right": "0.040891",
+              "passed": true,
+              "distance": "0"
+            },
+            "7": {
+              "left": "0.0408911",
+              "right": "0.0408911",
+              "passed": true,
+              "distance": "0"
+            },
+            "8": {
+              "left": "0.04089110",
+              "right": "0.04089108",
+              "passed": false,
+              "distance": "1.7018792314E-8"
+            }
+          }
+        },
+        "Rank ICIR": {
+          "left": "0.33367314860528946",
+          "right": "0.3336727750050702",
+          "signed": "3.7360021926E-7",
+          "absolute": "3.7360021926E-7",
+          "checks": {
+            "6": {
+              "left": "0.333673",
+              "right": "0.333673",
+              "passed": true,
+              "distance": "0"
+            },
+            "7": {
+              "left": "0.3336731",
+              "right": "0.3336728",
+              "passed": false,
+              "distance": "2.9860528946E-7"
+            },
+            "8": {
+              "left": "0.33367315",
+              "right": "0.33367278",
+              "passed": false,
+              "distance": "3.6360528946E-7"
+            }
+          }
+        },
+        "1day.excess_return_with_cost.mean": {
+          "left": "0.00015288737128863665",
+          "right": "0.00015288737128863665",
+          "signed": "0E-20",
+          "absolute": "0E-20",
+          "checks": {
+            "6": {
+              "left": "0.000153",
+              "right": "0.000153",
+              "passed": true,
+              "distance": "0"
+            },
+            "7": {
+              "left": "0.0001529",
+              "right": "0.0001529",
+              "passed": true,
+              "distance": "0"
+            },
+            "8": {
+              "left": "0.00015289",
+              "right": "0.00015289",
+              "passed": true,
+              "distance": "0"
+            }
+          }
+        },
+        "1day.excess_return_with_cost.std": {
+          "left": "0.004710199515981037",
+          "right": "0.004710199515981037",
+          "signed": "0E-18",
+          "absolute": "0E-18",
+          "checks": {
+            "6": {
+              "left": "0.004710",
+              "right": "0.004710",
+              "passed": true,
+              "distance": "0"
+            },
+            "7": {
+              "left": "0.0047102",
+              "right": "0.0047102",
+              "passed": true,
+              "distance": "0"
+            },
+            "8": {
+              "left": "0.00471020",
+              "right": "0.00471020",
+              "passed": true,
+              "distance": "0"
+            }
+          }
+        },
+        "1day.excess_return_with_cost.annualized_return": {
+          "left": "0.036387194366695526",
+          "right": "0.036387194366695526",
+          "signed": "0E-18",
+          "absolute": "0E-18",
+          "checks": {
+            "6": {
+              "left": "0.036387",
+              "right": "0.036387",
+              "passed": true,
+              "distance": "0"
+            },
+            "7": {
+              "left": "0.0363872",
+              "right": "0.0363872",
+              "passed": true,
+              "distance": "0"
+            },
+            "8": {
+              "left": "0.03638719",
+              "right": "0.03638719",
+              "passed": true,
+              "distance": "0"
+            }
+          }
+        },
+        "1day.excess_return_with_cost.information_ratio": {
+          "left": "0.5007498047181094",
+          "right": "0.5007498047181094",
+          "signed": "0E-16",
+          "absolute": "0E-16",
+          "checks": {
+            "6": {
+              "left": "0.500750",
+              "right": "0.500750",
+              "passed": true,
+              "distance": "0"
+            },
+            "7": {
+              "left": "0.5007498",
+              "right": "0.5007498",
+              "passed": true,
+              "distance": "0"
+            },
+            "8": {
+              "left": "0.50074980",
+              "right": "0.50074980",
+              "passed": true,
+              "distance": "0"
+            }
+          }
+        },
+        "1day.excess_return_with_cost.max_drawdown": {
+          "left": "-0.12958890361158812",
+          "right": "-0.12958890361158812",
+          "signed": "0E-17",
+          "absolute": "0E-17",
+          "checks": {
+            "6": {
+              "left": "-0.129589",
+              "right": "-0.129589",
+              "passed": true,
+              "distance": "0"
+            },
+            "7": {
+              "left": "-0.1295889",
+              "right": "-0.1295889",
+              "passed": true,
+              "distance": "0"
+            },
+            "8": {
+              "left": "-0.12958890",
+              "right": "-0.12958890",
+              "passed": true,
+              "distance": "0"
+            }
+          }
+        },
+        "1day.excess_return_without_cost.mean": {
+          "left": "0.00033630251683854935",
+          "right": "0.00033630251683854935",
+          "signed": "0E-20",
+          "absolute": "0E-20",
+          "checks": {
+            "6": {
+              "left": "0.000336",
+              "right": "0.000336",
+              "passed": true,
+              "distance": "0"
+            },
+            "7": {
+              "left": "0.0003363",
+              "right": "0.0003363",
+              "passed": true,
+              "distance": "0"
+            },
+            "8": {
+              "left": "0.00033630",
+              "right": "0.00033630",
+              "passed": true,
+              "distance": "0"
+            }
+          }
+        },
+        "1day.excess_return_without_cost.std": {
+          "left": "0.004710498589577238",
+          "right": "0.004710498589577238",
+          "signed": "0E-18",
+          "absolute": "0E-18",
+          "checks": {
+            "6": {
+              "left": "0.004710",
+              "right": "0.004710",
+              "passed": true,
+              "distance": "0"
+            },
+            "7": {
+              "left": "0.0047105",
+              "right": "0.0047105",
+              "passed": true,
+              "distance": "0"
+            },
+            "8": {
+              "left": "0.00471050",
+              "right": "0.00471050",
+              "passed": true,
+              "distance": "0"
+            }
+          }
+        },
+        "1day.excess_return_without_cost.annualized_return": {
+          "left": "0.08003999900757475",
+          "right": "0.08003999900757475",
+          "signed": "0E-17",
+          "absolute": "0E-17",
+          "checks": {
+            "6": {
+              "left": "0.080040",
+              "right": "0.080040",
+              "passed": true,
+              "distance": "0"
+            },
+            "7": {
+              "left": "0.0800400",
+              "right": "0.0800400",
+              "passed": true,
+              "distance": "0"
+            },
+            "8": {
+              "left": "0.08004000",
+              "right": "0.08004000",
+              "passed": true,
+              "distance": "0"
+            }
+          }
+        },
+        "1day.excess_return_without_cost.information_ratio": {
+          "left": "1.1014168543563423",
+          "right": "1.1014168543563423",
+          "signed": "0E-16",
+          "absolute": "0E-16",
+          "checks": {
+            "6": {
+              "left": "1.101417",
+              "right": "1.101417",
+              "passed": true,
+              "distance": "0"
+            },
+            "7": {
+              "left": "1.1014169",
+              "right": "1.1014169",
+              "passed": true,
+              "distance": "0"
+            },
+            "8": {
+              "left": "1.10141685",
+              "right": "1.10141685",
+              "passed": true,
+              "distance": "0"
+            }
+          }
+        },
+        "1day.excess_return_without_cost.max_drawdown": {
+          "left": "-0.10634137317468367",
+          "right": "-0.10634137317468367",
+          "signed": "0E-17",
+          "absolute": "0E-17",
+          "checks": {
+            "6": {
+              "left": "-0.106341",
+              "right": "-0.106341",
+              "passed": true,
+              "distance": "0"
+            },
+            "7": {
+              "left": "-0.1063414",
+              "right": "-0.1063414",
+              "passed": true,
+              "distance": "0"
+            },
+            "8": {
+              "left": "-0.10634137",
+              "right": "-0.10634137",
+              "passed": true,
+              "distance": "0"
+            }
+          }
+        }
+      },
+      "counts": [
+        14,
+        13,
+        12
+      ]
+    },
+    "BC": {
+      "metrics": {
+        "IC": {
+          "left": "0.029288105326165895",
+          "right": "0.029288103739234385",
+          "signed": "1.586931510E-9",
+          "absolute": "1.586931510E-9",
+          "checks": {
+            "6": {
+              "left": "0.029288",
+              "right": "0.029288",
+              "passed": true,
+              "distance": "0"
+            },
+            "7": {
+              "left": "0.0292881",
+              "right": "0.0292881",
+              "passed": true,
+              "distance": "0"
+            },
+            "8": {
+              "left": "0.02928811",
+              "right": "0.02928810",
+              "passed": false,
+              "distance": "3.26165895E-10"
+            }
+          }
+        },
+        "ICIR": {
+          "left": "0.23321691834615815",
+          "right": "0.2332169055085696",
+          "signed": "1.283758855E-8",
+          "absolute": "1.283758855E-8",
+          "checks": {
+            "6": {
+              "left": "0.233217",
+              "right": "0.233217",
+              "passed": true,
+              "distance": "0"
+            },
+            "7": {
+              "left": "0.2332169",
+              "right": "0.2332169",
+              "passed": true,
+              "distance": "0"
+            },
+            "8": {
+              "left": "0.23321692",
+              "right": "0.23321691",
+              "passed": false,
+              "distance": "3.34615815E-9"
+            }
+          }
+        },
+        "Rank IC": {
+          "left": "0.040890893843367145",
+          "right": "0.040891080589377064",
+          "signed": "-1.86746009919E-7",
+          "absolute": "1.86746009919E-7",
+          "checks": {
+            "6": {
+              "left": "0.040891",
+              "right": "0.040891",
+              "passed": true,
+              "distance": "0"
+            },
+            "7": {
+              "left": "0.0408909",
+              "right": "0.0408911",
+              "passed": false,
+              "distance": "1.56156632855E-7"
+            },
+            "8": {
+              "left": "0.04089089",
+              "right": "0.04089108",
+              "passed": false,
+              "distance": "1.81156632855E-7"
+            }
+          }
+        },
+        "Rank ICIR": {
+          "left": "0.33367165357381473",
+          "right": "0.3336727750050702",
+          "signed": "-0.00000112143125547",
+          "absolute": "0.00000112143125547",
+          "checks": {
+            "6": {
+              "left": "0.333672",
+              "right": "0.333673",
+              "passed": false,
+              "distance": "8.4642618527E-7"
+            },
+            "7": {
+              "left": "0.3336717",
+              "right": "0.3336728",
+              "passed": false,
+              "distance": "0.00000109642618527"
+            },
+            "8": {
+              "left": "0.33367165",
+              "right": "0.33367278",
+              "passed": false,
+              "distance": "0.00000112142618527"
+            }
+          }
+        },
+        "1day.excess_return_with_cost.mean": {
+          "left": "0.00015288737128863733",
+          "right": "0.00015288737128863665",
+          "signed": "6.8E-19",
+          "absolute": "6.8E-19",
+          "checks": {
+            "6": {
+              "left": "0.000153",
+              "right": "0.000153",
+              "passed": true,
+              "distance": "0"
+            },
+            "7": {
+              "left": "0.0001529",
+              "right": "0.0001529",
+              "passed": true,
+              "distance": "0"
+            },
+            "8": {
+              "left": "0.00015289",
+              "right": "0.00015289",
+              "passed": true,
+              "distance": "0"
+            }
+          }
+        },
+        "1day.excess_return_with_cost.std": {
+          "left": "0.004710199515981019",
+          "right": "0.004710199515981037",
+          "signed": "-1.8E-17",
+          "absolute": "1.8E-17",
+          "checks": {
+            "6": {
+              "left": "0.004710",
+              "right": "0.004710",
+              "passed": true,
+              "distance": "0"
+            },
+            "7": {
+              "left": "0.0047102",
+              "right": "0.0047102",
+              "passed": true,
+              "distance": "0"
+            },
+            "8": {
+              "left": "0.00471020",
+              "right": "0.00471020",
+              "passed": true,
+              "distance": "0"
+            }
+          }
+        },
+        "1day.excess_return_with_cost.annualized_return": {
+          "left": "0.036387194366695685",
+          "right": "0.036387194366695526",
+          "signed": "1.59E-16",
+          "absolute": "1.59E-16",
+          "checks": {
+            "6": {
+              "left": "0.036387",
+              "right": "0.036387",
+              "passed": true,
+              "distance": "0"
+            },
+            "7": {
+              "left": "0.0363872",
+              "right": "0.0363872",
+              "passed": true,
+              "distance": "0"
+            },
+            "8": {
+              "left": "0.03638719",
+              "right": "0.03638719",
+              "passed": true,
+              "distance": "0"
+            }
+          }
+        },
+        "1day.excess_return_with_cost.information_ratio": {
+          "left": "0.5007498047181136",
+          "right": "0.5007498047181094",
+          "signed": "4.2E-15",
+          "absolute": "4.2E-15",
+          "checks": {
+            "6": {
+              "left": "0.500750",
+              "right": "0.500750",
+              "passed": true,
+              "distance": "0"
+            },
+            "7": {
+              "left": "0.5007498",
+              "right": "0.5007498",
+              "passed": true,
+              "distance": "0"
+            },
+            "8": {
+              "left": "0.50074980",
+              "right": "0.50074980",
+              "passed": true,
+              "distance": "0"
+            }
+          }
+        },
+        "1day.excess_return_with_cost.max_drawdown": {
+          "left": "-0.12958890361158773",
+          "right": "-0.12958890361158812",
+          "signed": "3.9E-16",
+          "absolute": "3.9E-16",
+          "checks": {
+            "6": {
+              "left": "-0.129589",
+              "right": "-0.129589",
+              "passed": true,
+              "distance": "0"
+            },
+            "7": {
+              "left": "-0.1295889",
+              "right": "-0.1295889",
+              "passed": true,
+              "distance": "0"
+            },
+            "8": {
+              "left": "-0.12958890",
+              "right": "-0.12958890",
+              "passed": true,
+              "distance": "0"
+            }
+          }
+        },
+        "1day.excess_return_without_cost.mean": {
+          "left": "0.0003363025168385501",
+          "right": "0.00033630251683854935",
+          "signed": "7.5E-19",
+          "absolute": "7.5E-19",
+          "checks": {
+            "6": {
+              "left": "0.000336",
+              "right": "0.000336",
+              "passed": true,
+              "distance": "0"
+            },
+            "7": {
+              "left": "0.0003363",
+              "right": "0.0003363",
+              "passed": true,
+              "distance": "0"
+            },
+            "8": {
+              "left": "0.00033630",
+              "right": "0.00033630",
+              "passed": true,
+              "distance": "0"
+            }
+          }
+        },
+        "1day.excess_return_without_cost.std": {
+          "left": "0.00471049858957722",
+          "right": "0.004710498589577238",
+          "signed": "-1.8E-17",
+          "absolute": "1.8E-17",
+          "checks": {
+            "6": {
+              "left": "0.004710",
+              "right": "0.004710",
+              "passed": true,
+              "distance": "0"
+            },
+            "7": {
+              "left": "0.0047105",
+              "right": "0.0047105",
+              "passed": true,
+              "distance": "0"
+            },
+            "8": {
+              "left": "0.00471050",
+              "right": "0.00471050",
+              "passed": true,
+              "distance": "0"
+            }
+          }
+        },
+        "1day.excess_return_without_cost.annualized_return": {
+          "left": "0.08003999900757493",
+          "right": "0.08003999900757475",
+          "signed": "1.8E-16",
+          "absolute": "1.8E-16",
+          "checks": {
+            "6": {
+              "left": "0.080040",
+              "right": "0.080040",
+              "passed": true,
+              "distance": "0"
+            },
+            "7": {
+              "left": "0.0800400",
+              "right": "0.0800400",
+              "passed": true,
+              "distance": "0"
+            },
+            "8": {
+              "left": "0.08004000",
+              "right": "0.08004000",
+              "passed": true,
+              "distance": "0"
+            }
+          }
+        },
+        "1day.excess_return_without_cost.information_ratio": {
+          "left": "1.101416854356349",
+          "right": "1.1014168543563423",
+          "signed": "6.7E-15",
+          "absolute": "6.7E-15",
+          "checks": {
+            "6": {
+              "left": "1.101417",
+              "right": "1.101417",
+              "passed": true,
+              "distance": "0"
+            },
+            "7": {
+              "left": "1.1014169",
+              "right": "1.1014169",
+              "passed": true,
+              "distance": "0"
+            },
+            "8": {
+              "left": "1.10141685",
+              "right": "1.10141685",
+              "passed": true,
+              "distance": "0"
+            }
+          }
+        },
+        "1day.excess_return_without_cost.max_drawdown": {
+          "left": "-0.10634137317468359",
+          "right": "-0.10634137317468367",
+          "signed": "8E-17",
+          "absolute": "8E-17",
+          "checks": {
+            "6": {
+              "left": "-0.106341",
+              "right": "-0.106341",
+              "passed": true,
+              "distance": "0"
+            },
+            "7": {
+              "left": "-0.1063414",
+              "right": "-0.1063414",
+              "passed": true,
+              "distance": "0"
+            },
+            "8": {
+              "left": "-0.10634137",
+              "right": "-0.10634137",
+              "passed": true,
+              "distance": "0"
+            }
+          }
+        }
+      },
+      "counts": [
+        13,
+        12,
+        10
+      ]
+    },
+    "AD": {
+      "metrics": {
+        "IC": {
+          "left": "0.029288097285734255",
+          "right": "0.02928810439228971",
+          "signed": "-7.106555455E-9",
+          "absolute": "7.106555455E-9",
+          "checks": {
+            "6": {
+              "left": "0.029288",
+              "right": "0.029288",
+              "passed": true,
+              "distance": "0"
+            },
+            "7": {
+              "left": "0.0292881",
+              "right": "0.0292881",
+              "passed": true,
+              "distance": "0"
+            },
+            "8": {
+              "left": "0.02928810",
+              "right": "0.02928810",
+              "passed": true,
+              "distance": "0"
+            }
+          }
+        },
+        "ICIR": {
+          "left": "0.23321684453790978",
+          "right": "0.2332169101432292",
+          "signed": "-6.560531942E-8",
+          "absolute": "6.560531942E-8",
+          "checks": {
+            "6": {
+              "left": "0.233217",
+              "right": "0.233217",
+              "passed": true,
+              "distance": "0"
+            },
+            "7": {
+              "left": "0.2332168",
+              "right": "0.2332169",
+              "passed": false,
+              "distance": "5.46209022E-9"
+            },
+            "8": {
+              "left": "0.23321684",
+              "right": "0.23321691",
+              "passed": false,
+              "distance": "6.046209022E-8"
+            }
+          }
+        },
+        "Rank IC": {
+          "left": "0.04089020166625647",
+          "right": "0.040891102018792314",
+          "signed": "-9.00352535844E-7",
+          "absolute": "9.00352535844E-7",
+          "checks": {
+            "6": {
+              "left": "0.040890",
+              "right": "0.040891",
+              "passed": false,
+              "distance": "2.9833374353E-7"
+            },
+            "7": {
+              "left": "0.0408902",
+              "right": "0.0408911",
+              "passed": false,
+              "distance": "8.4833374353E-7"
+            },
+            "8": {
+              "left": "0.04089020",
+              "right": "0.04089110",
+              "passed": false,
+              "distance": "8.9333374353E-7"
+            }
+          }
+        },
+        "Rank ICIR": {
+          "left": "0.333664207264423",
+          "right": "0.33367314860528946",
+          "signed": "-0.00000894134086646",
+          "absolute": "0.00000894134086646",
+          "checks": {
+            "6": {
+              "left": "0.333664",
+              "right": "0.333673",
+              "passed": false,
+              "distance": "0.000008292735577"
+            },
+            "7": {
+              "left": "0.3336642",
+              "right": "0.3336731",
+              "passed": false,
+              "distance": "0.000008842735577"
+            },
+            "8": {
+              "left": "0.33366421",
+              "right": "0.33367315",
+              "passed": false,
+              "distance": "0.000008937735577"
+            }
+          }
+        },
+        "1day.excess_return_with_cost.mean": {
+          "left": "0.00015288737128863665",
+          "right": "0.00015288737128863665",
+          "signed": "0E-20",
+          "absolute": "0E-20",
+          "checks": {
+            "6": {
+              "left": "0.000153",
+              "right": "0.000153",
+              "passed": true,
+              "distance": "0"
+            },
+            "7": {
+              "left": "0.0001529",
+              "right": "0.0001529",
+              "passed": true,
+              "distance": "0"
+            },
+            "8": {
+              "left": "0.00015289",
+              "right": "0.00015289",
+              "passed": true,
+              "distance": "0"
+            }
+          }
+        },
+        "1day.excess_return_with_cost.std": {
+          "left": "0.004710199515981037",
+          "right": "0.004710199515981037",
+          "signed": "0E-18",
+          "absolute": "0E-18",
+          "checks": {
+            "6": {
+              "left": "0.004710",
+              "right": "0.004710",
+              "passed": true,
+              "distance": "0"
+            },
+            "7": {
+              "left": "0.0047102",
+              "right": "0.0047102",
+              "passed": true,
+              "distance": "0"
+            },
+            "8": {
+              "left": "0.00471020",
+              "right": "0.00471020",
+              "passed": true,
+              "distance": "0"
+            }
+          }
+        },
+        "1day.excess_return_with_cost.annualized_return": {
+          "left": "0.036387194366695526",
+          "right": "0.036387194366695526",
+          "signed": "0E-18",
+          "absolute": "0E-18",
+          "checks": {
+            "6": {
+              "left": "0.036387",
+              "right": "0.036387",
+              "passed": true,
+              "distance": "0"
+            },
+            "7": {
+              "left": "0.0363872",
+              "right": "0.0363872",
+              "passed": true,
+              "distance": "0"
+            },
+            "8": {
+              "left": "0.03638719",
+              "right": "0.03638719",
+              "passed": true,
+              "distance": "0"
+            }
+          }
+        },
+        "1day.excess_return_with_cost.information_ratio": {
+          "left": "0.5007498047181094",
+          "right": "0.5007498047181094",
+          "signed": "0E-16",
+          "absolute": "0E-16",
+          "checks": {
+            "6": {
+              "left": "0.500750",
+              "right": "0.500750",
+              "passed": true,
+              "distance": "0"
+            },
+            "7": {
+              "left": "0.5007498",
+              "right": "0.5007498",
+              "passed": true,
+              "distance": "0"
+            },
+            "8": {
+              "left": "0.50074980",
+              "right": "0.50074980",
+              "passed": true,
+              "distance": "0"
+            }
+          }
+        },
+        "1day.excess_return_with_cost.max_drawdown": {
+          "left": "-0.12958890361158812",
+          "right": "-0.12958890361158812",
+          "signed": "0E-17",
+          "absolute": "0E-17",
+          "checks": {
+            "6": {
+              "left": "-0.129589",
+              "right": "-0.129589",
+              "passed": true,
+              "distance": "0"
+            },
+            "7": {
+              "left": "-0.1295889",
+              "right": "-0.1295889",
+              "passed": true,
+              "distance": "0"
+            },
+            "8": {
+              "left": "-0.12958890",
+              "right": "-0.12958890",
+              "passed": true,
+              "distance": "0"
+            }
+          }
+        },
+        "1day.excess_return_without_cost.mean": {
+          "left": "0.00033630251683854935",
+          "right": "0.00033630251683854935",
+          "signed": "0E-20",
+          "absolute": "0E-20",
+          "checks": {
+            "6": {
+              "left": "0.000336",
+              "right": "0.000336",
+              "passed": true,
+              "distance": "0"
+            },
+            "7": {
+              "left": "0.0003363",
+              "right": "0.0003363",
+              "passed": true,
+              "distance": "0"
+            },
+            "8": {
+              "left": "0.00033630",
+              "right": "0.00033630",
+              "passed": true,
+              "distance": "0"
+            }
+          }
+        },
+        "1day.excess_return_without_cost.std": {
+          "left": "0.004710498589577238",
+          "right": "0.004710498589577238",
+          "signed": "0E-18",
+          "absolute": "0E-18",
+          "checks": {
+            "6": {
+              "left": "0.004710",
+              "right": "0.004710",
+              "passed": true,
+              "distance": "0"
+            },
+            "7": {
+              "left": "0.0047105",
+              "right": "0.0047105",
+              "passed": true,
+              "distance": "0"
+            },
+            "8": {
+              "left": "0.00471050",
+              "right": "0.00471050",
+              "passed": true,
+              "distance": "0"
+            }
+          }
+        },
+        "1day.excess_return_without_cost.annualized_return": {
+          "left": "0.08003999900757475",
+          "right": "0.08003999900757475",
+          "signed": "0E-17",
+          "absolute": "0E-17",
+          "checks": {
+            "6": {
+              "left": "0.080040",
+              "right": "0.080040",
+              "passed": true,
+              "distance": "0"
+            },
+            "7": {
+              "left": "0.0800400",
+              "right": "0.0800400",
+              "passed": true,
+              "distance": "0"
+            },
+            "8": {
+              "left": "0.08004000",
+              "right": "0.08004000",
+              "passed": true,
+              "distance": "0"
+            }
+          }
+        },
+        "1day.excess_return_without_cost.information_ratio": {
+          "left": "1.1014168543563423",
+          "right": "1.1014168543563423",
+          "signed": "0E-16",
+          "absolute": "0E-16",
+          "checks": {
+            "6": {
+              "left": "1.101417",
+              "right": "1.101417",
+              "passed": true,
+              "distance": "0"
+            },
+            "7": {
+              "left": "1.1014169",
+              "right": "1.1014169",
+              "passed": true,
+              "distance": "0"
+            },
+            "8": {
+              "left": "1.10141685",
+              "right": "1.10141685",
+              "passed": true,
+              "distance": "0"
+            }
+          }
+        },
+        "1day.excess_return_without_cost.max_drawdown": {
+          "left": "-0.10634137317468367",
+          "right": "-0.10634137317468367",
+          "signed": "0E-17",
+          "absolute": "0E-17",
+          "checks": {
+            "6": {
+              "left": "-0.106341",
+              "right": "-0.106341",
+              "passed": true,
+              "distance": "0"
+            },
+            "7": {
+              "left": "-0.1063414",
+              "right": "-0.1063414",
+              "passed": true,
+              "distance": "0"
+            },
+            "8": {
+              "left": "-0.10634137",
+              "right": "-0.10634137",
+              "passed": true,
+              "distance": "0"
+            }
+          }
+        }
+      },
+      "counts": [
+        12,
+        11,
+        11
+      ]
+    }
+  },
+  "protocol_C_rank_sd": {
+    "A": "0.12254896023010256",
+    "C": "0.1225484476183462",
+    "B": "0.12254829981930508",
+    "D": "0.12254837462862032"
+  },
+  "pilot": {
+    "AC": {
+      "metrics": {
+        "IC": {
+          "left": "0.029288093199504043",
+          "right": "0.02928810613058359",
+          "signed": "-1.2931079547E-8",
+          "absolute": "1.2931079547E-8",
+          "checks": {
+            "6": {
+              "left": "0.029288",
+              "right": "0.029288",
+              "passed": true,
+              "distance": "0"
+            },
+            "7": {
+              "left": "0.0292881",
+              "right": "0.0292881",
+              "passed": true,
+              "distance": "0"
+            },
+            "8": {
+              "left": "0.02928809",
+              "right": "0.02928811",
+              "passed": false,
+              "distance": "1.1800495957E-8"
+            }
+          }
+        },
+        "ICIR": {
+          "left": "0.23321681434296374",
+          "right": "0.23321691446501233",
+          "signed": "-1.0012204859E-7",
+          "absolute": "1.0012204859E-7",
+          "checks": {
+            "6": {
+              "left": "0.233217",
+              "right": "0.233217",
+              "passed": true,
+              "distance": "0"
+            },
+            "7": {
+              "left": "0.2332168",
+              "right": "0.2332169",
+              "passed": false,
+              "distance": "3.565703626E-8"
+            },
+            "8": {
+              "left": "0.23321681",
+              "right": "0.23321691",
+              "passed": false,
+              "distance": "9.065703626E-8"
+            }
+          }
+        },
+        "Rank IC": {
+          "left": "0.04089040665604684",
+          "right": "0.0408912309076274",
+          "signed": "-8.2425158056E-7",
+          "absolute": "8.2425158056E-7",
+          "checks": {
+            "6": {
+              "left": "0.040890",
+              "right": "0.040891",
+              "passed": false,
+              "distance": "9.334395316E-8"
+            },
+            "7": {
+              "left": "0.0408904",
+              "right": "0.0408912",
+              "passed": false,
+              "distance": "7.4334395316E-7"
+            },
+            "8": {
+              "left": "0.04089041",
+              "right": "0.04089123",
+              "passed": false,
+              "distance": "8.1834395316E-7"
+            }
+          }
+        },
+        "Rank ICIR": {
+          "left": "0.33366602066265316",
+          "right": "0.33367340614647517",
+          "signed": "-0.00000738548382201",
+          "absolute": "0.00000738548382201",
+          "checks": {
+            "6": {
+              "left": "0.333666",
+              "right": "0.333673",
+              "passed": false,
+              "distance": "0.00000647933734684"
+            },
+            "7": {
+              "left": "0.3336660",
+              "right": "0.3336734",
+              "passed": false,
+              "distance": "0.00000732933734684"
+            },
+            "8": {
+              "left": "0.33366602",
+              "right": "0.33367341",
+              "passed": false,
+              "distance": "0.00000738433734684"
+            }
+          }
+        },
+        "1day.excess_return_with_cost.mean": {
+          "left": "0.00015288737128863665",
+          "right": "0.00015288737128863665",
+          "signed": "0E-20",
+          "absolute": "0E-20",
+          "checks": {
+            "6": {
+              "left": "0.000153",
+              "right": "0.000153",
+              "passed": true,
+              "distance": "0"
+            },
+            "7": {
+              "left": "0.0001529",
+              "right": "0.0001529",
+              "passed": true,
+              "distance": "0"
+            },
+            "8": {
+              "left": "0.00015289",
+              "right": "0.00015289",
+              "passed": true,
+              "distance": "0"
+            }
+          }
+        },
+        "1day.excess_return_with_cost.std": {
+          "left": "0.004710199515981037",
+          "right": "0.004710199515981037",
+          "signed": "0E-18",
+          "absolute": "0E-18",
+          "checks": {
+            "6": {
+              "left": "0.004710",
+              "right": "0.004710",
+              "passed": true,
+              "distance": "0"
+            },
+            "7": {
+              "left": "0.0047102",
+              "right": "0.0047102",
+              "passed": true,
+              "distance": "0"
+            },
+            "8": {
+              "left": "0.00471020",
+              "right": "0.00471020",
+              "passed": true,
+              "distance": "0"
+            }
+          }
+        },
+        "1day.excess_return_with_cost.annualized_return": {
+          "left": "0.036387194366695526",
+          "right": "0.036387194366695526",
+          "signed": "0E-18",
+          "absolute": "0E-18",
+          "checks": {
+            "6": {
+              "left": "0.036387",
+              "right": "0.036387",
+              "passed": true,
+              "distance": "0"
+            },
+            "7": {
+              "left": "0.0363872",
+              "right": "0.0363872",
+              "passed": true,
+              "distance": "0"
+            },
+            "8": {
+              "left": "0.03638719",
+              "right": "0.03638719",
+              "passed": true,
+              "distance": "0"
+            }
+          }
+        },
+        "1day.excess_return_with_cost.information_ratio": {
+          "left": "0.5007498047181094",
+          "right": "0.5007498047181094",
+          "signed": "0E-16",
+          "absolute": "0E-16",
+          "checks": {
+            "6": {
+              "left": "0.500750",
+              "right": "0.500750",
+              "passed": true,
+              "distance": "0"
+            },
+            "7": {
+              "left": "0.5007498",
+              "right": "0.5007498",
+              "passed": true,
+              "distance": "0"
+            },
+            "8": {
+              "left": "0.50074980",
+              "right": "0.50074980",
+              "passed": true,
+              "distance": "0"
+            }
+          }
+        },
+        "1day.excess_return_with_cost.max_drawdown": {
+          "left": "-0.12958890361158812",
+          "right": "-0.12958890361158812",
+          "signed": "0E-17",
+          "absolute": "0E-17",
+          "checks": {
+            "6": {
+              "left": "-0.129589",
+              "right": "-0.129589",
+              "passed": true,
+              "distance": "0"
+            },
+            "7": {
+              "left": "-0.1295889",
+              "right": "-0.1295889",
+              "passed": true,
+              "distance": "0"
+            },
+            "8": {
+              "left": "-0.12958890",
+              "right": "-0.12958890",
+              "passed": true,
+              "distance": "0"
+            }
+          }
+        },
+        "1day.excess_return_without_cost.mean": {
+          "left": "0.00033630251683854935",
+          "right": "0.00033630251683854935",
+          "signed": "0E-20",
+          "absolute": "0E-20",
+          "checks": {
+            "6": {
+              "left": "0.000336",
+              "right": "0.000336",
+              "passed": true,
+              "distance": "0"
+            },
+            "7": {
+              "left": "0.0003363",
+              "right": "0.0003363",
+              "passed": true,
+              "distance": "0"
+            },
+            "8": {
+              "left": "0.00033630",
+              "right": "0.00033630",
+              "passed": true,
+              "distance": "0"
+            }
+          }
+        },
+        "1day.excess_return_without_cost.std": {
+          "left": "0.004710498589577238",
+          "right": "0.004710498589577238",
+          "signed": "0E-18",
+          "absolute": "0E-18",
+          "checks": {
+            "6": {
+              "left": "0.004710",
+              "right": "0.004710",
+              "passed": true,
+              "distance": "0"
+            },
+            "7": {
+              "left": "0.0047105",
+              "right": "0.0047105",
+              "passed": true,
+              "distance": "0"
+            },
+            "8": {
+              "left": "0.00471050",
+              "right": "0.00471050",
+              "passed": true,
+              "distance": "0"
+            }
+          }
+        },
+        "1day.excess_return_without_cost.annualized_return": {
+          "left": "0.08003999900757475",
+          "right": "0.08003999900757475",
+          "signed": "0E-17",
+          "absolute": "0E-17",
+          "checks": {
+            "6": {
+              "left": "0.080040",
+              "right": "0.080040",
+              "passed": true,
+              "distance": "0"
+            },
+            "7": {
+              "left": "0.0800400",
+              "right": "0.0800400",
+              "passed": true,
+              "distance": "0"
+            },
+            "8": {
+              "left": "0.08004000",
+              "right": "0.08004000",
+              "passed": true,
+              "distance": "0"
+            }
+          }
+        },
+        "1day.excess_return_without_cost.information_ratio": {
+          "left": "1.1014168543563423",
+          "right": "1.1014168543563423",
+          "signed": "0E-16",
+          "absolute": "0E-16",
+          "checks": {
+            "6": {
+              "left": "1.101417",
+              "right": "1.101417",
+              "passed": true,
+              "distance": "0"
+            },
+            "7": {
+              "left": "1.1014169",
+              "right": "1.1014169",
+              "passed": true,
+              "distance": "0"
+            },
+            "8": {
+              "left": "1.10141685",
+              "right": "1.10141685",
+              "passed": true,
+              "distance": "0"
+            }
+          }
+        },
+        "1day.excess_return_without_cost.max_drawdown": {
+          "left": "-0.10634137317468367",
+          "right": "-0.10634137317468367",
+          "signed": "0E-17",
+          "absolute": "0E-17",
+          "checks": {
+            "6": {
+              "left": "-0.106341",
+              "right": "-0.106341",
+              "passed": true,
+              "distance": "0"
+            },
+            "7": {
+              "left": "-0.1063414",
+              "right": "-0.1063414",
+              "passed": true,
+              "distance": "0"
+            },
+            "8": {
+              "left": "-0.10634137",
+              "right": "-0.10634137",
+              "passed": true,
+              "distance": "0"
+            }
+          }
+        }
+      },
+      "counts": [
+        12,
+        11,
+        10
+      ]
+    },
+    "AB": {
+      "metrics": {
+        "IC": {
+          "left": "0.029288093199504043",
+          "right": "0.029288103749594768",
+          "signed": "-1.0550090725E-8",
+          "absolute": "1.0550090725E-8",
+          "checks": {
+            "6": {
+              "left": "0.029288",
+              "right": "0.029288",
+              "passed": true,
+              "distance": "0"
+            },
+            "7": {
+              "left": "0.0292881",
+              "right": "0.0292881",
+              "passed": true,
+              "distance": "0"
+            },
+            "8": {
+              "left": "0.02928809",
+              "right": "0.02928810",
+              "passed": false,
+              "distance": "1.800495957E-9"
+            }
+          }
+        },
+        "ICIR": {
+          "left": "0.23321681434296374",
+          "right": "0.23321690247629592",
+          "signed": "-8.813333218E-8",
+          "absolute": "8.813333218E-8",
+          "checks": {
+            "6": {
+              "left": "0.233217",
+              "right": "0.233217",
+              "passed": true,
+              "distance": "0"
+            },
+            "7": {
+              "left": "0.2332168",
+              "right": "0.2332169",
+              "passed": false,
+              "distance": "3.565703626E-8"
+            },
+            "8": {
+              "left": "0.23321681",
+              "right": "0.23321690",
+              "passed": false,
+              "distance": "8.065703626E-8"
+            }
+          }
+        },
+        "Rank IC": {
+          "left": "0.04089040665604684",
+          "right": "0.040891276032540586",
+          "signed": "-8.69376493746E-7",
+          "absolute": "8.69376493746E-7",
+          "checks": {
+            "6": {
+              "left": "0.040890",
+              "right": "0.040891",
+              "passed": false,
+              "distance": "9.334395316E-8"
+            },
+            "7": {
+              "left": "0.0408904",
+              "right": "0.0408913",
+              "passed": false,
+              "distance": "8.4334395316E-7"
+            },
+            "8": {
+              "left": "0.04089041",
+              "right": "0.04089128",
+              "passed": false,
+              "distance": "8.6834395316E-7"
+            }
+          }
+        },
+        "Rank ICIR": {
+          "left": "0.33366602066265316",
+          "right": "0.333674181261485",
+          "signed": "-0.00000816059883184",
+          "absolute": "0.00000816059883184",
+          "checks": {
+            "6": {
+              "left": "0.333666",
+              "right": "0.333674",
+              "passed": false,
+              "distance": "0.00000747933734684"
+            },
+            "7": {
+              "left": "0.3336660",
+              "right": "0.3336742",
+              "passed": false,
+              "distance": "0.00000812933734684"
+            },
+            "8": {
+              "left": "0.33366602",
+              "right": "0.33367418",
+              "passed": false,
+              "distance": "0.00000815433734684"
+            }
+          }
+        },
+        "1day.excess_return_with_cost.mean": {
+          "left": "0.00015288737128863665",
+          "right": "0.00015288737128863668",
+          "signed": "-3E-20",
+          "absolute": "3E-20",
+          "checks": {
+            "6": {
+              "left": "0.000153",
+              "right": "0.000153",
+              "passed": true,
+              "distance": "0"
+            },
+            "7": {
+              "left": "0.0001529",
+              "right": "0.0001529",
+              "passed": true,
+              "distance": "0"
+            },
+            "8": {
+              "left": "0.00015289",
+              "right": "0.00015289",
+              "passed": true,
+              "distance": "0"
+            }
+          }
+        },
+        "1day.excess_return_with_cost.std": {
+          "left": "0.004710199515981037",
+          "right": "0.004710199515981027",
+          "signed": "1.0E-17",
+          "absolute": "1.0E-17",
+          "checks": {
+            "6": {
+              "left": "0.004710",
+              "right": "0.004710",
+              "passed": true,
+              "distance": "0"
+            },
+            "7": {
+              "left": "0.0047102",
+              "right": "0.0047102",
+              "passed": true,
+              "distance": "0"
+            },
+            "8": {
+              "left": "0.00471020",
+              "right": "0.00471020",
+              "passed": true,
+              "distance": "0"
+            }
+          }
+        },
+        "1day.excess_return_with_cost.annualized_return": {
+          "left": "0.036387194366695526",
+          "right": "0.03638719436669553",
+          "signed": "-4E-18",
+          "absolute": "4E-18",
+          "checks": {
+            "6": {
+              "left": "0.036387",
+              "right": "0.036387",
+              "passed": true,
+              "distance": "0"
+            },
+            "7": {
+              "left": "0.0363872",
+              "right": "0.0363872",
+              "passed": true,
+              "distance": "0"
+            },
+            "8": {
+              "left": "0.03638719",
+              "right": "0.03638719",
+              "passed": true,
+              "distance": "0"
+            }
+          }
+        },
+        "1day.excess_return_with_cost.information_ratio": {
+          "left": "0.5007498047181094",
+          "right": "0.5007498047181106",
+          "signed": "-1.2E-15",
+          "absolute": "1.2E-15",
+          "checks": {
+            "6": {
+              "left": "0.500750",
+              "right": "0.500750",
+              "passed": true,
+              "distance": "0"
+            },
+            "7": {
+              "left": "0.5007498",
+              "right": "0.5007498",
+              "passed": true,
+              "distance": "0"
+            },
+            "8": {
+              "left": "0.50074980",
+              "right": "0.50074980",
+              "passed": true,
+              "distance": "0"
+            }
+          }
+        },
+        "1day.excess_return_with_cost.max_drawdown": {
+          "left": "-0.12958890361158812",
+          "right": "-0.1295889036115878",
+          "signed": "-3.2E-16",
+          "absolute": "3.2E-16",
+          "checks": {
+            "6": {
+              "left": "-0.129589",
+              "right": "-0.129589",
+              "passed": true,
+              "distance": "0"
+            },
+            "7": {
+              "left": "-0.1295889",
+              "right": "-0.1295889",
+              "passed": true,
+              "distance": "0"
+            },
+            "8": {
+              "left": "-0.12958890",
+              "right": "-0.12958890",
+              "passed": true,
+              "distance": "0"
+            }
+          }
+        },
+        "1day.excess_return_without_cost.mean": {
+          "left": "0.00033630251683854935",
+          "right": "0.00033630251683854946",
+          "signed": "-1.1E-19",
+          "absolute": "1.1E-19",
+          "checks": {
+            "6": {
+              "left": "0.000336",
+              "right": "0.000336",
+              "passed": true,
+              "distance": "0"
+            },
+            "7": {
+              "left": "0.0003363",
+              "right": "0.0003363",
+              "passed": true,
+              "distance": "0"
+            },
+            "8": {
+              "left": "0.00033630",
+              "right": "0.00033630",
+              "passed": true,
+              "distance": "0"
+            }
+          }
+        },
+        "1day.excess_return_without_cost.std": {
+          "left": "0.004710498589577238",
+          "right": "0.004710498589577229",
+          "signed": "9E-18",
+          "absolute": "9E-18",
+          "checks": {
+            "6": {
+              "left": "0.004710",
+              "right": "0.004710",
+              "passed": true,
+              "distance": "0"
+            },
+            "7": {
+              "left": "0.0047105",
+              "right": "0.0047105",
+              "passed": true,
+              "distance": "0"
+            },
+            "8": {
+              "left": "0.00471050",
+              "right": "0.00471050",
+              "passed": true,
+              "distance": "0"
+            }
+          }
+        },
+        "1day.excess_return_without_cost.annualized_return": {
+          "left": "0.08003999900757475",
+          "right": "0.08003999900757477",
+          "signed": "-2E-17",
+          "absolute": "2E-17",
+          "checks": {
+            "6": {
+              "left": "0.080040",
+              "right": "0.080040",
+              "passed": true,
+              "distance": "0"
+            },
+            "7": {
+              "left": "0.0800400",
+              "right": "0.0800400",
+              "passed": true,
+              "distance": "0"
+            },
+            "8": {
+              "left": "0.08004000",
+              "right": "0.08004000",
+              "passed": true,
+              "distance": "0"
+            }
+          }
+        },
+        "1day.excess_return_without_cost.information_ratio": {
+          "left": "1.1014168543563423",
+          "right": "1.101416854356345",
+          "signed": "-2.7E-15",
+          "absolute": "2.7E-15",
+          "checks": {
+            "6": {
+              "left": "1.101417",
+              "right": "1.101417",
+              "passed": true,
+              "distance": "0"
+            },
+            "7": {
+              "left": "1.1014169",
+              "right": "1.1014169",
+              "passed": true,
+              "distance": "0"
+            },
+            "8": {
+              "left": "1.10141685",
+              "right": "1.10141685",
+              "passed": true,
+              "distance": "0"
+            }
+          }
+        },
+        "1day.excess_return_without_cost.max_drawdown": {
+          "left": "-0.10634137317468367",
+          "right": "-0.10634137317468376",
+          "signed": "9E-17",
+          "absolute": "9E-17",
+          "checks": {
+            "6": {
+              "left": "-0.106341",
+              "right": "-0.106341",
+              "passed": true,
+              "distance": "0"
+            },
+            "7": {
+              "left": "-0.1063414",
+              "right": "-0.1063414",
+              "passed": true,
+              "distance": "0"
+            },
+            "8": {
+              "left": "-0.10634137",
+              "right": "-0.10634137",
+              "passed": true,
+              "distance": "0"
+            }
+          }
+        }
+      },
+      "counts": [
+        12,
+        11,
+        10
+      ]
+    },
+    "BD": {
+      "metrics": {
+        "IC": {
+          "left": "0.029288103749594768",
+          "right": "0.02928810478344623",
+          "signed": "-1.033851462E-9",
+          "absolute": "1.033851462E-9",
+          "checks": {
+            "6": {
+              "left": "0.029288",
+              "right": "0.029288",
+              "passed": true,
+              "distance": "0"
+            },
+            "7": {
+              "left": "0.0292881",
+              "right": "0.0292881",
+              "passed": true,
+              "distance": "0"
+            },
+            "8": {
+              "left": "0.02928810",
+              "right": "0.02928810",
+              "passed": true,
+              "distance": "0"
+            }
+          }
+        },
+        "ICIR": {
+          "left": "0.23321690247629592",
+          "right": "0.23321690640053755",
+          "signed": "-3.92424163E-9",
+          "absolute": "3.92424163E-9",
+          "checks": {
+            "6": {
+              "left": "0.233217",
+              "right": "0.233217",
+              "passed": true,
+              "distance": "0"
+            },
+            "7": {
+              "left": "0.2332169",
+              "right": "0.2332169",
+              "passed": true,
+              "distance": "0"
+            },
+            "8": {
+              "left": "0.23321690",
+              "right": "0.23321691",
+              "passed": false,
+              "distance": "2.52370408E-9"
+            }
+          }
+        },
+        "Rank IC": {
+          "left": "0.040891276032540586",
+          "right": "0.040891262419879476",
+          "signed": "1.3612661110E-8",
+          "absolute": "1.3612661110E-8",
+          "checks": {
+            "6": {
+              "left": "0.040891",
+              "right": "0.040891",
+              "passed": true,
+              "distance": "0"
+            },
+            "7": {
+              "left": "0.0408913",
+              "right": "0.0408913",
+              "passed": true,
+              "distance": "0"
+            },
+            "8": {
+              "left": "0.04089128",
+              "right": "0.04089126",
+              "passed": false,
+              "distance": "1.1032540586E-8"
+            }
+          }
+        },
+        "Rank ICIR": {
+          "left": "0.333674181261485",
+          "right": "0.33367330157196745",
+          "signed": "8.7968951755E-7",
+          "absolute": "8.7968951755E-7",
+          "checks": {
+            "6": {
+              "left": "0.333674",
+              "right": "0.333673",
+              "passed": false,
+              "distance": "6.81261485E-7"
+            },
+            "7": {
+              "left": "0.3336742",
+              "right": "0.3336733",
+              "passed": false,
+              "distance": "8.31261485E-7"
+            },
+            "8": {
+              "left": "0.33367418",
+              "right": "0.33367330",
+              "passed": false,
+              "distance": "8.76261485E-7"
+            }
+          }
+        },
+        "1day.excess_return_without_cost.mean": {
+          "left": "0.00033630251683854946",
+          "right": "0.0003363025168385494",
+          "signed": "6E-20",
+          "absolute": "6E-20",
+          "checks": {
+            "6": {
+              "left": "0.000336",
+              "right": "0.000336",
+              "passed": true,
+              "distance": "0"
+            },
+            "7": {
+              "left": "0.0003363",
+              "right": "0.0003363",
+              "passed": true,
+              "distance": "0"
+            },
+            "8": {
+              "left": "0.00033630",
+              "right": "0.00033630",
+              "passed": true,
+              "distance": "0"
+            }
+          }
+        },
+        "1day.excess_return_without_cost.std": {
+          "left": "0.004710498589577229",
+          "right": "0.004710498589577225",
+          "signed": "4E-18",
+          "absolute": "4E-18",
+          "checks": {
+            "6": {
+              "left": "0.004710",
+              "right": "0.004710",
+              "passed": true,
+              "distance": "0"
+            },
+            "7": {
+              "left": "0.0047105",
+              "right": "0.0047105",
+              "passed": true,
+              "distance": "0"
+            },
+            "8": {
+              "left": "0.00471050",
+              "right": "0.00471050",
+              "passed": true,
+              "distance": "0"
+            }
+          }
+        },
+        "1day.excess_return_without_cost.annualized_return": {
+          "left": "0.08003999900757477",
+          "right": "0.08003999900757476",
+          "signed": "1E-17",
+          "absolute": "1E-17",
+          "checks": {
+            "6": {
+              "left": "0.080040",
+              "right": "0.080040",
+              "passed": true,
+              "distance": "0"
+            },
+            "7": {
+              "left": "0.0800400",
+              "right": "0.0800400",
+              "passed": true,
+              "distance": "0"
+            },
+            "8": {
+              "left": "0.08004000",
+              "right": "0.08004000",
+              "passed": true,
+              "distance": "0"
+            }
+          }
+        },
+        "1day.excess_return_without_cost.information_ratio": {
+          "left": "1.101416854356345",
+          "right": "1.1014168543563456",
+          "signed": "-6E-16",
+          "absolute": "6E-16",
+          "checks": {
+            "6": {
+              "left": "1.101417",
+              "right": "1.101417",
+              "passed": true,
+              "distance": "0"
+            },
+            "7": {
+              "left": "1.1014169",
+              "right": "1.1014169",
+              "passed": true,
+              "distance": "0"
+            },
+            "8": {
+              "left": "1.10141685",
+              "right": "1.10141685",
+              "passed": true,
+              "distance": "0"
+            }
+          }
+        },
+        "1day.excess_return_without_cost.max_drawdown": {
+          "left": "-0.10634137317468376",
+          "right": "-0.10634137317468342",
+          "signed": "-3.4E-16",
+          "absolute": "3.4E-16",
+          "checks": {
+            "6": {
+              "left": "-0.106341",
+              "right": "-0.106341",
+              "passed": true,
+              "distance": "0"
+            },
+            "7": {
+              "left": "-0.1063414",
+              "right": "-0.1063414",
+              "passed": true,
+              "distance": "0"
+            },
+            "8": {
+              "left": "-0.10634137",
+              "right": "-0.10634137",
+              "passed": true,
+              "distance": "0"
+            }
+          }
+        },
+        "1day.excess_return_with_cost.mean": {
+          "left": "0.00015288737128863668",
+          "right": "0.00015288737128863665",
+          "signed": "3E-20",
+          "absolute": "3E-20",
+          "checks": {
+            "6": {
+              "left": "0.000153",
+              "right": "0.000153",
+              "passed": true,
+              "distance": "0"
+            },
+            "7": {
+              "left": "0.0001529",
+              "right": "0.0001529",
+              "passed": true,
+              "distance": "0"
+            },
+            "8": {
+              "left": "0.00015289",
+              "right": "0.00015289",
+              "passed": true,
+              "distance": "0"
+            }
+          }
+        },
+        "1day.excess_return_with_cost.std": {
+          "left": "0.004710199515981027",
+          "right": "0.0047101995159810235",
+          "signed": "3.5E-18",
+          "absolute": "3.5E-18",
+          "checks": {
+            "6": {
+              "left": "0.004710",
+              "right": "0.004710",
+              "passed": true,
+              "distance": "0"
+            },
+            "7": {
+              "left": "0.0047102",
+              "right": "0.0047102",
+              "passed": true,
+              "distance": "0"
+            },
+            "8": {
+              "left": "0.00471020",
+              "right": "0.00471020",
+              "passed": true,
+              "distance": "0"
+            }
+          }
+        },
+        "1day.excess_return_with_cost.annualized_return": {
+          "left": "0.03638719436669553",
+          "right": "0.036387194366695526",
+          "signed": "4E-18",
+          "absolute": "4E-18",
+          "checks": {
+            "6": {
+              "left": "0.036387",
+              "right": "0.036387",
+              "passed": true,
+              "distance": "0"
+            },
+            "7": {
+              "left": "0.0363872",
+              "right": "0.0363872",
+              "passed": true,
+              "distance": "0"
+            },
+            "8": {
+              "left": "0.03638719",
+              "right": "0.03638719",
+              "passed": true,
+              "distance": "0"
+            }
+          }
+        },
+        "1day.excess_return_with_cost.information_ratio": {
+          "left": "0.5007498047181106",
+          "right": "0.5007498047181109",
+          "signed": "-3E-16",
+          "absolute": "3E-16",
+          "checks": {
+            "6": {
+              "left": "0.500750",
+              "right": "0.500750",
+              "passed": true,
+              "distance": "0"
+            },
+            "7": {
+              "left": "0.5007498",
+              "right": "0.5007498",
+              "passed": true,
+              "distance": "0"
+            },
+            "8": {
+              "left": "0.50074980",
+              "right": "0.50074980",
+              "passed": true,
+              "distance": "0"
+            }
+          }
+        },
+        "1day.excess_return_with_cost.max_drawdown": {
+          "left": "-0.1295889036115878",
+          "right": "-0.12958890361158776",
+          "signed": "-4E-17",
+          "absolute": "4E-17",
+          "checks": {
+            "6": {
+              "left": "-0.129589",
+              "right": "-0.129589",
+              "passed": true,
+              "distance": "0"
+            },
+            "7": {
+              "left": "-0.1295889",
+              "right": "-0.1295889",
+              "passed": true,
+              "distance": "0"
+            },
+            "8": {
+              "left": "-0.12958890",
+              "right": "-0.12958890",
+              "passed": true,
+              "distance": "0"
+            }
+          }
+        }
+      },
+      "counts": [
+        13,
+        13,
+        11
+      ]
+    },
+    "DC": {
+      "metrics": {
+        "IC": {
+          "left": "0.02928810478344623",
+          "right": "0.02928810613058359",
+          "signed": "-1.34713736E-9",
+          "absolute": "1.34713736E-9",
+          "checks": {
+            "6": {
+              "left": "0.029288",
+              "right": "0.029288",
+              "passed": true,
+              "distance": "0"
+            },
+            "7": {
+              "left": "0.0292881",
+              "right": "0.0292881",
+              "passed": true,
+              "distance": "0"
+            },
+            "8": {
+              "left": "0.02928810",
+              "right": "0.02928811",
+              "passed": false,
+              "distance": "2.1655377E-10"
+            }
+          }
+        },
+        "ICIR": {
+          "left": "0.23321690640053755",
+          "right": "0.23321691446501233",
+          "signed": "-8.06447478E-9",
+          "absolute": "8.06447478E-9",
+          "checks": {
+            "6": {
+              "left": "0.233217",
+              "right": "0.233217",
+              "passed": true,
+              "distance": "0"
+            },
+            "7": {
+              "left": "0.2332169",
+              "right": "0.2332169",
+              "passed": true,
+              "distance": "0"
+            },
+            "8": {
+              "left": "0.23321691",
+              "right": "0.23321691",
+              "passed": true,
+              "distance": "0"
+            }
+          }
+        },
+        "Rank IC": {
+          "left": "0.040891262419879476",
+          "right": "0.0408912309076274",
+          "signed": "3.1512252076E-8",
+          "absolute": "3.1512252076E-8",
+          "checks": {
+            "6": {
+              "left": "0.040891",
+              "right": "0.040891",
+              "passed": true,
+              "distance": "0"
+            },
+            "7": {
+              "left": "0.0408913",
+              "right": "0.0408912",
+              "passed": false,
+              "distance": "1.2419879476E-8"
+            },
+            "8": {
+              "left": "0.04089126",
+              "right": "0.04089123",
+              "passed": false,
+              "distance": "2.7419879476E-8"
+            }
+          }
+        },
+        "Rank ICIR": {
+          "left": "0.33367330157196745",
+          "right": "0.33367340614647517",
+          "signed": "-1.0457450772E-7",
+          "absolute": "1.0457450772E-7",
+          "checks": {
+            "6": {
+              "left": "0.333673",
+              "right": "0.333673",
+              "passed": true,
+              "distance": "0"
+            },
+            "7": {
+              "left": "0.3336733",
+              "right": "0.3336734",
+              "passed": false,
+              "distance": "4.842803255E-8"
+            },
+            "8": {
+              "left": "0.33367330",
+              "right": "0.33367341",
+              "passed": false,
+              "distance": "1.0342803255E-7"
+            }
+          }
+        },
+        "1day.excess_return_without_cost.mean": {
+          "left": "0.0003363025168385494",
+          "right": "0.00033630251683854935",
+          "signed": "5E-20",
+          "absolute": "5E-20",
+          "checks": {
+            "6": {
+              "left": "0.000336",
+              "right": "0.000336",
+              "passed": true,
+              "distance": "0"
+            },
+            "7": {
+              "left": "0.0003363",
+              "right": "0.0003363",
+              "passed": true,
+              "distance": "0"
+            },
+            "8": {
+              "left": "0.00033630",
+              "right": "0.00033630",
+              "passed": true,
+              "distance": "0"
+            }
+          }
+        },
+        "1day.excess_return_without_cost.std": {
+          "left": "0.004710498589577225",
+          "right": "0.004710498589577238",
+          "signed": "-1.3E-17",
+          "absolute": "1.3E-17",
+          "checks": {
+            "6": {
+              "left": "0.004710",
+              "right": "0.004710",
+              "passed": true,
+              "distance": "0"
+            },
+            "7": {
+              "left": "0.0047105",
+              "right": "0.0047105",
+              "passed": true,
+              "distance": "0"
+            },
+            "8": {
+              "left": "0.00471050",
+              "right": "0.00471050",
+              "passed": true,
+              "distance": "0"
+            }
+          }
+        },
+        "1day.excess_return_without_cost.annualized_return": {
+          "left": "0.08003999900757476",
+          "right": "0.08003999900757475",
+          "signed": "1E-17",
+          "absolute": "1E-17",
+          "checks": {
+            "6": {
+              "left": "0.080040",
+              "right": "0.080040",
+              "passed": true,
+              "distance": "0"
+            },
+            "7": {
+              "left": "0.0800400",
+              "right": "0.0800400",
+              "passed": true,
+              "distance": "0"
+            },
+            "8": {
+              "left": "0.08004000",
+              "right": "0.08004000",
+              "passed": true,
+              "distance": "0"
+            }
+          }
+        },
+        "1day.excess_return_without_cost.information_ratio": {
+          "left": "1.1014168543563456",
+          "right": "1.1014168543563423",
+          "signed": "3.3E-15",
+          "absolute": "3.3E-15",
+          "checks": {
+            "6": {
+              "left": "1.101417",
+              "right": "1.101417",
+              "passed": true,
+              "distance": "0"
+            },
+            "7": {
+              "left": "1.1014169",
+              "right": "1.1014169",
+              "passed": true,
+              "distance": "0"
+            },
+            "8": {
+              "left": "1.10141685",
+              "right": "1.10141685",
+              "passed": true,
+              "distance": "0"
+            }
+          }
+        },
+        "1day.excess_return_without_cost.max_drawdown": {
+          "left": "-0.10634137317468342",
+          "right": "-0.10634137317468367",
+          "signed": "2.5E-16",
+          "absolute": "2.5E-16",
+          "checks": {
+            "6": {
+              "left": "-0.106341",
+              "right": "-0.106341",
+              "passed": true,
+              "distance": "0"
+            },
+            "7": {
+              "left": "-0.1063414",
+              "right": "-0.1063414",
+              "passed": true,
+              "distance": "0"
+            },
+            "8": {
+              "left": "-0.10634137",
+              "right": "-0.10634137",
+              "passed": true,
+              "distance": "0"
+            }
+          }
+        },
+        "1day.excess_return_with_cost.mean": {
+          "left": "0.00015288737128863665",
+          "right": "0.00015288737128863665",
+          "signed": "0E-20",
+          "absolute": "0E-20",
+          "checks": {
+            "6": {
+              "left": "0.000153",
+              "right": "0.000153",
+              "passed": true,
+              "distance": "0"
+            },
+            "7": {
+              "left": "0.0001529",
+              "right": "0.0001529",
+              "passed": true,
+              "distance": "0"
+            },
+            "8": {
+              "left": "0.00015289",
+              "right": "0.00015289",
+              "passed": true,
+              "distance": "0"
+            }
+          }
+        },
+        "1day.excess_return_with_cost.std": {
+          "left": "0.0047101995159810235",
+          "right": "0.004710199515981037",
+          "signed": "-1.35E-17",
+          "absolute": "1.35E-17",
+          "checks": {
+            "6": {
+              "left": "0.004710",
+              "right": "0.004710",
+              "passed": true,
+              "distance": "0"
+            },
+            "7": {
+              "left": "0.0047102",
+              "right": "0.0047102",
+              "passed": true,
+              "distance": "0"
+            },
+            "8": {
+              "left": "0.00471020",
+              "right": "0.00471020",
+              "passed": true,
+              "distance": "0"
+            }
+          }
+        },
+        "1day.excess_return_with_cost.annualized_return": {
+          "left": "0.036387194366695526",
+          "right": "0.036387194366695526",
+          "signed": "0E-18",
+          "absolute": "0E-18",
+          "checks": {
+            "6": {
+              "left": "0.036387",
+              "right": "0.036387",
+              "passed": true,
+              "distance": "0"
+            },
+            "7": {
+              "left": "0.0363872",
+              "right": "0.0363872",
+              "passed": true,
+              "distance": "0"
+            },
+            "8": {
+              "left": "0.03638719",
+              "right": "0.03638719",
+              "passed": true,
+              "distance": "0"
+            }
+          }
+        },
+        "1day.excess_return_with_cost.information_ratio": {
+          "left": "0.5007498047181109",
+          "right": "0.5007498047181094",
+          "signed": "1.5E-15",
+          "absolute": "1.5E-15",
+          "checks": {
+            "6": {
+              "left": "0.500750",
+              "right": "0.500750",
+              "passed": true,
+              "distance": "0"
+            },
+            "7": {
+              "left": "0.5007498",
+              "right": "0.5007498",
+              "passed": true,
+              "distance": "0"
+            },
+            "8": {
+              "left": "0.50074980",
+              "right": "0.50074980",
+              "passed": true,
+              "distance": "0"
+            }
+          }
+        },
+        "1day.excess_return_with_cost.max_drawdown": {
+          "left": "-0.12958890361158776",
+          "right": "-0.12958890361158812",
+          "signed": "3.6E-16",
+          "absolute": "3.6E-16",
+          "checks": {
+            "6": {
+              "left": "-0.129589",
+              "right": "-0.129589",
+              "passed": true,
+              "distance": "0"
+            },
+            "7": {
+              "left": "-0.1295889",
+              "right": "-0.1295889",
+              "passed": true,
+              "distance": "0"
+            },
+            "8": {
+              "left": "-0.12958890",
+              "right": "-0.12958890",
+              "passed": true,
+              "distance": "0"
+            }
+          }
+        }
+      },
+      "counts": [
+        14,
+        12,
+        11
+      ]
+    },
+    "BC": {
+      "metrics": {
+        "IC": {
+          "left": "0.029288103749594768",
+          "right": "0.02928810613058359",
+          "signed": "-2.380988822E-9",
+          "absolute": "2.380988822E-9",
+          "checks": {
+            "6": {
+              "left": "0.029288",
+              "right": "0.029288",
+              "passed": true,
+              "distance": "0"
+            },
+            "7": {
+              "left": "0.0292881",
+              "right": "0.0292881",
+              "passed": true,
+              "distance": "0"
+            },
+            "8": {
+              "left": "0.02928810",
+              "right": "0.02928811",
+              "passed": false,
+              "distance": "1.250405232E-9"
+            }
+          }
+        },
+        "ICIR": {
+          "left": "0.23321690247629592",
+          "right": "0.23321691446501233",
+          "signed": "-1.198871641E-8",
+          "absolute": "1.198871641E-8",
+          "checks": {
+            "6": {
+              "left": "0.233217",
+              "right": "0.233217",
+              "passed": true,
+              "distance": "0"
+            },
+            "7": {
+              "left": "0.2332169",
+              "right": "0.2332169",
+              "passed": true,
+              "distance": "0"
+            },
+            "8": {
+              "left": "0.23321690",
+              "right": "0.23321691",
+              "passed": false,
+              "distance": "2.52370408E-9"
+            }
+          }
+        },
+        "Rank IC": {
+          "left": "0.040891276032540586",
+          "right": "0.0408912309076274",
+          "signed": "4.5124913186E-8",
+          "absolute": "4.5124913186E-8",
+          "checks": {
+            "6": {
+              "left": "0.040891",
+              "right": "0.040891",
+              "passed": true,
+              "distance": "0"
+            },
+            "7": {
+              "left": "0.0408913",
+              "right": "0.0408912",
+              "passed": false,
+              "distance": "2.6032540586E-8"
+            },
+            "8": {
+              "left": "0.04089128",
+              "right": "0.04089123",
+              "passed": false,
+              "distance": "4.1032540586E-8"
+            }
+          }
+        },
+        "Rank ICIR": {
+          "left": "0.333674181261485",
+          "right": "0.33367340614647517",
+          "signed": "7.7511500983E-7",
+          "absolute": "7.7511500983E-7",
+          "checks": {
+            "6": {
+              "left": "0.333674",
+              "right": "0.333673",
+              "passed": false,
+              "distance": "6.81261485E-7"
+            },
+            "7": {
+              "left": "0.3336742",
+              "right": "0.3336734",
+              "passed": false,
+              "distance": "7.31261485E-7"
+            },
+            "8": {
+              "left": "0.33367418",
+              "right": "0.33367341",
+              "passed": false,
+              "distance": "7.66261485E-7"
+            }
+          }
+        },
+        "1day.excess_return_without_cost.mean": {
+          "left": "0.00033630251683854946",
+          "right": "0.00033630251683854935",
+          "signed": "1.1E-19",
+          "absolute": "1.1E-19",
+          "checks": {
+            "6": {
+              "left": "0.000336",
+              "right": "0.000336",
+              "passed": true,
+              "distance": "0"
+            },
+            "7": {
+              "left": "0.0003363",
+              "right": "0.0003363",
+              "passed": true,
+              "distance": "0"
+            },
+            "8": {
+              "left": "0.00033630",
+              "right": "0.00033630",
+              "passed": true,
+              "distance": "0"
+            }
+          }
+        },
+        "1day.excess_return_without_cost.std": {
+          "left": "0.004710498589577229",
+          "right": "0.004710498589577238",
+          "signed": "-9E-18",
+          "absolute": "9E-18",
+          "checks": {
+            "6": {
+              "left": "0.004710",
+              "right": "0.004710",
+              "passed": true,
+              "distance": "0"
+            },
+            "7": {
+              "left": "0.0047105",
+              "right": "0.0047105",
+              "passed": true,
+              "distance": "0"
+            },
+            "8": {
+              "left": "0.00471050",
+              "right": "0.00471050",
+              "passed": true,
+              "distance": "0"
+            }
+          }
+        },
+        "1day.excess_return_without_cost.annualized_return": {
+          "left": "0.08003999900757477",
+          "right": "0.08003999900757475",
+          "signed": "2E-17",
+          "absolute": "2E-17",
+          "checks": {
+            "6": {
+              "left": "0.080040",
+              "right": "0.080040",
+              "passed": true,
+              "distance": "0"
+            },
+            "7": {
+              "left": "0.0800400",
+              "right": "0.0800400",
+              "passed": true,
+              "distance": "0"
+            },
+            "8": {
+              "left": "0.08004000",
+              "right": "0.08004000",
+              "passed": true,
+              "distance": "0"
+            }
+          }
+        },
+        "1day.excess_return_without_cost.information_ratio": {
+          "left": "1.101416854356345",
+          "right": "1.1014168543563423",
+          "signed": "2.7E-15",
+          "absolute": "2.7E-15",
+          "checks": {
+            "6": {
+              "left": "1.101417",
+              "right": "1.101417",
+              "passed": true,
+              "distance": "0"
+            },
+            "7": {
+              "left": "1.1014169",
+              "right": "1.1014169",
+              "passed": true,
+              "distance": "0"
+            },
+            "8": {
+              "left": "1.10141685",
+              "right": "1.10141685",
+              "passed": true,
+              "distance": "0"
+            }
+          }
+        },
+        "1day.excess_return_without_cost.max_drawdown": {
+          "left": "-0.10634137317468376",
+          "right": "-0.10634137317468367",
+          "signed": "-9E-17",
+          "absolute": "9E-17",
+          "checks": {
+            "6": {
+              "left": "-0.106341",
+              "right": "-0.106341",
+              "passed": true,
+              "distance": "0"
+            },
+            "7": {
+              "left": "-0.1063414",
+              "right": "-0.1063414",
+              "passed": true,
+              "distance": "0"
+            },
+            "8": {
+              "left": "-0.10634137",
+              "right": "-0.10634137",
+              "passed": true,
+              "distance": "0"
+            }
+          }
+        },
+        "1day.excess_return_with_cost.mean": {
+          "left": "0.00015288737128863668",
+          "right": "0.00015288737128863665",
+          "signed": "3E-20",
+          "absolute": "3E-20",
+          "checks": {
+            "6": {
+              "left": "0.000153",
+              "right": "0.000153",
+              "passed": true,
+              "distance": "0"
+            },
+            "7": {
+              "left": "0.0001529",
+              "right": "0.0001529",
+              "passed": true,
+              "distance": "0"
+            },
+            "8": {
+              "left": "0.00015289",
+              "right": "0.00015289",
+              "passed": true,
+              "distance": "0"
+            }
+          }
+        },
+        "1day.excess_return_with_cost.std": {
+          "left": "0.004710199515981027",
+          "right": "0.004710199515981037",
+          "signed": "-1.0E-17",
+          "absolute": "1.0E-17",
+          "checks": {
+            "6": {
+              "left": "0.004710",
+              "right": "0.004710",
+              "passed": true,
+              "distance": "0"
+            },
+            "7": {
+              "left": "0.0047102",
+              "right": "0.0047102",
+              "passed": true,
+              "distance": "0"
+            },
+            "8": {
+              "left": "0.00471020",
+              "right": "0.00471020",
+              "passed": true,
+              "distance": "0"
+            }
+          }
+        },
+        "1day.excess_return_with_cost.annualized_return": {
+          "left": "0.03638719436669553",
+          "right": "0.036387194366695526",
+          "signed": "4E-18",
+          "absolute": "4E-18",
+          "checks": {
+            "6": {
+              "left": "0.036387",
+              "right": "0.036387",
+              "passed": true,
+              "distance": "0"
+            },
+            "7": {
+              "left": "0.0363872",
+              "right": "0.0363872",
+              "passed": true,
+              "distance": "0"
+            },
+            "8": {
+              "left": "0.03638719",
+              "right": "0.03638719",
+              "passed": true,
+              "distance": "0"
+            }
+          }
+        },
+        "1day.excess_return_with_cost.information_ratio": {
+          "left": "0.5007498047181106",
+          "right": "0.5007498047181094",
+          "signed": "1.2E-15",
+          "absolute": "1.2E-15",
+          "checks": {
+            "6": {
+              "left": "0.500750",
+              "right": "0.500750",
+              "passed": true,
+              "distance": "0"
+            },
+            "7": {
+              "left": "0.5007498",
+              "right": "0.5007498",
+              "passed": true,
+              "distance": "0"
+            },
+            "8": {
+              "left": "0.50074980",
+              "right": "0.50074980",
+              "passed": true,
+              "distance": "0"
+            }
+          }
+        },
+        "1day.excess_return_with_cost.max_drawdown": {
+          "left": "-0.1295889036115878",
+          "right": "-0.12958890361158812",
+          "signed": "3.2E-16",
+          "absolute": "3.2E-16",
+          "checks": {
+            "6": {
+              "left": "-0.129589",
+              "right": "-0.129589",
+              "passed": true,
+              "distance": "0"
+            },
+            "7": {
+              "left": "-0.1295889",
+              "right": "-0.1295889",
+              "passed": true,
+              "distance": "0"
+            },
+            "8": {
+              "left": "-0.12958890",
+              "right": "-0.12958890",
+              "passed": true,
+              "distance": "0"
+            }
+          }
+        }
+      },
+      "counts": [
+        13,
+        12,
+        10
+      ]
+    },
+    "AD": {
+      "metrics": {
+        "IC": {
+          "left": "0.029288093199504043",
+          "right": "0.02928810478344623",
+          "signed": "-1.1583942187E-8",
+          "absolute": "1.1583942187E-8",
+          "checks": {
+            "6": {
+              "left": "0.029288",
+              "right": "0.029288",
+              "passed": true,
+              "distance": "0"
+            },
+            "7": {
+              "left": "0.0292881",
+              "right": "0.0292881",
+              "passed": true,
+              "distance": "0"
+            },
+            "8": {
+              "left": "0.02928809",
+              "right": "0.02928810",
+              "passed": false,
+              "distance": "1.800495957E-9"
+            }
+          }
+        },
+        "ICIR": {
+          "left": "0.23321681434296374",
+          "right": "0.23321690640053755",
+          "signed": "-9.205757381E-8",
+          "absolute": "9.205757381E-8",
+          "checks": {
+            "6": {
+              "left": "0.233217",
+              "right": "0.233217",
+              "passed": true,
+              "distance": "0"
+            },
+            "7": {
+              "left": "0.2332168",
+              "right": "0.2332169",
+              "passed": false,
+              "distance": "3.565703626E-8"
+            },
+            "8": {
+              "left": "0.23321681",
+              "right": "0.23321691",
+              "passed": false,
+              "distance": "9.065703626E-8"
+            }
+          }
+        },
+        "Rank IC": {
+          "left": "0.04089040665604684",
+          "right": "0.040891262419879476",
+          "signed": "-8.55763832636E-7",
+          "absolute": "8.55763832636E-7",
+          "checks": {
+            "6": {
+              "left": "0.040890",
+              "right": "0.040891",
+              "passed": false,
+              "distance": "9.334395316E-8"
+            },
+            "7": {
+              "left": "0.0408904",
+              "right": "0.0408913",
+              "passed": false,
+              "distance": "8.4334395316E-7"
+            },
+            "8": {
+              "left": "0.04089041",
+              "right": "0.04089126",
+              "passed": false,
+              "distance": "8.4834395316E-7"
+            }
+          }
+        },
+        "Rank ICIR": {
+          "left": "0.33366602066265316",
+          "right": "0.33367330157196745",
+          "signed": "-0.00000728090931429",
+          "absolute": "0.00000728090931429",
+          "checks": {
+            "6": {
+              "left": "0.333666",
+              "right": "0.333673",
+              "passed": false,
+              "distance": "0.00000647933734684"
+            },
+            "7": {
+              "left": "0.3336660",
+              "right": "0.3336733",
+              "passed": false,
+              "distance": "0.00000722933734684"
+            },
+            "8": {
+              "left": "0.33366602",
+              "right": "0.33367330",
+              "passed": false,
+              "distance": "0.00000727433734684"
+            }
+          }
+        },
+        "1day.excess_return_with_cost.mean": {
+          "left": "0.00015288737128863665",
+          "right": "0.00015288737128863665",
+          "signed": "0E-20",
+          "absolute": "0E-20",
+          "checks": {
+            "6": {
+              "left": "0.000153",
+              "right": "0.000153",
+              "passed": true,
+              "distance": "0"
+            },
+            "7": {
+              "left": "0.0001529",
+              "right": "0.0001529",
+              "passed": true,
+              "distance": "0"
+            },
+            "8": {
+              "left": "0.00015289",
+              "right": "0.00015289",
+              "passed": true,
+              "distance": "0"
+            }
+          }
+        },
+        "1day.excess_return_with_cost.std": {
+          "left": "0.004710199515981037",
+          "right": "0.0047101995159810235",
+          "signed": "1.35E-17",
+          "absolute": "1.35E-17",
+          "checks": {
+            "6": {
+              "left": "0.004710",
+              "right": "0.004710",
+              "passed": true,
+              "distance": "0"
+            },
+            "7": {
+              "left": "0.0047102",
+              "right": "0.0047102",
+              "passed": true,
+              "distance": "0"
+            },
+            "8": {
+              "left": "0.00471020",
+              "right": "0.00471020",
+              "passed": true,
+              "distance": "0"
+            }
+          }
+        },
+        "1day.excess_return_with_cost.annualized_return": {
+          "left": "0.036387194366695526",
+          "right": "0.036387194366695526",
+          "signed": "0E-18",
+          "absolute": "0E-18",
+          "checks": {
+            "6": {
+              "left": "0.036387",
+              "right": "0.036387",
+              "passed": true,
+              "distance": "0"
+            },
+            "7": {
+              "left": "0.0363872",
+              "right": "0.0363872",
+              "passed": true,
+              "distance": "0"
+            },
+            "8": {
+              "left": "0.03638719",
+              "right": "0.03638719",
+              "passed": true,
+              "distance": "0"
+            }
+          }
+        },
+        "1day.excess_return_with_cost.information_ratio": {
+          "left": "0.5007498047181094",
+          "right": "0.5007498047181109",
+          "signed": "-1.5E-15",
+          "absolute": "1.5E-15",
+          "checks": {
+            "6": {
+              "left": "0.500750",
+              "right": "0.500750",
+              "passed": true,
+              "distance": "0"
+            },
+            "7": {
+              "left": "0.5007498",
+              "right": "0.5007498",
+              "passed": true,
+              "distance": "0"
+            },
+            "8": {
+              "left": "0.50074980",
+              "right": "0.50074980",
+              "passed": true,
+              "distance": "0"
+            }
+          }
+        },
+        "1day.excess_return_with_cost.max_drawdown": {
+          "left": "-0.12958890361158812",
+          "right": "-0.12958890361158776",
+          "signed": "-3.6E-16",
+          "absolute": "3.6E-16",
+          "checks": {
+            "6": {
+              "left": "-0.129589",
+              "right": "-0.129589",
+              "passed": true,
+              "distance": "0"
+            },
+            "7": {
+              "left": "-0.1295889",
+              "right": "-0.1295889",
+              "passed": true,
+              "distance": "0"
+            },
+            "8": {
+              "left": "-0.12958890",
+              "right": "-0.12958890",
+              "passed": true,
+              "distance": "0"
+            }
+          }
+        },
+        "1day.excess_return_without_cost.mean": {
+          "left": "0.00033630251683854935",
+          "right": "0.0003363025168385494",
+          "signed": "-5E-20",
+          "absolute": "5E-20",
+          "checks": {
+            "6": {
+              "left": "0.000336",
+              "right": "0.000336",
+              "passed": true,
+              "distance": "0"
+            },
+            "7": {
+              "left": "0.0003363",
+              "right": "0.0003363",
+              "passed": true,
+              "distance": "0"
+            },
+            "8": {
+              "left": "0.00033630",
+              "right": "0.00033630",
+              "passed": true,
+              "distance": "0"
+            }
+          }
+        },
+        "1day.excess_return_without_cost.std": {
+          "left": "0.004710498589577238",
+          "right": "0.004710498589577225",
+          "signed": "1.3E-17",
+          "absolute": "1.3E-17",
+          "checks": {
+            "6": {
+              "left": "0.004710",
+              "right": "0.004710",
+              "passed": true,
+              "distance": "0"
+            },
+            "7": {
+              "left": "0.0047105",
+              "right": "0.0047105",
+              "passed": true,
+              "distance": "0"
+            },
+            "8": {
+              "left": "0.00471050",
+              "right": "0.00471050",
+              "passed": true,
+              "distance": "0"
+            }
+          }
+        },
+        "1day.excess_return_without_cost.annualized_return": {
+          "left": "0.08003999900757475",
+          "right": "0.08003999900757476",
+          "signed": "-1E-17",
+          "absolute": "1E-17",
+          "checks": {
+            "6": {
+              "left": "0.080040",
+              "right": "0.080040",
+              "passed": true,
+              "distance": "0"
+            },
+            "7": {
+              "left": "0.0800400",
+              "right": "0.0800400",
+              "passed": true,
+              "distance": "0"
+            },
+            "8": {
+              "left": "0.08004000",
+              "right": "0.08004000",
+              "passed": true,
+              "distance": "0"
+            }
+          }
+        },
+        "1day.excess_return_without_cost.information_ratio": {
+          "left": "1.1014168543563423",
+          "right": "1.1014168543563456",
+          "signed": "-3.3E-15",
+          "absolute": "3.3E-15",
+          "checks": {
+            "6": {
+              "left": "1.101417",
+              "right": "1.101417",
+              "passed": true,
+              "distance": "0"
+            },
+            "7": {
+              "left": "1.1014169",
+              "right": "1.1014169",
+              "passed": true,
+              "distance": "0"
+            },
+            "8": {
+              "left": "1.10141685",
+              "right": "1.10141685",
+              "passed": true,
+              "distance": "0"
+            }
+          }
+        },
+        "1day.excess_return_without_cost.max_drawdown": {
+          "left": "-0.10634137317468367",
+          "right": "-0.10634137317468342",
+          "signed": "-2.5E-16",
+          "absolute": "2.5E-16",
+          "checks": {
+            "6": {
+              "left": "-0.106341",
+              "right": "-0.106341",
+              "passed": true,
+              "distance": "0"
+            },
+            "7": {
+              "left": "-0.1063414",
+              "right": "-0.1063414",
+              "passed": true,
+              "distance": "0"
+            },
+            "8": {
+              "left": "-0.10634137",
+              "right": "-0.10634137",
+              "passed": true,
+              "distance": "0"
+            }
+          }
+        }
+      },
+      "counts": [
+        12,
+        11,
+        10
+      ]
+    }
+  },
+  "pilot_rank_sd": {
+    "A": 0.12254890856084003,
+    "C": 0.12254866631378188,
+    "B": 0.12254851687339868,
+    "D": 0.12254879916144551
+  },
+  "pending": []
+}

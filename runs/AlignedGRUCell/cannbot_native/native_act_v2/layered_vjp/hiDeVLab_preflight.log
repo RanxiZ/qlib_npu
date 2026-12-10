@@ -1,0 +1,16 @@
+GRU_L1_DW_WORK /workspace/gru_alignment/l1_dw_rna.uSAnhA
+a100_control_summary.json: OK
+a100_points.json: OK
+candidates.py: OK
+cpu_smoke.py: OK
+fifo_task.sh: OK
+frozen_qlib/GRU_NPU.py: OK
+l1_dw_integration.py: OK
+l1_dw_rna.py: OK
+l1_recurrent_fp32.py: OK
+npu_l1_dw_check.py: OK
+real_sequence.py: OK
+real_steps.py: OK
+ModuleNotFoundError. CatBoostModel are skipped. (optional: maybe installing CatBoostModel can fix it.)
+CPU_WIRING_OK shape=800x20x64 unchanged=forward,dX,db changed=L1_dW
+RESULT preflight {"python":"/usr/local/python3.12.13/bin/python3.12","torch":"2.10.0+cpu","cwd":"/workspace/gru_alignment/l1_dw_rna.uSAnhA","native_cell":"AlignedGRUCell"}

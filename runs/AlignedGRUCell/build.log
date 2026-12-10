@@ -1,0 +1,114 @@
+Warning: Permanently added '[113.47.8.48]:2222' (ED25519) to the list of known hosts.
+Warning: Permanently added '179.67.57.132' (ED25519) to the list of known hosts.
+REMOTE=/workspace/gru_alignment/aligned_gru_Q2UJeE
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+aligned_gru.asc:75:47: warning: 'cce_global' attribute ignored when parsing type [-Wignored-attributes]
+    aligned_fwd<<<blocks, nullptr, stream>>>((GM_ADDR)i,(GM_ADDR)g,(GM_ADDR)h,(GM_ADDR)bi,
+                                              ^~~~~~~
+/usr/local/Ascend/cann-9.1.0/asc/include/basic_api/core_mng/roc/../../../../impl/basic_api/utils/kernel_utils_macros.h:23:17: note: expanded from macro 'GM_ADDR'
+#define GM_ADDR __gm__ uint8_t*
+                ^~~~~~
+/usr/local/Ascend/cann-9.1.0/tools/bisheng_compiler/lib/clang/15.0.5/include/__clang_cce_defines.h:62:31: note: expanded from macro '__gm__'
+#define __gm__ __attribute__((cce_global))
+                              ^~~~~~~~~~
+aligned_gru.asc:75:58: warning: 'cce_global' attribute ignored when parsing type [-Wignored-attributes]
+    aligned_fwd<<<blocks, nullptr, stream>>>((GM_ADDR)i,(GM_ADDR)g,(GM_ADDR)h,(GM_ADDR)bi,
+                                                         ^~~~~~~
+/usr/local/Ascend/cann-9.1.0/asc/include/basic_api/core_mng/roc/../../../../impl/basic_api/utils/kernel_utils_macros.h:23:17: note: expanded from macro 'GM_ADDR'
+#define GM_ADDR __gm__ uint8_t*
+                ^~~~~~
+/usr/local/Ascend/cann-9.1.0/tools/bisheng_compiler/lib/clang/15.0.5/include/__clang_cce_defines.h:62:31: note: expanded from macro '__gm__'
+#define __gm__ __attribute__((cce_global))
+                              ^~~~~~~~~~
+aligned_gru.asc:75:69: warning: 'cce_global' attribute ignored when parsing type [-Wignored-attributes]
+    aligned_fwd<<<blocks, nullptr, stream>>>((GM_ADDR)i,(GM_ADDR)g,(GM_ADDR)h,(GM_ADDR)bi,
+                                                                    ^~~~~~~
+/usr/local/Ascend/cann-9.1.0/asc/include/basic_api/core_mng/roc/../../../../impl/basic_api/utils/kernel_utils_macros.h:23:17: note: expanded from macro 'GM_ADDR'
+#define GM_ADDR __gm__ uint8_t*
+                ^~~~~~
+/usr/local/Ascend/cann-9.1.0/tools/bisheng_compiler/lib/clang/15.0.5/include/__clang_cce_defines.h:62:31: note: expanded from macro '__gm__'
+#define __gm__ __attribute__((cce_global))
+                              ^~~~~~~~~~
+aligned_gru.asc:75:80: warning: 'cce_global' attribute ignored when parsing type [-Wignored-attributes]
+    aligned_fwd<<<blocks, nullptr, stream>>>((GM_ADDR)i,(GM_ADDR)g,(GM_ADDR)h,(GM_ADDR)bi,
+                                                                               ^~~~~~~
+/usr/local/Ascend/cann-9.1.0/asc/include/basic_api/core_mng/roc/../../../../impl/basic_api/utils/kernel_utils_macros.h:23:17: note: expanded from macro 'GM_ADDR'
+#define GM_ADDR __gm__ uint8_t*
+                ^~~~~~
+/usr/local/Ascend/cann-9.1.0/tools/bisheng_compiler/lib/clang/15.0.5/include/__clang_cce_defines.h:62:31: note: expanded from macro '__gm__'
+#define __gm__ __attribute__((cce_global))
+                              ^~~~~~~~~~
+aligned_gru.asc:76:46: warning: 'cce_global' attribute ignored when parsing type [-Wignored-attributes]
+                                            (GM_ADDR)bg,(GM_ADDR)y,(GM_ADDR)s,n,w);
+                                             ^~~~~~~
+/usr/local/Ascend/cann-9.1.0/asc/include/basic_api/core_mng/roc/../../../../impl/basic_api/utils/kernel_utils_macros.h:23:17: note: expanded from macro 'GM_ADDR'
+#define GM_ADDR __gm__ uint8_t*
+                ^~~~~~
+/usr/local/Ascend/cann-9.1.0/tools/bisheng_compiler/lib/clang/15.0.5/include/__clang_cce_defines.h:62:31: note: expanded from macro '__gm__'
+#define __gm__ __attribute__((cce_global))
+                              ^~~~~~~~~~
+aligned_gru.asc:76:58: warning: 'cce_global' attribute ignored when parsing type [-Wignored-attributes]
+                                            (GM_ADDR)bg,(GM_ADDR)y,(GM_ADDR)s,n,w);
+                                                         ^~~~~~~
+/usr/local/Ascend/cann-9.1.0/asc/include/basic_api/core_mng/roc/../../../../impl/basic_api/utils/kernel_utils_macros.h:23:17: note: expanded from macro 'GM_ADDR'
+#define GM_ADDR __gm__ uint8_t*
+                ^~~~~~
+/usr/local/Ascend/cann-9.1.0/tools/bisheng_compiler/lib/clang/15.0.5/include/__clang_cce_defines.h:62:31: note: expanded from macro '__gm__'
+#define __gm__ __attribute__((cce_global))
+                              ^~~~~~~~~~
+aligned_gru.asc:76:69: warning: 'cce_global' attribute ignored when parsing type [-Wignored-attributes]
+                                            (GM_ADDR)bg,(GM_ADDR)y,(GM_ADDR)s,n,w);
+                                                                    ^~~~~~~
+/usr/local/Ascend/cann-9.1.0/asc/include/basic_api/core_mng/roc/../../../../impl/basic_api/utils/kernel_utils_macros.h:23:17: note: expanded from macro 'GM_ADDR'
+#define GM_ADDR __gm__ uint8_t*
+                ^~~~~~
+/usr/local/Ascend/cann-9.1.0/tools/bisheng_compiler/lib/clang/15.0.5/include/__clang_cce_defines.h:62:31: note: expanded from macro '__gm__'
+#define __gm__ __attribute__((cce_global))
+                              ^~~~~~~~~~
+aligned_gru.asc:81:47: warning: 'cce_global' attribute ignored when parsing type [-Wignored-attributes]
+    aligned_bwd<<<blocks, nullptr, stream>>>((GM_ADDR)dy,(GM_ADDR)s,(GM_ADDR)di,(GM_ADDR)dg,(GM_ADDR)dh,n,w);
+                                              ^~~~~~~
+/usr/local/Ascend/cann-9.1.0/asc/include/basic_api/core_mng/roc/../../../../impl/basic_api/utils/kernel_utils_macros.h:23:17: note: expanded from macro 'GM_ADDR'
+#define GM_ADDR __gm__ uint8_t*
+                ^~~~~~
+/usr/local/Ascend/cann-9.1.0/tools/bisheng_compiler/lib/clang/15.0.5/include/__clang_cce_defines.h:62:31: note: expanded from macro '__gm__'
+#define __gm__ __attribute__((cce_global))
+                              ^~~~~~~~~~
+aligned_gru.asc:81:59: warning: 'cce_global' attribute ignored when parsing type [-Wignored-attributes]
+    aligned_bwd<<<blocks, nullptr, stream>>>((GM_ADDR)dy,(GM_ADDR)s,(GM_ADDR)di,(GM_ADDR)dg,(GM_ADDR)dh,n,w);
+                                                          ^~~~~~~
+/usr/local/Ascend/cann-9.1.0/asc/include/basic_api/core_mng/roc/../../../../impl/basic_api/utils/kernel_utils_macros.h:23:17: note: expanded from macro 'GM_ADDR'
+#define GM_ADDR __gm__ uint8_t*
+                ^~~~~~
+/usr/local/Ascend/cann-9.1.0/tools/bisheng_compiler/lib/clang/15.0.5/include/__clang_cce_defines.h:62:31: note: expanded from macro '__gm__'
+#define __gm__ __attribute__((cce_global))
+                              ^~~~~~~~~~
+aligned_gru.asc:81:70: warning: 'cce_global' attribute ignored when parsing type [-Wignored-attributes]
+    aligned_bwd<<<blocks, nullptr, stream>>>((GM_ADDR)dy,(GM_ADDR)s,(GM_ADDR)di,(GM_ADDR)dg,(GM_ADDR)dh,n,w);
+                                                                     ^~~~~~~
+/usr/local/Ascend/cann-9.1.0/asc/include/basic_api/core_mng/roc/../../../../impl/basic_api/utils/kernel_utils_macros.h:23:17: note: expanded from macro 'GM_ADDR'
+#define GM_ADDR __gm__ uint8_t*
+                ^~~~~~
+/usr/local/Ascend/cann-9.1.0/tools/bisheng_compiler/lib/clang/15.0.5/include/__clang_cce_defines.h:62:31: note: expanded from macro '__gm__'
+#define __gm__ __attribute__((cce_global))
+                              ^~~~~~~~~~
+aligned_gru.asc:81:82: warning: 'cce_global' attribute ignored when parsing type [-Wignored-attributes]
+    aligned_bwd<<<blocks, nullptr, stream>>>((GM_ADDR)dy,(GM_ADDR)s,(GM_ADDR)di,(GM_ADDR)dg,(GM_ADDR)dh,n,w);
+                                                                                 ^~~~~~~
+/usr/local/Ascend/cann-9.1.0/asc/include/basic_api/core_mng/roc/../../../../impl/basic_api/utils/kernel_utils_macros.h:23:17: note: expanded from macro 'GM_ADDR'
+#define GM_ADDR __gm__ uint8_t*
+                ^~~~~~
+/usr/local/Ascend/cann-9.1.0/tools/bisheng_compiler/lib/clang/15.0.5/include/__clang_cce_defines.h:62:31: note: expanded from macro '__gm__'
+#define __gm__ __attribute__((cce_global))
+                              ^~~~~~~~~~
+aligned_gru.asc:81:94: warning: 'cce_global' attribute ignored when parsing type [-Wignored-attributes]
+    aligned_bwd<<<blocks, nullptr, stream>>>((GM_ADDR)dy,(GM_ADDR)s,(GM_ADDR)di,(GM_ADDR)dg,(GM_ADDR)dh,n,w);
+                                                                                             ^~~~~~~
+/usr/local/Ascend/cann-9.1.0/asc/include/basic_api/core_mng/roc/../../../../impl/basic_api/utils/kernel_utils_macros.h:23:17: note: expanded from macro 'GM_ADDR'
+#define GM_ADDR __gm__ uint8_t*
+                ^~~~~~
+/usr/local/Ascend/cann-9.1.0/tools/bisheng_compiler/lib/clang/15.0.5/include/__clang_cce_defines.h:62:31: note: expanded from macro '__gm__'
+#define __gm__ __attribute__((cce_global))
+                              ^~~~~~~~~~
+12 warnings generated.

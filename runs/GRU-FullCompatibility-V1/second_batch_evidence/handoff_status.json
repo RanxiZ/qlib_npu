@@ -1,0 +1,27 @@
+{
+  "published": [
+    "GRU-FIFO147-ProfessionalReviewed-R1Update-20261202",
+    "GRU-AllModels-CANNBot-ProfessionalLead-Rule-20261202"
+  ],
+  "professional_R1_update": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/GRU-R1-20261202/R1_release_update.md",
+  "received": [
+    "ALSTM-IndependentDiagnosis-Reviewed-20261202",
+    "ALSTM-AllModels-CANNBotMandatoryLead-PolicyApplied-20261202",
+    "TF-P02-OfflineDiagnosis-P03G-v2-PREBase-20261202",
+    "ALSTM-D01D04-Evidence-Reviewed-20261202",
+    "ALSTM-DirectURL-VerifiedSSHAlias-Correction-20261202",
+    "TF-CodexAuth-Reuse-NativeBridge-CPU24-20261202"
+  ],
+  "peer_receipts": {
+    "ALSTM": false,
+    "Transformer": false,
+    "TCN": false
+  },
+  "avoided": [
+    "No repeatedRNA/Host tests",
+    "No speculativeNativeActHost patch",
+    "No14failedcombo repeat",
+    "No newcompile/A100/qrun/perfevolution"
+  ],
+  "remaining_device_authority": 0
+}

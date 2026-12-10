@@ -1,0 +1,110 @@
+[
+  {
+    "module": "L0输入投影",
+    "status": "A/C",
+    "evidence": "GSPEC-16宽20普通FP32；正中点原生见证，完整累加未知",
+    "action": "复用，有限补证"
+  },
+  {
+    "module": "L0循环投影",
+    "status": "C",
+    "evidence": "原生间接响应，不能套用L1 RNA",
+    "action": "保留底座"
+  },
+  {
+    "module": "L1输入投影",
+    "status": "C",
+    "evidence": "正中点终态最大1 ULP；负值与层间表示未完备",
+    "action": "原生定向判别"
+  },
+  {
+    "module": "L1循环投影",
+    "status": "B/C",
+    "evidence": "FP32局部改善但独立qrun未过业务门槛",
+    "action": "完整体系中定向组合"
+  },
+  {
+    "module": "GRU门控",
+    "status": "A",
+    "evidence": "NativeAct-V2单cell及双偏置正确性",
+    "action": "复用冻结组件"
+  },
+  {
+    "module": "隐藏状态20步",
+    "status": "C",
+    "evidence": "950PR三臂全序列已有比较；原生仅样点",
+    "action": "全序列关联复核"
+  },
+  {
+    "module": "层间状态",
+    "status": "C",
+    "evidence": "原生拆层顶层与终态精确相同；内部转换未知",
+    "action": "保持边界区别"
+  },
+  {
+    "module": "跨时间反向",
+    "status": "C",
+    "evidence": "原生拆层dX/dH0一致，不证明NPU有效反向已对齐",
+    "action": "连续真实更新"
+  },
+  {
+    "module": "L1双路dW",
+    "status": "B/C",
+    "evidence": "RNA各20/20；真实累加和分区未知",
+    "action": "成熟转换对照，必要时CANNBot"
+  },
+  {
+    "module": "L0双路dW",
+    "status": "B/C",
+    "evidence": "拆层相对原生dW有差，转换未知",
+    "action": "不外推L1"
+  },
+  {
+    "module": "偏置梯度",
+    "status": "A/C",
+    "evidence": "原生拆层四db一致；NPU有效梯度仍受前向影响",
+    "action": "复用双偏置"
+  },
+  {
+    "module": "输出Linear",
+    "status": "C",
+    "evidence": "既有成熟实现，无本轮独立原生全张量证明",
+    "action": "保留并记录有效梯度"
+  },
+  {
+    "module": "Loss",
+    "status": "D/C",
+    "evidence": "保持原loss及评估归约，A0逐轮原值不足",
+    "action": "复用；缺原值UNKNOWN"
+  },
+  {
+    "module": "梯度裁剪",
+    "status": "A",
+    "evidence": "既有真实两批十参数裁剪证据",
+    "action": "复用原生语义"
+  },
+  {
+    "module": "Adam",
+    "status": "A",
+    "evidence": "既有两批m/v写回、step1/2",
+    "action": "复用成熟Adam"
+  },
+  {
+    "module": "采样/RNG",
+    "status": "A",
+    "evidence": "两批特征哈希和各臂RNG一致",
+    "action": "保留采样及消耗"
+  },
+  {
+    "module": "训练集评估",
+    "status": "C",
+    "evidence": "原GSPEC-16路径；NativeAct训练更换不覆盖评估",
+    "action": "独立阶段核验"
+  },
+  {
+    "module": "验证及生产预测",
+    "status": "C",
+    "evidence": "16000/5207；局部HF32关停未解决业务",
+    "action": "保留并匹配阶段原生规范"
+  }
+]

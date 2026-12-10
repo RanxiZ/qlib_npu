@@ -1,0 +1,2 @@
+{"owner":{"ticket":2,"pid":629834,"started_proc":"179085086","model":"GRU","task":"cudnn-sequence-abc"},"current_start":null,"gpu":{"physical":"GPU-ae9c7ba9-1d46-547f-775d-7b602db4391c","health":"reported","util_percent":0,"used_mib":4,"total_mib":81920,"pids":[]}}
+Read-only checks pass, provided this is the queue owner's host PID namespace.

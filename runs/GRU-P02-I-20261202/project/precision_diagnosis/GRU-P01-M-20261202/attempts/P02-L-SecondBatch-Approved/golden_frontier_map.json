@@ -1,0 +1,2558 @@
+{
+  "producer": "actual official Numerical Mismatch Symptom",
+  "mode": "actualread+parse only; no newnumericalexperiment/device/remote/upload/build",
+  "source_records": {
+    "prod": {
+      "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/source/qlib/contrib/model/GRU_NPU.py",
+      "sha256": "c1493c69421f8ff71c1df706969b4b050675a6dc0e824fa3a72ff74f61531594",
+      "version": "frozen950PR c1493c69 sourceHEAD e05922d0",
+      "actual_read_lines": {
+        "def train_epoch": [
+          188
+        ],
+        "def test_epoch": [
+          212
+        ],
+        "best_param =": [
+          300
+        ],
+        "load_state_dict(best_param)": [
+          308
+        ],
+        "torch.save(best_param": [
+          309
+        ],
+        "def predict": [
+          315
+        ],
+        "def forward": [
+          355
+        ]
+      }
+    },
+    "rnn": {
+      "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/source/qlib/contrib/model/npu_rnn.py",
+      "sha256": "c7ea94b3293ea04b390befa15f86eac1ee13ad0f381879ba021a63c59f4610eb",
+      "version": "frozen950PR c7ea94b3",
+      "actual_read_lines": {
+        "def gru_layer_forward": [
+          11
+        ],
+        "def rnn_forward": [
+          64
+        ],
+        "F.linear": [
+          23,
+          28,
+          47,
+          53
+        ],
+        "torch.sigmoid": [
+          29,
+          30,
+          54,
+          55,
+          57
+        ],
+        "torch.tanh": [
+          31,
+          56,
+          59
+        ]
+      }
+    },
+    "vjp": {
+      "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/GRU-FullCompatibility-V1/integration/effective_vjp.py",
+      "sha256": "14e928a220c575801620619d219f145b73c0fcf19cff0f4ce10d66b8a80a284e",
+      "version": "frozen effective14e928a2",
+      "actual_read_lines": {
+        "def time_major": [
+          8
+        ],
+        "class _GateTap": [
+          12
+        ],
+        "class _WeightVJP": [
+          22
+        ],
+        "def backward": [
+          18,
+          35
+        ],
+        "def run_layer": [
+          45
+        ],
+        "history.append": [
+          67
+        ],
+        "wi_fixed": [
+          57,
+          61
+        ],
+        "torch.cat": [
+          41
+        ],
+        "ctx.compute": [
+          26,
+          42
+        ]
+      }
+    },
+    "candidate": {
+      "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/GRU-FullCompatibility-V1/integration/candidate.py",
+      "sha256": "0d6f94f1ddc2cb3a260557f25137eb588aa7fd7c842a9eb38830a03b57123c7f",
+      "version": "frozen0d6f94f1",
+      "actual_read_lines": {
+        "def weight_gradient": [
+          12
+        ],
+        "def __call__": [
+          18
+        ],
+        "wi.shape": [
+          19
+        ],
+        "recurrent_hf32=False": [
+          24
+        ]
+      }
+    },
+    "cell": {
+      "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/AlignedGRUCell/cannbot_native/native_act_v2/native_bias/cell.py",
+      "sha256": "988ad709e371085b118ecdee8a02f4a670c4e2722d23a34f066f5813515cf28d",
+      "version": "HISTORICAL LOCAL WRAPPER ONLY; SHA988ad709 does NOT equal actualtarget294add417. No current-production body equivalence claim.",
+      "actual_read_lines": {
+        "def forward": [
+          35,
+          70
+        ],
+        "def backward": [
+          51,
+          77
+        ],
+        "saved =": [
+          46,
+          71
+        ],
+        "groups =": [
+          58,
+          62
+        ],
+        "return di": [
+          60,
+          65
+        ],
+        "launch_bias_sum": [
+          21,
+          22,
+          64
+        ],
+        "def _launch": [
+          26
+        ]
+      }
+    },
+    "cuda": {
+      "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/SourceFirst-20261202/official/pytorch_release/aten/src/ATen/native/cuda/RNN.cu",
+      "sha256": "419ab674ee599d2d06911e917573795521eabfcc96585aaed5adc03e7dcc312f",
+      "version": "official PyTorchv2.10.0 snapshot; not NVIDIA nv25.12 binaryequivalence",
+      "actual_read_lines": {
+        "void gru_cell_forward": [
+          252
+        ],
+        "void gru_cell_backward": [
+          322
+        ],
+        "rg = sigmoid": [
+          302
+        ],
+        "accscalar_t gig": [
+          228,
+          345
+        ],
+        "grad_input_gates.sum": [
+          662
+        ],
+        "grad_hidden_gates.sum": [
+          663
+        ]
+      }
+    },
+    "aten": {
+      "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/SourceFirst-20261202/official/pytorch_release/aten/src/ATen/native/RNN.cpp",
+      "sha256": "52c89ddb9ebc5410a8e9805e6e5c2ecce2aaf6a0f0820246b150b2a61bac5d71",
+      "version": "official PyTorchv2.10.0 snapshot",
+      "actual_read_lines": {
+        "struct GRUCell": [
+          766
+        ],
+        "matmul_ih": [
+          158,
+          196,
+          275,
+          414,
+          498,
+          554,
+          555,
+          740,
+          776
+        ],
+        "matmul_hh": [
+          159,
+          199,
+          278,
+          417,
+          501,
+          557,
+          558,
+          741,
+          777
+        ],
+        "_thnn_fused_gru_cell": [
+          30,
+          778
+        ]
+      }
+    },
+    "cudnn": {
+      "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/SourceFirst-20261202/official/pytorch_release/aten/src/ATen/native/cudnn/RNN.cpp",
+      "sha256": "1c2e193c9ae449ed69d4837406ff6eb497ff528ef322ba436cb7bee333e42404",
+      "version": "officialv2.10.0; cuDNNprivate kernelnotpublic",
+      "actual_read_lines": {
+        "_cudnn_rnn_backward": [
+          23,
+          72,
+          96,
+          1739,
+          1967,
+          1969,
+          2156,
+          2157,
+          2158,
+          2209,
+          2232
+        ],
+        "_cudnn_rnn_backward_input": [
+          1739,
+          1967,
+          2157,
+          2209
+        ],
+        "_cudnn_rnn_backward_weight": [
+          1969,
+          2156,
+          2232
+        ]
+      }
+    },
+    "qrun": {
+      "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/GRU-FullCompatibility-V1/qrun_request/run.py",
+      "sha256": "66a5b3486a5ea8a2e6d262ea8e3b96893fcdb595ced06a29c1245a145605b2df",
+      "version": "actualdeployedP04 66a5b348",
+      "actual_read_lines": {
+        "phase == 'train'": [
+          89
+        ],
+        "def evaluate": [
+          121
+        ],
+        "def prediction": [
+          134
+        ],
+        "candidate.dw_calls.clear": [
+          108,
+          114,
+          118
+        ],
+        "def projection": [
+          79
+        ],
+        "load_frozen_model": [
+          46
+        ]
+      }
+    },
+    "actual_cell": {
+      "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/GRU-P02-I-20261202/project/precision_diagnosis/GRU-P01-M-20261202/attempts/P02-L-SecondBatch-Approved/source_evidence/cell.py",
+      "remote_source": "/workspace/gru_alignment/native_bias.cILeeL/share_native_act_v2.Q4bNbi/cell.py",
+      "sha256": "294add41787b4392c4fcc3dcc7d70aee6d8d6e7cd22def2ea6b330bb6985b380",
+      "version": "actualimportNativeActV2 manifest73f039b5",
+      "actual_read_lines": {
+        "activation_tables =": [
+          9
+        ],
+        "def _library": [
+          17
+        ],
+        "def _launch": [
+          28
+        ],
+        "def forward": [
+          37,
+          72
+        ],
+        "def backward": [
+          53,
+          79
+        ],
+        "groups =": [
+          60,
+          64
+        ],
+        "launch_bias_sum": [
+          23,
+          24,
+          66
+        ],
+        "class AlignedGRUCell": [
+          70
+        ]
+      }
+    },
+    "actual_aligned_gru.asc": {
+      "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/AlignedGRUCell/cannbot_native/native_act_v2/native_bias/aligned_gru.asc",
+      "sha256": "9bd1b935094d71e9940126068d33e1aad4cec2567a4932e540ab24aa1d01e1b8",
+      "version": "byteidentity to actual NativeAct-V2 manifest",
+      "actual_read_lines": {
+        "void Forward": [
+          19
+        ],
+        "void Backward": [
+          42
+        ],
+        "launch_aligned": [
+          74,
+          80
+        ],
+        "void launch_bias_sum": [],
+        "float bias_partial": [],
+        "combine_ctas": [],
+        "act_tanh": [],
+        "act_sigmoid": [],
+        "fmaf": [
+          29,
+          32,
+          51
+        ]
+      }
+    },
+    "actual_bias_sum.h": {
+      "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/AlignedGRUCell/cannbot_native/native_act_v2/native_bias/bias_sum.h",
+      "sha256": "a36e8961d07653e5ef418d708f0cefe75416129a145791383c205e73fdbc5162",
+      "version": "byteidentity to actual NativeAct-V2 manifest",
+      "actual_read_lines": {
+        "void Forward": [],
+        "void Backward": [],
+        "launch_aligned": [],
+        "void launch_bias_sum": [
+          75
+        ],
+        "float bias_partial": [
+          5
+        ],
+        "combine_ctas": [
+          38,
+          54,
+          55
+        ],
+        "act_tanh": [],
+        "act_sigmoid": [],
+        "fmaf": []
+      }
+    },
+    "actual_activation.h": {
+      "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/AlignedGRUCell/cannbot_native/native_act_v2/native_bias/activation.h",
+      "sha256": "b2eb3b294d9db4dcc13f70288653903efad6fe1b93942b6486636bbd15d9db7e",
+      "version": "byteidentity to actual NativeAct-V2 manifest",
+      "actual_read_lines": {
+        "void Forward": [],
+        "void Backward": [],
+        "launch_aligned": [],
+        "void launch_bias_sum": [],
+        "float bias_partial": [],
+        "combine_ctas": [],
+        "act_tanh": [],
+        "act_sigmoid": [],
+        "fmaf": [
+          79
+        ]
+      }
+    },
+    "actual_sigmoid.h": {
+      "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/AlignedGRUCell/cannbot_native/native_act_v2/native_bias/sigmoid.h",
+      "sha256": "2a3b23c69f6a318a7bc627a28d40b38985c06eb87e7f9da87a64683c37df0725",
+      "version": "byteidentity to actual NativeAct-V2 manifest",
+      "actual_read_lines": {
+        "void Forward": [],
+        "void Backward": [],
+        "launch_aligned": [],
+        "void launch_bias_sum": [],
+        "float bias_partial": [],
+        "combine_ctas": [],
+        "act_tanh": [],
+        "act_sigmoid": [],
+        "fmaf": [
+          30,
+          53,
+          54,
+          55,
+          72,
+          76
+        ]
+      }
+    },
+    "npu_stream_public": {
+      "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/SourceFirst-20261202/official/torch_npu_release/torch_npu/csrc/core/npu/NPUStream.cpp",
+      "sha256": "d7dfc2514608c4d962daad143aa1692d8a7b55ffe2cbad5427a1078951484988",
+      "version": "official torch-npuv2.10.0 snapshot,notpost4binaryequivalence",
+      "actual_read_lines": {
+        "stream() queueconditionalMakeSureQueueEmpty": [
+          417,
+          444
+        ],
+        "stream(bool need_empty) false bypass/true noarg": [
+          838,
+          847
+        ]
+      }
+    },
+    "installed_streams.py": {
+      "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/GRU-P02-I-20261202/project/precision_diagnosis/GRU-P01-M-20261202/attempts/P02-L-SecondBatch-Approved/source_evidence/installed_streams.py",
+      "sha256": "241741b356db5006797dbec119007afb33b73b0e1753bfb06ab27c989c5bfac4",
+      "version": "actualinstalled2.10.0.post4 commit5dd8ef3f9b375b5ae4a83538d5785754148c3302",
+      "actual_read": "Stream.__new__ super_Cbase; npu_stream inherited; headerstream() andstream(bool) declarations; actualversiongitbinding"
+    },
+    "installed_NPUStream.h": {
+      "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/GRU-P02-I-20261202/project/precision_diagnosis/GRU-P01-M-20261202/attempts/P02-L-SecondBatch-Approved/source_evidence/installed_NPUStream.h",
+      "sha256": "4d0b32e2bffeda7a69713a5e679e1298015dcde35c3c07ac48823f26a649d21c",
+      "version": "actualinstalled2.10.0.post4 commit5dd8ef3f9b375b5ae4a83538d5785754148c3302",
+      "actual_read": "Stream.__new__ super_Cbase; npu_stream inherited; headerstream() andstream(bool) declarations; actualversiongitbinding"
+    },
+    "installed_version.py": {
+      "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/GRU-P02-I-20261202/project/precision_diagnosis/GRU-P01-M-20261202/attempts/P02-L-SecondBatch-Approved/source_evidence/installed_version.py",
+      "sha256": "f11e02e3acade31a81657136784872a1d70e2f232cab0ef19d3a605aec47424d",
+      "version": "actualinstalled2.10.0.post4 commit5dd8ef3f9b375b5ae4a83538d5785754148c3302",
+      "actual_read": "Stream.__new__ super_Cbase; npu_stream inherited; headerstream() andstream(bool) declarations; actualversiongitbinding"
+    },
+    "torch_npu__csrc__npu__Stream.cpp": {
+      "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/GRU-P02-I-20261202/project/precision_diagnosis/GRU-P01-M-20261202/attempts/P02-L-SecondBatch-Approved/source_evidence/torch_npu__csrc__npu__Stream.cpp",
+      "sha256": "45c76e9cc10d1b0b8882cc23b7f4b83b7685113777f6218923b666577b6a0950",
+      "version": "officialexactinstalledgit_version5dd8ef3f9b375b5ae4a83538d5785754148c3302; HTTP200timestampURLin fetch_receipt",
+      "actual_read": "Stream.cpp16-70constructor;91-95getter;158descriptor;NPUStream.cpp417-445ordinaryqueueflush andexternalearlyreturn;__init__158-165utils export"
+    },
+    "torch_npu__csrc__core__npu__NPUStream.cpp": {
+      "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/GRU-P02-I-20261202/project/precision_diagnosis/GRU-P01-M-20261202/attempts/P02-L-SecondBatch-Approved/source_evidence/torch_npu__csrc__core__npu__NPUStream.cpp",
+      "sha256": "cdb8042a4cf8e680d2f0d0ed03944a63401d46a6bbaf6696c7f262aee03c4df1",
+      "version": "officialexactinstalledgit_version5dd8ef3f9b375b5ae4a83538d5785754148c3302; HTTP200timestampURLin fetch_receipt",
+      "actual_read": "Stream.cpp16-70constructor;91-95getter;158descriptor;NPUStream.cpp417-445ordinaryqueueflush andexternalearlyreturn;__init__158-165utils export"
+    },
+    "torch_npu__npu____init__.py": {
+      "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/GRU-P02-I-20261202/project/precision_diagnosis/GRU-P01-M-20261202/attempts/P02-L-SecondBatch-Approved/source_evidence/torch_npu__npu____init__.py",
+      "sha256": "355df777433fd8c85670db75d8aacf7fa076332092470d59b6ba26202ed7fd2f",
+      "version": "officialexactinstalledgit_version5dd8ef3f9b375b5ae4a83538d5785754148c3302; HTTP200timestampURLin fetch_receipt",
+      "actual_read": "Stream.cpp16-70constructor;91-95getter;158descriptor;NPUStream.cpp417-445ordinaryqueueflush andexternalearlyreturn;__init__158-165utils export"
+    },
+    "actual_utils": {
+      "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/GRU-P02-I-20261202/project/precision_diagnosis/GRU-P01-M-20261202/attempts/P02-L-SecondBatch-Approved/source_evidence/torch_npu__npu__utils.py",
+      "sha256": "608b5984180706f4179c7d6427242ec9163b840b5d4fb56459f92d359c3a84b0",
+      "version": "exact5dd8ef3f9b375b5ae4a83538d5785754148c3302",
+      "actual_read_lines": {
+        "current_stream": [
+          260,
+          273
+        ]
+      }
+    }
+  },
+  "golden_records": [
+    {
+      "file": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/AlignedGRUCell/cannbot_native/native_act_v2/controlled_sequence/a100_points.json",
+      "key": "batch,dY,tensors",
+      "actual_parsed": {
+        "batch": "598add0a9585efc275e1d91849d03e230901233908277e61c0550b09897809a5",
+        "dY": "6d578f2f715e2093350f0813132b6b433ce44b186dcaadd72056b26675b7dcb6",
+        "tensors": {
+          "sequence": {
+            "indices": [
+              0,
+              341333,
+              682666,
+              1023999
+            ],
+            "values": [
+              0.04257328435778618,
+              0.10502011328935623,
+              -0.11330891400575638,
+              -0.20141206681728363
+            ]
+          },
+          "final": {
+            "indices": [
+              0,
+              34133,
+              68266,
+              102399
+            ],
+            "values": [
+              -0.09362909197807312,
+              0.04342601075768471,
+              0.031829651445150375,
+              -0.20141206681728363
+            ]
+          },
+          "dX": {
+            "indices": [
+              0,
+              106666,
+              213333,
+              319999
+            ],
+            "values": [
+              0.0001241429999936372,
+              -0.0024911887012422085,
+              -0.001389999408274889,
+              0.0005243358318693936
+            ]
+          },
+          "dH0": {
+            "indices": [
+              0,
+              34133,
+              68266,
+              102399
+            ],
+            "values": [
+              0.0028599267825484276,
+              -0.0004511266015470028,
+              -0.007941827178001404,
+              0.0006891547818668187
+            ]
+          },
+          "d.weight_ih_l0": {
+            "indices": [
+              0,
+              1280,
+              2560,
+              3839
+            ],
+            "values": [
+              0.003969110082834959,
+              0.029352327808737755,
+              -0.47293534874916077,
+              -0.9139259457588196
+            ]
+          },
+          "d.weight_hh_l0": {
+            "indices": [
+              0,
+              4096,
+              8192,
+              12287
+            ],
+            "values": [
+              -0.0005896277143619955,
+              0.0050478484481573105,
+              0.024733541533350945,
+              0.0872115045785904
+            ]
+          },
+          "d.bias_ih_l0": {
+            "indices": [
+              0,
+              64,
+              128,
+              191
+            ],
+            "values": [
+              -0.010246298275887966,
+              -0.03910128027200699,
+              0.03699076920747757,
+              0.1704326868057251
+            ]
+          },
+          "d.bias_hh_l0": {
+            "indices": [
+              0,
+              64,
+              128,
+              191
+            ],
+            "values": [
+              -0.010246298275887966,
+              -0.03910128027200699,
+              0.00394623726606369,
+              0.05170224606990814
+            ]
+          },
+          "d.weight_ih_l1": {
+            "indices": [
+              0,
+              4096,
+              8192,
+              12287
+            ],
+            "values": [
+              -0.003000129945576191,
+              -0.02915225364267826,
+              0.2799510061740875,
+              0.2671191096305847
+            ]
+          },
+          "d.weight_hh_l1": {
+            "indices": [
+              0,
+              4096,
+              8192,
+              12287
+            ],
+            "values": [
+              0.0003426398034207523,
+              -0.008377768099308014,
+              0.040410757064819336,
+              0.026735296472907066
+            ]
+          },
+          "d.bias_ih_l1": {
+            "indices": [
+              0,
+              64,
+              128,
+              191
+            ],
+            "values": [
+              -0.0014819419011473656,
+              -0.062379539012908936,
+              -0.31989455223083496,
+              -0.1819356083869934
+            ]
+          },
+          "d.bias_hh_l1": {
+            "indices": [
+              0,
+              64,
+              128,
+              191
+            ],
+            "values": [
+              -0.0014819419011473656,
+              -0.062379539012908936,
+              -0.1962355226278305,
+              -0.014362543821334839
+            ]
+          }
+        }
+      },
+      "upstream_identity_level": "realbatchSHA and fixedexternalU SHA; not realLoss adjoints; values4coordinates/tensor only"
+    },
+    {
+      "file": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/AlignedGRUCell/cannbot_native/native_act_v2/layered_vjp/a100_layered_vjp_result.json",
+      "key": "identity,real_pair,split_l0_scope",
+      "actual_parsed": {
+        "identity": {
+          "reference": "b4d9ae54eb4143b99a5f6449f3f05260",
+          "seed": 20261123,
+          "batch": "598add0a9585efc275e1d91849d03e230901233908277e61c0550b09897809a5",
+          "state": "b8f18913bffb07db3c11c5ec6d68f5b9ba1b731d05e96fe93cd70d1133777b8a",
+          "h0": "d58201a30b35a60612306667b083ca4dfaf9efa107386fff36188e42c34c3c19",
+          "dY": "6d578f2f715e2093350f0813132b6b433ce44b186dcaadd72056b26675b7dcb6"
+        },
+        "real_pair": {
+          "sequence": {
+            "tensor": "sequence",
+            "stats": {
+              "rms": 0.0,
+              "mae": 0.0,
+              "p99": 0.0,
+              "max_abs": 0.0,
+              "unequal": 0,
+              "shape": [
+                800,
+                20,
+                64
+              ]
+            },
+            "native_sha": "12e6130126eef8357f5a30fa15556d87f95fe3fbdd954f6ec33c152a8a79681f",
+            "split_sha": "12e6130126eef8357f5a30fa15556d87f95fe3fbdd954f6ec33c152a8a79681f",
+            "indices": [
+              0,
+              341333,
+              682666,
+              1023999
+            ],
+            "native_values": [
+              0.04257328435778618,
+              0.10502011328935623,
+              -0.11330891400575638,
+              -0.20141206681728363
+            ],
+            "split_values": [
+              0.04257328435778618,
+              0.10502011328935623,
+              -0.11330891400575638,
+              -0.20141206681728363
+            ]
+          },
+          "final": {
+            "tensor": "final",
+            "stats": {
+              "rms": 0.0,
+              "mae": 0.0,
+              "p99": 0.0,
+              "max_abs": 0.0,
+              "unequal": 0,
+              "shape": [
+                2,
+                800,
+                64
+              ]
+            },
+            "native_sha": "50b4931e6dd7fb6265502223f3fa41cc86e5200efc6faf4b8c80e0494652e54a",
+            "split_sha": "50b4931e6dd7fb6265502223f3fa41cc86e5200efc6faf4b8c80e0494652e54a",
+            "indices": [
+              0,
+              34133,
+              68266,
+              102399
+            ],
+            "native_values": [
+              -0.09362909197807312,
+              0.04342601075768471,
+              0.031829651445150375,
+              -0.20141206681728363
+            ],
+            "split_values": [
+              -0.09362909197807312,
+              0.04342601075768471,
+              0.031829651445150375,
+              -0.20141206681728363
+            ]
+          },
+          "dX": {
+            "tensor": "dX",
+            "stats": {
+              "rms": 0.0,
+              "mae": 0.0,
+              "p99": 0.0,
+              "max_abs": 0.0,
+              "unequal": 0,
+              "shape": [
+                800,
+                20,
+                20
+              ]
+            },
+            "native_sha": "c5291744641a5698f4f2871cc7d94a5537b956bdc921abecfd39c504bf16f978",
+            "split_sha": "c5291744641a5698f4f2871cc7d94a5537b956bdc921abecfd39c504bf16f978",
+            "indices": [
+              0,
+              106666,
+              213333,
+              319999
+            ],
+            "native_values": [
+              0.0001241429999936372,
+              -0.0024911887012422085,
+              -0.001389999408274889,
+              0.0005243358318693936
+            ],
+            "split_values": [
+              0.0001241429999936372,
+              -0.0024911887012422085,
+              -0.001389999408274889,
+              0.0005243358318693936
+            ]
+          },
+          "dH0": {
+            "tensor": "dH0",
+            "stats": {
+              "rms": 0.0,
+              "mae": 0.0,
+              "p99": 0.0,
+              "max_abs": 0.0,
+              "unequal": 0,
+              "shape": [
+                2,
+                800,
+                64
+              ]
+            },
+            "native_sha": "f3fc0e3c561fa26c63430a5a88f445ce6fe9a01982a4393ce899b918a65f1894",
+            "split_sha": "f3fc0e3c561fa26c63430a5a88f445ce6fe9a01982a4393ce899b918a65f1894",
+            "indices": [
+              0,
+              34133,
+              68266,
+              102399
+            ],
+            "native_values": [
+              0.0028599267825484276,
+              -0.0004511266015470028,
+              -0.007941827178001404,
+              0.0006891547818668187
+            ],
+            "split_values": [
+              0.0028599267825484276,
+              -0.0004511266015470028,
+              -0.007941827178001404,
+              0.0006891547818668187
+            ]
+          },
+          "d.weight_ih_l0": {
+            "tensor": "d.weight_ih_l0",
+            "stats": {
+              "rms": 1.606244765334666e-05,
+              "mae": 8.050646876730146e-06,
+              "p99": 6.622076034545898e-05,
+              "max_abs": 0.0001055002212524414,
+              "unequal": 3839,
+              "shape": [
+                192,
+                20
+              ]
+            },
+            "native_sha": "c5dfbb8edcd1c30d6a8c523baac4fa8c348a01199379465b797e2387d6124e40",
+            "split_sha": "795c544de79729fa1b3d1b088a6a39fae040b50b196defb36d6a294fa11b082f",
+            "indices": [
+              0,
+              1280,
+              2560,
+              3839
+            ],
+            "native_values": [
+              0.003969110082834959,
+              0.029352327808737755,
+              -0.47293534874916077,
+              -0.9139259457588196
+            ],
+            "split_values": [
+              0.0039698355831205845,
+              0.029353512451052666,
+              -0.4729486405849457,
+              -0.9139795303344727
+            ]
+          },
+          "d.weight_hh_l0": {
+            "tensor": "d.weight_hh_l0",
+            "stats": {
+              "rms": 2.166875167355739e-06,
+              "mae": 1.1442567225590967e-06,
+              "p99": 8.746981620788574e-06,
+              "max_abs": 1.9043684005737305e-05,
+              "unequal": 12285,
+              "shape": [
+                192,
+                64
+              ]
+            },
+            "native_sha": "0e736d06f908ceb014e54502d7dcdc3cd14126db1cd30e8c370a8d5a565f7f24",
+            "split_sha": "6c0abd0d270f2e1934b87b376cc02463a7cbd02147710ae18ac51a76f6710ed8",
+            "indices": [
+              0,
+              4096,
+              8192,
+              12287
+            ],
+            "native_values": [
+              -0.0005896277143619955,
+              0.0050478484481573105,
+              0.024733541533350945,
+              0.0872115045785904
+            ],
+            "split_values": [
+              -0.0005895921494811773,
+              0.005048173014074564,
+              0.02473553828895092,
+              0.08721434324979782
+            ]
+          },
+          "d.bias_ih_l0": {
+            "tensor": "d.bias_ih_l0",
+            "stats": {
+              "rms": 0.0,
+              "mae": 0.0,
+              "p99": 0.0,
+              "max_abs": 0.0,
+              "unequal": 0,
+              "shape": [
+                192
+              ]
+            },
+            "native_sha": "f2518a25ae60917a812038ce18dc40d62c157dc248ba52e686c7ba112ca3051b",
+            "split_sha": "f2518a25ae60917a812038ce18dc40d62c157dc248ba52e686c7ba112ca3051b",
+            "indices": [
+              0,
+              64,
+              128,
+              191
+            ],
+            "native_values": [
+              -0.010246298275887966,
+              -0.03910128027200699,
+              0.03699076920747757,
+              0.1704326868057251
+            ],
+            "split_values": [
+              -0.010246298275887966,
+              -0.03910128027200699,
+              0.03699076920747757,
+              0.1704326868057251
+            ]
+          },
+          "d.bias_hh_l0": {
+            "tensor": "d.bias_hh_l0",
+            "stats": {
+              "rms": 0.0,
+              "mae": 0.0,
+              "p99": 0.0,
+              "max_abs": 0.0,
+              "unequal": 0,
+              "shape": [
+                192
+              ]
+            },
+            "native_sha": "980f393195f923bcb5a9c027c74fc95123218ebc158da0291af1019d12d10fd5",
+            "split_sha": "980f393195f923bcb5a9c027c74fc95123218ebc158da0291af1019d12d10fd5",
+            "indices": [
+              0,
+              64,
+              128,
+              191
+            ],
+            "native_values": [
+              -0.010246298275887966,
+              -0.03910128027200699,
+              0.00394623726606369,
+              0.05170224606990814
+            ],
+            "split_values": [
+              -0.010246298275887966,
+              -0.03910128027200699,
+              0.00394623726606369,
+              0.05170224606990814
+            ]
+          },
+          "d.weight_ih_l1": {
+            "tensor": "d.weight_ih_l1",
+            "stats": {
+              "rms": 8.449820904991168e-06,
+              "mae": 4.073066463217145e-06,
+              "p99": 3.421306610107422e-05,
+              "max_abs": 7.283687591552734e-05,
+              "unequal": 12285,
+              "shape": [
+                192,
+                64
+              ]
+            },
+            "native_sha": "9fd8bfc9d09754ac0044ea16a06832345cd061bab7f8613c63aab1b4d800ea39",
+            "split_sha": "35a98a9e17d1521f05f6d1ef6df86408bfd21bb110de3ef7b09620b9e9273e2c",
+            "indices": [
+              0,
+              4096,
+              8192,
+              12287
+            ],
+            "native_values": [
+              -0.003000129945576191,
+              -0.02915225364267826,
+              0.2799510061740875,
+              0.2671191096305847
+            ],
+            "split_values": [
+              -0.00300015602260828,
+              -0.02915329858660698,
+              0.2799587845802307,
+              0.26712527871131897
+            ]
+          },
+          "d.weight_hh_l1": {
+            "tensor": "d.weight_hh_l1",
+            "stats": {
+              "rms": 1.9537998157064307e-06,
+              "mae": 1.0082427959190454e-06,
+              "p99": 7.763504981994629e-06,
+              "max_abs": 1.627206802368164e-05,
+              "unequal": 12284,
+              "shape": [
+                192,
+                64
+              ]
+            },
+            "native_sha": "74be98a3f9b1c9add10a49d2a9871c820302e0c74bb502387a76c515013ec8d3",
+            "split_sha": "f43d86b4f5d1e11e998f1a8269c447bdf40209eb7639cb47c3a249ae8cbce589",
+            "indices": [
+              0,
+              4096,
+              8192,
+              12287
+            ],
+            "native_values": [
+              0.0003426398034207523,
+              -0.008377768099308014,
+              0.040410757064819336,
+              0.026735296472907066
+            ],
+            "split_values": [
+              0.0003426087787374854,
+              -0.0083779226988554,
+              0.04041142016649246,
+              0.026739029213786125
+            ]
+          },
+          "d.bias_ih_l1": {
+            "tensor": "d.bias_ih_l1",
+            "stats": {
+              "rms": 0.0,
+              "mae": 0.0,
+              "p99": 0.0,
+              "max_abs": 0.0,
+              "unequal": 0,
+              "shape": [
+                192
+              ]
+            },
+            "native_sha": "2e06a0830c4450cff950a0e83361369f7c2a6506bebda46e21027ed5b6af9545",
+            "split_sha": "2e06a0830c4450cff950a0e83361369f7c2a6506bebda46e21027ed5b6af9545",
+            "indices": [
+              0,
+              64,
+              128,
+              191
+            ],
+            "native_values": [
+              -0.0014819419011473656,
+              -0.062379539012908936,
+              -0.31989455223083496,
+              -0.1819356083869934
+            ],
+            "split_values": [
+              -0.0014819419011473656,
+              -0.062379539012908936,
+              -0.31989455223083496,
+              -0.1819356083869934
+            ]
+          },
+          "d.bias_hh_l1": {
+            "tensor": "d.bias_hh_l1",
+            "stats": {
+              "rms": 0.0,
+              "mae": 0.0,
+              "p99": 0.0,
+              "max_abs": 0.0,
+              "unequal": 0,
+              "shape": [
+                192
+              ]
+            },
+            "native_sha": "5d82dfb67f6dda51314ad41936a32f0db693ad97d1f5ec8839d40d11dfa78332",
+            "split_sha": "5d82dfb67f6dda51314ad41936a32f0db693ad97d1f5ec8839d40d11dfa78332",
+            "indices": [
+              0,
+              64,
+              128,
+              191
+            ],
+            "native_values": [
+              -0.0014819419011473656,
+              -0.062379539012908936,
+              -0.1962355226278305,
+              -0.014362543821334839
+            ],
+            "split_values": [
+              -0.0014819419011473656,
+              -0.062379539012908936,
+              -0.1962355226278305,
+              -0.014362543821334839
+            ]
+          }
+        },
+        "split_l0_scope": {
+          "sha": "47f88999ebf584a4e16d60eac55f0174164a86840df2aa2967542943934f86fe",
+          "shape": [
+            800,
+            20,
+            64
+          ],
+          "native_l0_directly_observed": false
+        }
+      },
+      "upstream_identity_level": "sameinitial/batch/fixedU nativevsone-layer-split; internalnativeL0 not directlyobserved"
+    },
+    {
+      "file": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/AlignedGRUCell/cannbot_native/native_act_v2/layered_vjp/a100_layered_vjp_result.json",
+      "key": "controlled_dw.rows,controlled_db_matches",
+      "actual_parsed": {
+        "rows": [
+          {
+            "coordinate": [
+              128,
+              1
+            ],
+            "kind": "H",
+            "terms_hh": [
+              0.25
+            ],
+            "observed_hh": 0.25,
+            "observed_ih": 0.5,
+            "observed_db_hh": 0.25,
+            "observed_db_ih": 0.5,
+            "exact_hh": 0.25,
+            "exact_ih": 0.5,
+            "chronological_hh": 0.25,
+            "reverse_hh": 0.25,
+            "oracle_hh": {
+              "rne": [
+                0.25,
+                0.25
+              ],
+              "rna": [
+                0.25,
+                0.25
+              ]
+            },
+            "exact_db_hh": 0.25,
+            "exact_db_ih": 0.5
+          },
+          {
+            "coordinate": [
+              129,
+              1
+            ],
+            "kind": "H",
+            "terms_hh": [
+              0.2501220405101776
+            ],
+            "observed_hh": 0.25,
+            "observed_ih": 0.5,
+            "observed_db_hh": 0.25,
+            "observed_db_ih": 0.5,
+            "exact_hh": 0.2501220405101776,
+            "exact_ih": 0.5002440810203552,
+            "chronological_hh": 0.2501220405101776,
+            "reverse_hh": 0.2501220405101776,
+            "oracle_hh": {
+              "rne": [
+                0.25,
+                0.2501220405101776
+              ],
+              "rna": [
+                0.25,
+                0.2501220405101776
+              ]
+            },
+            "exact_db_hh": 0.25,
+            "exact_db_ih": 0.5
+          },
+          {
+            "coordinate": [
+              130,
+              1
+            ],
+            "kind": "H",
+            "terms_hh": [
+              0.2501220703125
+            ],
+            "observed_hh": 0.250244140625,
+            "observed_ih": 0.50048828125,
+            "observed_db_hh": 0.25,
+            "observed_db_ih": 0.5,
+            "exact_hh": 0.2501220703125,
+            "exact_ih": 0.500244140625,
+            "chronological_hh": 0.2501220703125,
+            "reverse_hh": 0.2501220703125,
+            "oracle_hh": {
+              "rne": [
+                0.25,
+                0.2501220703125
+              ],
+              "rna": [
+                0.250244140625,
+                0.2501220703125
+              ]
+            },
+            "exact_db_hh": 0.25,
+            "exact_db_ih": 0.5
+          },
+          {
+            "coordinate": [
+              131,
+              1
+            ],
+            "kind": "H",
+            "terms_hh": [
+              0.2501221001148224
+            ],
+            "observed_hh": 0.250244140625,
+            "observed_ih": 0.50048828125,
+            "observed_db_hh": 0.25,
+            "observed_db_ih": 0.5,
+            "exact_hh": 0.2501221001148224,
+            "exact_ih": 0.5002442002296448,
+            "chronological_hh": 0.2501221001148224,
+            "reverse_hh": 0.2501221001148224,
+            "oracle_hh": {
+              "rne": [
+                0.250244140625,
+                0.2501221001148224
+              ],
+              "rna": [
+                0.250244140625,
+                0.2501221001148224
+              ]
+            },
+            "exact_db_hh": 0.25,
+            "exact_db_ih": 0.5
+          },
+          {
+            "coordinate": [
+              132,
+              1
+            ],
+            "kind": "H",
+            "terms_hh": [
+              0.250244140625
+            ],
+            "observed_hh": 0.250244140625,
+            "observed_ih": 0.50048828125,
+            "observed_db_hh": 0.25,
+            "observed_db_ih": 0.5,
+            "exact_hh": 0.250244140625,
+            "exact_ih": 0.50048828125,
+            "chronological_hh": 0.250244140625,
+            "reverse_hh": 0.250244140625,
+            "oracle_hh": {
+              "rne": [
+                0.250244140625,
+                0.250244140625
+              ],
+              "rna": [
+                0.250244140625,
+                0.250244140625
+              ]
+            },
+            "exact_db_hh": 0.25,
+            "exact_db_ih": 0.5
+          },
+          {
+            "coordinate": [
+              133,
+              1
+            ],
+            "kind": "H",
+            "terms_hh": [
+              -0.25
+            ],
+            "observed_hh": -0.25,
+            "observed_ih": -0.5,
+            "observed_db_hh": 0.25,
+            "observed_db_ih": 0.5,
+            "exact_hh": -0.25,
+            "exact_ih": -0.5,
+            "chronological_hh": -0.25,
+            "reverse_hh": -0.25,
+            "oracle_hh": {
+              "rne": [
+                -0.25,
+                -0.25
+              ],
+              "rna": [
+                -0.25,
+                -0.25
+              ]
+            },
+            "exact_db_hh": 0.25,
+            "exact_db_ih": 0.5
+          },
+          {
+            "coordinate": [
+              134,
+              1
+            ],
+            "kind": "H",
+            "terms_hh": [
+              -0.2501220405101776
+            ],
+            "observed_hh": -0.25,
+            "observed_ih": -0.5,
+            "observed_db_hh": 0.25,
+            "observed_db_ih": 0.5,
+            "exact_hh": -0.2501220405101776,
+            "exact_ih": -0.5002440810203552,
+            "chronological_hh": -0.2501220405101776,
+            "reverse_hh": -0.2501220405101776,
+            "oracle_hh": {
+              "rne": [
+                -0.25,
+                -0.2501220405101776
+              ],
+              "rna": [
+                -0.25,
+                -0.2501220405101776
+              ]
+            },
+            "exact_db_hh": 0.25,
+            "exact_db_ih": 0.5
+          },
+          {
+            "coordinate": [
+              135,
+              1
+            ],
+            "kind": "H",
+            "terms_hh": [
+              -0.2501220703125
+            ],
+            "observed_hh": -0.250244140625,
+            "observed_ih": -0.50048828125,
+            "observed_db_hh": 0.25,
+            "observed_db_ih": 0.5,
+            "exact_hh": -0.2501220703125,
+            "exact_ih": -0.500244140625,
+            "chronological_hh": -0.2501220703125,
+            "reverse_hh": -0.2501220703125,
+            "oracle_hh": {
+              "rne": [
+                -0.25,
+                -0.2501220703125
+              ],
+              "rna": [
+                -0.250244140625,
+                -0.2501220703125
+              ]
+            },
+            "exact_db_hh": 0.25,
+            "exact_db_ih": 0.5
+          },
+          {
+            "coordinate": [
+              136,
+              1
+            ],
+            "kind": "H",
+            "terms_hh": [
+              -0.2501221001148224
+            ],
+            "observed_hh": -0.250244140625,
+            "observed_ih": -0.50048828125,
+            "observed_db_hh": 0.25,
+            "observed_db_ih": 0.5,
+            "exact_hh": -0.2501221001148224,
+            "exact_ih": -0.5002442002296448,
+            "chronological_hh": -0.2501221001148224,
+            "reverse_hh": -0.2501221001148224,
+            "oracle_hh": {
+              "rne": [
+                -0.250244140625,
+                -0.2501221001148224
+              ],
+              "rna": [
+                -0.250244140625,
+                -0.2501221001148224
+              ]
+            },
+            "exact_db_hh": 0.25,
+            "exact_db_ih": 0.5
+          },
+          {
+            "coordinate": [
+              137,
+              1
+            ],
+            "kind": "H",
+            "terms_hh": [
+              -0.250244140625
+            ],
+            "observed_hh": -0.250244140625,
+            "observed_ih": -0.50048828125,
+            "observed_db_hh": 0.25,
+            "observed_db_ih": 0.5,
+            "exact_hh": -0.250244140625,
+            "exact_ih": -0.50048828125,
+            "chronological_hh": -0.250244140625,
+            "reverse_hh": -0.250244140625,
+            "oracle_hh": {
+              "rne": [
+                -0.250244140625,
+                -0.250244140625
+              ],
+              "rna": [
+                -0.250244140625,
+                -0.250244140625
+              ]
+            },
+            "exact_db_hh": 0.25,
+            "exact_db_ih": 0.5
+          },
+          {
+            "coordinate": [
+              138,
+              1
+            ],
+            "kind": "G",
+            "terms_hh": [
+              1.0
+            ],
+            "observed_hh": 1.0,
+            "observed_ih": 2.0,
+            "observed_db_hh": 1.0,
+            "observed_db_ih": 2.0,
+            "exact_hh": 1.0,
+            "exact_ih": 2.0,
+            "chronological_hh": 1.0,
+            "reverse_hh": 1.0,
+            "oracle_hh": {
+              "rne": [
+                1.0,
+                1.0
+              ],
+              "rna": [
+                1.0,
+                1.0
+              ]
+            },
+            "exact_db_hh": 1.0,
+            "exact_db_ih": 2.0
+          },
+          {
+            "coordinate": [
+              139,
+              1
+            ],
+            "kind": "G",
+            "terms_hh": [
+              1.0004881620407104
+            ],
+            "observed_hh": 1.0,
+            "observed_ih": 2.0,
+            "observed_db_hh": 1.0004881620407104,
+            "observed_db_ih": 2.000976324081421,
+            "exact_hh": 1.0004881620407104,
+            "exact_ih": 2.000976324081421,
+            "chronological_hh": 1.0004881620407104,
+            "reverse_hh": 1.0004881620407104,
+            "oracle_hh": {
+              "rne": [
+                1.0004881620407104,
+                1.0
+              ],
+              "rna": [
+                1.0004881620407104,
+                1.0
+              ]
+            },
+            "exact_db_hh": 1.0004881620407104,
+            "exact_db_ih": 2.000976324081421
+          },
+          {
+            "coordinate": [
+              140,
+              1
+            ],
+            "kind": "G",
+            "terms_hh": [
+              1.00048828125
+            ],
+            "observed_hh": 1.0009765625,
+            "observed_ih": 2.001953125,
+            "observed_db_hh": 1.00048828125,
+            "observed_db_ih": 2.0009765625,
+            "exact_hh": 1.00048828125,
+            "exact_ih": 2.0009765625,
+            "chronological_hh": 1.00048828125,
+            "reverse_hh": 1.00048828125,
+            "oracle_hh": {
+              "rne": [
+                1.00048828125,
+                1.0
+              ],
+              "rna": [
+                1.00048828125,
+                1.0009765625
+              ]
+            },
+            "exact_db_hh": 1.00048828125,
+            "exact_db_ih": 2.0009765625
+          },
+          {
+            "coordinate": [
+              141,
+              1
+            ],
+            "kind": "G",
+            "terms_hh": [
+              1.0004884004592896
+            ],
+            "observed_hh": 1.0009765625,
+            "observed_ih": 2.001953125,
+            "observed_db_hh": 1.0004884004592896,
+            "observed_db_ih": 2.000976800918579,
+            "exact_hh": 1.0004884004592896,
+            "exact_ih": 2.000976800918579,
+            "chronological_hh": 1.0004884004592896,
+            "reverse_hh": 1.0004884004592896,
+            "oracle_hh": {
+              "rne": [
+                1.0004884004592896,
+                1.0009765625
+              ],
+              "rna": [
+                1.0004884004592896,
+                1.0009765625
+              ]
+            },
+            "exact_db_hh": 1.0004884004592896,
+            "exact_db_ih": 2.000976800918579
+          },
+          {
+            "coordinate": [
+              142,
+              1
+            ],
+            "kind": "G",
+            "terms_hh": [
+              1.0009765625
+            ],
+            "observed_hh": 1.0009765625,
+            "observed_ih": 2.001953125,
+            "observed_db_hh": 1.0009765625,
+            "observed_db_ih": 2.001953125,
+            "exact_hh": 1.0009765625,
+            "exact_ih": 2.001953125,
+            "chronological_hh": 1.0009765625,
+            "reverse_hh": 1.0009765625,
+            "oracle_hh": {
+              "rne": [
+                1.0009765625,
+                1.0009765625
+              ],
+              "rna": [
+                1.0009765625,
+                1.0009765625
+              ]
+            },
+            "exact_db_hh": 1.0009765625,
+            "exact_db_ih": 2.001953125
+          },
+          {
+            "coordinate": [
+              143,
+              1
+            ],
+            "kind": "G",
+            "terms_hh": [
+              -1.0
+            ],
+            "observed_hh": -1.0,
+            "observed_ih": -2.0,
+            "observed_db_hh": -1.0,
+            "observed_db_ih": -2.0,
+            "exact_hh": -1.0,
+            "exact_ih": -2.0,
+            "chronological_hh": -1.0,
+            "reverse_hh": -1.0,
+            "oracle_hh": {
+              "rne": [
+                -1.0,
+                -1.0
+              ],
+              "rna": [
+                -1.0,
+                -1.0
+              ]
+            },
+            "exact_db_hh": -1.0,
+            "exact_db_ih": -2.0
+          },
+          {
+            "coordinate": [
+              144,
+              1
+            ],
+            "kind": "G",
+            "terms_hh": [
+              -1.0004881620407104
+            ],
+            "observed_hh": -1.0,
+            "observed_ih": -2.0,
+            "observed_db_hh": -1.0004881620407104,
+            "observed_db_ih": -2.000976324081421,
+            "exact_hh": -1.0004881620407104,
+            "exact_ih": -2.000976324081421,
+            "chronological_hh": -1.0004881620407104,
+            "reverse_hh": -1.0004881620407104,
+            "oracle_hh": {
+              "rne": [
+                -1.0004881620407104,
+                -1.0
+              ],
+              "rna": [
+                -1.0004881620407104,
+                -1.0
+              ]
+            },
+            "exact_db_hh": -1.0004881620407104,
+            "exact_db_ih": -2.000976324081421
+          },
+          {
+            "coordinate": [
+              145,
+              1
+            ],
+            "kind": "G",
+            "terms_hh": [
+              -1.00048828125
+            ],
+            "observed_hh": -1.0009765625,
+            "observed_ih": -2.001953125,
+            "observed_db_hh": -1.00048828125,
+            "observed_db_ih": -2.0009765625,
+            "exact_hh": -1.00048828125,
+            "exact_ih": -2.0009765625,
+            "chronological_hh": -1.00048828125,
+            "reverse_hh": -1.00048828125,
+            "oracle_hh": {
+              "rne": [
+                -1.00048828125,
+                -1.0
+              ],
+              "rna": [
+                -1.00048828125,
+                -1.0009765625
+              ]
+            },
+            "exact_db_hh": -1.00048828125,
+            "exact_db_ih": -2.0009765625
+          },
+          {
+            "coordinate": [
+              146,
+              1
+            ],
+            "kind": "G",
+            "terms_hh": [
+              -1.0004884004592896
+            ],
+            "observed_hh": -1.0009765625,
+            "observed_ih": -2.001953125,
+            "observed_db_hh": -1.0004884004592896,
+            "observed_db_ih": -2.000976800918579,
+            "exact_hh": -1.0004884004592896,
+            "exact_ih": -2.000976800918579,
+            "chronological_hh": -1.0004884004592896,
+            "reverse_hh": -1.0004884004592896,
+            "oracle_hh": {
+              "rne": [
+                -1.0004884004592896,
+                -1.0009765625
+              ],
+              "rna": [
+                -1.0004884004592896,
+                -1.0009765625
+              ]
+            },
+            "exact_db_hh": -1.0004884004592896,
+            "exact_db_ih": -2.000976800918579
+          },
+          {
+            "coordinate": [
+              147,
+              1
+            ],
+            "kind": "G",
+            "terms_hh": [
+              -1.0009765625
+            ],
+            "observed_hh": -1.0009765625,
+            "observed_ih": -2.001953125,
+            "observed_db_hh": -1.0009765625,
+            "observed_db_ih": -2.001953125,
+            "exact_hh": -1.0009765625,
+            "exact_ih": -2.001953125,
+            "chronological_hh": -1.0009765625,
+            "reverse_hh": -1.0009765625,
+            "oracle_hh": {
+              "rne": [
+                -1.0009765625,
+                -1.0009765625
+              ],
+              "rna": [
+                -1.0009765625,
+                -1.0009765625
+              ]
+            },
+            "exact_db_hh": -1.0009765625,
+            "exact_db_ih": -2.001953125
+          },
+          {
+            "coordinate": [
+              148,
+              1
+            ],
+            "kind": "time",
+            "terms_hh": [
+              1.0,
+              2.9802322387695312e-08,
+              -1.0
+            ],
+            "observed_hh": 0.0,
+            "observed_ih": 0.0,
+            "observed_db_hh": -524287.0,
+            "observed_db_ih": -1048574.0,
+            "exact_hh": 2.9802322387695312e-08,
+            "exact_ih": 5.960464477539063e-08,
+            "chronological_hh": 0.0,
+            "reverse_hh": 0.0
+          },
+          {
+            "coordinate": [
+              149,
+              1
+            ],
+            "kind": "time",
+            "terms_hh": [
+              1.0,
+              -1.0,
+              2.9802322387695312e-08
+            ],
+            "observed_hh": 0.0,
+            "observed_ih": 5.960464477539063e-08,
+            "observed_db_hh": -62.984375,
+            "observed_db_ih": -125.96875,
+            "exact_hh": 2.9802322387695312e-08,
+            "exact_ih": 5.960464477539063e-08,
+            "chronological_hh": 2.9802322387695312e-08,
+            "reverse_hh": 0.0
+          },
+          {
+            "coordinate": [
+              150,
+              1
+            ],
+            "kind": "time",
+            "terms_hh": [
+              2.9802322387695312e-08,
+              1.0,
+              -1.0
+            ],
+            "observed_hh": 2.9802322387695312e-08,
+            "observed_ih": 0.0,
+            "observed_db_hh": -524224.0,
+            "observed_db_ih": -1048448.0,
+            "exact_hh": 2.9802322387695312e-08,
+            "exact_ih": 5.960464477539063e-08,
+            "chronological_hh": 0.0,
+            "reverse_hh": 2.9802322387695312e-08
+          },
+          {
+            "coordinate": [
+              151,
+              1
+            ],
+            "kind": "time",
+            "terms_hh": [
+              1.0,
+              2.9802322387695312e-08,
+              -1.0
+            ],
+            "observed_hh": 0.0,
+            "observed_ih": 0.0,
+            "observed_db_hh": -131068.0,
+            "observed_db_ih": -262136.0,
+            "exact_hh": 2.9802322387695312e-08,
+            "exact_ih": 5.960464477539063e-08,
+            "chronological_hh": 0.0,
+            "reverse_hh": 0.0
+          }
+        ],
+        "db_matches": {
+          "hh": 24,
+          "ih": 24
+        }
+      },
+      "upstream_identity_level": "controlled constructed nativewitness,not productionrealLoss"
+    },
+    {
+      "file": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/GRU-FullCompatibility-V1/second_batch_evidence/result.json",
+      "key": "results.paired_real_dw,fifo143_parameter_state_hash_bridge",
+      "actual_parsed": {
+        "pairs": [
+          {
+            "a100_same_operand_error": "UNKNOWN",
+            "adam_storage": {
+              "effective_byte_range": [
+                0,
+                49152
+              ],
+              "element_size": 4,
+              "offset": 0,
+              "pointer": 19792555622400,
+              "shape": [
+                192,
+                64
+              ],
+              "storage_nbytes": 49152,
+              "storage_pointer": 19792555622400,
+              "stride": [
+                64,
+                1
+              ]
+            },
+            "error": {
+              "mae": 0.0,
+              "max_abs": 0.0,
+              "p99": 0.0,
+              "rms": 0.0
+            },
+            "gate_sha": "44d7262e474155b029446ecd279c1d8e6a2e439ed68da5368aa83313059d3bb0",
+            "gate_storage": {
+              "effective_byte_range": [
+                0,
+                12288000
+              ],
+              "element_size": 4,
+              "offset": 0,
+              "pointer": 19792530309120,
+              "shape": [
+                16000,
+                192
+              ],
+              "storage_nbytes": 12288000,
+              "storage_pointer": 19792530309120,
+              "stride": [
+                192,
+                1
+              ]
+            },
+            "observation": "retained real operands/outputs; post-step reference and CPU-double RMS statistics/readbacks; not unobserved path",
+            "original_value_rms_cpu_double": {
+              "raw": 0.0006460453324977141,
+              "reference": 0.0006460453324977141,
+              "returned": 0.0006460453324977141
+            },
+            "raw_sha": "2affcff8a0ce8674511f19394a30b17222b292ab4b3ce35d49bfce6181636eb6",
+            "raw_storage": {
+              "effective_byte_range": [
+                0,
+                49152
+              ],
+              "element_size": 4,
+              "offset": 0,
+              "pointer": 19792547233792,
+              "shape": [
+                192,
+                64
+              ],
+              "storage_nbytes": 49152,
+              "storage_pointer": 19792547233792,
+              "stride": [
+                64,
+                1
+              ]
+            },
+            "reference_sha": "2affcff8a0ce8674511f19394a30b17222b292ab4b3ce35d49bfce6181636eb6",
+            "returned_sha": "2affcff8a0ce8674511f19394a30b17222b292ab4b3ce35d49bfce6181636eb6",
+            "returned_storage": {
+              "effective_byte_range": [
+                0,
+                49152
+              ],
+              "element_size": 4,
+              "offset": 0,
+              "pointer": 19792547233792,
+              "shape": [
+                192,
+                64
+              ],
+              "storage_nbytes": 49152,
+              "storage_pointer": 19792547233792,
+              "stride": [
+                64,
+                1
+              ]
+            },
+            "role": "recurrent",
+            "source_sha": "b09e736f24c1720134ff36d7bffeeb7caf649571cb1cb68121b57073c41e22bf",
+            "source_storage": {
+              "effective_byte_range": [
+                0,
+                4096000
+              ],
+              "element_size": 4,
+              "offset": 0,
+              "pointer": 19792526213120,
+              "shape": [
+                16000,
+                64
+              ],
+              "storage_nbytes": 4096000,
+              "storage_pointer": 19792526213120,
+              "stride": [
+                64,
+                1
+              ]
+            },
+            "step": 1
+          },
+          {
+            "a100_same_operand_error": "UNKNOWN",
+            "adam_storage": {
+              "effective_byte_range": [
+                0,
+                49152
+              ],
+              "element_size": 4,
+              "offset": 0,
+              "pointer": 19792564011008,
+              "shape": [
+                192,
+                64
+              ],
+              "storage_nbytes": 49152,
+              "storage_pointer": 19792564011008,
+              "stride": [
+                64,
+                1
+              ]
+            },
+            "error": {
+              "mae": 0.0,
+              "max_abs": 0.0,
+              "p99": 0.0,
+              "rms": 0.0
+            },
+            "gate_sha": "4054c5033cbaecf50e189cc26d820322e248adac790993d886261a09826ae96b",
+            "gate_storage": {
+              "effective_byte_range": [
+                0,
+                12288000
+              ],
+              "element_size": 4,
+              "offset": 0,
+              "pointer": 19792601710592,
+              "shape": [
+                16000,
+                192
+              ],
+              "storage_nbytes": 12288000,
+              "storage_pointer": 19792601710592,
+              "stride": [
+                192,
+                1
+              ]
+            },
+            "observation": "retained real operands/outputs; post-step reference and CPU-double RMS statistics/readbacks; not unobserved path",
+            "original_value_rms_cpu_double": {
+              "raw": 0.0016767445902837277,
+              "reference": 0.0016767445902837277,
+              "returned": 0.0016767445902837277
+            },
+            "raw_sha": "5821e903d135c71a4b69beb0e4e0deecf13cc5d605890957ea475b10008645f5",
+            "raw_storage": {
+              "effective_byte_range": [
+                0,
+                49152
+              ],
+              "element_size": 4,
+              "offset": 0,
+              "pointer": 19792557719552,
+              "shape": [
+                192,
+                64
+              ],
+              "storage_nbytes": 49152,
+              "storage_pointer": 19792557719552,
+              "stride": [
+                64,
+                1
+              ]
+            },
+            "reference_sha": "5821e903d135c71a4b69beb0e4e0deecf13cc5d605890957ea475b10008645f5",
+            "returned_sha": "5821e903d135c71a4b69beb0e4e0deecf13cc5d605890957ea475b10008645f5",
+            "returned_storage": {
+              "effective_byte_range": [
+                0,
+                49152
+              ],
+              "element_size": 4,
+              "offset": 0,
+              "pointer": 19792557719552,
+              "shape": [
+                192,
+                64
+              ],
+              "storage_nbytes": 49152,
+              "storage_pointer": 19792557719552,
+              "stride": [
+                64,
+                1
+              ]
+            },
+            "role": "input",
+            "source_sha": "7aa6854e111bc1ecb95aa61a8bdfcd642b0b6b5ef7a8eca4c643a16bdf5ebd7b",
+            "source_storage": {
+              "effective_byte_range": [
+                0,
+                4096000
+              ],
+              "element_size": 4,
+              "offset": 0,
+              "pointer": 19792597614592,
+              "shape": [
+                16000,
+                64
+              ],
+              "storage_nbytes": 4096000,
+              "storage_pointer": 19792597614592,
+              "stride": [
+                64,
+                1
+              ]
+            },
+            "step": 1
+          },
+          {
+            "a100_same_operand_error": "UNKNOWN",
+            "adam_storage": {
+              "effective_byte_range": [
+                0,
+                49152
+              ],
+              "element_size": 4,
+              "offset": 0,
+              "pointer": 19792555622400,
+              "shape": [
+                192,
+                64
+              ],
+              "storage_nbytes": 49152,
+              "storage_pointer": 19792555622400,
+              "stride": [
+                64,
+                1
+              ]
+            },
+            "error": {
+              "mae": 0.0,
+              "max_abs": 0.0,
+              "p99": 0.0,
+              "rms": 0.0
+            },
+            "gate_sha": "b0ad74df056c20e26b034399e34b189d19076620dc78758e039aef0c44dc61fe",
+            "gate_storage": {
+              "effective_byte_range": [
+                0,
+                12288000
+              ],
+              "element_size": 4,
+              "offset": 0,
+              "pointer": 19792526213120,
+              "shape": [
+                16000,
+                192
+              ],
+              "storage_nbytes": 12288000,
+              "storage_pointer": 19792526213120,
+              "stride": [
+                192,
+                1
+              ]
+            },
+            "observation": "retained real operands/outputs; post-step reference and CPU-double RMS statistics/readbacks; not unobserved path",
+            "original_value_rms_cpu_double": {
+              "raw": 0.0006378010456841177,
+              "reference": 0.0006378010456841177,
+              "returned": 0.0006378010456841177
+            },
+            "raw_sha": "2ac328dca698a04c640873321ff36e0a956b20bcf1c4f9e10751d16c7754689e",
+            "raw_storage": {
+              "effective_byte_range": [
+                0,
+                49152
+              ],
+              "element_size": 4,
+              "offset": 0,
+              "pointer": 19792547233792,
+              "shape": [
+                192,
+                64
+              ],
+              "storage_nbytes": 49152,
+              "storage_pointer": 19792547233792,
+              "stride": [
+                64,
+                1
+              ]
+            },
+            "reference_sha": "2ac328dca698a04c640873321ff36e0a956b20bcf1c4f9e10751d16c7754689e",
+            "returned_sha": "2ac328dca698a04c640873321ff36e0a956b20bcf1c4f9e10751d16c7754689e",
+            "returned_storage": {
+              "effective_byte_range": [
+                0,
+                49152
+              ],
+              "element_size": 4,
+              "offset": 0,
+              "pointer": 19792547233792,
+              "shape": [
+                192,
+                64
+              ],
+              "storage_nbytes": 49152,
+              "storage_pointer": 19792547233792,
+              "stride": [
+                64,
+                1
+              ]
+            },
+            "role": "recurrent",
+            "source_sha": "87e8a9a501fe4a0103dfbd1be007406cd94d7fb3b1bd94bafb5bb52032406c36",
+            "source_storage": {
+              "effective_byte_range": [
+                0,
+                4096000
+              ],
+              "element_size": 4,
+              "offset": 0,
+              "pointer": 19792522117120,
+              "shape": [
+                16000,
+                64
+              ],
+              "storage_nbytes": 4096000,
+              "storage_pointer": 19792522117120,
+              "stride": [
+                64,
+                1
+              ]
+            },
+            "step": 2
+          },
+          {
+            "a100_same_operand_error": "UNKNOWN",
+            "adam_storage": {
+              "effective_byte_range": [
+                0,
+                49152
+              ],
+              "element_size": 4,
+              "offset": 0,
+              "pointer": 19792566108160,
+              "shape": [
+                192,
+                64
+              ],
+              "storage_nbytes": 49152,
+              "storage_pointer": 19792566108160,
+              "stride": [
+                64,
+                1
+              ]
+            },
+            "error": {
+              "mae": 0.0,
+              "max_abs": 0.0,
+              "p99": 0.0,
+              "rms": 0.0
+            },
+            "gate_sha": "0a78b13462517258a0b3041005b258f767b648048b96b628ad9c226149357b07",
+            "gate_storage": {
+              "effective_byte_range": [
+                0,
+                12288000
+              ],
+              "element_size": 4,
+              "offset": 0,
+              "pointer": 19792666427392,
+              "shape": [
+                16000,
+                192
+              ],
+              "storage_nbytes": 12288000,
+              "storage_pointer": 19792666427392,
+              "stride": [
+                192,
+                1
+              ]
+            },
+            "observation": "retained real operands/outputs; post-step reference and CPU-double RMS statistics/readbacks; not unobserved path",
+            "original_value_rms_cpu_double": {
+              "raw": 0.0014442088523900453,
+              "reference": 0.0014442088523900453,
+              "returned": 0.0014442088523900453
+            },
+            "raw_sha": "811843bf07f899d253ebb9c7dc8f1161538a50713b53f26c2b31a44389ecb516",
+            "raw_storage": {
+              "effective_byte_range": [
+                0,
+                49152
+              ],
+              "element_size": 4,
+              "offset": 0,
+              "pointer": 19792559816704,
+              "shape": [
+                192,
+                64
+              ],
+              "storage_nbytes": 49152,
+              "storage_pointer": 19792559816704,
+              "stride": [
+                64,
+                1
+              ]
+            },
+            "reference_sha": "811843bf07f899d253ebb9c7dc8f1161538a50713b53f26c2b31a44389ecb516",
+            "returned_sha": "811843bf07f899d253ebb9c7dc8f1161538a50713b53f26c2b31a44389ecb516",
+            "returned_storage": {
+              "effective_byte_range": [
+                0,
+                49152
+              ],
+              "element_size": 4,
+              "offset": 0,
+              "pointer": 19792559816704,
+              "shape": [
+                192,
+                64
+              ],
+              "storage_nbytes": 49152,
+              "storage_pointer": 19792559816704,
+              "stride": [
+                64,
+                1
+              ]
+            },
+            "role": "input",
+            "source_sha": "a6e4a4b67e55c6196675a334594cf08870f5adbafd93c68c2b8bd1773fb02cb4",
+            "source_storage": {
+              "effective_byte_range": [
+                0,
+                4096000
+              ],
+              "element_size": 4,
+              "offset": 0,
+              "pointer": 19792662331392,
+              "shape": [
+                16000,
+                64
+              ],
+              "storage_nbytes": 4096000,
+              "storage_pointer": 19792662331392,
+              "stride": [
+                64,
+                1
+              ]
+            },
+            "step": 2
+          }
+        ],
+        "bridge": [
+          {
+            "step": 1,
+            "matches": 50,
+            "total": 50,
+            "different": []
+          },
+          {
+            "step": 2,
+            "matches": 50,
+            "total": 50,
+            "different": []
+          }
+        ]
+      },
+      "upstream_identity_level": "actual2batch realLoss source/gateSHA; full192x64mature andreturned/raw equality, not A100native"
+    },
+    {
+      "file": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/GRU-FullCompatibility-V1/qrun_request/scalar_export.json",
+      "key": "artifacts.params.pkl,pred.pkl;prediction;recorder",
+      "actual_parsed": {
+        "artifacts": {
+          "config": {
+            "bytes": 604057,
+            "sha256": "ed63658f526cb15b588b8b112c227d70eed7b4e61c6fb81dc40d1dc402b857c5"
+          },
+          "dataset": {
+            "bytes": 85093,
+            "sha256": "192d4d27330d5fb8cc9be3bf58b91d29d9a9d1e29e98e5b32280254fac1754aa"
+          },
+          "label.pkl": {
+            "bytes": 2123277,
+            "sha256": "88b596ac89cd997ce5dbf8e968d565b1f853f4a786b7048984cafee0639944b6"
+          },
+          "params.pkl": {
+            "bytes": 515830,
+            "sha256": "97b80cb525788fee8bac3ebaaa35b694b2465520e54d9baeefe89293f44edcbe"
+          },
+          "portfolio_analysis/indicator_analysis_1day.pkl": {
+            "bytes": 663,
+            "sha256": "73f37569140848d805bf987555bbdc8d2f75a00b1227d1218cb1dcf124b75048"
+          },
+          "portfolio_analysis/indicators_normal_1day.pkl": {
+            "bytes": 49878,
+            "sha256": "c070847a42d760c45f7ddab8695e7887406626ccc3b307470526e33d1afbd26b"
+          },
+          "portfolio_analysis/indicators_normal_1day_obj.pkl": {
+            "bytes": 8491671,
+            "sha256": "ccdf9ea8602e2e99642591c3205db00539a1d652b03cc21902be70ce77ba77f2"
+          },
+          "portfolio_analysis/port_analysis_1day.pkl": {
+            "bytes": 1091,
+            "sha256": "b8a8708fdef0af54eb70cb42c0929dcde58625e15e12e8e32666b3d116f09a1d"
+          },
+          "portfolio_analysis/positions_normal_1day.pkl": {
+            "bytes": 3555294,
+            "sha256": "bc764ad4f8edfd5377b8a2bc4158ab40f8f5969aad2cf7b7e5fed0eb3eab4989"
+          },
+          "portfolio_analysis/report_normal_1day.pkl": {
+            "bytes": 67741,
+            "sha256": "f25cafc33a5e70b4135ef2eae9138da248cf564bf36e5b878a36f10ae27f0584"
+          },
+          "pred.pkl": {
+            "bytes": 2123230,
+            "sha256": "dd7c104afd6fec3afa6e3f7def054abb886fdec44ef25a0b9f3d3716f0ffce8b"
+          },
+          "sig_analysis/ic.pkl": {
+            "bytes": 21835,
+            "sha256": "60524c09afbd3f53a6d3d0d69dd51691898b0a41abde24147b0eb2fabf675051"
+          },
+          "sig_analysis/ric.pkl": {
+            "bytes": 21835,
+            "sha256": "e8640a16b536d023929a1508d80c3c003cd4f2b93567f971a4651ca0c0facdd4"
+          },
+          "task": {
+            "bytes": 2024,
+            "sha256": "5824d59f9fa15890cff1ce4d3678fbcc32516e7965f0d968b57d0a7b892e01a1"
+          }
+        },
+        "prediction": {
+          "columns": [
+            "score"
+          ],
+          "days": 871,
+          "dtype": "score    float32\ndtype: object",
+          "rows": 261207
+        },
+        "recorder": "115bc9b201374fd4891e63d8f5351ecd"
+      },
+      "upstream_identity_level": "actualbestarchive provenance; no checkpoint numericload"
+    },
+    {
+      "file": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/AlignedGRUCell/cannbot_native/native_act_v2/native_bias/a100_hashes.json",
+      "keys": [
+        "800",
+        "16000",
+        "5207"
+      ],
+      "actual_parsed": {
+        "800": {
+          "inputs": [
+            "0f516640576f9ede02200b4472d435f102e2ca0204cbc10db25ef23170496b79",
+            "71104196956354a61c56b96d81afe3a012b38301a296d4262a37896b4875f4af",
+            "9a055ca5f9ed07a1b32b3b4c45e842c05b6dd657a65e71dce486d6589c5a200b",
+            "795c9212599f1e4ea4b420ea460cb6cfd2c3ca2b8d243ea277b4f98d69b23cb2",
+            "af2ad32e2715b2f0770130c00f62d157dcb4f4d06a3e43e120ca0f9de661bfc1",
+            "83b10ad9bd8d86c6291be47810424ac5ddd504726bdce1466ca8a8f42879d588"
+          ],
+          "outputs": [
+            "384a9f0fe77902900e1fb45f5c6e3aaf024f144b94c172e89ed5c095ef55ec3f",
+            "0c9c86fc392b3983f0b2f34ace165bd5eb2f6cbe5ee8b821271367e91ee3ede0",
+            "b0d2e44d36b55d60c1112d842ed9398df667b4c1f8ea63e857997936a980689c",
+            "0c617df4dea198b40aac147365bfa756952d61de0890eb716513a7f5fb10176d",
+            "37f1d1f581df0b4461e3040b834555009b91363bbecd167cdf39497afd5cbf4f",
+            "dc3ca5349708c493d6859100f2dd011d58f333d39cb1a30989bff35a9d8f0b24",
+            "cd775afbabeb96034d4989ef1ddb861dd2a2e71cb631ec2a84670542d3bfd4d4"
+          ]
+        },
+        "16000": {
+          "inputs": [
+            "c1431148e16faa3cfdb438418a94677d6fe1677aa444fc7a06c9298790e2a4c0",
+            "b559e718d263d2c0ed85dc7edc941016ca87f328b9763d40404c434540af4ac2",
+            "0cbb46da06e4270cc36010e34aecffac54bfb45c033b00d5bac70bbe90ebb959",
+            "795c9212599f1e4ea4b420ea460cb6cfd2c3ca2b8d243ea277b4f98d69b23cb2",
+            "af2ad32e2715b2f0770130c00f62d157dcb4f4d06a3e43e120ca0f9de661bfc1",
+            "67b4cf64a8ce11a961cebcae105a39fe66bf7cd80e9ddd2418af38f55d1b77bf"
+          ],
+          "outputs": [
+            "4c9e38bba5eb99d59b38f4215b0d86a2fd17d7adb0c86ae74f455ce83f51c0b7",
+            "bc47502cc3d79f8757c39a4933afabe97190f43652ec88990a625ac76a0d72ec",
+            "e8b413ef18538c1238c4a1aafdae132fad1b3c8acf14d3e923d4139dee0f26c3",
+            "e9b9948cb2516fe044e6a953782b067bfc67b44a0cd35d448305529a9da30d7e",
+            "147c78bd17023f0156be66638eca5a0663ee786c5a95d18cecbc4c4304d3c66f",
+            "5707936de1149a9b0fec23e02b3a4b72853cbbb022b14f28c3adc427acef499b",
+            "79ee6af20585eeb77aba1f9523aa8e0424e5b9cf7fe561392bdae2b8559930bb"
+          ]
+        },
+        "5207": {
+          "inputs": [
+            "38ac4c4a1ee3f97b49bcca7e6714a4dece6f20bedd68c74081a030824b11e190",
+            "de731831cd1692000625f47f25c64612d24c42e56db2f85d4fd4354fbdee4b5b",
+            "2a5ac7f05c0f4c748670f59538f83bc7fbf5b08f3548b718838b26fc40406d50",
+            "795c9212599f1e4ea4b420ea460cb6cfd2c3ca2b8d243ea277b4f98d69b23cb2",
+            "af2ad32e2715b2f0770130c00f62d157dcb4f4d06a3e43e120ca0f9de661bfc1",
+            "b613761c661da081218663e65c7abfbf3071c04e6b19cc05d854625b31a0cd9b"
+          ],
+          "outputs": [
+            "1e804daf735c10c24c6c3d12ed96610e316afd16b99883b6d48c64874bcc3bf9",
+            "c39d331eb845203d6f096117492fc1ebd412004bfd5e8ec16ffa3d035cd2c176",
+            "c0e1b5162c9d13a6c7180a8704e59a914ae9fe8cfd57e5ebbf3f492221984094",
+            "4a00d009663ccf75643779f6f9c82b698e27fb0b88ecdb9a382bc3e87312b087",
+            "9232466cdc21bcb7429769233d60c8deca84710cc053a06f0f2a0f741056ebef",
+            "6a13e0ed9566842d5805a0766e47ad3695bb849e3d262abd90b59611f68f33c1",
+            "eecc474f9a0aaf3ef8fc897038dc97e6adfb0c7c9d313c85772e18a80307e10d"
+          ]
+        }
+      },
+      "output_order_actual_source": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/AlignedGRUCell/cannbot_native/native_act_v2/native_bias/bias_check.py:27 outputs=(y,workspace,*cell.backward(dy,workspace))→y/workspace/di/dg/dh/dbih/dbhh",
+      "upstream_identity_level": "controlled sameinput6SHA forB800/16000/5207; nativeATenCUDAcellGolden,not actualcuDNNproductionrealLoss"
+    }
+  ],
+  "frontiers": [
+    {
+      "id": "L0_gate_true_adjoint",
+      "functions": [
+        "prod:train_epoch",
+        "candidate:__call__ L0branch",
+        "actual_cell:AlignedGRUCell.forward/backward→actual_aligned_gru.asc::Forward/Backward",
+        "cuda:gru_cell_forward/backward"
+      ],
+      "shape": "800x20x20 input;800x64hidden;800x192projectedgates;5Hsavedworkspace",
+      "golden_keys": [
+        "tensors.d.weight_ih_l0",
+        "tensors.d.bias_ih_l0",
+        "tensors.d.bias_hh_l0",
+        "real_pair.dX",
+        "real_pair.dH0"
+      ],
+      "consumed_fact": "A100native/split sequence,dX,dH0,bothlayerbiases exact; L0dWI RMS1.606244765334666e-5/3839unequal despite sameexternalfixedU. NativeinternalL0sequence notdirectlyobserved (split_l0_scope.native_l0_directly_observed=false).",
+      "missing": "ActualnativeL0 pertimeprojectedgate savedworkspace andrealLoss adjoints notarchived; cannot equate internalgateadjoints from finaldX equality. Currentmodel rawL0grad only4A100fixedUcoords, not matchedrealLossupstream.",
+      "design_effect": "Do not redesigngate/bias just from finalbusiness. ExistingexternalfixedU establishesnativevsdecompositionboundary; next mechanismdesign must separate gate-gradient numericalproduction from matmul/reduction. Exactmathreference below sufficient for math/spec input; no need newCPUmechanismsearch.",
+      "consumed_actual_implementation": "actualcell holdssaved5H,perstep800shape biasgroups1→bias_partial 4lane FP32 explicitorder;kernelBackward dn uses fmaf(-n,n,1),di=(dr,dz,dn),dg=(dr,dz,dn*r),dh=go*z. This differs from genericmathreference evaluation graph, not evidence of wrongA100compatibility;existingnativewitness remains scope-limited."
+    },
+    {
+      "id": "L1_BPTT_RNA",
+      "functions": [
+        "vjp:time_major",
+        "vjp:_GateTap.backward",
+        "vjp:_WeightVJP.backward",
+        "vjp:run_layer"
+      ],
+      "shape": "source16000x64/gate16000x192→192x64;inputwhole-sequence time-major vs recurrent20cat",
+      "golden_keys": [
+        "FIFO147.results.paired_real_dw[step1,2][input,recurrent]",
+        "real_pair.d.weight_ih_l1",
+        "real_pair.d.weight_hh_l1",
+        "controlled_dw.rows"
+      ],
+      "consumed_fact": "ActualfourwholeRNAoutputs error0 andstep250stateSHA bridge; source/gateactualhashesparsed. Nativevs splitL1dWI RMS8.449820904991168e-6,dWH1.9537998157064307e-6, whileexternaldX/dH0exact. controlledrows nativeRNA roundingwitness consumed, not rederive.",
+      "missing": "No perproductionA100realLoss matchedsource/gate/partitionaccumulation; fourpointnativefullmodelnotfulloperandGolden.",
+      "design_effect": "KeepRNAcomponent/soleedge; do not recompile/replicate20tests orreinventconversion. BPTTandmatmulaggregationremainpossiblefrontier onlyif matchedlocaledgefails, not establishedbusinesscause."
+    },
+    {
+      "id": "train_eval_bridge",
+      "functions": [
+        "qrun:layer",
+        "qrun:projection",
+        "qrun:evaluate",
+        "qrun:prediction",
+        "prod:test_epoch",
+        "prod:predict",
+        "rnn:gru_layer_forward"
+      ],
+      "shape": "training800x20;predictionchunks16000/5207;2layershidden64",
+      "golden_keys": [
+        "scalar.prediction",
+        "qrun_result.trajectory",
+        "archive_cpu_receipt.score_diff/ranking/report",
+        "positions_cpu_receipt"
+      ],
+      "consumed_fact": "Actualphasecode candidateonlytrain,originalDoutside;actualbest15/best4;score261178unequalof261207,RMS1.7904616322180137e-5;rank839days,holdingsets51days.",
+      "missing": "No sameactualtrainedbestweight candidate-vs-D pairedforward collection; outputscomparedcurrentlydifferentindependentlytrainedweights.",
+      "design_effect": "Cannot attributephaseincompatibilityfrom these outputdeltas. KeepGSPECpredictionunchanged; no forcedunification/no datespecialcases. Any fixedweightinference diagnostic needsappropriateofficialinferencecapabilitycheck andnewdeviceauthorization; this sourcefactalone notrequire rewrite."
+    },
+    {
+      "id": "best_restore_business",
+      "functions": [
+        "prod:fit best_param deepcopy",
+        "prod:load_state_dict/torch.save",
+        "prod:GRUNPUModel.forward",
+        "prod:predict"
+      ],
+      "shape": "10parameter groups→laststepLinear→261207scores871days",
+      "golden_keys": [
+        "scalar.artifacts.params.pkl",
+        "scalar.artifacts.pred.pkl",
+        "scalar.artifacts.portfolio_analysis/positions_normal_1day.pkl",
+        "scalar.metrics"
+      ],
+      "consumed_fact": "Naturalbest4 restore/sourcepath present andindependentrecorder paramsSHA97b80c...,predSHAdd7c...;actualCPUholdings/report differencesconfirmed withoutNPUparamload.",
+      "missing": "A100sameidentitybestweighttensor values/fullpred/orderintents notavailable locally; fileSHAs proveprovenancenot numericalstateequality.",
+      "design_effect": "Do not substituteA100checkpoint orpromotecombo. Validatedscalar/rank/holdingschain exists; no need redoqrun toprovebusinessregression. Next repairneedsearliesttrainingnumericaledge not retrospective metricfitting."
+    },
+    {
+      "id": "NativeAct_current_stream_binding",
+      "functions": [
+        "actual_cell:_launch",
+        "actual_cell:backward launch_bias_sum",
+        "npu_stream_public:NPUStream::stream() andstream(bool)"
+      ],
+      "consumed_fact": "Exactpost4commitStream.cppTHNPStream_get_npu_stream L91-95 calls noargstream();L158descriptor. NoargNPUStream.cpp417-445 ordinarynonexternal/nonSyncLaunch initializedqueuesMakeSureQueueEmpty;externalstream earlyreturn. Constructor storesNPUStream not cachedrawgetter;__init__reexports current_streamfromutils. utils.py260-273 current_stream gets_C current streamdata and constructsStream(stream_id,device_index,device_type),installedstreams.py24-26 delegates_Cbase constructor; thiscloses exactordinarysourcechain.",
+      "missing": "none for current_stream→Streamconstruct→npu_streamgetter→noargstream sourcechain; arbitraryexternalstream/concurrency hardware schedules notgloballyproven and not requiredfor thissourceconclusion",
+      "design_effect": "Do not portRNAstream(false)repairblindlyintoNativeAct. Ordinary Pythongetterprelaunchqueueflush materiallydiffers fromoldRNA;no matchednumericfailurewarrants Hostpatch/boardrepeat. External/multistreamlifetimes notgloballycertified, not groundsforunboundedtesting."
+    }
+  ],
+  "native_dispatch_evidence": {
+    "arm": "native",
+    "ops": [
+      "aten::_cudnn_rnn",
+      "aten::_cudnn_rnn_backward"
+    ],
+    "kernels": [
+      "ampere_sgemm_32x128_tn",
+      "void GRU_elementWise_bp1<float, float, float>(int, int, float*, float*, float*, float*, float*, float*, float*, int, int)",
+      "void GRU_elementWise_bp2<float, float, float, 3, (cudnnRNNBiasMode_t)2>(int, int, float*, float*, cudnn::reduced_divisor, float*)",
+      "void RNN_blockPersist_bp_GRU_FMA<float, float, float, 64>(block_bp_args_gru<float, float>)",
+      "void RNN_blockPersist_fp_GRU<float, float, float, 64>(float const*, float*, float const*, float*, float const*, float const*, float*, int, int, int, int, int, int)",
+      "void cutlass::Kernel2<cutlass_80_tensorop_s1688gemm_64x256_16x4_tn_align4>(cutlass_80_tensorop_s1688gemm_64x256_16x4_tn_align4::Params)",
+      "void cutlass::Kernel2<cutlass_80_tensorop_s1688gemm_64x64_16x6_nn_align4>(cutlass_80_tensorop_s1688gemm_64x64_16x6_nn_align4::Params)",
+      "void cutlass::Kernel2<cutlass_80_tensorop_s1688gemm_64x64_32x6_nt_align4>(cutlass_80_tensorop_s1688gemm_64x64_32x6_nt_align4::Params)",
+      "void persistRNN_addBias<float, float>(cudnnRNNMode_t, int, int, float*, float*)"
+    ],
+    "persistent_anchors": true,
+    "profiled_seconds": 0.435705685056746,
+    "y_stride": [
+      64,
+      51200,
+      1
+    ],
+    "x_stride": [
+      400,
+      20,
+      1
+    ]
+  },
+  "version_limits": "Officialpublicv2.10 source!=frozenNVIDIA2.10.0a0nv25.12; no privatecuDNNtreeclaim",
+  "math_reference": "golden_math_reference.py::gru_cell_math()/gru_cell_vjp_from_saved(); prepared/reference-only,not executed,not nativeGolden",
+  "actual_target_cell_source_gap": {
+    "path": "/workspace/gru_alignment/native_bias.cILeeL/share_native_act_v2.Q4bNbi/cell.py",
+    "actual_import_sha256": "294add41787b4392c4fcc3dcc7d70aee6d8d6e7cd22def2ea6b330bb6985b380",
+    "evidence": "FIFO143 cpu_preflight.log IMPORT cell",
+    "local_match_search": "all gru_phase2 cell.py files SHA checked, no match",
+    "design_impact": "must retrieve actualtarget cell.py text/manifest as sourceevidence before certifying currentgate/backward/Hostbody; historicalwrapper remains mathematicalcontext only, cannot be used for unproven kernelpatch",
+    "state": "CLOSED_SOURCE_IDENTITY_ONLY",
+    "resolution": "puretext actualcell+manifest exported CPU; hashesasserted, preserved locally;all8nonbinarydependenciesmatched localSHA;not relying historicalcell988"
+  },
+  "math_reference_prepared_sha256": "1732db2a1682eb0b9a4ca4b4bbe2669cfbfa86713ecf4ea1c50d318288e4f915",
+  "reference_status": "ASTPASS only; no numericalexecution/import",
+  "manifest_source_matches": {
+    "activation.h": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/AlignedGRUCell/cannbot_native/native_act_v2/native_bias/activation.h",
+    "activation_tables.py": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/AlignedGRUCell/cannbot_native/native_act_v2/native_bias/activation_tables.py",
+    "aligned_gru.asc": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/AlignedGRUCell/cannbot_native/native_act_v2/native_bias/aligned_gru.asc",
+    "bias_sum.h": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/AlignedGRUCell/cannbot_native/native_act_v2/native_bias/bias_sum.h",
+    "ex2_tables.h": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/AlignedGRUCell/cannbot_native/native_act_v2/ex2_tables.h",
+    "rcp_tables.h": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/AlignedGRUCell/cannbot_native/native_act_v2/rcp_tables.h",
+    "sigmoid.h": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/AlignedGRUCell/cannbot_native/native_act_v2/native_bias/sigmoid.h",
+    "sm80_small_tanh.h": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/AlignedGRUCell/cannbot_native/native_act_v2/small_tanh/sm80_small_tanh.h"
+  },
+  "nativeact_host_boundary": "Exact5dd8sourcechain closed. Ordinaryqueue-readiness falsebypass analogue rejected bygetterstream() source; not all lifetime/device schedule proof. No new Hostpatch justified.",
+  "frozen_torch_npu_source_commit_discovered": "5dd8ef3f9b375b5ae4a83538d5785754148c3302"
+}

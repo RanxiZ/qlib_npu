@@ -1,0 +1,150 @@
+impl/basic_api/dav_3510/kfc/kfc_comm.h:52:    MMFUN_SET_HF32,
+impl/basic_api/dav_3510/kfc/kfc_comm.h:108:    uint32_t enHF32 : 1;
+impl/basic_api/dav_3510/kfc/kfc_comm.h:109:    uint32_t hf32TransMode : 1;
+impl/basic_api/dav_3510/kfc/kfc_comm_gm.h:63:    MMFUN_SET_HF32,
+impl/basic_api/dav_3510/kfc/kfc_comm_gm.h:154:    uint32_t enHF32 : 1;
+impl/basic_api/dav_3510/kfc/kfc_comm_gm.h:155:    uint32_t hf32TransMode : 1;
+include/basic_api/kernel_struct_mm.h:380:struct MmadParams {
+include/basic_api/kernel_struct_mm.h-381-    __aicore__ MmadParams() {}
+include/basic_api/kernel_struct_mm.h-382-
+include/basic_api/kernel_struct_mm.h-383-    __aicore__ MmadParams(const uint16_t mIn, const uint16_t nIn, const uint16_t kIn, const bool isBiasIn,
+include/basic_api/kernel_struct_mm.h-384-        const int32_t fmOffsetIn, const bool enSsparseIn, const bool enWinogradAIn, const bool enWinogradBIn)
+include/basic_api/kernel_struct_mm.h-385-        : m(mIn),
+include/basic_api/kernel_struct_mm.h-386-          n(nIn),
+include/basic_api/kernel_struct_mm.h-387-          k(kIn),
+include/basic_api/kernel_struct_mm.h-388-          isBias(isBiasIn),
+include/basic_api/kernel_struct_mm.h-389-          fmOffset(fmOffsetIn),
+include/basic_api/kernel_struct_mm.h-390-          enSsparse(enSsparseIn),
+--
+impl/adv_api/detail/matmul/matmul_impl_base.h:479:__aicore__ inline void MatmulImplBase<A_TYPE, B_TYPE, C_TYPE, BIAS_TYPE, MM_CFG, MM_CB, MATMUL_POLICY>::SetHF32(
+impl/adv_api/detail/matmul/matmul_impl_base.h-480-    bool enableHF32, int32_t transMode)
+impl/adv_api/detail/matmul/matmul_impl_base.h-481-{
+impl/adv_api/detail/matmul/matmul_impl_base.h-482-    ASCENDC_ASSERT((transMode == 0 || transMode == 1), {
+impl/adv_api/detail/matmul/matmul_impl_base.h-483-        KERNEL_LOG(KERNEL_ERROR, "transMode is %d , which should only be 0 / 1", transMode);
+impl/adv_api/detail/matmul/matmul_impl_base.h-484-    });
+impl/adv_api/detail/matmul/matmul_impl_base.h-485-    if (unlikely(enableHF32)) {
+impl/adv_api/detail/matmul/matmul_impl_base.h-486-        SetHF32Mode(1);
+impl/adv_api/detail/matmul/matmul_impl_base.h-487-    } else {
+impl/adv_api/detail/matmul/matmul_impl_base.h-488-        SetHF32Mode(0);
+impl/adv_api/detail/matmul/matmul_impl_base.h-489-    }
+    if (unlikely(enableHF32)) {
+        SetHF32Mode(1);
+    } else {
+        SetHF32Mode(0);
+    }
+    if (unlikely(transMode == 1)) {
+        SetHF32TransMode(1);
+    } else {
+        SetHF32TransMode(0);
+    }
+}
+
+template <
+    class A_TYPE, class B_TYPE, class C_TYPE, class BIAS_TYPE, const auto& MM_CFG, class MM_CB,
+    MATMUL_POLICY_TEMPLATE_OF(MATMUL_POLICY)>
+__aicore__ inline void MatmulImplBase<A_TYPE, B_TYPE, C_TYPE, BIAS_TYPE, MM_CFG, MM_CB, MATMUL_POLICY>::SetSubBlockIdx(
+    uint8_t subBlockIdx)
+{
+    MATMUL_MODULE(MatmulSubBlockInfo)->SetSubBlockIdx(subBlockIdx);
+impl/basic_api/kernel_operator_mm_intf_impl.h
+impl/basic_api/kernel_reg.h
+/**
+ * Copyright (c) 2025 Huawei Technologies Co., Ltd.
+ * This program is free software, you can redistribute it and/or modify it under the terms and conditions of
+ * CANN Open Software License Agreement Version 2.0 (the "License").
+ * Please refer to the License for details. You may not use this file except in compliance with the License.
+ * THIS SOFTWARE IS PROVIDED ON AN "AS IS" BASIS, WITHOUT WARRANTIES OF ANY KIND, EITHER EXPRESS OR IMPLIED,
+ * INCLUDING BUT NOT LIMITED TO NON-INFRINGEMENT, MERCHANTABILITY, OR FITNESS FOR A PARTICULAR PURPOSE.
+ * See LICENSE in the root of the software repository for the full text of the License.
+ */
+#if !defined(__ASCENDC_INCLUDE_INTERNAL_HEADERS__)
+#pragma message( \
+    "impl/basic_api/dav_3510/kernel_operator_mm_impl.h is an internal header file and must not be used directly. Functions or variables defined in this file may be removed in the future. Please use \"#include \"basic_api/kernel_operator_intf.h\"\" and use public functions or variables defined in interface headers files.")
+#define __ASCENDC_INCLUDE_INTERNAL_HEADERS__
+#define __UNDEF_ASCENDC_INCLUDE_INTERNAL_HEADERS_KERNEL_OPERATOR_MM_IMPL_H__
+#endif
+
+#ifndef ASCENDC_MODULE_OPERATOR_MM_IMPL_H
+#define ASCENDC_MODULE_OPERATOR_MM_IMPL_H
+
+#include "../kernel_utils.h"
+#include "../../../include/basic_api/kernel_struct_aipp.h"
+#include "../../../include/basic_api/kernel_struct_mm.h"
+#include "../../../include/basic_api/kernel_operator_mm_bitmode_intf.h"
+#include "../../../include/basic_api/kernel_operator_sys_var_intf.h"
+
+namespace AscendC {
+/* **************************************************************************************************
+ * LoadData 2dv1                                             *
+ * ************************************************************************************************* */
+template <typename T>
+__aicore__ inline void LoadData2DGM2L0ACal(
+    __ca__ T* dst, __gm__ T* src, const LoadData2DParams& loadDataParam, const uint8_t cacheMode = 0)
+{
+    ASCENDC_ASSERT((false), { KERNEL_LOG(KERNEL_ERROR, "unsupported loaddata_2d from gm to A2 on current device"); });
+}
+
+template <typename T>
+__aicore__ inline void LoadData2DGM2L0BCal(
+    __cb__ T* dst, __gm__ T* src, const LoadData2DParams& loadDataParam, const uint8_t cacheMode = 0)
+{
+    ASCENDC_ASSERT((false), { KERNEL_LOG(KERNEL_ERROR, "unsupported loaddata_2d from gm to B2 on current device"); });
+}
+
+template <typename T>
+__aicore__ inline void LoadData2DGM2L1Cal(
+    __cbuf__ T* dst, __gm__ T* src, const LoadData2DParams& loadDataParam, const uint8_t cacheMode = 0)
+{
+    static_assert(
+        SupportType<T, uint8_t, int8_t, uint16_t, int16_t, half, bfloat16_t, float, int32_t, uint32_t>(),
+        "LoadData 2dv2 only support uint8_t, int8_t, uint16_t, int16_t, half, bfloat16_t, float, int32_t, uint32_t on "
+        "current device!");
+    if ASCEND_IS_AIC {
+        uint16_t mStartPosition = 0;
+        uint16_t kStartPosition = loadDataParam.startIndex;
+        uint8_t mStep = loadDataParam.srcStride;
+        uint8_t kStep = loadDataParam.repeatTimes;
+        int16_t srcStride = static_cast<int16_t>(loadDataParam.srcStride);
+        uint16_t dstStride = loadDataParam.dstGap + 1;
+        set_mte2_src_para(uint64_t(srcStride));
+        load_gm_to_cbuf_2dv2(
+            dst, src, mStartPosition, kStartPosition, dstStride, mStep, kStep, loadDataParam.sid, 0, cacheMode);
+    }
+}
+
+template <typename T>
+__aicore__ inline void LoadData2DL12L0ACal(__ca__ T* dst, __cbuf__ T* src, const LoadData2DParams& loadDataParam)
+{
+    static_assert(
+        SupportType<T, uint8_t, int8_t, uint16_t, int16_t, half, bfloat16_t, float, int32_t, uint32_t>(),
+        "LoadData 2dv2 only support uint8_t, int8_t, uint16_t, int16_t, half, bfloat16_t, float, int32_t, uint32_t on "
+        "current device!");
+    if ASCEND_IS_AIC {
+        uint16_t mStartPosition = 0;
+        uint16_t kStartPosition = loadDataParam.startIndex;
+        uint8_t kStep = loadDataParam.repeatTimes;
+        int16_t srcStride = static_cast<int16_t>(loadDataParam.srcStride);
+        uint16_t dstStride = loadDataParam.dstGap + 1;
+
+        if (loadDataParam.ifTranspose) {
+            load_cbuf_to_ca(dst, src, mStartPosition, kStartPosition, 1, kStep, srcStride, dstStride, 1);
+        } else {
+            load_cbuf_to_ca(dst, src, mStartPosition, kStartPosition, 1, kStep, srcStride, dstStride, 0);
+        }
+    }
+}
+
+template <typename T>
+__aicore__ inline void LoadData2DL12L0BCal(__cb__ T* dst, __cbuf__ T* src, const LoadData2DParams& loadDataParam)
+{
+    static_assert(
+__pycache__
+build.log
+build.sh
+cap.log
+extra-info
+libtile.so
+matrix.py
+shape.log
+shape.py
+tile.asc

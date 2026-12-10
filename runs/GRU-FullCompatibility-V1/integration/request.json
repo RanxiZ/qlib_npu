@@ -1,0 +1,41 @@
+{
+  "status": "completed_once_with_vjp_anomaly",
+  "source_files": [
+    "candidate.py",
+    "effective_vjp.py",
+    "cpu_effective_check.py",
+    "real_candidate_steps.py",
+    "l1_dw_rna.py",
+    "baseline_two_steps.json"
+  ],
+  "remote_parent": "/workspace/gru_alignment",
+  "cpu_preflight": true,
+  "device_runs": 1,
+  "hard_stop_seconds": 240,
+  "candidate_updates": 2,
+  "baseline_updates": 0,
+  "a100_runs": 0,
+  "full_qruns": 0,
+  "prerequisites": [
+    "CPU effective gradient and Adam wiring check",
+    "frozen code and library identity",
+    "FIFO lease and secondary idle verification"
+  ],
+  "baseline": "FIFO125 historical 53 hashes and loss per step; complete tensor errors UNKNOWN",
+  "automatic_review_block": null,
+  "six_file_upload_completed": true,
+  "cpu_failure": "CPU Adam default foreach selection calls torch_npu.current_device; hidden NPU prevents initialization",
+  "device_runs_used": 1,
+  "device_budget_authorized": true,
+  "modified_file": "cpu_effective_check.py",
+  "modified_sha256": "4e207852305ddc818d364f3f2d67f3d485e8204dad83049be45465565d3f6605",
+  "remote": "/workspace/gru_alignment/fullcompat_effective_20261201_v1",
+  "modified_file_upload_authorized": true,
+  "cpu_preflight_passed": true,
+  "candidate_updates_completed": 2,
+  "device_seconds": 24.217031066305935,
+  "queue_seconds": 1.3855888787657022,
+  "exit_code": 0,
+  "tainted": false,
+  "ticket": 126
+}

@@ -1,0 +1,1645 @@
+{
+  "complete": true,
+  "status": "COMPLETE",
+  "events": [
+    {
+      "event": "enqueued",
+      "utc": "2026-12-02T06:43:25.976751+00:00",
+      "ticket": 144,
+      "root": "/workspace/.model_device_queue/v1/npu-0000_91_00.0",
+      "pid": 204686,
+      "started_proc": "511268743",
+      "model": "GRU",
+      "task": "gru-p04-q1-fullcompat-natural-qrun"
+    },
+    {
+      "event": "queue_check",
+      "utc": "2026-12-02T06:43:26.669808+00:00",
+      "head": {
+        "ticket": 144,
+        "pid": 204686,
+        "started_proc": "511268743",
+        "model": "GRU",
+        "task": "gru-p04-q1-fullcompat-natural-qrun"
+      },
+      "active": null,
+      "inventory": {
+        "physical": "0000:91:00.0",
+        "health": "OK",
+        "util_percent": 0,
+        "used_mib": 5241,
+        "total_mib": 131072,
+        "pids": []
+      }
+    },
+    {
+      "event": "lease_acquired",
+      "utc": "2026-12-02T06:43:27.361866+00:00",
+      "ticket": 144,
+      "queue_wait_seconds": 1.3857580432668328,
+      "pid": 204686,
+      "started_proc": "511268743",
+      "model": "GRU",
+      "task": "gru-p04-q1-fullcompat-natural-qrun"
+    },
+    {
+      "event": "device_start",
+      "utc": "2026-12-02T06:43:28.073779+00:00",
+      "inventory": {
+        "physical": "0000:91:00.0",
+        "health": "OK",
+        "util_percent": 0,
+        "used_mib": 5241,
+        "total_mib": 131072,
+        "pids": []
+      },
+      "command_name": "python3.12"
+    },
+    {
+      "event": "device_in_run",
+      "utc": "2026-12-02T06:43:58.751387+00:00",
+      "task_pid": 204755,
+      "inventory": {
+        "physical": "0000:91:00.0",
+        "health": "OK",
+        "util_percent": 17,
+        "used_mib": 5719,
+        "total_mib": 131072,
+        "pids": [
+          204755
+        ]
+      },
+      "external_pids": [],
+      "unknown_pids": []
+    },
+    {
+      "event": "device_in_run",
+      "utc": "2026-12-02T06:44:29.371933+00:00",
+      "task_pid": 204755,
+      "inventory": {
+        "physical": "0000:91:00.0",
+        "health": "OK",
+        "util_percent": 76,
+        "used_mib": 5718,
+        "total_mib": 131072,
+        "pids": [
+          204755
+        ]
+      },
+      "external_pids": [],
+      "unknown_pids": []
+    },
+    {
+      "event": "device_in_run",
+      "utc": "2026-12-02T06:44:59.984613+00:00",
+      "task_pid": 204755,
+      "inventory": {
+        "physical": "0000:91:00.0",
+        "health": "OK",
+        "util_percent": 81,
+        "used_mib": 5718,
+        "total_mib": 131072,
+        "pids": [
+          204755
+        ]
+      },
+      "external_pids": [],
+      "unknown_pids": []
+    },
+    {
+      "event": "device_in_run",
+      "utc": "2026-12-02T06:45:30.606190+00:00",
+      "task_pid": 204755,
+      "inventory": {
+        "physical": "0000:91:00.0",
+        "health": "OK",
+        "util_percent": 25,
+        "used_mib": 5718,
+        "total_mib": 131072,
+        "pids": [
+          204755
+        ]
+      },
+      "external_pids": [],
+      "unknown_pids": []
+    },
+    {
+      "event": "device_in_run",
+      "utc": "2026-12-02T06:46:01.334174+00:00",
+      "task_pid": 204755,
+      "inventory": {
+        "physical": "0000:91:00.0",
+        "health": "OK",
+        "util_percent": 20,
+        "used_mib": 5718,
+        "total_mib": 131072,
+        "pids": [
+          204755
+        ]
+      },
+      "external_pids": [],
+      "unknown_pids": []
+    },
+    {
+      "event": "device_in_run",
+      "utc": "2026-12-02T06:46:31.973175+00:00",
+      "task_pid": 204755,
+      "inventory": {
+        "physical": "0000:91:00.0",
+        "health": "OK",
+        "util_percent": 31,
+        "used_mib": 5718,
+        "total_mib": 131072,
+        "pids": [
+          204755
+        ]
+      },
+      "external_pids": [],
+      "unknown_pids": []
+    },
+    {
+      "event": "device_in_run",
+      "utc": "2026-12-02T06:47:02.581732+00:00",
+      "task_pid": 204755,
+      "inventory": {
+        "physical": "0000:91:00.0",
+        "health": "OK",
+        "util_percent": 77,
+        "used_mib": 5718,
+        "total_mib": 131072,
+        "pids": [
+          204755
+        ]
+      },
+      "external_pids": [],
+      "unknown_pids": []
+    },
+    {
+      "event": "device_in_run",
+      "utc": "2026-12-02T06:47:33.200806+00:00",
+      "task_pid": 204755,
+      "inventory": {
+        "physical": "0000:91:00.0",
+        "health": "OK",
+        "util_percent": 70,
+        "used_mib": 5718,
+        "total_mib": 131072,
+        "pids": [
+          204755
+        ]
+      },
+      "external_pids": [],
+      "unknown_pids": []
+    },
+    {
+      "event": "device_in_run",
+      "utc": "2026-12-02T06:48:03.816772+00:00",
+      "task_pid": 204755,
+      "inventory": {
+        "physical": "0000:91:00.0",
+        "health": "OK",
+        "util_percent": 30,
+        "used_mib": 5718,
+        "total_mib": 131072,
+        "pids": [
+          204755
+        ]
+      },
+      "external_pids": [],
+      "unknown_pids": []
+    },
+    {
+      "event": "device_in_run",
+      "utc": "2026-12-02T06:48:34.510673+00:00",
+      "task_pid": 204755,
+      "inventory": {
+        "physical": "0000:91:00.0",
+        "health": "OK",
+        "util_percent": 0,
+        "used_mib": 6530,
+        "total_mib": 131072,
+        "pids": [
+          204755
+        ]
+      },
+      "external_pids": [],
+      "unknown_pids": []
+    },
+    {
+      "event": "task_exit",
+      "utc": "2026-12-02T06:48:38.579655+00:00",
+      "code": 0,
+      "task_seconds": 310.5058219851926,
+      "tainted": false,
+      "timed_out": false
+    },
+    {
+      "event": "release_check",
+      "utc": "2026-12-02T06:48:39.180874+00:00",
+      "inventory": {
+        "physical": "0000:91:00.0",
+        "health": "OK",
+        "util_percent": 0,
+        "used_mib": 5276,
+        "total_mib": 131072,
+        "pids": []
+      }
+    },
+    {
+      "event": "lease_released",
+      "utc": "2026-12-02T06:48:39.181162+00:00",
+      "ticket": 144
+    }
+  ],
+  "completion": [
+    {
+      "audit_dw_snapshots": "existing candidate snapshots; cleared per batch",
+      "best_epoch_zero_based": 4,
+      "library_sha256": "ce8a8861e41a1fb31496b2e285aa11b087ef33cceb7d2a57cc585b2ca6e5d18e",
+      "natural_epochs": 15,
+      "seconds": 306.5169302597642,
+      "train_eval_valid_predict": "GSPEC-16 original D MixedProjection",
+      "training": "FullCompatibility-V1",
+      "updates": 9210
+    }
+  ],
+  "export": {
+    "artifacts": {
+      "config": {
+        "bytes": 604057,
+        "sha256": "ed63658f526cb15b588b8b112c227d70eed7b4e61c6fb81dc40d1dc402b857c5"
+      },
+      "dataset": {
+        "bytes": 85093,
+        "sha256": "192d4d27330d5fb8cc9be3bf58b91d29d9a9d1e29e98e5b32280254fac1754aa"
+      },
+      "label.pkl": {
+        "bytes": 2123277,
+        "sha256": "88b596ac89cd997ce5dbf8e968d565b1f853f4a786b7048984cafee0639944b6"
+      },
+      "params.pkl": {
+        "bytes": 515830,
+        "sha256": "97b80cb525788fee8bac3ebaaa35b694b2465520e54d9baeefe89293f44edcbe"
+      },
+      "portfolio_analysis/indicator_analysis_1day.pkl": {
+        "bytes": 663,
+        "sha256": "73f37569140848d805bf987555bbdc8d2f75a00b1227d1218cb1dcf124b75048"
+      },
+      "portfolio_analysis/indicators_normal_1day.pkl": {
+        "bytes": 49878,
+        "sha256": "c070847a42d760c45f7ddab8695e7887406626ccc3b307470526e33d1afbd26b"
+      },
+      "portfolio_analysis/indicators_normal_1day_obj.pkl": {
+        "bytes": 8491671,
+        "sha256": "ccdf9ea8602e2e99642591c3205db00539a1d652b03cc21902be70ce77ba77f2"
+      },
+      "portfolio_analysis/port_analysis_1day.pkl": {
+        "bytes": 1091,
+        "sha256": "b8a8708fdef0af54eb70cb42c0929dcde58625e15e12e8e32666b3d116f09a1d"
+      },
+      "portfolio_analysis/positions_normal_1day.pkl": {
+        "bytes": 3555294,
+        "sha256": "bc764ad4f8edfd5377b8a2bc4158ab40f8f5969aad2cf7b7e5fed0eb3eab4989"
+      },
+      "portfolio_analysis/report_normal_1day.pkl": {
+        "bytes": 67741,
+        "sha256": "f25cafc33a5e70b4135ef2eae9138da248cf564bf36e5b878a36f10ae27f0584"
+      },
+      "pred.pkl": {
+        "bytes": 2123230,
+        "sha256": "dd7c104afd6fec3afa6e3f7def054abb886fdec44ef25a0b9f3d3716f0ffce8b"
+      },
+      "sig_analysis/ic.pkl": {
+        "bytes": 21835,
+        "sha256": "60524c09afbd3f53a6d3d0d69dd51691898b0a41abde24147b0eb2fabf675051"
+      },
+      "sig_analysis/ric.pkl": {
+        "bytes": 21835,
+        "sha256": "e8640a16b536d023929a1508d80c3c003cd4f2b93567f971a4651ca0c0facdd4"
+      },
+      "task": {
+        "bytes": 2024,
+        "sha256": "5824d59f9fa15890cff1ce4d3678fbcc32516e7965f0d968b57d0a7b892e01a1"
+      }
+    },
+    "backtest": {
+      "first_date": "2017-01-03 00:00:00",
+      "last_date": "2020-07-31 00:00:00",
+      "rows": 871,
+      "trading_days": 871
+    },
+    "entry_sha256": "66a5b3486a5ea8a2e6d262ea8e3b96893fcdb595ced06a29c1245a145605b2df",
+    "meta_yaml": "artifact_uri: file:///workspace/gru_alignment/fullcompat_v1_qrun_20261202/mlruns/475581482562320660/115bc9b201374fd4891e63d8f5351ecd/artifacts\nend_time: 1796194114605\nentry_point_name: ''\nexperiment_id: '475581482562320660'\nlifecycle_stage: active\nrun_id: 115bc9b201374fd4891e63d8f5351ecd\nrun_name: mlflow_recorder\nsource_name: ''\nsource_type: 4\nsource_version: ''\nstart_time: 1796193813025\nstatus: 3\ntags: []\nuser_id: root\n",
+    "metrics": {
+      "1day.excess_return_with_cost.annualized_return": "0.03858631082076836",
+      "1day.excess_return_with_cost.information_ratio": "0.5309104921270505",
+      "1day.excess_return_with_cost.max_drawdown": "-0.12960626041413081",
+      "1day.excess_return_with_cost.mean": "0.00016212735638978303",
+      "1day.excess_return_with_cost.std": "0.00471111246115244",
+      "1day.excess_return_without_cost.annualized_return": "0.08223663901454814",
+      "1day.excess_return_without_cost.information_ratio": "1.131381328780412",
+      "1day.excess_return_without_cost.max_drawdown": "-0.10635900649759852",
+      "1day.excess_return_without_cost.mean": "0.0003455320966997821",
+      "1day.excess_return_without_cost.std": "0.0047115940722751125",
+      "IC": "0.029290291966014792",
+      "ICIR": "0.23322270119342695",
+      "Rank IC": "0.04089532584530759",
+      "Rank ICIR": "0.33366922360268186"
+    },
+    "prediction": {
+      "columns": [
+        "score"
+      ],
+      "days": 871,
+      "dtype": "score    float32\ndtype: object",
+      "rows": 261207
+    },
+    "recorder": "115bc9b201374fd4891e63d8f5351ecd",
+    "recorder_path": "/workspace/gru_alignment/fullcompat_v1_qrun_20261202/mlruns/475581482562320660/115bc9b201374fd4891e63d8f5351ecd"
+  },
+  "metrics": [
+    {
+      "metric": "IC",
+      "a100": "0.029291602022519465",
+      "GSPEC16": "0.02929148302590223",
+      "candidate": "0.029290291966014792",
+      "GSPEC16_absolute_error": "1.18996617235E-7",
+      "absolute_error": "0.000001310056504673",
+      "checks": {
+        "4": "PASS",
+        "5": "PASS",
+        "6": "FAIL",
+        "7": "FAIL",
+        "8": "FAIL"
+      },
+      "change": "worsened"
+    },
+    {
+      "metric": "ICIR",
+      "a100": "0.2332399205313488",
+      "GSPEC16": "0.2332348526235332",
+      "candidate": "0.23322270119342695",
+      "GSPEC16_absolute_error": "0.0000050679078156",
+      "absolute_error": "0.00001721933792185",
+      "checks": {
+        "4": "PASS",
+        "5": "FAIL",
+        "6": "FAIL",
+        "7": "FAIL",
+        "8": "FAIL"
+      },
+      "change": "worsened"
+    },
+    {
+      "metric": "Rank IC",
+      "a100": "0.04088750658368071",
+      "GSPEC16": "0.04088633958499939",
+      "candidate": "0.04089532584530759",
+      "GSPEC16_absolute_error": "0.00000116699868132",
+      "absolute_error": "0.00000781926162688",
+      "checks": {
+        "4": "PASS",
+        "5": "FAIL",
+        "6": "FAIL",
+        "7": "FAIL",
+        "8": "FAIL"
+      },
+      "change": "worsened"
+    },
+    {
+      "metric": "Rank ICIR",
+      "a100": "0.3335932839909357",
+      "GSPEC16": "0.3335912579766475",
+      "candidate": "0.33366922360268186",
+      "GSPEC16_absolute_error": "0.0000020260142882",
+      "absolute_error": "0.00007593961174616",
+      "checks": {
+        "4": "FAIL",
+        "5": "FAIL",
+        "6": "FAIL",
+        "7": "FAIL",
+        "8": "FAIL"
+      },
+      "change": "worsened"
+    },
+    {
+      "metric": "1day.excess_return_with_cost.mean",
+      "a100": "0.00016320613088451243",
+      "GSPEC16": "0.0001624821562324096",
+      "candidate": "0.00016212735638978303",
+      "GSPEC16_absolute_error": "7.2397465210283E-7",
+      "absolute_error": "0.00000107877449472940",
+      "checks": {
+        "4": "PASS",
+        "5": "PASS",
+        "6": "FAIL",
+        "7": "FAIL",
+        "8": "FAIL"
+      },
+      "change": "worsened"
+    },
+    {
+      "metric": "1day.excess_return_with_cost.std",
+      "a100": "0.004718138344300478",
+      "GSPEC16": "0.004713632229518322",
+      "candidate": "0.00471111246115244",
+      "GSPEC16_absolute_error": "0.000004506114782156",
+      "absolute_error": "0.000007025883148038",
+      "checks": {
+        "4": "PASS",
+        "5": "PASS",
+        "6": "FAIL",
+        "7": "FAIL",
+        "8": "FAIL"
+      },
+      "change": "worsened"
+    },
+    {
+      "metric": "1day.excess_return_with_cost.annualized_return",
+      "a100": "0.038843059150513955",
+      "GSPEC16": "0.038670753183313485",
+      "candidate": "0.03858631082076836",
+      "GSPEC16_absolute_error": "0.000172305967200470",
+      "absolute_error": "0.000256748329745595",
+      "checks": {
+        "4": "FAIL",
+        "5": "FAIL",
+        "6": "FAIL",
+        "7": "FAIL",
+        "8": "FAIL"
+      },
+      "change": "worsened"
+    },
+    {
+      "metric": "1day.excess_return_with_cost.information_ratio",
+      "a100": "0.533647251059",
+      "GSPEC16": "0.5317879076143373",
+      "candidate": "0.5309104921270505",
+      "GSPEC16_absolute_error": "0.0018593434446627",
+      "absolute_error": "0.0027367589319495",
+      "checks": {
+        "4": "FAIL",
+        "5": "FAIL",
+        "6": "FAIL",
+        "7": "FAIL",
+        "8": "FAIL"
+      },
+      "change": "worsened"
+    },
+    {
+      "metric": "1day.excess_return_with_cost.max_drawdown",
+      "a100": "-0.12958890361158812",
+      "GSPEC16": "-0.12958890361158812",
+      "candidate": "-0.12960626041413081",
+      "GSPEC16_absolute_error": "0E-17",
+      "absolute_error": "0.00001735680254269",
+      "checks": {
+        "4": "FAIL",
+        "5": "FAIL",
+        "6": "FAIL",
+        "7": "FAIL",
+        "8": "FAIL"
+      },
+      "change": "worsened"
+    },
+    {
+      "metric": "1day.excess_return_without_cost.mean",
+      "a100": "0.00034662210290025195",
+      "GSPEC16": "0.0003458818897989315",
+      "candidate": "0.0003455320966997821",
+      "GSPEC16_absolute_error": "7.4021310132045E-7",
+      "absolute_error": "0.00000109000620046985",
+      "checks": {
+        "4": "PASS",
+        "5": "PASS",
+        "6": "FAIL",
+        "7": "FAIL",
+        "8": "FAIL"
+      },
+      "change": "worsened"
+    },
+    {
+      "metric": "1day.excess_return_without_cost.std",
+      "a100": "0.004718581724902069",
+      "GSPEC16": "0.004714060298027642",
+      "candidate": "0.0047115940722751125",
+      "GSPEC16_absolute_error": "0.000004521426874427",
+      "absolute_error": "0.0000069876526269565",
+      "checks": {
+        "4": "PASS",
+        "5": "PASS",
+        "6": "FAIL",
+        "7": "FAIL",
+        "8": "FAIL"
+      },
+      "change": "worsened"
+    },
+    {
+      "metric": "1day.excess_return_without_cost.annualized_return",
+      "a100": "0.08249606049025997",
+      "GSPEC16": "0.0823198897721457",
+      "candidate": "0.08223663901454814",
+      "GSPEC16_absolute_error": "0.00017617071811427",
+      "absolute_error": "0.00025942147571183",
+      "checks": {
+        "4": "FAIL",
+        "5": "FAIL",
+        "6": "FAIL",
+        "7": "FAIL",
+        "8": "FAIL"
+      },
+      "change": "worsened"
+    },
+    {
+      "metric": "1day.excess_return_without_cost.information_ratio",
+      "a100": "1.133269628582748",
+      "GSPEC16": "1.1319341650134251",
+      "candidate": "1.131381328780412",
+      "GSPEC16_absolute_error": "0.0013354635693229",
+      "absolute_error": "0.001888299802336",
+      "checks": {
+        "4": "FAIL",
+        "5": "FAIL",
+        "6": "FAIL",
+        "7": "FAIL",
+        "8": "FAIL"
+      },
+      "change": "worsened"
+    },
+    {
+      "metric": "1day.excess_return_without_cost.max_drawdown",
+      "a100": "-0.10634137317468367",
+      "GSPEC16": "-0.10634137317468367",
+      "candidate": "-0.10635900649759852",
+      "GSPEC16_absolute_error": "0E-17",
+      "absolute_error": "0.00001763332291485",
+      "checks": {
+        "4": "PASS",
+        "5": "FAIL",
+        "6": "FAIL",
+        "7": "FAIL",
+        "8": "FAIL"
+      },
+      "change": "worsened"
+    }
+  ],
+  "counts": {
+    "4": 8,
+    "5": 5,
+    "6": 0,
+    "7": 0,
+    "8": 0
+  },
+  "group_counts": {
+    "signal": {
+      "4": 3,
+      "5": 1,
+      "6": 0,
+      "7": 0,
+      "8": 0
+    },
+    "backtest": {
+      "4": 5,
+      "5": 4,
+      "6": 0,
+      "7": 0,
+      "8": 0
+    }
+  },
+  "changes": {
+    "signal": {
+      "improved": 0,
+      "worsened": 4,
+      "unchanged": 0,
+      "unknown": 0
+    },
+    "backtest": {
+      "improved": 0,
+      "worsened": 10,
+      "unchanged": 0,
+      "unknown": 0
+    }
+  },
+  "protected_regressions": [
+    {
+      "metric": "IC",
+      "digits": 6,
+      "new_status": "FAIL"
+    },
+    {
+      "metric": "ICIR",
+      "digits": 5,
+      "new_status": "FAIL"
+    },
+    {
+      "metric": "Rank IC",
+      "digits": 5,
+      "new_status": "FAIL"
+    },
+    {
+      "metric": "Rank ICIR",
+      "digits": 4,
+      "new_status": "FAIL"
+    },
+    {
+      "metric": "Rank ICIR",
+      "digits": 5,
+      "new_status": "FAIL"
+    },
+    {
+      "metric": "1day.excess_return_with_cost.max_drawdown",
+      "digits": 4,
+      "new_status": "FAIL"
+    },
+    {
+      "metric": "1day.excess_return_with_cost.max_drawdown",
+      "digits": 5,
+      "new_status": "FAIL"
+    },
+    {
+      "metric": "1day.excess_return_with_cost.max_drawdown",
+      "digits": 6,
+      "new_status": "FAIL"
+    },
+    {
+      "metric": "1day.excess_return_with_cost.max_drawdown",
+      "digits": 7,
+      "new_status": "FAIL"
+    },
+    {
+      "metric": "1day.excess_return_with_cost.max_drawdown",
+      "digits": 8,
+      "new_status": "FAIL"
+    },
+    {
+      "metric": "1day.excess_return_without_cost.max_drawdown",
+      "digits": 5,
+      "new_status": "FAIL"
+    },
+    {
+      "metric": "1day.excess_return_without_cost.max_drawdown",
+      "digits": 6,
+      "new_status": "FAIL"
+    },
+    {
+      "metric": "1day.excess_return_without_cost.max_drawdown",
+      "digits": 7,
+      "new_status": "FAIL"
+    },
+    {
+      "metric": "1day.excess_return_without_cost.max_drawdown",
+      "digits": 8,
+      "new_status": "FAIL"
+    }
+  ],
+  "trajectory": [
+    {
+      "epoch": 0,
+      "A100_logged_decimals": 6,
+      "GSPEC16_logged_decimals": 6,
+      "train_eval": {
+        "A100_logged": "0.994003",
+        "GSPEC16_logged": "0.994003",
+        "candidate_raw": "0.9940028678625112",
+        "absolute_error_A100": "UNKNOWN: reference rounded/missing",
+        "absolute_error_GSPEC16": "UNKNOWN: reference rounded/missing",
+        "A100_error_enclosing_interval": {
+          "min": "0",
+          "max": "6.321374888E-7"
+        },
+        "GSPEC16_error_enclosing_interval": {
+          "min": "0",
+          "max": "6.321374888E-7"
+        },
+        "checks_vs_A100": {
+          "4": "PASS",
+          "5": "PASS",
+          "6": "UNKNOWN",
+          "7": "UNKNOWN",
+          "8": "UNKNOWN"
+        },
+        "checks_vs_GSPEC16": {
+          "4": "PASS",
+          "5": "PASS",
+          "6": "UNKNOWN",
+          "7": "UNKNOWN",
+          "8": "UNKNOWN"
+        }
+      },
+      "valid": {
+        "A100_logged": "0.994511",
+        "GSPEC16_logged": "0.994511",
+        "candidate_raw": "0.9945107674930868",
+        "absolute_error_A100": "UNKNOWN: reference rounded/missing",
+        "absolute_error_GSPEC16": "UNKNOWN: reference rounded/missing",
+        "A100_error_enclosing_interval": {
+          "min": "0",
+          "max": "7.325069132E-7"
+        },
+        "GSPEC16_error_enclosing_interval": {
+          "min": "0",
+          "max": "7.325069132E-7"
+        },
+        "checks_vs_A100": {
+          "4": "PASS",
+          "5": "PASS",
+          "6": "UNKNOWN",
+          "7": "UNKNOWN",
+          "8": "UNKNOWN"
+        },
+        "checks_vs_GSPEC16": {
+          "4": "PASS",
+          "5": "PASS",
+          "6": "UNKNOWN",
+          "7": "UNKNOWN",
+          "8": "UNKNOWN"
+        }
+      }
+    },
+    {
+      "epoch": 1,
+      "A100_logged_decimals": 6,
+      "GSPEC16_logged_decimals": 6,
+      "train_eval": {
+        "A100_logged": "0.992901",
+        "GSPEC16_logged": "0.992901",
+        "candidate_raw": "0.9929014214757356",
+        "absolute_error_A100": "UNKNOWN: reference rounded/missing",
+        "absolute_error_GSPEC16": "UNKNOWN: reference rounded/missing",
+        "A100_error_enclosing_interval": {
+          "min": "0",
+          "max": "9.214757356E-7"
+        },
+        "GSPEC16_error_enclosing_interval": {
+          "min": "0",
+          "max": "9.214757356E-7"
+        },
+        "checks_vs_A100": {
+          "4": "PASS",
+          "5": "PASS",
+          "6": "UNKNOWN",
+          "7": "UNKNOWN",
+          "8": "UNKNOWN"
+        },
+        "checks_vs_GSPEC16": {
+          "4": "PASS",
+          "5": "PASS",
+          "6": "UNKNOWN",
+          "7": "UNKNOWN",
+          "8": "UNKNOWN"
+        }
+      },
+      "valid": {
+        "A100_logged": "0.993189",
+        "GSPEC16_logged": "0.993189",
+        "candidate_raw": "0.9931888932808987",
+        "absolute_error_A100": "UNKNOWN: reference rounded/missing",
+        "absolute_error_GSPEC16": "UNKNOWN: reference rounded/missing",
+        "A100_error_enclosing_interval": {
+          "min": "0",
+          "max": "6.067191013E-7"
+        },
+        "GSPEC16_error_enclosing_interval": {
+          "min": "0",
+          "max": "6.067191013E-7"
+        },
+        "checks_vs_A100": {
+          "4": "PASS",
+          "5": "PASS",
+          "6": "UNKNOWN",
+          "7": "UNKNOWN",
+          "8": "UNKNOWN"
+        },
+        "checks_vs_GSPEC16": {
+          "4": "PASS",
+          "5": "PASS",
+          "6": "UNKNOWN",
+          "7": "UNKNOWN",
+          "8": "UNKNOWN"
+        }
+      }
+    },
+    {
+      "epoch": 2,
+      "A100_logged_decimals": 6,
+      "GSPEC16_logged_decimals": 6,
+      "train_eval": {
+        "A100_logged": "0.991399",
+        "GSPEC16_logged": "0.991399",
+        "candidate_raw": "0.9913988806279241",
+        "absolute_error_A100": "UNKNOWN: reference rounded/missing",
+        "absolute_error_GSPEC16": "UNKNOWN: reference rounded/missing",
+        "A100_error_enclosing_interval": {
+          "min": "0",
+          "max": "6.193720759E-7"
+        },
+        "GSPEC16_error_enclosing_interval": {
+          "min": "0",
+          "max": "6.193720759E-7"
+        },
+        "checks_vs_A100": {
+          "4": "PASS",
+          "5": "PASS",
+          "6": "UNKNOWN",
+          "7": "UNKNOWN",
+          "8": "UNKNOWN"
+        },
+        "checks_vs_GSPEC16": {
+          "4": "PASS",
+          "5": "PASS",
+          "6": "UNKNOWN",
+          "7": "UNKNOWN",
+          "8": "UNKNOWN"
+        }
+      },
+      "valid": {
+        "A100_logged": "0.993522",
+        "GSPEC16_logged": "0.993523",
+        "candidate_raw": "0.9935222308235108",
+        "absolute_error_A100": "UNKNOWN: reference rounded/missing",
+        "absolute_error_GSPEC16": "UNKNOWN: reference rounded/missing",
+        "A100_error_enclosing_interval": {
+          "min": "0",
+          "max": "7.308235108E-7"
+        },
+        "GSPEC16_error_enclosing_interval": {
+          "min": "2.691764892E-7",
+          "max": "0.0000012691764892"
+        },
+        "checks_vs_A100": {
+          "4": "PASS",
+          "5": "PASS",
+          "6": "UNKNOWN",
+          "7": "UNKNOWN",
+          "8": "UNKNOWN"
+        },
+        "checks_vs_GSPEC16": {
+          "4": "PASS",
+          "5": "PASS",
+          "6": "UNKNOWN",
+          "7": "FAIL",
+          "8": "FAIL"
+        }
+      }
+    },
+    {
+      "epoch": 3,
+      "A100_logged_decimals": 6,
+      "GSPEC16_logged_decimals": 6,
+      "train_eval": {
+        "A100_logged": "0.990446",
+        "GSPEC16_logged": "0.990446",
+        "candidate_raw": "0.9904454944218811",
+        "absolute_error_A100": "UNKNOWN: reference rounded/missing",
+        "absolute_error_GSPEC16": "UNKNOWN: reference rounded/missing",
+        "A100_error_enclosing_interval": {
+          "min": "5.5781189E-9",
+          "max": "0.0000010055781189"
+        },
+        "GSPEC16_error_enclosing_interval": {
+          "min": "5.5781189E-9",
+          "max": "0.0000010055781189"
+        },
+        "checks_vs_A100": {
+          "4": "PASS",
+          "5": "PASS",
+          "6": "UNKNOWN",
+          "7": "FAIL",
+          "8": "FAIL"
+        },
+        "checks_vs_GSPEC16": {
+          "4": "PASS",
+          "5": "PASS",
+          "6": "UNKNOWN",
+          "7": "FAIL",
+          "8": "FAIL"
+        }
+      },
+      "valid": {
+        "A100_logged": "0.993620",
+        "GSPEC16_logged": "0.993620",
+        "candidate_raw": "0.9936202361478164",
+        "absolute_error_A100": "UNKNOWN: reference rounded/missing",
+        "absolute_error_GSPEC16": "UNKNOWN: reference rounded/missing",
+        "A100_error_enclosing_interval": {
+          "min": "0",
+          "max": "7.361478164E-7"
+        },
+        "GSPEC16_error_enclosing_interval": {
+          "min": "0",
+          "max": "7.361478164E-7"
+        },
+        "checks_vs_A100": {
+          "4": "PASS",
+          "5": "UNKNOWN",
+          "6": "UNKNOWN",
+          "7": "UNKNOWN",
+          "8": "UNKNOWN"
+        },
+        "checks_vs_GSPEC16": {
+          "4": "PASS",
+          "5": "UNKNOWN",
+          "6": "UNKNOWN",
+          "7": "UNKNOWN",
+          "8": "UNKNOWN"
+        }
+      }
+    },
+    {
+      "epoch": 4,
+      "A100_logged_decimals": 6,
+      "GSPEC16_logged_decimals": 6,
+      "train_eval": {
+        "A100_logged": "0.988903",
+        "GSPEC16_logged": "0.988903",
+        "candidate_raw": "0.9889027600587363",
+        "absolute_error_A100": "UNKNOWN: reference rounded/missing",
+        "absolute_error_GSPEC16": "UNKNOWN: reference rounded/missing",
+        "A100_error_enclosing_interval": {
+          "min": "0",
+          "max": "7.399412637E-7"
+        },
+        "GSPEC16_error_enclosing_interval": {
+          "min": "0",
+          "max": "7.399412637E-7"
+        },
+        "checks_vs_A100": {
+          "4": "PASS",
+          "5": "PASS",
+          "6": "UNKNOWN",
+          "7": "UNKNOWN",
+          "8": "UNKNOWN"
+        },
+        "checks_vs_GSPEC16": {
+          "4": "PASS",
+          "5": "PASS",
+          "6": "UNKNOWN",
+          "7": "UNKNOWN",
+          "8": "UNKNOWN"
+        }
+      },
+      "valid": {
+        "A100_logged": "0.993045",
+        "GSPEC16_logged": "0.993045",
+        "candidate_raw": "0.9930448169879632",
+        "absolute_error_A100": "UNKNOWN: reference rounded/missing",
+        "absolute_error_GSPEC16": "UNKNOWN: reference rounded/missing",
+        "A100_error_enclosing_interval": {
+          "min": "0",
+          "max": "6.830120368E-7"
+        },
+        "GSPEC16_error_enclosing_interval": {
+          "min": "0",
+          "max": "6.830120368E-7"
+        },
+        "checks_vs_A100": {
+          "4": "PASS",
+          "5": "PASS",
+          "6": "UNKNOWN",
+          "7": "UNKNOWN",
+          "8": "UNKNOWN"
+        },
+        "checks_vs_GSPEC16": {
+          "4": "PASS",
+          "5": "PASS",
+          "6": "UNKNOWN",
+          "7": "UNKNOWN",
+          "8": "UNKNOWN"
+        }
+      }
+    },
+    {
+      "epoch": 5,
+      "A100_logged_decimals": 6,
+      "GSPEC16_logged_decimals": 6,
+      "train_eval": {
+        "A100_logged": "0.988271",
+        "GSPEC16_logged": "0.988272",
+        "candidate_raw": "0.9882717291616612",
+        "absolute_error_A100": "UNKNOWN: reference rounded/missing",
+        "absolute_error_GSPEC16": "UNKNOWN: reference rounded/missing",
+        "A100_error_enclosing_interval": {
+          "min": "2.291616612E-7",
+          "max": "0.0000012291616612"
+        },
+        "GSPEC16_error_enclosing_interval": {
+          "min": "0",
+          "max": "7.708383388E-7"
+        },
+        "checks_vs_A100": {
+          "4": "PASS",
+          "5": "PASS",
+          "6": "UNKNOWN",
+          "7": "FAIL",
+          "8": "FAIL"
+        },
+        "checks_vs_GSPEC16": {
+          "4": "PASS",
+          "5": "PASS",
+          "6": "UNKNOWN",
+          "7": "UNKNOWN",
+          "8": "UNKNOWN"
+        }
+      },
+      "valid": {
+        "A100_logged": "0.993482",
+        "GSPEC16_logged": "0.993483",
+        "candidate_raw": "0.9934824617698447",
+        "absolute_error_A100": "UNKNOWN: reference rounded/missing",
+        "absolute_error_GSPEC16": "UNKNOWN: reference rounded/missing",
+        "A100_error_enclosing_interval": {
+          "min": "0",
+          "max": "9.617698447E-7"
+        },
+        "GSPEC16_error_enclosing_interval": {
+          "min": "3.82301553E-8",
+          "max": "0.0000010382301553"
+        },
+        "checks_vs_A100": {
+          "4": "PASS",
+          "5": "PASS",
+          "6": "UNKNOWN",
+          "7": "UNKNOWN",
+          "8": "UNKNOWN"
+        },
+        "checks_vs_GSPEC16": {
+          "4": "PASS",
+          "5": "PASS",
+          "6": "UNKNOWN",
+          "7": "FAIL",
+          "8": "FAIL"
+        }
+      }
+    },
+    {
+      "epoch": 6,
+      "A100_logged_decimals": 6,
+      "GSPEC16_logged_decimals": 6,
+      "train_eval": {
+        "A100_logged": "0.987037",
+        "GSPEC16_logged": "0.987037",
+        "candidate_raw": "0.9870374199881548",
+        "absolute_error_A100": "UNKNOWN: reference rounded/missing",
+        "absolute_error_GSPEC16": "UNKNOWN: reference rounded/missing",
+        "A100_error_enclosing_interval": {
+          "min": "0",
+          "max": "9.199881548E-7"
+        },
+        "GSPEC16_error_enclosing_interval": {
+          "min": "0",
+          "max": "9.199881548E-7"
+        },
+        "checks_vs_A100": {
+          "4": "PASS",
+          "5": "PASS",
+          "6": "UNKNOWN",
+          "7": "UNKNOWN",
+          "8": "UNKNOWN"
+        },
+        "checks_vs_GSPEC16": {
+          "4": "PASS",
+          "5": "PASS",
+          "6": "UNKNOWN",
+          "7": "UNKNOWN",
+          "8": "UNKNOWN"
+        }
+      },
+      "valid": {
+        "A100_logged": "0.993818",
+        "GSPEC16_logged": "0.993818",
+        "candidate_raw": "0.9938183536597557",
+        "absolute_error_A100": "UNKNOWN: reference rounded/missing",
+        "absolute_error_GSPEC16": "UNKNOWN: reference rounded/missing",
+        "A100_error_enclosing_interval": {
+          "min": "0",
+          "max": "8.536597557E-7"
+        },
+        "GSPEC16_error_enclosing_interval": {
+          "min": "0",
+          "max": "8.536597557E-7"
+        },
+        "checks_vs_A100": {
+          "4": "PASS",
+          "5": "PASS",
+          "6": "UNKNOWN",
+          "7": "UNKNOWN",
+          "8": "UNKNOWN"
+        },
+        "checks_vs_GSPEC16": {
+          "4": "PASS",
+          "5": "PASS",
+          "6": "UNKNOWN",
+          "7": "UNKNOWN",
+          "8": "UNKNOWN"
+        }
+      }
+    },
+    {
+      "epoch": 7,
+      "A100_logged_decimals": 6,
+      "GSPEC16_logged_decimals": 6,
+      "train_eval": {
+        "A100_logged": "0.986004",
+        "GSPEC16_logged": "0.986004",
+        "candidate_raw": "0.9860039949943166",
+        "absolute_error_A100": "UNKNOWN: reference rounded/missing",
+        "absolute_error_GSPEC16": "UNKNOWN: reference rounded/missing",
+        "A100_error_enclosing_interval": {
+          "min": "0",
+          "max": "5.050056834E-7"
+        },
+        "GSPEC16_error_enclosing_interval": {
+          "min": "0",
+          "max": "5.050056834E-7"
+        },
+        "checks_vs_A100": {
+          "4": "PASS",
+          "5": "PASS",
+          "6": "UNKNOWN",
+          "7": "UNKNOWN",
+          "8": "UNKNOWN"
+        },
+        "checks_vs_GSPEC16": {
+          "4": "PASS",
+          "5": "PASS",
+          "6": "UNKNOWN",
+          "7": "UNKNOWN",
+          "8": "UNKNOWN"
+        }
+      },
+      "valid": {
+        "A100_logged": "0.993871",
+        "GSPEC16_logged": "0.993870",
+        "candidate_raw": "0.9938704619957061",
+        "absolute_error_A100": "UNKNOWN: reference rounded/missing",
+        "absolute_error_GSPEC16": "UNKNOWN: reference rounded/missing",
+        "A100_error_enclosing_interval": {
+          "min": "3.80042939E-8",
+          "max": "0.0000010380042939"
+        },
+        "GSPEC16_error_enclosing_interval": {
+          "min": "0",
+          "max": "9.619957061E-7"
+        },
+        "checks_vs_A100": {
+          "4": "PASS",
+          "5": "PASS",
+          "6": "UNKNOWN",
+          "7": "FAIL",
+          "8": "FAIL"
+        },
+        "checks_vs_GSPEC16": {
+          "4": "PASS",
+          "5": "UNKNOWN",
+          "6": "UNKNOWN",
+          "7": "UNKNOWN",
+          "8": "UNKNOWN"
+        }
+      }
+    },
+    {
+      "epoch": 8,
+      "A100_logged_decimals": 6,
+      "GSPEC16_logged_decimals": 6,
+      "train_eval": {
+        "A100_logged": "0.985453",
+        "GSPEC16_logged": "0.985452",
+        "candidate_raw": "0.9854526819720307",
+        "absolute_error_A100": "UNKNOWN: reference rounded/missing",
+        "absolute_error_GSPEC16": "UNKNOWN: reference rounded/missing",
+        "A100_error_enclosing_interval": {
+          "min": "0",
+          "max": "8.180279693E-7"
+        },
+        "GSPEC16_error_enclosing_interval": {
+          "min": "1.819720307E-7",
+          "max": "0.0000011819720307"
+        },
+        "checks_vs_A100": {
+          "4": "PASS",
+          "5": "PASS",
+          "6": "UNKNOWN",
+          "7": "UNKNOWN",
+          "8": "UNKNOWN"
+        },
+        "checks_vs_GSPEC16": {
+          "4": "PASS",
+          "5": "PASS",
+          "6": "UNKNOWN",
+          "7": "FAIL",
+          "8": "FAIL"
+        }
+      },
+      "valid": {
+        "A100_logged": "0.994533",
+        "GSPEC16_logged": "0.994533",
+        "candidate_raw": "0.9945334557125008",
+        "absolute_error_A100": "UNKNOWN: reference rounded/missing",
+        "absolute_error_GSPEC16": "UNKNOWN: reference rounded/missing",
+        "A100_error_enclosing_interval": {
+          "min": "0",
+          "max": "9.557125008E-7"
+        },
+        "GSPEC16_error_enclosing_interval": {
+          "min": "0",
+          "max": "9.557125008E-7"
+        },
+        "checks_vs_A100": {
+          "4": "PASS",
+          "5": "PASS",
+          "6": "UNKNOWN",
+          "7": "UNKNOWN",
+          "8": "UNKNOWN"
+        },
+        "checks_vs_GSPEC16": {
+          "4": "PASS",
+          "5": "PASS",
+          "6": "UNKNOWN",
+          "7": "UNKNOWN",
+          "8": "UNKNOWN"
+        }
+      }
+    },
+    {
+      "epoch": 9,
+      "A100_logged_decimals": 6,
+      "GSPEC16_logged_decimals": 6,
+      "train_eval": {
+        "A100_logged": "0.984698",
+        "GSPEC16_logged": "0.984699",
+        "candidate_raw": "0.9846988369420263",
+        "absolute_error_A100": "UNKNOWN: reference rounded/missing",
+        "absolute_error_GSPEC16": "UNKNOWN: reference rounded/missing",
+        "A100_error_enclosing_interval": {
+          "min": "3.369420263E-7",
+          "max": "0.0000013369420263"
+        },
+        "GSPEC16_error_enclosing_interval": {
+          "min": "0",
+          "max": "6.630579737E-7"
+        },
+        "checks_vs_A100": {
+          "4": "PASS",
+          "5": "PASS",
+          "6": "UNKNOWN",
+          "7": "FAIL",
+          "8": "FAIL"
+        },
+        "checks_vs_GSPEC16": {
+          "4": "PASS",
+          "5": "PASS",
+          "6": "UNKNOWN",
+          "7": "UNKNOWN",
+          "8": "UNKNOWN"
+        }
+      },
+      "valid": {
+        "A100_logged": "0.994993",
+        "GSPEC16_logged": "0.994994",
+        "candidate_raw": "0.9949941919972343",
+        "absolute_error_A100": "UNKNOWN: reference rounded/missing",
+        "absolute_error_GSPEC16": "UNKNOWN: reference rounded/missing",
+        "A100_error_enclosing_interval": {
+          "min": "6.919972343E-7",
+          "max": "0.0000016919972343"
+        },
+        "GSPEC16_error_enclosing_interval": {
+          "min": "0",
+          "max": "6.919972343E-7"
+        },
+        "checks_vs_A100": {
+          "4": "PASS",
+          "5": "PASS",
+          "6": "FAIL",
+          "7": "FAIL",
+          "8": "FAIL"
+        },
+        "checks_vs_GSPEC16": {
+          "4": "PASS",
+          "5": "PASS",
+          "6": "UNKNOWN",
+          "7": "UNKNOWN",
+          "8": "UNKNOWN"
+        }
+      }
+    },
+    {
+      "epoch": 10,
+      "A100_logged_decimals": 6,
+      "GSPEC16_logged_decimals": 6,
+      "train_eval": {
+        "A100_logged": "0.983928",
+        "GSPEC16_logged": "0.983929",
+        "candidate_raw": "0.9839282773374616",
+        "absolute_error_A100": "UNKNOWN: reference rounded/missing",
+        "absolute_error_GSPEC16": "UNKNOWN: reference rounded/missing",
+        "A100_error_enclosing_interval": {
+          "min": "0",
+          "max": "7.773374616E-7"
+        },
+        "GSPEC16_error_enclosing_interval": {
+          "min": "2.226625384E-7",
+          "max": "0.0000012226625384"
+        },
+        "checks_vs_A100": {
+          "4": "PASS",
+          "5": "PASS",
+          "6": "UNKNOWN",
+          "7": "UNKNOWN",
+          "8": "UNKNOWN"
+        },
+        "checks_vs_GSPEC16": {
+          "4": "PASS",
+          "5": "PASS",
+          "6": "UNKNOWN",
+          "7": "FAIL",
+          "8": "FAIL"
+        }
+      },
+      "valid": {
+        "A100_logged": "0.994434",
+        "GSPEC16_logged": "0.994433",
+        "candidate_raw": "0.9944340506382788",
+        "absolute_error_A100": "UNKNOWN: reference rounded/missing",
+        "absolute_error_GSPEC16": "UNKNOWN: reference rounded/missing",
+        "A100_error_enclosing_interval": {
+          "min": "0",
+          "max": "5.506382788E-7"
+        },
+        "GSPEC16_error_enclosing_interval": {
+          "min": "5.506382788E-7",
+          "max": "0.0000015506382788"
+        },
+        "checks_vs_A100": {
+          "4": "PASS",
+          "5": "PASS",
+          "6": "UNKNOWN",
+          "7": "UNKNOWN",
+          "8": "UNKNOWN"
+        },
+        "checks_vs_GSPEC16": {
+          "4": "PASS",
+          "5": "PASS",
+          "6": "FAIL",
+          "7": "FAIL",
+          "8": "FAIL"
+        }
+      }
+    },
+    {
+      "epoch": 11,
+      "A100_logged_decimals": 6,
+      "GSPEC16_logged_decimals": 6,
+      "train_eval": {
+        "A100_logged": "0.983668",
+        "GSPEC16_logged": "0.983667",
+        "candidate_raw": "0.9836673003860148",
+        "absolute_error_A100": "UNKNOWN: reference rounded/missing",
+        "absolute_error_GSPEC16": "UNKNOWN: reference rounded/missing",
+        "A100_error_enclosing_interval": {
+          "min": "1.996139852E-7",
+          "max": "0.0000011996139852"
+        },
+        "GSPEC16_error_enclosing_interval": {
+          "min": "0",
+          "max": "8.003860148E-7"
+        },
+        "checks_vs_A100": {
+          "4": "PASS",
+          "5": "PASS",
+          "6": "UNKNOWN",
+          "7": "FAIL",
+          "8": "FAIL"
+        },
+        "checks_vs_GSPEC16": {
+          "4": "PASS",
+          "5": "PASS",
+          "6": "UNKNOWN",
+          "7": "UNKNOWN",
+          "8": "UNKNOWN"
+        }
+      },
+      "valid": {
+        "A100_logged": "0.995011",
+        "GSPEC16_logged": "0.995010",
+        "candidate_raw": "0.9950099930056223",
+        "absolute_error_A100": "UNKNOWN: reference rounded/missing",
+        "absolute_error_GSPEC16": "UNKNOWN: reference rounded/missing",
+        "A100_error_enclosing_interval": {
+          "min": "5.069943777E-7",
+          "max": "0.0000015069943777"
+        },
+        "GSPEC16_error_enclosing_interval": {
+          "min": "0",
+          "max": "5.069943777E-7"
+        },
+        "checks_vs_A100": {
+          "4": "PASS",
+          "5": "FAIL",
+          "6": "FAIL",
+          "7": "FAIL",
+          "8": "FAIL"
+        },
+        "checks_vs_GSPEC16": {
+          "4": "PASS",
+          "5": "UNKNOWN",
+          "6": "UNKNOWN",
+          "7": "UNKNOWN",
+          "8": "UNKNOWN"
+        }
+      }
+    },
+    {
+      "epoch": 12,
+      "A100_logged_decimals": 6,
+      "GSPEC16_logged_decimals": 6,
+      "train_eval": {
+        "A100_logged": "0.982569",
+        "GSPEC16_logged": "0.982568",
+        "candidate_raw": "0.9825686484813709",
+        "absolute_error_A100": "UNKNOWN: reference rounded/missing",
+        "absolute_error_GSPEC16": "UNKNOWN: reference rounded/missing",
+        "A100_error_enclosing_interval": {
+          "min": "0",
+          "max": "8.515186291E-7"
+        },
+        "GSPEC16_error_enclosing_interval": {
+          "min": "1.484813709E-7",
+          "max": "0.0000011484813709"
+        },
+        "checks_vs_A100": {
+          "4": "PASS",
+          "5": "PASS",
+          "6": "UNKNOWN",
+          "7": "UNKNOWN",
+          "8": "UNKNOWN"
+        },
+        "checks_vs_GSPEC16": {
+          "4": "PASS",
+          "5": "PASS",
+          "6": "UNKNOWN",
+          "7": "FAIL",
+          "8": "FAIL"
+        }
+      },
+      "valid": {
+        "A100_logged": "0.994236",
+        "GSPEC16_logged": "0.994237",
+        "candidate_raw": "0.9942369342765353",
+        "absolute_error_A100": "UNKNOWN: reference rounded/missing",
+        "absolute_error_GSPEC16": "UNKNOWN: reference rounded/missing",
+        "A100_error_enclosing_interval": {
+          "min": "4.342765353E-7",
+          "max": "0.0000014342765353"
+        },
+        "GSPEC16_error_enclosing_interval": {
+          "min": "0",
+          "max": "5.657234647E-7"
+        },
+        "checks_vs_A100": {
+          "4": "PASS",
+          "5": "PASS",
+          "6": "UNKNOWN",
+          "7": "FAIL",
+          "8": "FAIL"
+        },
+        "checks_vs_GSPEC16": {
+          "4": "PASS",
+          "5": "PASS",
+          "6": "UNKNOWN",
+          "7": "UNKNOWN",
+          "8": "UNKNOWN"
+        }
+      }
+    },
+    {
+      "epoch": 13,
+      "A100_logged_decimals": 6,
+      "GSPEC16_logged_decimals": 6,
+      "train_eval": {
+        "A100_logged": "0.982084",
+        "GSPEC16_logged": "0.982083",
+        "candidate_raw": "0.9820837118466281",
+        "absolute_error_A100": "UNKNOWN: reference rounded/missing",
+        "absolute_error_GSPEC16": "UNKNOWN: reference rounded/missing",
+        "A100_error_enclosing_interval": {
+          "min": "0",
+          "max": "7.881533719E-7"
+        },
+        "GSPEC16_error_enclosing_interval": {
+          "min": "2.118466281E-7",
+          "max": "0.0000012118466281"
+        },
+        "checks_vs_A100": {
+          "4": "PASS",
+          "5": "PASS",
+          "6": "UNKNOWN",
+          "7": "UNKNOWN",
+          "8": "UNKNOWN"
+        },
+        "checks_vs_GSPEC16": {
+          "4": "PASS",
+          "5": "PASS",
+          "6": "UNKNOWN",
+          "7": "FAIL",
+          "8": "FAIL"
+        }
+      },
+      "valid": {
+        "A100_logged": "0.995218",
+        "GSPEC16_logged": "0.995217",
+        "candidate_raw": "0.9952170400936664",
+        "absolute_error_A100": "UNKNOWN: reference rounded/missing",
+        "absolute_error_GSPEC16": "UNKNOWN: reference rounded/missing",
+        "A100_error_enclosing_interval": {
+          "min": "4.599063336E-7",
+          "max": "0.0000014599063336"
+        },
+        "GSPEC16_error_enclosing_interval": {
+          "min": "0",
+          "max": "5.400936664E-7"
+        },
+        "checks_vs_A100": {
+          "4": "PASS",
+          "5": "PASS",
+          "6": "UNKNOWN",
+          "7": "FAIL",
+          "8": "FAIL"
+        },
+        "checks_vs_GSPEC16": {
+          "4": "PASS",
+          "5": "PASS",
+          "6": "UNKNOWN",
+          "7": "UNKNOWN",
+          "8": "UNKNOWN"
+        }
+      }
+    },
+    {
+      "epoch": 14,
+      "A100_logged_decimals": 6,
+      "GSPEC16_logged_decimals": 6,
+      "train_eval": {
+        "A100_logged": "0.981039",
+        "GSPEC16_logged": "0.981039",
+        "candidate_raw": "0.9810394179214751",
+        "absolute_error_A100": "UNKNOWN: reference rounded/missing",
+        "absolute_error_GSPEC16": "UNKNOWN: reference rounded/missing",
+        "A100_error_enclosing_interval": {
+          "min": "0",
+          "max": "9.179214751E-7"
+        },
+        "GSPEC16_error_enclosing_interval": {
+          "min": "0",
+          "max": "9.179214751E-7"
+        },
+        "checks_vs_A100": {
+          "4": "PASS",
+          "5": "PASS",
+          "6": "UNKNOWN",
+          "7": "UNKNOWN",
+          "8": "UNKNOWN"
+        },
+        "checks_vs_GSPEC16": {
+          "4": "PASS",
+          "5": "PASS",
+          "6": "UNKNOWN",
+          "7": "UNKNOWN",
+          "8": "UNKNOWN"
+        }
+      },
+      "valid": {
+        "A100_logged": "0.994657",
+        "GSPEC16_logged": "0.994657",
+        "candidate_raw": "0.9946570114173248",
+        "absolute_error_A100": "UNKNOWN: reference rounded/missing",
+        "absolute_error_GSPEC16": "UNKNOWN: reference rounded/missing",
+        "A100_error_enclosing_interval": {
+          "min": "0",
+          "max": "5.114173248E-7"
+        },
+        "GSPEC16_error_enclosing_interval": {
+          "min": "0",
+          "max": "5.114173248E-7"
+        },
+        "checks_vs_A100": {
+          "4": "PASS",
+          "5": "PASS",
+          "6": "UNKNOWN",
+          "7": "UNKNOWN",
+          "8": "UNKNOWN"
+        },
+        "checks_vs_GSPEC16": {
+          "4": "PASS",
+          "5": "PASS",
+          "6": "UNKNOWN",
+          "7": "UNKNOWN",
+          "8": "UNKNOWN"
+        }
+      }
+    }
+  ],
+  "rule": "Decimal ROUND_DOWN; sign/integer retained; rounded6dec MSE closed +/-0.0000005 enclosure; UNKNOWN not pass",
+  "business_min6_pass": false,
+  "no_formal_promotion": true
+}

@@ -1,0 +1,1 @@
+{"cpu": "PASS", "rna_words": 104600, "exact_sha": "PASS", "negative_checks": 4, "python_syntax": "PASS", "host_source": "PASS", "torch": "2.8.0", "pytest": "NOT RUN: unavailable locally", "npu": "NOT RUN", "target_compile": "NOT RUN"}

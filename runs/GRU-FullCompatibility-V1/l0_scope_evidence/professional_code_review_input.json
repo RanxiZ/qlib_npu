@@ -1,0 +1,18 @@
+{
+  "producer": "actual official Numerical Mismatch Symptom",
+  "source": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/GRU-FullCompatibility-V1/l0_scope_evidence/l0_scope_evidence.py",
+  "sha256": "9cda2a19983bba69a4d23b2cc487498c351fee0db4a758f642c5e7ee5f2e3f3e",
+  "review_section": "finite-valued sensitivity/boundary only,not accuracyclaim",
+  "review_points": [
+    "ExactL0changedfactor: Bcandidate.baseline vsAFullcompatL0baselinewithNativeActpatch;L1samecandidate",
+    "Onecommonrealbatch andinitialweight deepcopies,restoreidenticalfullRNG",
+    "Optimizerprehook raisesbeforeAdam,allparamsSHAunchanged/stateempty,outerunchanged",
+    "Tracebackward observation preservesctx.compute/soleleafweight;dX/dH and20steporiginal",
+    "FullCPUtensorcomparisons notsamplefourpointtrueLossA100misuse",
+    "No h.step globaltimingsync;existingclones/Trace/CPUreadback timingobserved",
+    "Preflight targetmustactualimport deps/cellmanifest/newRNAidentity/configread;onlyASTdone",
+    "No upload/device/compile/A100/qrun and old5e1aunchanged"
+  ],
+  "actual_installed_role_receipt": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/GRU-P02-I-20261202/project/precision_diagnosis/GRU-P01-M-20261202/attempts/P02-L-SecondBatch-Approved/numerical_role_receipt.json",
+  "next_resource_authorization": "pending exactfileSHA and1FIFO120s/0updates"
+}

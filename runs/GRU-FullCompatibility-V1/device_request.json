@@ -1,0 +1,33 @@
+{
+  "status": "completed",
+  "device": "HiDeVLab 950PR shared FIFO exclusive",
+  "runs": 1,
+  "hard_limit_seconds": 240,
+  "parameter_update_limit": 2,
+  "scope": [
+    "first real B800 T20 L1 input/recurrent paired operands",
+    "same operands FP32 vs RNA mature GEMM",
+    "second real batch independent check",
+    "existing two-step ten-parameter clip Adam RNG regression"
+  ],
+  "preconditions": [
+    "complete real_steps adapter wiring",
+    "static preflight",
+    "frozen source and batch identity",
+    "FIFO lease and secondary idle check"
+  ],
+  "no_cross_machine_tensor_transfer": true,
+  "a100_runs": 0,
+  "full_qrun_runs": 0,
+  "authorization": "User: 授权",
+  "device_runs_used": 1,
+  "blocker": null,
+  "source_upload_authorized": true,
+  "remote": "/workspace/gru_alignment/fullcompat_v1.UbKowD",
+  "ticket": 125,
+  "parameter_updates": 2,
+  "task_seconds": 25.383737358264625,
+  "queue_wait_seconds": 277.1402078801766,
+  "exit_code": 0,
+  "tainted": false
+}

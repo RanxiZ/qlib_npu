@@ -1,0 +1,142 @@
+-- System processer: x86_64
+-- CMAKE_ASC_COMPILER: /usr/local/Ascend/cann-9.1.0/bin/bisheng
+-- ASCEND_CANN_PACKAGE_LINUX_PATH: /usr/local/Ascend/cann-9.1.0/x86_64-linux
+-- CMAKE_ASC_LLD_LINKER: /usr/local/Ascend/cann-9.1.0/x86_64-linux/ccec_compiler/bin/ld.lld
+-- The CXX compiler identification is GNU 11.4.0
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Found Python3: /usr/local/python3.12.13/bin/python3.12 (found version "3.12.13") found components: Interpreter Development Development.Module Development.Embed 
+CMake Warning at /usr/local/python3.12.13/lib/python3.12/site-packages/torch/share/cmake/Torch/TorchConfig.cmake:22 (message):
+  static library kineto_LIBRARY-NOTFOUND not found.
+Call Stack (most recent call first):
+  /usr/local/python3.12.13/lib/python3.12/site-packages/torch/share/cmake/Torch/TorchConfig.cmake:125 (append_torchlib_if_found)
+  CMakeLists.txt:25 (find_package)
+
+
+-- Found Torch: /usr/local/python3.12.13/lib/python3.12/site-packages/torch/lib/libtorch.so  
+-- Configuring done
+-- Generating done
+-- Build files have been written to: /workspace/gru_alignment/fullcompat_queue_fix_20261201/build
+[ 50%] Building ASC object CMakeFiles/op_l1_dw_rna_reg.dir/l1_dw_rna_reg.asc.o
+In file included from /workspace/gru_alignment/fullcompat_queue_fix_20261201/l1_dw_rna_reg.asc:5:
+In file included from /usr/local/python3.12.13/lib/python3.12/site-packages/torch_npu/include/torch_npu/csrc/framework/OpCommand.h:6:
+In file included from /usr/local/python3.12.13/lib/python3.12/site-packages/torch_npu/include/torch_npu/csrc/framework/FormatHelper.h:8:
+In file included from /usr/local/python3.12.13/lib/python3.12/site-packages/torch_npu/include/torch_npu/csrc/core/NPUBridge.h:3:
+/usr/local/python3.12.13/lib/python3.12/site-packages/torch_npu/include/torch_npu/csrc/core/NPUTensorImpl.h:33:3: warning: explicitly defaulted move constructor is implicitly deleted [-Wdefaulted-function-deleted]
+  NPUTensorImpl(NPUTensorImpl&&) = default;
+  ^
+/usr/local/python3.12.13/lib/python3.12/site-packages/torch_npu/include/torch_npu/csrc/core/NPUTensorImpl.h:11:23: note: move constructor of 'NPUTensorImpl' is implicitly deleted because base class 'c10::TensorImpl' has a deleted move constructor
+class NPUTensorImpl : public c10::TensorImpl {
+                      ^
+/usr/local/python3.12.13/lib/python3.12/site-packages/torch/include/c10/core/TensorImpl.h:576:3: note: 'TensorImpl' has been explicitly marked deleted here
+  TensorImpl(TensorImpl&&) = delete;
+  ^
+In file included from /workspace/gru_alignment/fullcompat_queue_fix_20261201/l1_dw_rna_reg.asc:5:
+In file included from /usr/local/python3.12.13/lib/python3.12/site-packages/torch_npu/include/torch_npu/csrc/framework/OpCommand.h:6:
+In file included from /usr/local/python3.12.13/lib/python3.12/site-packages/torch_npu/include/torch_npu/csrc/framework/FormatHelper.h:8:
+In file included from /usr/local/python3.12.13/lib/python3.12/site-packages/torch_npu/include/torch_npu/csrc/core/NPUBridge.h:3:
+/usr/local/python3.12.13/lib/python3.12/site-packages/torch_npu/include/torch_npu/csrc/core/NPUTensorImpl.h:34:18: warning: explicitly defaulted move assignment operator is implicitly deleted [-Wdefaulted-function-deleted]
+  NPUTensorImpl& operator=(NPUTensorImpl&&) = default;
+                 ^
+/usr/local/python3.12.13/lib/python3.12/site-packages/torch_npu/include/torch_npu/csrc/core/NPUTensorImpl.h:11:23: note: move assignment operator of 'NPUTensorImpl' is implicitly deleted because base class 'c10::TensorImpl' has a deleted move assignment operator
+class NPUTensorImpl : public c10::TensorImpl {
+                      ^
+/usr/local/python3.12.13/lib/python3.12/site-packages/torch/include/c10/core/TensorImpl.h:577:15: note: 'operator=' has been explicitly marked deleted here
+  TensorImpl& operator=(TensorImpl&&) = delete;
+              ^
+2 warnings generated.
+In file included from /workspace/gru_alignment/fullcompat_queue_fix_20261201/l1_dw_rna_reg.asc:5:
+In file included from /usr/local/python3.12.13/lib/python3.12/site-packages/torch_npu/include/torch_npu/csrc/framework/OpCommand.h:6:
+In file included from /usr/local/python3.12.13/lib/python3.12/site-packages/torch_npu/include/torch_npu/csrc/framework/FormatHelper.h:8:
+In file included from /usr/local/python3.12.13/lib/python3.12/site-packages/torch_npu/include/torch_npu/csrc/core/NPUBridge.h:3:
+/usr/local/python3.12.13/lib/python3.12/site-packages/torch_npu/include/torch_npu/csrc/core/NPUTensorImpl.h:33:3: warning: explicitly defaulted move constructor is implicitly deleted [-Wdefaulted-function-deleted]
+  NPUTensorImpl(NPUTensorImpl&&) = default;
+  ^
+/usr/local/python3.12.13/lib/python3.12/site-packages/torch_npu/include/torch_npu/csrc/core/NPUTensorImpl.h:11:23: note: move constructor of 'NPUTensorImpl' is implicitly deleted because base class 'c10::TensorImpl' has a deleted move constructor
+class NPUTensorImpl : public c10::TensorImpl {
+                      ^
+/usr/local/python3.12.13/lib/python3.12/site-packages/torch/include/c10/core/TensorImpl.h:576:3: note: 'TensorImpl' has been explicitly marked deleted here
+  TensorImpl(TensorImpl&&) = delete;
+  ^
+In file included from /workspace/gru_alignment/fullcompat_queue_fix_20261201/l1_dw_rna_reg.asc:5:
+In file included from /usr/local/python3.12.13/lib/python3.12/site-packages/torch_npu/include/torch_npu/csrc/framework/OpCommand.h:6:
+In file included from /usr/local/python3.12.13/lib/python3.12/site-packages/torch_npu/include/torch_npu/csrc/framework/FormatHelper.h:8:
+In file included from /usr/local/python3.12.13/lib/python3.12/site-packages/torch_npu/include/torch_npu/csrc/core/NPUBridge.h:3:
+/usr/local/python3.12.13/lib/python3.12/site-packages/torch_npu/include/torch_npu/csrc/core/NPUTensorImpl.h:34:18: warning: explicitly defaulted move assignment operator is implicitly deleted [-Wdefaulted-function-deleted]
+  NPUTensorImpl& operator=(NPUTensorImpl&&) = default;
+                 ^
+/usr/local/python3.12.13/lib/python3.12/site-packages/torch_npu/include/torch_npu/csrc/core/NPUTensorImpl.h:11:23: note: move assignment operator of 'NPUTensorImpl' is implicitly deleted because base class 'c10::TensorImpl' has a deleted move assignment operator
+class NPUTensorImpl : public c10::TensorImpl {
+                      ^
+/usr/local/python3.12.13/lib/python3.12/site-packages/torch/include/c10/core/TensorImpl.h:577:15: note: 'operator=' has been explicitly marked deleted here
+  TensorImpl& operator=(TensorImpl&&) = delete;
+              ^
+2 warnings generated.
+In file included from /workspace/gru_alignment/fullcompat_queue_fix_20261201/l1_dw_rna_reg.asc:5:
+In file included from /usr/local/python3.12.13/lib/python3.12/site-packages/torch_npu/include/torch_npu/csrc/framework/OpCommand.h:6:
+In file included from /usr/local/python3.12.13/lib/python3.12/site-packages/torch_npu/include/torch_npu/csrc/framework/FormatHelper.h:8:
+In file included from /usr/local/python3.12.13/lib/python3.12/site-packages/torch_npu/include/torch_npu/csrc/core/NPUBridge.h:3:
+/usr/local/python3.12.13/lib/python3.12/site-packages/torch_npu/include/torch_npu/csrc/core/NPUTensorImpl.h:33:3: warning: explicitly defaulted move constructor is implicitly deleted [-Wdefaulted-function-deleted]
+  NPUTensorImpl(NPUTensorImpl&&) = default;
+  ^
+/usr/local/python3.12.13/lib/python3.12/site-packages/torch_npu/include/torch_npu/csrc/core/NPUTensorImpl.h:11:23: note: move constructor of 'NPUTensorImpl' is implicitly deleted because base class 'c10::TensorImpl' has a deleted move constructor
+class NPUTensorImpl : public c10::TensorImpl {
+                      ^
+/usr/local/python3.12.13/lib/python3.12/site-packages/torch/include/c10/core/TensorImpl.h:576:3: note: 'TensorImpl' has been explicitly marked deleted here
+  TensorImpl(TensorImpl&&) = delete;
+  ^
+In file included from /workspace/gru_alignment/fullcompat_queue_fix_20261201/l1_dw_rna_reg.asc:5:
+In file included from /usr/local/python3.12.13/lib/python3.12/site-packages/torch_npu/include/torch_npu/csrc/framework/OpCommand.h:6:
+In file included from /usr/local/python3.12.13/lib/python3.12/site-packages/torch_npu/include/torch_npu/csrc/framework/FormatHelper.h:8:
+In file included from /usr/local/python3.12.13/lib/python3.12/site-packages/torch_npu/include/torch_npu/csrc/core/NPUBridge.h:3:
+/usr/local/python3.12.13/lib/python3.12/site-packages/torch_npu/include/torch_npu/csrc/core/NPUTensorImpl.h:34:18: warning: explicitly defaulted move assignment operator is implicitly deleted [-Wdefaulted-function-deleted]
+  NPUTensorImpl& operator=(NPUTensorImpl&&) = default;
+                 ^
+/usr/local/python3.12.13/lib/python3.12/site-packages/torch_npu/include/torch_npu/csrc/core/NPUTensorImpl.h:11:23: note: move assignment operator of 'NPUTensorImpl' is implicitly deleted because base class 'c10::TensorImpl' has a deleted move assignment operator
+class NPUTensorImpl : public c10::TensorImpl {
+                      ^
+/usr/local/python3.12.13/lib/python3.12/site-packages/torch/include/c10/core/TensorImpl.h:577:15: note: 'operator=' has been explicitly marked deleted here
+  TensorImpl& operator=(TensorImpl&&) = delete;
+              ^
+/workspace/gru_alignment/fullcompat_queue_fix_20261201/l1_dw_rna_reg.asc:93:47: warning: 'cce_global' attribute ignored when parsing type [-Wignored-attributes]
+        rna_kernel<<<cores,nullptr,stream>>>((GM_ADDR)s.data_ptr(),(GM_ADDR)g.data_ptr(),
+                                              ^~~~~~~
+/usr/local/Ascend/cann-9.1.0/asc/include/basic_api/core_mng/roc/../../../../impl/basic_api/utils/kernel_utils_macros.h:23:17: note: expanded from macro 'GM_ADDR'
+#define GM_ADDR __gm__ uint8_t*
+                ^~~~~~
+/usr/local/Ascend/cann-9.1.0/tools/bisheng_compiler/lib/clang/15.0.5/include/__clang_cce_defines.h:62:31: note: expanded from macro '__gm__'
+#define __gm__ __attribute__((cce_global))
+                              ^~~~~~~~~~
+/workspace/gru_alignment/fullcompat_queue_fix_20261201/l1_dw_rna_reg.asc:93:69: warning: 'cce_global' attribute ignored when parsing type [-Wignored-attributes]
+        rna_kernel<<<cores,nullptr,stream>>>((GM_ADDR)s.data_ptr(),(GM_ADDR)g.data_ptr(),
+                                                                    ^~~~~~~
+/usr/local/Ascend/cann-9.1.0/asc/include/basic_api/core_mng/roc/../../../../impl/basic_api/utils/kernel_utils_macros.h:23:17: note: expanded from macro 'GM_ADDR'
+#define GM_ADDR __gm__ uint8_t*
+                ^~~~~~
+/usr/local/Ascend/cann-9.1.0/tools/bisheng_compiler/lib/clang/15.0.5/include/__clang_cce_defines.h:62:31: note: expanded from macro '__gm__'
+#define __gm__ __attribute__((cce_global))
+                              ^~~~~~~~~~
+/workspace/gru_alignment/fullcompat_queue_fix_20261201/l1_dw_rna_reg.asc:94:46: warning: 'cce_global' attribute ignored when parsing type [-Wignored-attributes]
+                                            (GM_ADDR)os.data_ptr(),(GM_ADDR)og.data_ptr(),cores);
+                                             ^~~~~~~
+/usr/local/Ascend/cann-9.1.0/asc/include/basic_api/core_mng/roc/../../../../impl/basic_api/utils/kernel_utils_macros.h:23:17: note: expanded from macro 'GM_ADDR'
+#define GM_ADDR __gm__ uint8_t*
+                ^~~~~~
+/usr/local/Ascend/cann-9.1.0/tools/bisheng_compiler/lib/clang/15.0.5/include/__clang_cce_defines.h:62:31: note: expanded from macro '__gm__'
+#define __gm__ __attribute__((cce_global))
+                              ^~~~~~~~~~
+/workspace/gru_alignment/fullcompat_queue_fix_20261201/l1_dw_rna_reg.asc:94:69: warning: 'cce_global' attribute ignored when parsing type [-Wignored-attributes]
+                                            (GM_ADDR)os.data_ptr(),(GM_ADDR)og.data_ptr(),cores);
+                                                                    ^~~~~~~
+/usr/local/Ascend/cann-9.1.0/asc/include/basic_api/core_mng/roc/../../../../impl/basic_api/utils/kernel_utils_macros.h:23:17: note: expanded from macro 'GM_ADDR'
+#define GM_ADDR __gm__ uint8_t*
+                ^~~~~~
+/usr/local/Ascend/cann-9.1.0/tools/bisheng_compiler/lib/clang/15.0.5/include/__clang_cce_defines.h:62:31: note: expanded from macro '__gm__'
+#define __gm__ __attribute__((cce_global))
+                              ^~~~~~~~~~
+6 warnings generated.
+[100%] Linking ASC shared library libop_l1_dw_rna_reg.so
+[100%] Built target op_l1_dw_rna_reg

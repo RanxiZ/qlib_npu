@@ -1,0 +1,7 @@
+Warning: Permanently added '[113.47.8.48]:2222' (ED25519) to the list of known hosts.
+Warning: Permanently added '179.67.57.132' (ED25519) to the list of known hosts.
+UPLOADED_APPROVED_SHA 5e1af9619f74216b47f47edc38668a119a8b18ae427fb9ffc12b89d23ed21f33
+ModuleNotFoundError. CatBoostModel are skipped. (optional: maybe installing CatBoostModel can fix it.)
+RESULT preflight {"dependencies": true, "frozen_identities": true, "npu_initialized": false}
+P02_L_RESULT preflight {"actual_imports": {"effective_vjp": "/workspace/gru_alignment/fullcompat_effective_20261201_v1/effective_vjp.py", "model_evidence_only": "/workspace/gru_alignment/fullcompat_queue_fix_20261201/model_evidence_only.py", "real_sequence": "/workspace/gru_alignment/fullcompat_effective_20261201_v1/real_sequence.py", "real_steps": "/workspace/gru_alignment/fullcompat_effective_20261201_v1/real_steps.py"}, "cpu_import": true, "npu_initialized": false, "target_runtime_precheck": true}
+SECOND_BATCH_CPU_PREFLIGHT_PASS

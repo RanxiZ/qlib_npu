@@ -1,0 +1,100 @@
+{
+  "task": "/root/p02_official_diagnosis/official_reviewer",
+  "phase": "independent prestart, not final",
+  "technical_entry_gate": "PASS",
+  "launch_gate": "STOP_UNTIL_DEPLOYMENT_CPU_READY_AND_SCOPE_HANDOFF",
+  "immutable_sha256": "5e1af9619f74216b47f47edc38668a119a8b18ae427fb9ffc12b89d23ed21f33",
+  "scope_at_review": "pending mandatory handoff",
+  "target_cpu_preflight_at_review": "pending/not executed by reviewer",
+  "online_docs_checked": [
+    {
+      "url": "https://raw.githubusercontent.com/hicann/cannbot/master/plugins-community/model-train-precision-diagnose/quickstart.md",
+      "status": 200,
+      "sha256": "9050df95b8b4bc63377f021b4b31a6dd6f4fa91a58447912799e37f772dd9971",
+      "local_frozen_equal": true
+    },
+    {
+      "url": "https://raw.githubusercontent.com/hicann/cannbot/master/plugins-community/model-train-precision-diagnose/workflows/precision-diagnose-workflow.md",
+      "status": 200,
+      "sha256": "84643d57378c9cfff7535803c530780dd1b7008ee077d4f60f0ec11c5039e676",
+      "local_frozen_equal": true
+    },
+    {
+      "url": "https://raw.githubusercontent.com/hicann/cannbot/master/plugins-community/model-train-precision-diagnose/workflows/references/intake-routing.md",
+      "status": 200,
+      "sha256": "ac065568c75ac1a70ee18a613778dcf191b66acf613fe87b86969aae6ae388e9",
+      "local_frozen_equal": true
+    },
+    {
+      "url": "https://raw.githubusercontent.com/hicann/cannbot/master/plugins-community/model-train-precision-diagnose/workflows/references/reviewer-contract.md",
+      "status": 200,
+      "sha256": "d303d25e96a7042d8e495c625e34762cf88381357a49b6ce247a9a99733b9f33",
+      "local_frozen_equal": true
+    },
+    {
+      "url": "https://raw.githubusercontent.com/hicann/cannbot/master/plugins-community/model-train-precision-diagnose/AGENTS.md",
+      "status": 200,
+      "sha256": "10768b35190ded546a8a5b660ab45f7c0bd2fc5b2daa5c2330a9e5cef894398d",
+      "local_frozen_equal": true
+    },
+    {
+      "url": "https://raw.githubusercontent.com/hicann/cannbot/master/plugins-community/model-train-precision-diagnose/workflows/references/preflight-checklist.md",
+      "status": 200,
+      "sha256": "305d79e98c17589422b6c406b4617dc310a04552fef02a2f42f65825f207211d",
+      "local_frozen_equal": true
+    },
+    {
+      "url": "https://raw.githubusercontent.com/hicann/cannbot/master/plugins-community/model-train-precision-diagnose/workflows/references/scope-reduction.md",
+      "status": 200,
+      "sha256": "b7e14675b34a020cbd8d29fe8862416831907c185c288f87122199617f9922cf",
+      "local_frozen_equal": true
+    },
+    {
+      "url": "https://raw.githubusercontent.com/hicann/cannbot/master/plugins-community/model-train-precision-diagnose/workflows/references/record-templates.md",
+      "status": 200,
+      "sha256": "ea1386832e3db1d996788a4681875bff7a613b73e498a51e872df77de910daf9",
+      "local_frozen_equal": true
+    },
+    {
+      "url": "https://raw.githubusercontent.com/hicann/cannbot/master/plugins-community/model-train-precision-diagnose/workflows/references/subagent-prompt-templates.md",
+      "status": 200,
+      "sha256": "7cef77ca8573c56af318e29f0453ce3143051bfad74ebbc968c7e107401c20a4",
+      "local_frozen_equal": true
+    },
+    {
+      "url": "https://raw.githubusercontent.com/hicann/cannbot/master/plugins-community/model-train-precision-diagnose/workflows/references/tool-semantics-and-version-probe.md",
+      "status": 200,
+      "sha256": "15e9c4559485b7438d98fbf623f51df0cbe238baadf333ed96e78cc7bb4449d3",
+      "local_frozen_equal": true
+    },
+    {
+      "url": "https://raw.githubusercontent.com/hicann/cannbot/master/plugins-community/model-train-precision-diagnose/workflows/references/evidence-and-risk-policy.md",
+      "status": 200,
+      "sha256": "888ebca6bbd35b0f937db96e94e53eb37c5f1d3390066f0826dab6998607f301",
+      "local_frozen_equal": true
+    },
+    {
+      "url": "https://raw.githubusercontent.com/hicann/cannbot/master/plugins-community/model-train-precision-diagnose/workflows/references/dump-integrity-and-compare-gate.md",
+      "status": 200,
+      "sha256": "ab7969a6bb68b7e60fa58766c31c1849a9b801aac23febe845bcfad6e9067df1",
+      "local_frozen_equal": true
+    },
+    {
+      "url": "https://raw.githubusercontent.com/hicann/cannbot/master/plugins-community/model-train-precision-diagnose/workflows/references/cluster-execution-and-artifact-plane.md",
+      "status": 200,
+      "sha256": "e247c88cf4de823b3db39403ea2669b7d40078ed7bb0b0932fc401ea387891a4",
+      "local_frozen_equal": true
+    }
+  ],
+  "installed_plugin_version": "1.0.0 frozen",
+  "bridge": "actual unchanged official Reviewer role via genericCodex",
+  "source_changes": 0,
+  "new_device_runs": 0,
+  "remote_calls": 0,
+  "new_numeric_tests": 0,
+  "ast_only": true,
+  "post_adam_check": true,
+  "failure_preserves_both_route_output": true,
+  "raw_magnitude_cpu_double": true,
+  "unobserved_schedule_proven": false
+}

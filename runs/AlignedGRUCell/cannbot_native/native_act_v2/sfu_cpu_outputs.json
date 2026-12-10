@@ -1,0 +1,127 @@
+[
+  {
+    "coordinate": 0,
+    "input_bits": -1087328490,
+    "output_bits": -1088873326
+  },
+  {
+    "coordinate": 3303,
+    "input_bits": -1082006608,
+    "output_bits": -1086027376
+  },
+  {
+    "coordinate": 9909,
+    "input_bits": -1095302539,
+    "output_bits": -1095788507
+  },
+  {
+    "coordinate": 13212,
+    "input_bits": -1120066078,
+    "output_bits": -1120074882
+  },
+  {
+    "coordinate": 16515,
+    "input_bits": 1064032293,
+    "output_bits": 1060764583
+  },
+  {
+    "coordinate": 19818,
+    "input_bits": 1064711621,
+    "output_bits": 1061076032
+  },
+  {
+    "coordinate": 23122,
+    "input_bits": -1091753861,
+    "output_bits": -1092777646
+  },
+  {
+    "coordinate": 26425,
+    "input_bits": 1070114886,
+    "output_bits": 1063954815
+  },
+  {
+    "coordinate": 36334,
+    "input_bits": -1090644444,
+    "output_bits": -1091888970
+  },
+  {
+    "coordinate": 39637,
+    "input_bits": 1051852964,
+    "output_bits": 1051404627
+  },
+  {
+    "coordinate": 42941,
+    "input_bits": 1042865548,
+    "output_bits": 1042766309
+  },
+  {
+    "coordinate": 46244,
+    "input_bits": 1062096102,
+    "output_bits": 1059771446
+  },
+  {
+    "coordinate": 49547,
+    "input_bits": -1092201095,
+    "output_bits": -1093143236
+  },
+  {
+    "coordinate": 1651,
+    "input_bits": -1082943545,
+    "output_bits": -1086484504
+  },
+  {
+    "coordinate": 4954,
+    "input_bits": -1090459414,
+    "output_bits": -1091696545
+  },
+  {
+    "coordinate": 8257,
+    "input_bits": 1052748844,
+    "output_bits": 1052193162
+  },
+  {
+    "coordinate": 14864,
+    "input_bits": 1059375713,
+    "output_bits": 1058095769
+  },
+  {
+    "coordinate": 18167,
+    "input_bits": 1021788813,
+    "output_bits": 1021784788
+  },
+  {
+    "coordinate": 21470,
+    "input_bits": 1055709998,
+    "output_bits": 1054689914
+  },
+  {
+    "coordinate": 24773,
+    "input_bits": -1088989787,
+    "output_bits": -1090003600
+  },
+  {
+    "coordinate": 28076,
+    "input_bits": -1084889024,
+    "output_bits": -1087441122
+  },
+  {
+    "coordinate": 31380,
+    "input_bits": -1108056858,
+    "output_bits": -1108132454
+  },
+  {
+    "coordinate": 37986,
+    "input_bits": 1049202725,
+    "output_bits": 1048991878
+  },
+  {
+    "coordinate": 44592,
+    "input_bits": 1029602722,
+    "output_bits": 1029588398
+  },
+  {
+    "coordinate": 51199,
+    "input_bits": 1058515988,
+    "output_bits": 1057495932
+  }
+]

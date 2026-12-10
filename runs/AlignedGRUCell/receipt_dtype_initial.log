@@ -1,0 +1,16 @@
+ENV 2.10.0+cpu 2.10.0.post4 Ascend950PR_9579
+ModuleNotFoundError. CatBoostModel are skipped. (optional: maybe installing CatBoostModel can fix it.)
+ENV 2.10.0+cpu 2.10.0.post4 Ascend950PR_9579
+[W1130 11:23:24.209050300 ToKernelNpu.cpp:40] Warning: Device do not support double dtype now, dtype cast replace with float. (function operator())
+Traceback (most recent call last):
+  File "/workspace/gru_alignment/aligned_gru_Q2UJeE/probe.py", line 148, in <module>
+    main()
+  File "/workspace/gru_alignment/aligned_gru_Q2UJeE/probe.py", line 124, in main
+    inspect_pair("portable",v[:5],v[-1],points=True)
+  File "/workspace/gru_alignment/aligned_gru_Q2UJeE/probe.py", line 64, in inspect_pair
+    torch.testing.assert_close(candidate[i].double().cpu(),ref[i],rtol=5e-5,atol=3e-6)
+  File "/usr/local/python3.12.13/lib/python3.12/site-packages/torch/testing/_comparison.py", line 1600, in assert_close
+    raise error_metas[0].to_error(msg)
+AssertionError: The values for attribute 'dtype' do not match: torch.float32 != torch.float64.
+[ERROR] 2026-11-30-11:23:25 (PID:159315, Device:0, RankID:-1) ERR99999 UNKNOWN applicaiton exception
+EXIT_STATUS=1

@@ -1,0 +1,59 @@
+Warning: Permanently added '[113.47.8.48]:2222' (ED25519) to the list of known hosts.
+Warning: Permanently added '179.67.57.132' (ED25519) to the list of known hosts.
+465-    ACL_RT_CMO_TYPE_FLUSH,
+466-} aclrtCmoType;
+467-
+468-typedef enum aclrtLastErrLevel {
+469:    ACL_RT_THREAD_LEVEL = 0,
+470-} aclrtLastErrLevel;
+471-
+472-#define ACL_RT_BINARY_MAGIC_ELF_AICORE      0x43554245U
+473-#define ACL_RT_BINARY_MAGIC_ELF_VECTOR_CORE 0x41415246U
+474-#define ACL_RT_BINARY_MAGIC_ELF_CUBE_CORE   0x41494343U
+--
+1144- * @param level [IN] error level
+1145- *
+1146- * @retval Runtime error code
+1147- */
+1148:ACL_FUNC_VISIBILITY aclError aclrtGetLastError(aclrtLastErrLevel level);
+1149-
+1150-
+1151-/**
+1152- * @ingroup AscendCL
+1153- * @brief Set a callback function to handle exception information
+#pragma once
+
+#include <c10/core/Allocator.h>
+#include <c10/util/Registry.h>
+#include <c10/util/SmallVector.h>
+#include "torch_npu/csrc/logging/LogContext.h"
+#include "torch_npu/csrc/core/npu/NPUGraphsUtils.h"
+#include "torch_npu/csrc/core/npu/NPUMacros.h"
+#include "torch_npu/csrc/core/npu/NPUStream.h"
+#include "torch_npu/csrc/core/npu/register/OptionsManager.h"
+#include "torch_npu/csrc/distributed/HCCLUtils.hpp"
+
+#include <mutex>
+#include <atomic>
+
+inline std::shared_ptr<npu_logging::Logger>& GetLoggerMem()
+{
+    static std::shared_ptr<npu_logging::Logger> loggerMem = npu_logging::logging().getLogger("torch_npu.memory");
+    return loggerMem;
+}
+// macros for log memory
+#define TORCH_NPU_MEMORY_LOGD(format, ...)                                     \
+    do {                                                                       \
+        TORCH_NPU_LOGD(GetLoggerMem(), format, ##__VA_ARGS__);                 \
+        ASCEND_LOGD(format, ##__VA_ARGS__);                                    \
+    } while (0);
+
+#define TORCH_NPU_MEMORY_LOGI(format, ...)                                     \
+    do {                                                                       \
+        TORCH_NPU_LOGI(GetLoggerMem(), format, ##__VA_ARGS__);                 \
+        ASCEND_LOGI(format, ##__VA_ARGS__);                                    \
+    } while (0);
+
+#define TORCH_NPU_MEMORY_LOGW(format, ...)                                     \
+    do {                                                                       \
+129:    static void RunOpApiV2(const string &op_name, const PROC_FUNC &func, bool sync = false);

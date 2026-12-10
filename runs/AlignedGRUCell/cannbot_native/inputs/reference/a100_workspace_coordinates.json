@@ -1,0 +1,83 @@
+{
+  "800": {
+    "r": {
+      "samples": 7,
+      "mismatches": 1,
+      "max": 5.960464477539063e-08
+    },
+    "z": {
+      "samples": 6,
+      "mismatches": 0,
+      "max": 0.0
+    },
+    "n": {
+      "samples": 6,
+      "mismatches": 4,
+      "max": 1.4901161193847656e-07
+    },
+    "prev": {
+      "samples": 6,
+      "mismatches": 0,
+      "max": 0.0
+    },
+    "hn_plus_bias": {
+      "samples": 7,
+      "mismatches": 0,
+      "max": 0.0
+    }
+  },
+  "16000": {
+    "r": {
+      "samples": 7,
+      "mismatches": 1,
+      "max": 1.4901161193847656e-08
+    },
+    "z": {
+      "samples": 6,
+      "mismatches": 1,
+      "max": 1.4901161193847656e-08
+    },
+    "n": {
+      "samples": 6,
+      "mismatches": 4,
+      "max": 5.960464477539063e-08
+    },
+    "prev": {
+      "samples": 6,
+      "mismatches": 0,
+      "max": 0.0
+    },
+    "hn_plus_bias": {
+      "samples": 7,
+      "mismatches": 0,
+      "max": 0.0
+    }
+  },
+  "5207": {
+    "r": {
+      "samples": 7,
+      "mismatches": 2,
+      "max": 5.960464477539063e-08
+    },
+    "z": {
+      "samples": 6,
+      "mismatches": 0,
+      "max": 0.0
+    },
+    "n": {
+      "samples": 6,
+      "mismatches": 5,
+      "max": 8.940696716308594e-08
+    },
+    "prev": {
+      "samples": 6,
+      "mismatches": 0,
+      "max": 0.0
+    },
+    "hn_plus_bias": {
+      "samples": 7,
+      "mismatches": 0,
+      "max": 0.0
+    }
+  }
+}

@@ -1,0 +1,101 @@
+[
+  {
+    "repo": "microsoft/qlib",
+    "path": "qlib/contrib/model/pytorch_gru_ts.py",
+    "url": "https://raw.githubusercontent.com/microsoft/qlib/main/qlib/contrib/model/pytorch_gru_ts.py",
+    "local": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/SourceFirst-20261202/official/qlib/qlib/contrib/model/pytorch_gru_ts.py",
+    "sha256": "d92bdbaceb46d8e7311b3a50abd122ee931b84f8a9f457ffd99afbacd6d57d2c",
+    "ref": "main",
+    "resolved_commit": null
+  },
+  {
+    "repo": "microsoft/qlib",
+    "path": "qlib/cli/run.py",
+    "url": "https://raw.githubusercontent.com/microsoft/qlib/main/qlib/cli/run.py",
+    "local": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/SourceFirst-20261202/official/qlib/qlib/cli/run.py",
+    "sha256": "101e1c11b518b943b8d7cab1b7bf6d5fb7d62e060581ce76601204a9b5d8a569",
+    "ref": "main",
+    "resolved_commit": null
+  },
+  {
+    "repo": "pytorch/pytorch",
+    "path": "torch/nn/modules/rnn.py",
+    "url": "https://raw.githubusercontent.com/pytorch/pytorch/v2.10.0/torch/nn/modules/rnn.py",
+    "local": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/SourceFirst-20261202/official/pytorch_release/torch/nn/modules/rnn.py",
+    "sha256": "548a86b2ad4138162a5db13bb2a66dc7297595a4fb4b245e057145fcd3f16a35",
+    "ref": "v2.10.0",
+    "resolved_commit": null
+  },
+  {
+    "repo": "pytorch/pytorch",
+    "path": "aten/src/ATen/native/RNN.cpp",
+    "url": "https://raw.githubusercontent.com/pytorch/pytorch/v2.10.0/aten/src/ATen/native/RNN.cpp",
+    "local": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/SourceFirst-20261202/official/pytorch_release/aten/src/ATen/native/RNN.cpp",
+    "sha256": "52c89ddb9ebc5410a8e9805e6e5c2ecce2aaf6a0f0820246b150b2a61bac5d71",
+    "ref": "v2.10.0",
+    "resolved_commit": null
+  },
+  {
+    "repo": "pytorch/pytorch",
+    "path": "aten/src/ATen/native/cuda/RNN.cu",
+    "url": "https://raw.githubusercontent.com/pytorch/pytorch/v2.10.0/aten/src/ATen/native/cuda/RNN.cu",
+    "local": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/SourceFirst-20261202/official/pytorch_release/aten/src/ATen/native/cuda/RNN.cu",
+    "sha256": "419ab674ee599d2d06911e917573795521eabfcc96585aaed5adc03e7dcc312f",
+    "ref": "v2.10.0",
+    "resolved_commit": null
+  },
+  {
+    "repo": "pytorch/pytorch",
+    "path": "aten/src/ATen/native/cudnn/RNN.cpp",
+    "url": "https://raw.githubusercontent.com/pytorch/pytorch/v2.10.0/aten/src/ATen/native/cudnn/RNN.cpp",
+    "local": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/SourceFirst-20261202/official/pytorch_release/aten/src/ATen/native/cudnn/RNN.cpp",
+    "sha256": "1c2e193c9ae449ed69d4837406ff6eb497ff528ef322ba436cb7bee333e42404",
+    "ref": "v2.10.0",
+    "resolved_commit": null
+  },
+  {
+    "repo": "pytorch/pytorch",
+    "path": "tools/autograd/derivatives.yaml",
+    "url": "https://raw.githubusercontent.com/pytorch/pytorch/v2.10.0/tools/autograd/derivatives.yaml",
+    "local": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/SourceFirst-20261202/official/pytorch_release/tools/autograd/derivatives.yaml",
+    "sha256": "a1da16a212d85af1d0474f727040fdb190d32f6296bfd7029338f27cc7f9b28e",
+    "ref": "v2.10.0",
+    "resolved_commit": null
+  },
+  {
+    "repo": "pytorch/pytorch",
+    "path": "torch/optim/adam.py",
+    "url": "https://raw.githubusercontent.com/pytorch/pytorch/v2.10.0/torch/optim/adam.py",
+    "local": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/SourceFirst-20261202/official/pytorch_release/torch/optim/adam.py",
+    "sha256": "691246e104a54c3ff985922a4f551aea088c06c3358a18861e59c34a920d21e1",
+    "ref": "v2.10.0",
+    "resolved_commit": null
+  },
+  {
+    "repo": "Ascend/pytorch",
+    "path": "torch_npu/csrc/framework/OpCommand.cpp",
+    "url": "https://raw.githubusercontent.com/Ascend/pytorch/v2.10.0/torch_npu/csrc/framework/OpCommand.cpp",
+    "local": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/SourceFirst-20261202/official/torch_npu_release/torch_npu/csrc/framework/OpCommand.cpp",
+    "sha256": "570b1dbe19ce6a039cf768ddc1f89bf4e24f4d2ced8a19ab098acbe015272255",
+    "ref": "v2.10.0",
+    "resolved_commit": null
+  },
+  {
+    "repo": "Ascend/pytorch",
+    "path": "torch_npu/csrc/framework/OpParamMaker.cpp",
+    "url": "https://raw.githubusercontent.com/Ascend/pytorch/v2.10.0/torch_npu/csrc/framework/OpParamMaker.cpp",
+    "local": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/SourceFirst-20261202/official/torch_npu_release/torch_npu/csrc/framework/OpParamMaker.cpp",
+    "sha256": "d3122a47aad53b9411e777b21261e42accf71a2074e9c692602462b24b956e08",
+    "ref": "v2.10.0",
+    "resolved_commit": null
+  },
+  {
+    "repo": "Ascend/pytorch",
+    "path": "torch_npu/csrc/core/npu/NPUStream.cpp",
+    "url": "https://raw.githubusercontent.com/Ascend/pytorch/v2.10.0/torch_npu/csrc/core/npu/NPUStream.cpp",
+    "local": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/SourceFirst-20261202/official/torch_npu_release/torch_npu/csrc/core/npu/NPUStream.cpp",
+    "sha256": "d7dfc2514608c4d962daad143aa1692d8a7b55ffe2cbad5427a1078951484988",
+    "ref": "v2.10.0",
+    "resolved_commit": null
+  }
+]

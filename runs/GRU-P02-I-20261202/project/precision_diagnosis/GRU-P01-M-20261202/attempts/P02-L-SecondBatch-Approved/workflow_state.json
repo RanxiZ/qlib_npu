@@ -1,0 +1,12 @@
+{
+  "state": "REVIEWED",
+  "mode": "direct completed one task then offline",
+  "ticket": 147,
+  "actual_device_seconds": 25.44734516646713,
+  "updates": 2,
+  "remaining_device_authority": 0,
+  "running": null,
+  "main_case": "FIFO144 full14 degraded remains OPEN",
+  "conclusion": "FIFO147 scoped matureRNA gap closed; full14 regression root OPEN; exact NativeAct ordinary-stream API chain closed; new L0 sensitivity entry static-review PASS pending user authorization",
+  "next_entry_sha256": "9cda2a19983bba69a4d23b2cc487498c351fee0db4a758f642c5e7ee5f2e3f3e"
+}

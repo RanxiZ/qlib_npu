@@ -1,0 +1,27 @@
+REMOTE=/workspace/gru_alignment/cube_split_flexqu
+/workspace/gru_publish_20261124/qlib/data/dataset/processor.py:192: SettingWithCopyWarning: 
+A value is trying to be set on a copy of a slice from a DataFrame.
+Try using .loc[row_indexer,col_indexer] = value instead
+
+See the caveats in the documentation: https://pandas.pydata.org/pandas-docs/stable/user_guide/indexing.html#returning-a-view-versus-a-copy
+  df[self.fields_group] = df[self.fields_group].fillna(self.fill_value)
+[59241:MainThread](2026-11-30 07:56:26,626) INFO - qlib.timer - [log.py:127] - Time cost: 0.067s | Fillna Done
+[59241:MainThread](2026-11-30 07:56:26,673) INFO - qlib.timer - [log.py:127] - Time cost: 0.015s | DropnaLabel Done
+/workspace/gru_publish_20261124/qlib/data/dataset/processor.py:358: SettingWithCopyWarning: 
+A value is trying to be set on a copy of a slice from a DataFrame.
+Try using .loc[row_indexer,col_indexer] = value instead
+
+See the caveats in the documentation: https://pandas.pydata.org/pandas-docs/stable/user_guide/indexing.html#returning-a-view-versus-a-copy
+  df[cols] = t
+[59241:MainThread](2026-11-30 07:56:26,813) INFO - qlib.timer - [log.py:127] - Time cost: 0.139s | CSRankNorm Done
+[59241:MainThread](2026-11-30 07:56:26,813) INFO - qlib.timer - [log.py:127] - Time cost: 0.681s | fit & process data Done
+[59241:MainThread](2026-11-30 07:56:26,813) INFO - qlib.timer - [log.py:127] - Time cost: 10.541s | Init data Done
+Warning: since the loaded file is not a zipfile, only "torch.device" and "str" type parameters are currently supported for parameter types of map_location. If parameter types of map_location is "Callable[[torch.Tensor, str], torch.Tensor]" or "Dict[str, str]", which is only support for zipfile, all tensors are currently loaded onto the CPU, which may introduce problems.
+[59241:MainThread](2026-11-30 07:56:29,315) ERROR - qlib.workflow - [utils.py:41] - An exception has been raised[AssertionError: ].
+  File "/workspace/gru_alignment/cube_split_flexqu/split_projection.py", line 206, in <module>
+    main()
+  File "/workspace/gru_alignment/cube_split_flexqu/split_projection.py", line 109, in main
+    assert label.index.equals(a.index)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 
+EXIT_STATUS=1

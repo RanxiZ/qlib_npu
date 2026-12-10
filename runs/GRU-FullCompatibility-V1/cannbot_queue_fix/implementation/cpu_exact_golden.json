@@ -1,0 +1,21 @@
+{
+  "scope": "dyadic probe only, exact FP32 entries; independent of NPU reference",
+  "shape": [
+    192,
+    64
+  ],
+  "input": {
+    "nonzero_flat": {
+      "0": 2.0,
+      "64": 1.0
+    },
+    "sha256": "d9e5af8769a374e0e6e80ed70b327a8d2d5c29fb988bd02a05e2c479a6df3433"
+  },
+  "recurrent": {
+    "nonzero_flat": {
+      "0": -4.0,
+      "64": -2.0
+    },
+    "sha256": "a83ce4050b7c64064646f80b1c5fb6975df3bd25a7336f7d640ef78fe279520a"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "task": "/root/p02_official_diagnosis/approved_secondbatch_symptom",
+  "actual_workflow": "installed official Numerical role + Skill; verified genericCodex role bridge",
+  "source_sha256": "9cda2a19983bba69a4d23b2cc487498c351fee0db4a758f642c5e7ee5f2e3f3e",
+  "actualsubmission": "SSH existing alias\u2192originalsharedFIFOguard120s\u2192approvedimmutableentry",
+  "ticket": 163,
+  "submissions": 1,
+  "queue_seconds": 93.8804637324065,
+  "seconds": 23.525336407124996,
+  "exit": 0,
+  "tainted": false,
+  "timed_out": false,
+  "updates": 0,
+  "arms": 2,
+  "rawreceipt_sha256": "cbfcc4f89bd7f398f6066ce048e29b25bd670dcc041ebd5f038ac75cc5058166",
+  "actual_kernel_changes": false,
+  "newbuilds": 0,
+  "newA100": 0,
+  "newqrun": 0,
+  "stage": "postdeviceScope consumed; professionaldiagnostic complete; newexacttestsource preparedforindependentReviewer",
+  "golden_map_actual_files": [
+    "P2-06/a100_summary.json",
+    "layered_vjp/a100_layered_vjp_result.json",
+    "controlled_sequence/a100_points.json",
+    "FIFO143native_sample.sequence andcurrentAfullSHA"
+  ]
+}

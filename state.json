@@ -1,0 +1,770 @@
+{
+  "phase": 2,
+  "status": "GSPEC-16 正式冻结，第一阶段 8/8。NativeAct-V2 固定权重交叉已关闭当前生产应用。",
+  "current": "Phase2-GSPEC16-frozen",
+  "base_commit": "e05922d09c25376bd9ba56450f8c7b57f641eb88",
+  "local_candidate_branch": "gru-phase2-train",
+  "source": "source",
+  "frozen_files_verified": 116,
+  "complete_training_candidates_used": 3,
+  "new_training_runs": 3,
+  "a100_action_pending": false,
+  "npu_identity": "runs/P2-01/npu_identity.log",
+  "npu_audit": "15 epochs complete; 14/14 original recorder values reproduced",
+  "npu_audit_location": "/workspace/gru_alignment/p2_order_retry_N5hi2R 50213",
+  "next": "短纠正入口于源码校验处退出，未新增 A100 设备执行。使用不依赖旧目录的冻结载荷入口完成单次纠正。",
+  "audit_runs_submitted": {
+    "NPU": 1,
+    "A100": 1
+  },
+  "promotion": "Only NPU complete qrun vs fixed native A100; last full slot reserved",
+  "a100_identity": "verified from user return",
+  "a100_audit_location": "/tmp/gru_p2_order_nb7q69",
+  "a100_audit": "recovered original checkpoint, 14/14 C metrics exact",
+  "npu_summary": "runs/P2-02/npu_summary.txt",
+  "selection": "best epoch 4 both; raw score gaps recorded, no independent bound",
+  "audit_comparison": "runs/P2-02/comparison.json",
+  "worker_audit": "44/45 observed phase initializations equal; final validation worker files overwritten after fit; 45/45 actual sampler, batch and consumed digests equal",
+  "adam": "not promoted; matched shared bias error summaries, two exact one-step local snapshot reproductions per device",
+  "npu_vjp": "complete; runs/P2-06/npu.log",
+  "vjp": "three initial-state batches x/y/w/g match; head-weight absolute error largest on both",
+  "npu_head": "six observed records; runs/P2-06-head/npu.log",
+  "a100_head_location": "/tmp/gru_p2_head_QwotWg",
+  "head_comparison": "6/6 hidden dominates on A100; 6/6 reduction dominates on NPU at respective worst coordinate. Initial GPU0 maxima reproduced.",
+  "npu_screen": {
+    "dir": "/workspace/gru_alignment/p2_head_sum_lJn567",
+    "result": "six gradients complete; runs/P2-07/stats.jsonl"
+  },
+  "preflight": "runs/P2-08/preflight.log and trace.json; 16 closed-loop steps",
+  "candidate_entry_retry": "first attempt failed on a tensor index before first update; archived separately",
+  "candidate_timing": "invalid for performance: observed foreign PID 276407, pause/resume recorded; preserve raw wall time",
+  "technical_note": "First candidate entry errored before optimizer because rnn_forward returns a tensor. Fixed indexing only; retry archived separately.",
+  "candidate_result": "runs/P2-09/comparison.json",
+  "fixed_adam": "runs/P2-07/fixed_adam.jsonl",
+  "candidate_01_freeze": "candidate_01.sha256",
+  "decision": "无已证实匹配的历史训练权重；不重放，预检内部投影训练、验证及推理统一许可",
+  "remaining_full_candidates": 1,
+  "hidden_prefix": "runs/P2-hidden/a100_prefix.json",
+  "hidden_layer": "runs/P2-hidden/a100_layer.json",
+  "failed_terminal_full": "/tmp/gru_terminal_full_HcXEdC",
+  "terminal_full": "runs/P2-hidden/terminal_full.json",
+  "terminal_freeze": "runs/P2-hidden/terminal_freeze.json",
+  "common_training_audit": "runs/P2-common/review.md",
+  "writeback_cpu": "runs/P2-common/writeback.jsonl",
+  "writeback_engineering_control": "runs/P2-common/optimizer_control.jsonl",
+  "native_primitive_preflight": "complete: runs/P2-common/device_retry.jsonl",
+  "native_optimizer_control": "runs/P2-common/npu_optimizer_control.jsonl",
+  "a100_writeback": "runs/P2-common/a100_windows.json",
+  "npu_closed": "runs/P2-common/closed_npu.log",
+  "npu_preliminary_seconds": 382.3105559428669,
+  "joint_closed": "runs/P2-common/closed_joint.json",
+  "review": "runs/P2-common/pilot_review.md",
+  "candidate_path": "/workspace/gru_alignment/D_Pilot_01",
+  "npu_dpilot": "runs/D-Pilot/npu.json",
+  "npu_business": "runs/D-Pilot/business_npu.json",
+  "a100_launcher": "tools/a100_dpilot.sh",
+  "a100_failed_attempt": "/tmp/gru_d_pilot_GVRcyQ/check/qrun.log",
+  "a100_dpilot": "runs/D-Pilot/a100.json",
+  "joint_dpilot": "runs/D-Pilot/comparisons.json",
+  "joint_business": "runs/D-Pilot/business_joint.json",
+  "dpilot_fp64_remote": "/workspace/gru_alignment/dpilot_fp64_nr874v",
+  "dpilot_fp64": "runs/D-Pilot/FP64/comparison.json",
+  "dpilot_fp64_decision": "runs/D-Pilot/FP64/decision.md",
+  "dpilot_daily_audit": "runs/D-Pilot/JointAudit",
+  "six_day_pairs": "runs/D-Pilot/JointAudit/six_verified.json",
+  "state_update": "runs/StateUpdate/audit.md",
+  "common_grouping": "runs/CommonGrouping/audit.md",
+  "a100_combo_retry": {
+    "previous": "/tmp/gru_group8wb_Z7a7G7",
+    "failed_before_update": true,
+    "reason": "historical wrapper SHA mismatch at line 7; exact frozen compensation function inlined",
+    "launcher": "runs/CommonGrouping/a100_combo_retry.sh"
+  },
+  "last_candidate_review": "runs/CommonGrouping/candidate_review.md",
+  "historical_before_native_reference_review": {
+    "status": "awaiting_last_candidate_review",
+    "current": "Four-arm eight-step diagnostic verified; mixed incremental writeback effects under common grouping",
+    "next": "Await approval and A100 cost ceiling before candidate 3; verify NPU D-Pilot identity for reuse",
+    "promotion": "short-window rank improvement is supporting evidence only; independent, reproducible numerical mechanism, credible final benefit, native path and budget suffice for one full candidate",
+    "decision": "runs/P2-hidden/decision.md"
+  },
+  "effective_reference_policy": "acceptance.json",
+  "effective_formal_recorder": "b4d9ae54eb4143b99a5f6449f3f05260",
+  "effective_formal_counts": [
+    2,
+    2,
+    2
+  ],
+  "effective_score_scope": "N01 vs fixed native A100; six/seven/eight digits out of 14",
+  "native_scorecard": "runs/NativeQualification/scores.json",
+  "native_raw_reference": "runs/NativeQualification/reference.json",
+  "foundation_qualification": {
+    "seed": 20261123,
+    "gates": {
+      "G0": "PASS",
+      "G1": "PASS",
+      "G2": "PASS",
+      "G3": "PASS",
+      "G4": "PASS",
+      "G5": "PASS"
+    },
+    "optimization_paused": false,
+    "evidence": "runs/NativeQualification/decision.md",
+    "additional_candidate_authorization": 0
+  },
+  "qualification_gate": {
+    "seed": 20261123,
+    "status": {
+      "G0": "PASS",
+      "G1": "PASS",
+      "G2": "PASS",
+      "G3": "PASS",
+      "G4": "PASS",
+      "G5": "PASS"
+    },
+    "optimization_released": true,
+    "additional_runs_authorized": 0,
+    "report": "runs/NativeQualification/decision.md"
+  },
+  "qualification": {
+    "seed": 20261123,
+    "metrics": 14,
+    "min_digits": 6,
+    "hard_seconds": 453.141,
+    "gates": {
+      "G0": "PASS",
+      "G1": "PASS",
+      "G2": "PASS",
+      "G3": "PASS",
+      "G4": "PASS",
+      "G5": "PASS"
+    },
+    "prospective_reference": "b4d9ae54eb4143b99a5f6449f3f05260",
+    "qualified_reference": "b4d9ae54eb4143b99a5f6449f3f05260",
+    "optimization_authorized": true,
+    "new_training_authorized": false
+  },
+  "qualification_audit": "runs/NativeQualification/decision.md",
+  "historical_effective_formal_recorder": "85499bd8705c48699890a249c9df537c",
+  "new_candidates_paused": false,
+  "joint_rz": {
+    "outcome": "closed for precision promotion; batch performance evidence retained",
+    "formal_reference": "b4d9ae54eb4143b99a5f6449f3f05260",
+    "executed_probe_sha256": "e04a92fb93b2ef9e247cca1d614bdb20e81c862f1db1749a8348e8c0616fb6d5",
+    "current_probe_sha256": "9847a0ab3e47cfbd8874252fe42fd3a52eb2040d4cd9868491e36e6c97fa0459",
+    "device_run": "/workspace/gru_alignment/joint_rz_AZPYAJ",
+    "initial_failed_attempt": "/workspace/gru_alignment/joint_rz_CTqqOd",
+    "trace": "joint_trace.json",
+    "evidence": "runs/JointRZ/result.log",
+    "native_metrics": "runs/JointRZ/native_metrics.md",
+    "full_training_requested": false,
+    "new_a100_run": false
+  },
+  "inference_hf32": {
+    "status": "completed; research replay only, timing contested",
+    "location": "/workspace/gru_alignment/infer_hf32_FMLpqS",
+    "spec_sha256": "291d26ddadc5899e69add412afb050e174d5e1ac9e85e454ecb94ce3c9347549",
+    "history": "runs/InferenceHF32/history.md",
+    "training_used": 0,
+    "counts": {
+      "all": [
+        10,
+        6,
+        3,
+        2,
+        2
+      ],
+      "signal": [
+        4,
+        3,
+        1,
+        0,
+        0
+      ],
+      "backtest": [
+        6,
+        3,
+        2,
+        2,
+        2
+      ]
+    },
+    "diagnostic_six_missing": 11,
+    "artifacts": [
+      "pred.pkl",
+      "daily.pkl",
+      "business.pkl",
+      "trace.json"
+    ],
+    "variance": "runs/InferenceHF32/variance.log"
+  },
+  "pspec_01": {
+    "report": "runs/PSPEC-01/report.md",
+    "freeze": "runs/PSPEC-01/freeze.json",
+    "witness_checks_passed": 24,
+    "full_panel": "507015, L0A multi-bit ECC reported",
+    "full_replays": 0,
+    "new_training_runs": 0,
+    "six_digit_formal": 2,
+    "six_digit_fixed_weight_best": 3
+  },
+  "pspec_02": {
+    "implementation": "runs/PSPEC-02/projection.py",
+    "validated": "npu:0，健康OK，故障事件0；成熟算子及全量回测完成",
+    "full_replays": 1,
+    "training_runs": 0,
+    "tile_mmad": "archived; no further launches",
+    "results": "runs/PSPEC-02/results.json",
+    "counts": [
+      9,
+      6,
+      3,
+      2,
+      2
+    ],
+    "remote": "/workspace/gru_alignment/pspec02_IKY80L"
+  },
+  "joint_projection": {
+    "audit": "runs/JointProjection/audit.json",
+    "proposal": "runs/JointProjection/decision.md",
+    "replays": 0,
+    "new_complete_runs": 1,
+    "budget_used": 3,
+    "preflight": "PASS",
+    "timing": [
+      {
+        "train_forward_backward_clip_adam": 0.016415958603223164,
+        "forward_train_shape": 0.003554548757771651,
+        "infer_5207": 0.0036181475346287093,
+        "infer_16000": 0.004050723897914092
+      },
+      {
+        "train_forward_backward_clip_adam": 0.01623536366969347,
+        "forward_train_shape": 0.0035838494077324867,
+        "infer_5207": 0.0035618667801221213,
+        "infer_16000": 0.003610389307141304
+      }
+    ],
+    "remote": "/workspace/gru_alignment/joint_formal_w37tGr",
+    "counts": [
+      10,
+      5,
+      2,
+      2,
+      2
+    ],
+    "seconds": 400.7948892293498,
+    "recorder": "11c5b697a0654e8e8d0dd86b8faada27",
+    "report": "runs/JointProjection/full_results.md"
+  },
+  "fused_cell": {
+    "report": "runs/FusedCell/report.md",
+    "decision": "runs/FusedCell/decision.md",
+    "full_runs": 0,
+    "remote": "/workspace/gru_alignment/gru_fused_cell_RZ263d"
+  },
+  "candidate_evidence_rule": "实际实现差异→同输入状态对照→针对性替换→有效训练状态验证→完整业务验证",
+  "rspec": {
+    "graph": "runs/RSPEC/graph_verified.log",
+    "adjacent": "runs/RSPEC/adjacent.log",
+    "decision": "runs/RSPEC/decision.md",
+    "native_cudnn_time_reduction": "UNKNOWN",
+    "full_runs": 0,
+    "a100_direction": "completed",
+    "receipt": "runs/RSPEC/a100_receipt.log",
+    "decision_class": "C"
+  },
+  "sseq": {
+    "report": "runs/SSEQ/decision.md",
+    "diagnostic": "completed_business_receipt_no_outer_status",
+    "full_runs": 0,
+    "script": "runs/SSEQ/a100_e.sh",
+    "decision_class": "B",
+    "results": "runs/SSEQ/e_results.json",
+    "batch_size": 800,
+    "tail": 407
+  },
+  "gspec": {
+    "report": "runs/GSPEC/decision.md",
+    "components": "runs/GSPEC/components.json",
+    "B": "complete",
+    "C": "complete",
+    "full_runs": 0,
+    "closed_metrics": 14,
+    "primary": "A100 production inference"
+  },
+  "gspec02": {
+    "score": "runs/GSPEC-02/score.md",
+    "decision": "runs/GSPEC-02/decision.md",
+    "limited_a100_probe": "completed",
+    "full_runs": 0,
+    "fixed_weight_counts": [
+      [
+        10,
+        8,
+        4,
+        2,
+        2
+      ],
+      [
+        4,
+        3,
+        2,
+        0,
+        0
+      ],
+      [
+        6,
+        5,
+        2,
+        2,
+        2
+      ]
+    ]
+  },
+  "gspec03": {
+    "remote": "/workspace/gru_alignment/mixed_formal_cebSDd",
+    "budget_seconds": 900,
+    "authorization": "independent 1 run",
+    "status": "complete",
+    "used": 1,
+    "recorder": "6d50014fe0b54733ba199def1126b8f5",
+    "seconds": 447.0305984513834,
+    "scores": "runs/GSPEC-03/scores.json"
+  },
+  "gspec04": {
+    "C": "complete",
+    "main_recorder": "6d50014fe0b54733ba199def1126b8f5",
+    "scores": "runs/GSPEC-04/scores.json",
+    "a100_training_probe": "requested",
+    "full_runs": 0
+  },
+  "gspec05": {
+    "script": "runs/GSPEC-05/a100_first_batch.sh",
+    "status": "complete_case_C",
+    "full_runs": 0,
+    "next_full": "B_requested",
+    "receipt": "runs/GSPEC-05/e_receipt.txt"
+  },
+  "gspec06": {
+    "stage_decimals": 4,
+    "target": 14,
+    "gaps": 4,
+    "full_budget_used": 0,
+    "full_budget_limit": 1,
+    "report": "runs/GSPEC-06/decision.md"
+  },
+  "gspec07": {
+    "report": "runs/GSPEC-07/decision.md",
+    "summary": "runs/GSPEC-07/paths_witness.json",
+    "full_runs": 0,
+    "a0_quarter": "complete_outer_status_unknown",
+    "quarter_pair": "runs/GSPEC-07/quarter_pair.json"
+  },
+  "gspec08": {
+    "script": "runs/GSPEC-08/a100_readonly.sh",
+    "status": "complete_case_C",
+    "full_runs": 0,
+    "report": "runs/GSPEC-08/decision.md"
+  },
+  "gspec09": {
+    "path": "runs/GSPEC-09",
+    "full_runs": 0,
+    "status": "complete_case_C",
+    "identical": true,
+    "report": "runs/GSPEC-09/decision.md"
+  },
+  "gspec10": {
+    "report": "runs/GSPEC-10/decision.md",
+    "device_runs": 0,
+    "fixed_replays": 0
+  },
+  "gspec11": {
+    "local_witness": "complete",
+    "sequence_direction": "pending_recovery",
+    "full_runs": 0
+  },
+  "gspec11r": {
+    "report": "runs/GSPEC-11R/decision.md",
+    "sequence": "complete_mixed_direction",
+    "device_repair": "deferred_no_business_direction",
+    "fixed_replays": 0,
+    "full_runs": 0
+  },
+  "gspec12": {
+    "report": "runs/GSPEC-12/decision.md",
+    "device_probe": "executed",
+    "fixed_replays": 0,
+    "full_runs": 0
+  },
+  "gspec13": {
+    "report": "runs/GSPEC-13/decision.md",
+    "device_retest": "complete",
+    "full_runs": 0
+  },
+  "gspec14": {
+    "report": "runs/GSPEC-14/decision.md",
+    "new_repairs": 0,
+    "fixed_replays": 0,
+    "full_runs": 0
+  },
+  "acceleration": {
+    "candidates": "runs/Acceleration/candidates.py",
+    "budget": "used 2/2 fixed replays",
+    "runs": 2,
+    "report": "runs/Acceleration/scores.json"
+  },
+  "gspec16": {
+    "status": "complete_retained_four_place_distance",
+    "used": 1,
+    "limit": 1,
+    "recorder": "de447b0b0e1f415989dd434e26eaaba1",
+    "seconds": 368.52604887261987,
+    "counts": [
+      [
+        10,
+        7,
+        2,
+        2,
+        2
+      ],
+      [
+        4,
+        3,
+        0,
+        0,
+        0
+      ],
+      [
+        6,
+        4,
+        2,
+        2,
+        2
+      ]
+    ],
+    "report": "runs/GSPEC-16/decision.md",
+    "exit_status": 0
+  },
+  "stage_priority": "training_validation_mse_natural_epochs_signals",
+  "trajectory01": {
+    "report": "runs/Truncation-01/decision.md",
+    "phase1_complete": true,
+    "base": "GSPEC-16",
+    "train_pass": 15,
+    "valid_pass": 15,
+    "epochs": 15,
+    "best_epoch": 4,
+    "signal_pass": 4,
+    "unrounded_and_high_precision_mse": "UNKNOWN"
+  },
+  "phase2_backtest": {
+    "report": "runs/Truncation-01/decision.md",
+    "frozen_spec": "runs/Phase2/frozen_base.json",
+    "frozen_base": "GSPEC-16",
+    "recorder": "de447b0b0e1f415989dd434e26eaaba1",
+    "higher_signal_protection": {
+      "IC": 6,
+      "ICIR": 5,
+      "Rank IC": 5,
+      "Rank ICIR": 5
+    },
+    "remaining_four_place": 4,
+    "new_runs": 0,
+    "new_repair_code": 0
+  },
+  "historical_half_even_state_before_rule_change": {
+    "status": "第一阶段冻结；第二阶段首选GSPEC16研究权重，四项回测距离均优于D，仍无新增四位通过",
+    "current": "Phase2-backtest",
+    "trajectory01": {
+      "report": "runs/Trajectory-01/decision.md",
+      "formal_mse": "4-place confirmed by six-decimal log intervals",
+      "stage_base": "GSPEC-03 D",
+      "business_research_retained": "GSPEC-16",
+      "new_runs": 0,
+      "phase1_complete": true,
+      "train_pass": 15,
+      "valid_pass": 15,
+      "epochs": 15,
+      "best_epoch": 4,
+      "signal_pass": 4,
+      "receipt": "runs/Trajectory-01/a0_receipt.json",
+      "seven_eight_mse": "UNKNOWN"
+    },
+    "phase2_backtest": {
+      "report": "runs/Truncation-01/decision.md",
+      "comparison": "runs/Phase2/comparison.json",
+      "frozen_phase1_base": "GSPEC-16",
+      "preferred_research_checkpoint": "de447b0b0e1f415989dd434e26eaaba1",
+      "phase1_preserved": true,
+      "remaining_four_place": 4,
+      "new_runs": 0,
+      "new_repair_code": 0
+    }
+  },
+  "formal_scoring_rule": "unrounded originals and numeric deltas for research",
+  "raw_value_reporting": {
+    "entry": "tools/raw_compare.py",
+    "template": "runs/RawValue-01/report_template.md",
+    "archive_rescore": "runs/RawValue-01/result.json",
+    "a100_execution": "direct_with_occupancy_and_identity_checks",
+    "npu_execution": "shared_fifo_exclusive",
+    "final_a100_to_npu_min_speedup": 1.3
+  },
+  "formal_base_recorder": "de447b0b0e1f415989dd434e26eaaba1",
+  "truncation_rescore": {
+    "report": "runs/Truncation-01/decision.md",
+    "scores": "runs/Truncation-01/scores.json",
+    "complete_recorders": 35,
+    "new_runs": 0,
+    "counts": {
+      "all": [
+        10,
+        10,
+        3,
+        2,
+        2
+      ],
+      "model_related": [
+        10,
+        10,
+        3,
+        2,
+        2
+      ],
+      "signal": [
+        4,
+        4,
+        1,
+        0,
+        0
+      ],
+      "backtest": [
+        6,
+        6,
+        2,
+        2,
+        2
+      ]
+    },
+    "four_place_remaining": 4,
+    "six_place_remaining": 11
+  },
+  "phase2_resource_policy": {
+    "priority": "lower_than_other_models_incomplete_phase1",
+    "new_runs": 0,
+    "new_candidate": null,
+    "evidence": "runs/Phase2/evidence_boundary.md",
+    "training_candidate_not_permanently_excluded": true
+  },
+  "cube_math_type": {
+    "status": "complete_no_training_candidate",
+    "report": "runs/CubeMathType/decision.md",
+    "comparison": "runs/CubeMathType/comparison.json",
+    "full_runs": 0,
+    "scope": "real first-batch L0 800x20 FP32"
+  },
+  "cube_math_type_split": {
+    "report": "runs/CubeMathType/split_decision.md",
+    "status": "closed_no_material_backtest_gain",
+    "preflight": 1,
+    "predictions": 1,
+    "backtests": 1,
+    "training": 0,
+    "scores": "runs/CubeMathType/split_scores.json"
+  },
+  "gspec16_causal_review": {
+    "classification": "D",
+    "report": "runs/Phase2/gspec16_causal_review.md",
+    "read_only_npu_extractions": 1,
+    "preflight": 0,
+    "prediction": 0,
+    "backtest": 0,
+    "training": 0,
+    "paired_archive": "runs/Phase2/gspec16_paired_evidence.json",
+    "benchmark_match": true,
+    "first_divergent_block": [
+      "2019-02-13",
+      "2019-05-17"
+    ],
+    "earliest_confirmed_trade_witness": "2019-02-14",
+    "next_evidence": "independently supported new arithmetic mechanism",
+    "regression_spec": "runs/Phase2/gspec16_trade_regression.json",
+    "business_investigation": "closed_until_concrete_new_mechanism"
+  },
+  "aligned_gru_cell": {
+    "status": "native_pair_verified_mixed_no_promotion",
+    "report": "runs/AlignedGRUCell/report.md",
+    "summary": "runs/AlignedGRUCell/summary.json",
+    "full_training": 0,
+    "next_evidence": "No repeated NativeAct-V2 qrun; GSPEC-16 remains the precision base",
+    "pair_script": "runs/AlignedGRUCell/a100_witness.sh",
+    "recovery": "runs/AlignedGRUCell/native_pair_status.md",
+    "compatibility_manifest": "runs/AlignedGRUCell/compatibility_sources.json",
+    "native_pair": "runs/AlignedGRUCell/a100_pair_decision.md",
+    "candidate_boundary": "runs/AlignedGRUCell/candidate_n/decision.md",
+    "cannbot_native_adaptation": {
+      "state": "first_full_qrun_complete_no_promotion",
+      "first_qrun_fifo_ticket": 43,
+      "first_qrun_remote": "/workspace/gru_alignment/native_act_v2_qrun.5f9BpE",
+      "native_act_v2_intake": "runs/AlignedGRUCell/cannbot_native/native_act_v2/intake.json",
+      "next_evidence_event": "GRU-CANNBot-NativeActV2-P0-20261130",
+      "boundary_result": "runs/AlignedGRUCell/cannbot_native/boundary_comparison.json",
+      "a100_boundary_probe_runs": 1,
+      "small_tanh_npu_fifo_ticket": 19,
+      "full_tanh_npu_fifo_ticket": 24,
+      "native_sigmoid_fifo_ticket": 32,
+      "native_bias_fifo_ticket": 38,
+      "native_steps_fifo_ticket": 40,
+      "native_joint_result": "runs/AlignedGRUCell/cannbot_native/native_act_v2/native_bias/combined_regression.json",
+      "qrun_request": "runs/AlignedGRUCell/cannbot_native/native_act_v2/native_bias/qrun_request.json",
+      "full_tanh_device_result": "runs/AlignedGRUCell/cannbot_native/native_act_v2/full_tanh/device_regression.json",
+      "small_tanh_device_result": "runs/AlignedGRUCell/cannbot_native/native_act_v2/small_tanh/device_regression.json",
+      "a100_queue_handoff": {
+        "event": "GRU-CANNBot-A100-queue-bootstrap-20261130",
+        "bootstrap": "runs/AlignedGRUCell/cannbot_native/a100_queue_bootstrap.sh",
+        "status": "a100_gpu5_lease_and_probe_verified",
+        "last_return": "task_and_outer_status_0_lease_released",
+        "paste_launcher": "runs/AlignedGRUCell/cannbot_native/a100_probe_paste.sh",
+        "sha_event": "GRU-CANNBot-A100-queue-sha-20261130",
+        "a100_shared_entry": "/workspace/.model_device_queue/v1/run.py",
+        "reuse_event": "GRU-CANNBot-A100-reuse-workspace-20261130",
+        "relocation_event": "GRU-CANNBot-A100-home-queue-20261130",
+        "gpu": 5
+      },
+      "workflow": "runs/AlignedGRUCell/cannbot_native/workflow-state.json",
+      "spec": "runs/AlignedGRUCell/cannbot_native/A100_GRU_CELL_ARITHMETIC_SPEC.md",
+      "input_manifest": "runs/AlignedGRUCell/cannbot_native/reference_inputs.sha256.json",
+      "device_runs": 6,
+      "generated_variants": 0,
+      "full_runs": 1,
+      "first_qrun_result": "runs/AlignedGRUCell/cannbot_native/native_act_v2/native_bias/first_qrun_result.json",
+      "first_qrun_recorder": "eae4ed756d184e39b4b4af697b175ffd"
+    }
+  },
+  "native_act_v2_cross_ab": {
+    "ticket": 53,
+    "completed": true,
+    "remote": "/workspace/gru_alignment/native_act_v2_cross.Ep9EPe",
+    "predictions_per_arm": 261207,
+    "days_per_arm": 871,
+    "score": "runs/AlignedGRUCell/cannbot_native/native_act_v2/cross_ab/result.json",
+    "decision": "runs/AlignedGRUCell/cannbot_native/native_act_v2/cross_ab/decision.md",
+    "a100_proposal": "runs/AlignedGRUCell/cannbot_native/native_act_v2/cross_ab/sequence_evidence.md",
+    "handoff": "GRU-NativeActV2-CrossAB-20261201"
+  },
+  "cudnn_controlled_sequence": {
+    "status": "a100_complete_npu_controlled_preflight_passed",
+    "entry": "runs/AlignedGRUCell/cannbot_native/native_act_v2/controlled_sequence/a100_paste.sh",
+    "entry_sha256": "90f65e9ade5f0259cff2c3e39a84f160a0382ec4420df1f8b1c9514a773ccc98",
+    "launch_mode": "direct_gpu5",
+    "spec": "runs/AlignedGRUCell/cannbot_native/native_act_v2/controlled_sequence/spec.md",
+    "device_runs": 1,
+    "a100_result": "runs/AlignedGRUCell/cannbot_native/native_act_v2/controlled_sequence/a100_controlled_result.json",
+    "npu_ticket": 87,
+    "npu_preflight": "runs/AlignedGRUCell/cannbot_native/native_act_v2/controlled_sequence/npu_preflight.log",
+    "research_candidate": "runs/AlignedGRUCell/cannbot_native/native_act_v2/controlled_sequence/l1_recurrent_fp32.py",
+    "real_step_validation": "passed_fifo_89_two_updates_three_arms",
+    "real_step_result": "runs/AlignedGRUCell/cannbot_native/native_act_v2/controlled_sequence/real_sequence_result.json",
+    "ttk_validation": "passed_fifo_90_two_cases",
+    "full_qrun_request": "runs/AlignedGRUCell/cannbot_native/native_act_v2/controlled_sequence/qrun_request.json"
+  },
+  "cudnn_sequence_abc": {
+    "status": "complete_direct_gpu5",
+    "entry": "runs/AlignedGRUCell/cannbot_native/native_act_v2/cross_ab/a100_sequence_paste.sh",
+    "entry_sha256": "3d81a05543ccfde11b8e36d4dcb6b7f85ce97869c9af8075cc025f4ebad7f5dd",
+    "runs_completed": 1,
+    "expected_upstream_sha256": "6d578f2f715e2093350f0813132b6b433ce44b186dcaadd72056b26675b7dcb6",
+    "resume": "runs/AlignedGRUCell/cannbot_native/native_act_v2/cross_ab/a100_sequence_resume.sh",
+    "incident": "runs/AlignedGRUCell/cannbot_native/native_act_v2/cross_ab/a100_ticket2_incident.json",
+    "handoff": "GRU-cuDNN-SequenceABC-Queue02-20261201",
+    "last_inspect": "runs/AlignedGRUCell/cannbot_native/native_act_v2/cross_ab/a100_ticket2_inspect.log",
+    "last_inspect_utc": "2026-12-01T01:57:10.758607+00:00",
+    "last_inspect_status": 78,
+    "blocking_ticket": null,
+    "device_attempts": 2,
+    "rerun_status": "direct_gpu5_complete",
+    "rerun_entry": "runs/AlignedGRUCell/cannbot_native/native_act_v2/cross_ab/a100_sequence_direct_paste.sh",
+    "partial_result": "runs/AlignedGRUCell/cannbot_native/native_act_v2/cross_ab/a100_ticket3_partial.json",
+    "direct_result": "runs/AlignedGRUCell/cannbot_native/native_act_v2/cross_ab/a100_direct_result.json",
+    "latest_handoff": "GRU-cuDNN-SequenceABC-DirectComplete-20261201",
+    "operator_read_only_check": "runs/AlignedGRUCell/cannbot_native/native_act_v2/cross_ab/a100_ticket2_recovery_check.log"
+  },
+  "active_research_policy": {
+    "effective": "2026-12-01",
+    "rules": "../_handoff/PRECISION_RULE_20261201.md",
+    "comparison_entry": "compare_raw.py",
+    "report_template": "../_handoff/RAW_PRECISION_REPORT_TEMPLATE.md",
+    "precision": "unrounded original values",
+    "prior_truncation_research_scores": "historical",
+    "a100_execution": "direct after device, occupancy, environment and run identity checks",
+    "950pr_execution": "shared FIFO and physical device exclusivity",
+    "final_performance_ratio": "A100 / 950PR >= 1.3",
+    "cannbot": "official workflow leads operator design, source generation/modification, compilation, device iteration and tuning",
+    "archive_review": "raw_precision_review_20261201.json",
+    "final_minimum_decimal_digits": 6,
+    "further_decimal_digits": [
+      7,
+      8
+    ],
+    "reporting": "unrounded values, actual error and consecutive matching fractional digits",
+    "intermediate_state": "diagnostic only",
+    "mse": "retain existing stage requirements",
+    "stop_rule": "stop precision repair for metrics that already meet the requirement",
+    "operator_development_rule": "../_handoff/CANNBOT_OPERATOR_RESEARCH_RULE_20261201.md",
+    "codex_role": "native mechanism research, Golden and shape preparation, independent review/validation, model integration",
+    "manual_operator_exception": "document unresolved technical contradiction, official attempts/source/failures/remedies and alternative plugin evaluation"
+  },
+  "l1_recurrent_full_run": {
+    "status": "completed_no_promotion",
+    "ticket": 95,
+    "remote": "/workspace/gru_alignment/l1_recurrent_fp32_qrun.QAhB0v",
+    "hard_limit_seconds": 900,
+    "log": "runs/AlignedGRUCell/cannbot_native/native_act_v2/controlled_sequence/qrun.log",
+    "recorder": "de02df53b86e40a4b74df2114433e0e7",
+    "seconds": "337.1107784314081",
+    "result": "runs/AlignedGRUCell/cannbot_native/native_act_v2/controlled_sequence/qrun_result.json",
+    "decision": "runs/AlignedGRUCell/cannbot_native/native_act_v2/controlled_sequence/qrun_decision.md",
+    "handoff": "GRU-L1RecurrentFP32-TrainOnly-FullQrun-20261201"
+  },
+  "l1_recurrent_fixed_inference": {
+    "ticket": 108,
+    "status": "complete_standalone_route_closed",
+    "remote": "/workspace/gru_alignment/l1_recurrent_fp32_fixed.UjHyTy",
+    "result": "runs/AlignedGRUCell/cannbot_native/native_act_v2/controlled_sequence/fixed_inference_result.json",
+    "handoff": "GRU-L1RecurrentFP32-FixedInference-Close-20261201"
+  },
+  "layered_vjp_reduction": {
+    "status": "completed_native_layered_vjp_and_l1_dw_rna_witness",
+    "hard_limit_seconds": 180,
+    "a100_launch": "direct_gpu5",
+    "entry": "runs/AlignedGRUCell/cannbot_native/native_act_v2/layered_vjp/a100_paste.sh",
+    "entry_sha256": "72d0e975dc135d4722722d23f6cf48fb61d379ea61b146a3bd44bd46b0632d25",
+    "device_runs": 2,
+    "handoff": "GRU-LayeredVJP-Reduction-Plan-20261201",
+    "complete_runs": 1,
+    "retry_entry": "runs/AlignedGRUCell/cannbot_native/native_act_v2/layered_vjp/a100_retry_paste.sh",
+    "result": "runs/AlignedGRUCell/cannbot_native/native_act_v2/layered_vjp/a100_layered_vjp_result.json",
+    "latest_handoff": "GRU-LayeredVJP-L1-dW-RNA-20261201",
+    "retry_precheck": "failed_before_device",
+    "retry_precheck_receipt": "runs/AlignedGRUCell/cannbot_native/native_act_v2/layered_vjp/a100_retry_precheck_failure.log",
+    "frozen_retry_entry": "runs/AlignedGRUCell/cannbot_native/native_act_v2/layered_vjp/a100_frozen_paste.sh",
+    "frozen_retry_entry_sha256": "b7d338d13d6507ade57e26c6730c998c9c82c95bce85013311ab01191d7df480",
+    "exit_status": 0,
+    "updates": 0,
+    "decision": "runs/AlignedGRUCell/cannbot_native/native_act_v2/layered_vjp/decision.md",
+    "receipt": "runs/AlignedGRUCell/cannbot_native/native_act_v2/layered_vjp/a100_layered_vjp_receipt.log",
+    "check_only_entry": "runs/AlignedGRUCell/cannbot_native/native_act_v2/layered_vjp/a100_check_only_paste.sh"
+  },
+  "l1_dw_rna_cannbot": {
+    "status": "built_awaiting_device_authorization",
+    "plugin": "ops-direct-invoke-flash:ops-direct-invoke-flash",
+    "target": "Ascend950PR / dav-3510",
+    "remote_workdir": "/workspace/gru_alignment/l1_dw_rna.niVjV4",
+    "binary_sha256": "9b2ff6a0d5116553f6f84e2a3c153566b5a4e6238a884aa45e508f4c0721a39f",
+    "compile_seconds": 37,
+    "npu_run_count": 0,
+    "hard_limit_seconds_requested": 240,
+    "request": "runs/AlignedGRUCell/cannbot_native/native_act_v2/layered_vjp/npu_validation_request.md"
+  }
+}

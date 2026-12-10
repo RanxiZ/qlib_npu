@@ -1,0 +1,6 @@
+GRU_LAYERED_VJP_BEGIN
+local=/tmp/gru_layered_vjp_retry.4FXsaN
+Traceback (most recent call last):
+  File "<stdin>", line 11, in <module>
+AssertionError: Different from the frozen Python payload
+GRU_LAYERED_VJP_END status=1

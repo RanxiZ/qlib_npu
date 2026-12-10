@@ -1,0 +1,41 @@
+GRU_L1_DW_WORK /workspace/gru_alignment/l1_dw_rna.niVjV4
+a100_control_summary.json: OK
+a100_points.json: OK
+candidates.py: OK
+cannbot_reg/CMakeLists.txt: OK
+cannbot_reg/build.sh: OK
+cannbot_reg/host_check.py: OK
+cannbot_reg/l1_dw_rna_reg.asc: OK
+cannbot_reg/wrapper.py: OK
+cpu_smoke.py: OK
+fifo_task.sh: OK
+frozen_qlib/GRU_NPU.py: OK
+l1_dw_integration.py: OK
+l1_dw_rna.py: OK
+l1_recurrent_fp32.py: OK
+npu_l1_dw_check.py: OK
+real_sequence.py: OK
+real_steps.py: OK
+ModuleNotFoundError. CatBoostModel are skipped. (optional: maybe installing CatBoostModel can fix it.)
+CPU_WIRING_OK shape=800x20x64 unchanged=forward,dX,db changed=L1_dW
+RESULT preflight {"python":"/usr/local/python3.12.13/bin/python3.12","torch":"2.10.0+cpu","cwd":"/workspace/gru_alignment/l1_dw_rna.niVjV4","native_cell":"AlignedGRUCell"}
+-- System processer: x86_64
+-- CMAKE_ASC_COMPILER: /usr/local/Ascend/cann-9.1.0/bin/bisheng
+-- ASCEND_CANN_PACKAGE_LINUX_PATH: /usr/local/Ascend/cann-9.1.0/x86_64-linux
+-- CMAKE_ASC_LLD_LINKER: /usr/local/Ascend/cann-9.1.0/x86_64-linux/ccec_compiler/bin/ld.lld
+-- The CXX compiler identification is GNU 11.4.0
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Found Python3: /usr/local/python3.12.13/bin/python3.12 (found version "3.12.13") found components: Interpreter Development Development.Module Development.Embed 
+-- Found Torch: /usr/local/python3.12.13/lib/python3.12/site-packages/torch/lib/libtorch.so  
+-- Configuring done
+-- Generating done
+-- Build files have been written to: /workspace/gru_alignment/l1_dw_rna.niVjV4/cannbot_reg/build
+[ 50%] Building ASC object CMakeFiles/op_l1_dw_rna_reg.dir/l1_dw_rna_reg.asc.o
+[100%] Linking ASC shared library libop_l1_dw_rna_reg.so
+[100%] Built target op_l1_dw_rna_reg
+9b2ff6a0d5116553f6f84e2a3c153566b5a4e6238a884aa45e508f4c0721a39f  cannbot_reg/build/libop_l1_dw_rna_reg.so
+RESULT cannbot_build {"status":0,"seconds":37}

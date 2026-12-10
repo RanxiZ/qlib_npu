@@ -1,0 +1,16 @@
+{
+  "sha256": {
+    "DELIVERY.md": "6ca2c96ecd77f7cd330173dbadd9942ac96ec404fd286f75cbff08a61047fc85",
+    "code_review.md": "b91c268a04a5badb3c7c868f82cf25eeaa1c24c10696ca102e10cc4b16e6bd55",
+    "code_review_receipt.json": "2cb92a56798f62c35e42f474f60346174ae69db3341f9aea6d08075fa80859c2",
+    "execution_state.json": "2c57ceddb67972b5d40d4e43d4c27b8406e15280419d7f50a5af7d38ce9dc5b6",
+    "l0_scope_evidence.py": "9cda2a19983bba69a4d23b2cc487498c351fee0db4a758f642c5e7ee5f2e3f3e",
+    "local_preflight.json": "7589a14e274f7c7bbd2bd1dc07b4d197c6370c8804e322ed60ecb0f21b63451a",
+    "professional_code_review_input.json": "33985907e6a6bd9599add71a54179245a0dffcebf0aa362fbc4f8ec2df24b6a7",
+    "receipt.log": "cbfcc4f89bd7f398f6066ce048e29b25bd670dcc041ebd5f038ac75cc5058166",
+    "request.json": "37bbe3f32620804141b0752ae65cacb5331ed3f60bfcc88594c045d6a227c2e8",
+    "result.json": "d246978274a4c8f908010a42d962efecc200e584aace3a553864b737aa4e8d2e",
+    "target_cpu_preflight.json": "4f2bcefc7f6e8b371be1e95401f9d8c1ae1796b8eed3f310e3a93e6044d501c8"
+  },
+  "frozen_after_device_review": true
+}

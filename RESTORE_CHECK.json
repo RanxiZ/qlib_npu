@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-10",
+  "manifest_files_before_report": 1170,
+  "python_AST_files": 421,
+  "source_layout_files": 72,
+  "frozen_model_production_cell_corrected_worker_hashes": "PASS",
+  "credential_pattern_scan": "PASS",
+  "fresh_git_history": "single GRU-only root snapshot; no inherited upstream object history",
+  "device_imports": 0,
+  "builds": 0,
+  "training": 0,
+  "limitations": [
+    "No device restoration executed",
+    "Data/weights/binaries excluded",
+    "Frozen plugin sources restored from official pinned commits",
+    "Exact rebuilt binary SHA not guaranteed; requires professional identity review"
+  ]
+}

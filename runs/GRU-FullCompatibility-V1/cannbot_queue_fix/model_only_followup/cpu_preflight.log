@@ -1,0 +1,13 @@
+Warning: Permanently added '[113.47.8.48]:2222' (ED25519) to the list of known hosts.
+Warning: Permanently added '179.67.57.132' (ED25519) to the list of known hosts.
+ModuleNotFoundError. CatBoostModel are skipped. (optional: maybe installing CatBoostModel can fix it.)
+RESULT preflight {"dependencies": true, "frozen_identities": true, "npu_initialized": false}
+IMPORT effective_vjp /workspace/gru_alignment/fullcompat_effective_20261201_v1/effective_vjp.py 14e928a220c575801620619d219f145b73c0fcf19cff0f4ce10d66b8a80a284e
+IMPORT candidate /workspace/gru_alignment/fullcompat_effective_20261201_v1/candidate.py 0d6f94f1ddc2cb3a260557f25137eb588aa7fd7c842a9eb38830a03b57123c7f
+IMPORT real_steps /workspace/gru_alignment/l1_dw_rna.niVjV4/real_steps.py c9333103db8df886d28bf044cac1f86627c3bb7a1f2f106150ef64194caebc5e
+IMPORT real_sequence /workspace/gru_alignment/l1_dw_rna.niVjV4/real_sequence.py 3762d8d27ef1ae113e335dfdcff3dbf538a72429e9d8b24a6201fd37db0ccad8
+IMPORT l1_dw_rna /workspace/gru_alignment/fullcompat_effective_20261201_v1/l1_dw_rna.py 43e8a386b6723d980d27625ac8f11d6ccc8ce2125a4dc9336ea5eed4215c2b6c
+IMPORT pair_probe /workspace/gru_alignment/fullcompat_vjp_evidence_20261201/pair_probe.py 93f9c566fa6b8e1d22f1a98ecb686f52ccba04161ba4217960638ca02e883cdd
+IMPORT cell /workspace/gru_alignment/native_bias.cILeeL/share_native_act_v2.Q4bNbi/cell.py 294add41787b4392c4fcc3dcc7d70aee6d8d6e7cd22def2ea6b330bb6985b380
+LOADED_LIBRARY /workspace/gru_alignment/fullcompat_queue_fix_20261201/build/libop_l1_dw_rna_reg.so ce8a8861e41a1fb31496b2e285aa11b087ef33cceb7d2a57cc585b2ca6e5d18e
+P01_M_CPU_PREFLIGHT_PASS 3.12.13 (main, Aug  3 2026, 07:03:35) [GCC 11.4.0]

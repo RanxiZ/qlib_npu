@@ -1,0 +1,25 @@
+{
+  "metrics": {
+    "IC": "0.02928810478344623",
+    "ICIR": "0.23321690640053755",
+    "Rank IC": "0.040891262419879476",
+    "Rank ICIR": "0.33367330157196745",
+    "1day.excess_return_without_cost.mean": "0.0003363025168385494",
+    "1day.excess_return_without_cost.std": "0.004710498589577225",
+    "1day.excess_return_without_cost.annualized_return": "0.08003999900757476",
+    "1day.excess_return_without_cost.information_ratio": "1.1014168543563456",
+    "1day.excess_return_without_cost.max_drawdown": "-0.10634137317468342",
+    "1day.excess_return_with_cost.mean": "0.00015288737128863665",
+    "1day.excess_return_with_cost.std": "0.0047101995159810235",
+    "1day.excess_return_with_cost.annualized_return": "0.036387194366695526",
+    "1day.excess_return_with_cost.information_ratio": "0.5007498047181109",
+    "1day.excess_return_with_cost.max_drawdown": "-0.12958890361158776"
+  },
+  "rank_sd": 0.12254879916144551,
+  "infer_s": 14.668205468915403,
+  "bt_s": 26.131267009302974,
+  "recorder": "1753ae8ac4e74dee9e1d10817a21641d",
+  "checkpoint_sha": "e31d5c4098302e5fe0124185c0172236d3a6000125a01552f7d66dc97265c096",
+  "rows": 261207,
+  "days": 871
+}

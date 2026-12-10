@@ -1,0 +1,35 @@
+{
+  "scope_cases_passed": 5,
+  "actual_corrected_function_executed_with_instrumented_policy": true,
+  "case_results": [
+    {
+      "initial_hf32": false,
+      "exception": false,
+      "restored": true,
+      "cube_setter_calls": 0
+    },
+    {
+      "initial_hf32": false,
+      "exception": true,
+      "restored": true,
+      "cube_setter_calls": 0
+    },
+    {
+      "initial_hf32": true,
+      "exception": false,
+      "restored": true,
+      "cube_setter_calls": 0
+    },
+    {
+      "initial_hf32": true,
+      "exception": true,
+      "restored": true,
+      "cube_setter_calls": 0
+    }
+  ],
+  "explicit_mode_rejected_without_mutation": true,
+  "numerical_worker_body_AST_identical": true,
+  "target_complete_worker_preflight": "PENDING single-file upload approval; installed-interface runtime preflight already passed",
+  "kernel_changed": false,
+  "compiled_binary_rebuilt": false
+}

@@ -1,0 +1,16 @@
+{
+  "python": "/usr/bin/python3 3.12.3",
+  "torch": "2.10.0a0+b4e4ee81d3.nv25.12",
+  "cuda": "13.1",
+  "cudnn": 91700,
+  "model_sha": "d92bdbaceb46d8e7311b3a50abd122ee931b84f8a9f457ffd99afbacd6d57d2c",
+  "qrun_sha": "4cde86bc0a1955c5e4c2bc1dae38c5b6ceae5e7f231fcd2480ebc040ecba003b",
+  "cli_sha": "101e1c11b518b943b8d7cab1b7bf6d5fb7d62e060581ce76601204a9b5d8a569",
+  "effective_sha": "f77e7886bfdec1f7bc9497988db99da10d7fc8870a7bf088aef280e334165375",
+  "phase_order": [
+    "train shuffled",
+    "train_eval shuffled",
+    "valid sequential"
+  ],
+  "historical_epoch_metrics_visible": false
+}

@@ -1,0 +1,65 @@
+Warning: Permanently added '[113.47.8.48]:2222' (ED25519) to the list of known hosts.
+Warning: Permanently added '179.67.57.132' (ED25519) to the list of known hosts.
+/workspace/gru_alignment/p2_wb_closed_4E9uMd
+[354009:MainThread](2026-11-25 09:09:33,747) INFO - qlib.Initialization - [config.py:478] - default_conf: client.
+[354009:MainThread](2026-11-25 09:09:34,472) INFO - qlib.Initialization - [__init__.py:82] - qlib successfully initialized based on client settings.
+ModuleNotFoundError. CatBoostModel are skipped. (optional: maybe installing CatBoostModel can fix it.)
+[354009:MainThread](2026-11-25 09:09:34,472) INFO - qlib.Initialization - [__init__.py:84] - data_path={'__DEFAULT_FREQ': PosixPath('/root/.qlib/qlib_data/cn_data')}
+[354009:MainThread](2026-11-25 09:09:34,647) INFO - qlib.GRU_NPU - [GRU_NPU.py:75] - GRU_NPU pytorch version...
+[354009:MainThread](2026-11-25 09:09:34,648) INFO - qlib.GRU_NPU - [GRU_NPU.py:103] - GRU_NPU parameters setting:
+d_feat : 20
+hidden_size : 64
+num_layers : 2
+dropout : 0.0
+n_epochs : 200
+lr : 0.0002
+metric : loss
+batch_size : 800
+early_stop : 10
+optimizer : adam
+loss_type : mse
+device : npu:0
+n_jobs : 20
+use_GPU : True
+seed : 20261123
+[354009:MainThread](2026-11-25 09:09:34,651) INFO - qlib.GRU_NPU - [GRU_NPU.py:148] - model:
+GRUNPUModel(
+  (rnn): GRU(20, 64, num_layers=2, batch_first=True)
+  (fc_out): Linear(in_features=64, out_features=1, bias=True)
+)
+[354009:MainThread](2026-11-25 09:09:34,651) INFO - qlib.GRU_NPU - [GRU_NPU.py:149] - model size: 0.0396 MB
+[354009:MainThread](2026-11-25 09:09:55,482) INFO - qlib.timer - [log.py:127] - Time cost: 18.749s | Loading data Done
+[354009:MainThread](2026-11-25 09:09:55,626) INFO - qlib.timer - [log.py:127] - Time cost: 0.009s | FilterCol Done
+/workspace/gru_publish_20261124/qlib/data/dataset/processor.py:296: SettingWithCopyWarning: 
+A value is trying to be set on a copy of a slice from a DataFrame.
+Try using .loc[row_indexer,col_indexer] = value instead
+
+See the caveats in the documentation: https://pandas.pydata.org/pandas-docs/stable/user_guide/indexing.html#returning-a-view-versus-a-copy
+  df[self.cols] = X
+[354009:MainThread](2026-11-25 09:09:55,896) INFO - qlib.timer - [log.py:127] - Time cost: 0.270s | RobustZScoreNorm Done
+/workspace/gru_publish_20261124/qlib/data/dataset/processor.py:192: SettingWithCopyWarning: 
+A value is trying to be set on a copy of a slice from a DataFrame.
+Try using .loc[row_indexer,col_indexer] = value instead
+
+See the caveats in the documentation: https://pandas.pydata.org/pandas-docs/stable/user_guide/indexing.html#returning-a-view-versus-a-copy
+  df[self.fields_group] = df[self.fields_group].fillna(self.fill_value)
+[354009:MainThread](2026-11-25 09:09:55,964) INFO - qlib.timer - [log.py:127] - Time cost: 0.067s | Fillna Done
+[354009:MainThread](2026-11-25 09:09:56,012) INFO - qlib.timer - [log.py:127] - Time cost: 0.016s | DropnaLabel Done
+/workspace/gru_publish_20261124/qlib/data/dataset/processor.py:358: SettingWithCopyWarning: 
+A value is trying to be set on a copy of a slice from a DataFrame.
+Try using .loc[row_indexer,col_indexer] = value instead
+
+See the caveats in the documentation: https://pandas.pydata.org/pandas-docs/stable/user_guide/indexing.html#returning-a-view-versus-a-copy
+  df[cols] = t
+[354009:MainThread](2026-11-25 09:09:56,149) INFO - qlib.timer - [log.py:127] - Time cost: 0.136s | CSRankNorm Done
+[354009:MainThread](2026-11-25 09:09:56,149) INFO - qlib.timer - [log.py:127] - Time cost: 0.667s | fit & process data Done
+[354009:MainThread](2026-11-25 09:09:56,150) INFO - qlib.timer - [log.py:127] - Time cost: 19.418s | Init data Done
+[354009:MainThread](2026-11-25 09:09:57,463) INFO - qlib.GRU_NPU - [GRU_NPU.py:282] - training...
+[354009:MainThread](2026-11-25 09:09:57,463) INFO - qlib.GRU_NPU - [GRU_NPU.py:286] - Epoch0:
+[354009:MainThread](2026-11-25 09:09:57,464) INFO - qlib.GRU_NPU - [GRU_NPU.py:287] - training...
+window 1 [3.3830179280627813e-09, 3.3830458030655513e-09, 3.3830458030655513e-09]
+window 4 [4.419776417816851e-09, 4.4209540171187226e-09, 3.3857271610571834e-09]
+window 8 [5.506112978049273e-09, 5.511594694817638e-09, 3.395173044969448e-09]
+window 16 [7.23833407091446e-09, 7.234266135710275e-09, 3.395572611107692e-09]
+perf {0: [0.00036622692830860613, 0.00021639972925186157, 0.0003420496266335249], 2: [0.00037358889356255533, 0.0005239928513765335, 0.0003809807822108269]} projection 382.3105559428669
+PASS

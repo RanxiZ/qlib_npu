@@ -1,0 +1,20 @@
+{
+  "scalar_export.json": "01c28fd736aac16cbf3acb0503562474ecc15be2cbf5c6d1f5ea236e9e0d383a",
+  "request.json": "4247298599be791e4f49c51a4f831b41c4d61597c450a55eee0b6fd2f4b4fc0a",
+  "run.py": "66a5b3486a5ea8a2e6d262ea8e3b96893fcdb595ced06a29c1245a145605b2df",
+  "collect_scalars.sh": "842615037c3d7ef89c08ef23c3cfea489660df69959846842488c6d26307dc82",
+  "handoff_status.json": "36b082e6da84d530d390a233e67a6625cbf0aac7469375f0367116a4fe9da53d",
+  "comparison.md": "cffd36e2eab4c80c09c4f4c46c82f202b15ee0a6e5290a7dc3506a1ff99f0f88",
+  "result.json": "0eb2fa6336718a113d299d6156436f2634559c2ab55f3d7d2107488dd34e5b81",
+  "cpu_audit_initial.log": "669e2ae3aebe5ae119828cec2c84980c407145d7d2893b52cf13cca768566738",
+  "trajectory_summary.json": "5d90509e865551e3d8b612d29eac14e3ac9715694dfaa86cea9c8ffc58a68020",
+  "lifecycle_review.md": "7c7309853b208e5152de7fa585cc7f385129db1af6644670b1644b70ab61f430",
+  "independent_checks.json": "437435734915fa916b334f8932f00a3139dfdc6f07986a14dbbae35a7106a97e",
+  "receipt.log": "68ae1dcdb3cb8386e7193e9884ed9bb599c922cc71b7ff41ffbf157c225fe921",
+  "TRAJECTORY.md": "cfad6406c1c616d8846edd17725d53269350e42d215c6115061e26ce732e8cf0",
+  "RESULT_REPORT.md": "c3dcb98d3bdfa4ac71075d2d9883ea86fd0ee90e7db6bd4033d386dde490fba3",
+  "cpu_preflight.log": "f118bd28b463e924c1e57d7ed5918909ab961b73b7aa0299fc0dd5af84127956",
+  "analyze.py": "c42be906383f9a66aff8e6c4f7fe8a58e92aa0051ad27867e5e1533257804af3",
+  "stage_state.json": "ec196e28461267f83802ce1dda9453195e9a23b200cb2886b003af9ce4ae4a9e",
+  "scalar_export.stderr": "99cda6f73fe507cb29141f367dbea97ebfe98ef2c41c5d44298b11b2ea4b8598"
+}

@@ -1,0 +1,44 @@
+{
+  "candidate": "GSPEC-16-NativeAct-V2-TrainOnly",
+  "status": "completed_no_promotion",
+  "requested_full_qruns": 1,
+  "requested_task_budget_seconds": 900,
+  "formal_runtime_ceiling_seconds": 453.141,
+  "formal_end_to_end_speedup_goal": 1.3,
+  "native_reference": "b4d9ae54eb4143b99a5f6449f3f05260",
+  "seed": 20261123,
+  "candidate_manifest": "/workspace/gru_alignment/native_bias.cILeeL/share_native_act_v2.Q4bNbi/manifest.json",
+  "manifest_sha256": "73f039b518dcf61f3e7413acb9b70ceea4f3740b66ce470322cb0de9537852ce",
+  "run_entry": "qrun_entry.py",
+  "entry_sha256": "6a17509b0fbdaea122c91d8bac1b92671af956b2cf68ec66db374f0e2d92d0c4",
+  "training_base": "GSPEC-16 original train_epoch and MixedProjection, replace mature fused cell only",
+  "validation_inference": "unmodified GSPEC-16 train-eval, validation selection, production prediction",
+  "fifo": {
+    "kind": "npu",
+    "index": 0,
+    "entrance": "/workspace/.model_device_queue/v1/run.py"
+  },
+  "readouts": [
+    "natural epoch count and best epoch",
+    "raw train and validation MSE",
+    "14 business metrics with Decimal ROUND_DOWN",
+    "wall clock and peak memory",
+    "first-stage 8/8 held or explicit differences"
+  ],
+  "prerequisite": {
+    "cell_ticket": 38,
+    "two_step_ticket": 40,
+    "evidence": "combined_regression.json",
+    "same_at_a100": {
+      "800": 7,
+      "16000": 7,
+      "5207": 7
+    }
+  },
+  "fifo_ticket": 43,
+  "remote": "/workspace/gru_alignment/native_act_v2_qrun.5f9BpE",
+  "measured_entry_sha256": "e7630c50b06ef2841d4a93e15ba321487f2c3ed0453a178a9f2a94a97306d347",
+  "recorder": "eae4ed756d184e39b4b4af697b175ffd",
+  "result": "first_qrun_result.json",
+  "receipt_sha256": "41ea8fd9bed6cea5fb95f357f084e62f912da0497ff477103f1e44bcb0993f3d"
+}

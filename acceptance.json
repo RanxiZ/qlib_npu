@@ -1,0 +1,72 @@
+{
+  "core_count": 14,
+  "cross_platform_decimals": 6,
+  "stability_decimals": 7,
+  "target_decimals": 8,
+  "legacy_prefix_rounding": "ROUND_DOWN",
+  "all_valid_runs": true,
+  "npu_target_ratio": 1.1,
+  "npu_max_ratio": 1.2,
+  "baseline_repeats": {
+    "npu": 5,
+    "a100": 5
+  },
+  "seed": 20261123,
+  "reference": "b4d9ae54eb4143b99a5f6449f3f05260",
+  "reference_file": "runs/NativeQualification/reference.json",
+  "reference_sha256": "db4745c082d16ada2e0fb79d85742f92994506c00afb522a3c50299083dae2e3",
+  "platform_to_optimize": "NPU",
+  "npu_baseline_seconds": 377.617,
+  "target_seconds": 415.379,
+  "hard_seconds": 453.141,
+  "final_independent_npu_runs": 5,
+  "require_all_pairs_for_stability": true,
+  "research_references_ineligible": [
+    "precision-modified A100",
+    "modified A100 compute graph or optimizer",
+    "CPU FP64"
+  ],
+  "comparison": "unrounded originals and numeric deltas for research",
+  "reported_precision": "consecutive matching fractional digits with matching sign and integer part",
+  "exact_value_equality_required": false,
+  "intermediate_bitwise_equality_required": false,
+  "official_scorer": "tools/raw_compare.py",
+  "historical_prefix_scorer": "runs/Truncation-01/score.py",
+  "mse_policy": "preserve logged precision; raw pair errors UNKNOWN if either side is rounded or missing",
+  "performance_phase": "after complete precision freeze",
+  "final_min_a100_to_npu_speedup": 1.3,
+  "legacy_timing_fields": [
+    "npu_target_ratio",
+    "npu_max_ratio",
+    "target_seconds",
+    "hard_seconds"
+  ],
+  "device_execution": {
+    "a100": "direct with device occupancy and identity checks",
+    "npu": "shared FIFO exclusive"
+  },
+  "active_research_policy": {
+    "effective": "2026-12-01",
+    "rules": "../_handoff/PRECISION_RULE_20261201.md",
+    "comparison_entry": "compare_raw.py",
+    "report_template": "../_handoff/RAW_PRECISION_REPORT_TEMPLATE.md",
+    "precision": "unrounded original values",
+    "prior_truncation_research_scores": "historical",
+    "a100_execution": "direct after device, occupancy, environment and run identity checks",
+    "950pr_execution": "shared FIFO and physical device exclusivity",
+    "final_performance_ratio": "A100 / 950PR >= 1.3",
+    "cannbot": "official workflow leads operator design, source generation/modification, compilation, device iteration and tuning",
+    "final_minimum_decimal_digits": 6,
+    "further_decimal_digits": [
+      7,
+      8
+    ],
+    "reporting": "unrounded values, actual error and consecutive matching fractional digits",
+    "intermediate_state": "diagnostic only",
+    "mse": "retain existing stage requirements",
+    "stop_rule": "stop precision repair for metrics that already meet the requirement",
+    "operator_development_rule": "../_handoff/CANNBOT_OPERATOR_RESEARCH_RULE_20261201.md",
+    "codex_role": "native mechanism research, Golden and shape preparation, independent review/validation, model integration",
+    "manual_operator_exception": "document unresolved technical contradiction, official attempts/source/failures/remedies and alternative plugin evaluation"
+  }
+}

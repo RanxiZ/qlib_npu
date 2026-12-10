@@ -1,0 +1,63 @@
+{
+  "existing_frozen_scorer_counts": {
+    "all": [
+      8,
+      5,
+      0,
+      0,
+      0
+    ],
+    "model_related": [
+      8,
+      5,
+      0,
+      0,
+      0
+    ],
+    "signal": [
+      3,
+      1,
+      0,
+      0,
+      0
+    ],
+    "backtest": [
+      5,
+      4,
+      0,
+      0,
+      0
+    ]
+  },
+  "recorded_artifacts_complete": true,
+  "checkpoint": {
+    "bytes": 515830,
+    "sha256": "97b80cb525788fee8bac3ebaaa35b694b2465520e54d9baeefe89293f44edcbe"
+  },
+  "timing": {
+    "qrun_seconds": "306.5169302597642",
+    "FIFO_task_seconds": "310.5058219851926",
+    "queue_seconds": "1.3857580432668328",
+    "B_seconds": "377.617",
+    "GSPEC_seconds": "368.52604887261987",
+    "research_single_T_over_B": "0.8117138006492403678859797096",
+    "research_single_A100_over_T": "1.639089087719576515397679280",
+    "research_single_GSPEC_over_T": "1.202302426036645813144910233",
+    "formal_stability_performance_accepted": false
+  },
+  "prediction": {
+    "columns": [
+      "score"
+    ],
+    "days": 871,
+    "dtype": "score    float32\ndtype: object",
+    "rows": 261207
+  },
+  "backtest": {
+    "first_date": "2017-01-03 00:00:00",
+    "last_date": "2020-07-31 00:00:00",
+    "rows": 871,
+    "trading_days": 871
+  },
+  "formal_baseline_unchanged": true
+}

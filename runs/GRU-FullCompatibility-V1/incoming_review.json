@@ -1,0 +1,877 @@
+[
+  {
+    "event": {
+      "event_id": "TCN-AlignedConvWgradV2-RNA-residual-20261130",
+      "time": "2026-11-30T17:20:07.823717+08:00",
+      "source": "TCN",
+      "targets": [
+        "GRU",
+        "ALSTM",
+        "Transformer"
+      ],
+      "specialty": "AlignedConvWgradV2",
+      "confirmed": "Exact archived cuDNN wgrad and NPU mode3 match both X/G RNA signatures at all 24 isolated points. Common RNA mathematical residual RMS for A100 7.402e-6 / 3.977e-6, NPU mode3 1.722e-8 / 7.254e-9.",
+      "evidence": [
+        "/Users/zranxi/Projects/qlib-npu/z30084427/TCN_restart_20261125/reports/wgrad_v2_a100_conversion.log",
+        "/Users/zranxi/Projects/qlib-npu/z30084427/TCN_restart_20261125/reports/wgrad_v2_npu_conversion.log",
+        "/Users/zranxi/Projects/qlib-npu/z30084427/TCN_restart_20261125/reports/wgrad_v2_rna_residual.json"
+      ],
+      "scope": "Controlled normal-number conversion samples and two frozen 32-coordinate dW panels; K grouping remains unknown.",
+      "closed": "Do not implement a conversion-only change for tested RNA rule.",
+      "unresolved": "Exact native common-RNA residual cause, product precision and accumulation/merge.",
+      "reusable": "Measure isolated operand conversion separately from dot-product residual."
+    },
+    "evidence_identity_checked": [
+      {
+        "path": "/Users/zranxi/Projects/qlib-npu/z30084427/TCN_restart_20261125/reports/wgrad_v2_a100_conversion.log",
+        "sha256": "587bf60d3782ad9771a0d2eda70066a4d04186f9cc786e8a221b59379b4caf1e"
+      },
+      {
+        "path": "/Users/zranxi/Projects/qlib-npu/z30084427/TCN_restart_20261125/reports/wgrad_v2_npu_conversion.log",
+        "sha256": "c0494547e2e82fdc91fb966e97d4da66bb2ae989f99c77e9492896517c5ccaa6"
+      },
+      {
+        "path": "/Users/zranxi/Projects/qlib-npu/z30084427/TCN_restart_20261125/reports/wgrad_v2_rna_residual.json",
+        "sha256": "cda0b91b4dfb6330a6297b13b39310b1e82321b0d792ed33f9e616c1117ab6dc"
+      }
+    ]
+  },
+  {
+    "event": {
+      "event_id": "TCN-AlignedConvWgradV2-accum-replay-20261130",
+      "time": "2026-11-30T17:31:02.274186+08:00",
+      "source": "TCN",
+      "targets": [
+        "GRU",
+        "ALSTM",
+        "Transformer"
+      ],
+      "specialty": "CANNBot-02",
+      "confirmed": "Frozen 32+32 dW samples do not match either T20/T26 unpartitioned four-product chain bitwise. The T20 hypothesis has compiled on CANN 9.1 but is unexecuted.",
+      "evidence": [
+        "/Users/zranxi/Projects/qlib-npu/z30084427/TCN_restart_20261125/reports/wgrad_v2_accumulation_review.md",
+        "/Users/zranxi/Projects/qlib-npu/z30084427/TCN_restart_20261125/reports/wgrad_v2_accum_replay.json",
+        "/Users/zranxi/Projects/qlib-npu/z30084427/TCN_restart_20261125/reports/wgrad_v2_prototype_build_retry.log"
+      ],
+      "scope": "CPU reference and compile only; native accumulation not inferred.",
+      "next_action": "One native A100 sparse cancellation/position witness with pre-frozen FP32 predictions, no training."
+    },
+    "evidence_identity_checked": [
+      {
+        "path": "/Users/zranxi/Projects/qlib-npu/z30084427/TCN_restart_20261125/reports/wgrad_v2_accumulation_review.md",
+        "sha256": "19a2c5b4b8a6dfea63f67e31f688288c89f1eeeefe25d8168d20cc767fac7480"
+      },
+      {
+        "path": "/Users/zranxi/Projects/qlib-npu/z30084427/TCN_restart_20261125/reports/wgrad_v2_accum_replay.json",
+        "sha256": "96d918d47d1e116b1f875b0fc61faf5a5ca5ba8e95dc72893f46ba0aa303843a"
+      },
+      {
+        "path": "/Users/zranxi/Projects/qlib-npu/z30084427/TCN_restart_20261125/reports/wgrad_v2_prototype_build_retry.log",
+        "sha256": "0b777821fb39eac5dd32dc02072d1e8f2e4987e1cc61266e5a9323817fa1e028"
+      }
+    ]
+  },
+  {
+    "event": {
+      "event_id": "TCN-AlignedConvWgradV2-mode3-conversion-20261130",
+      "time": "2026-11-30T17:02:59.578806+08:00",
+      "source": "TCN",
+      "specialty": "AlignedConvWgradV2",
+      "targets": [
+        "GRU",
+        "ALSTM",
+        "Transformer"
+      ],
+      "confirmed": "On 950PR CANN 9.1, the production shape [32,40000]×[40000,140] in mode 3 matches TF32-like nearest ties-away at both operand boundaries for the frozen one-product samples.",
+      "evidence": [
+        "/Users/zranxi/Projects/qlib-npu/z30084427/TCN_restart_20261125/reports/wgrad_v2_npu_conversion.log",
+        "/Users/zranxi/Projects/qlib-npu/z30084427/TCN_restart_20261125/candidates/aligned_conv_wgrad_v2/README.md"
+      ],
+      "scope": "12 nonzero isolated output probes per operand; no accumulation/order result; synthetic inputs.",
+      "unresolved": "A100 conversion signature while requiring archived native TF32 wgrad dispatch.",
+      "reusable": "Use exact-one multiplier and midpoint±1 FP32 ULP on both signs to isolate round behavior from K accumulation.",
+      "next_action": "Run native A100 single controlled probe. No generated-kernel or training claim."
+    },
+    "evidence_identity_checked": [
+      {
+        "path": "/Users/zranxi/Projects/qlib-npu/z30084427/TCN_restart_20261125/reports/wgrad_v2_npu_conversion.log",
+        "sha256": "c0494547e2e82fdc91fb966e97d4da66bb2ae989f99c77e9492896517c5ccaa6"
+      },
+      {
+        "path": "/Users/zranxi/Projects/qlib-npu/z30084427/TCN_restart_20261125/candidates/aligned_conv_wgrad_v2/README.md",
+        "sha256": "d82dde1f835e4da16ed40659322695c191bdc91100995c792ef8f9db90991d77"
+      }
+    ]
+  },
+  {
+    "event": {
+      "event_id": "TCN-AlignedConvWgradV2-native-accum-adjudication-20261130",
+      "time": "2026-11-30T17:36:47.175606+08:00",
+      "source": "TCN",
+      "targets": [
+        "GRU",
+        "ALSTM",
+        "Transformer"
+      ],
+      "specialty": "CANNBot-02",
+      "confirmed": "Verified archived native wgrad dispatch and both operand hashes. None of six pre-frozen predictions matches all 21 probes. K-position and product combination impact measured cancellation results.",
+      "data": {
+        "exact_fp32": 17,
+        "serial_fp32": 17,
+        "align4_T20": 10,
+        "align8_T20": 9,
+        "align4_T26": 12,
+        "align8_T26": 9
+      },
+      "evidence": [
+        "/Users/zranxi/Projects/qlib-npu/z30084427/TCN_restart_20261125/reports/wgrad_v2_a100_accumulation.log",
+        "/Users/zranxi/Projects/qlib-npu/z30084427/TCN_restart_20261125/reports/wgrad_v2_accumulation_adjudication.json",
+        "/Users/zranxi/Projects/qlib-npu/z30084427/TCN_restart_20261125/reports/wgrad_v2_accumulation_review.md"
+      ],
+      "closed": "T20/T26 simple four/eight-product chains as native candidates; do not run compiled T20 hypothesis.",
+      "reusable": "Use plan-bound positional and cancellation witnesses to reject post-conversion models separately from RNA conversion.",
+      "unresolved": "Implicit GEMM K traversal, MMA grouping and internal rounding/merge rules.",
+      "scope": "One native dispatch, 21 controlled synthetic outputs. No V2 device execution or training."
+    },
+    "evidence_identity_checked": [
+      {
+        "path": "/Users/zranxi/Projects/qlib-npu/z30084427/TCN_restart_20261125/reports/wgrad_v2_a100_accumulation.log",
+        "sha256": "b2f9f15498c39c0fd78ceb338cf71b66f8405a850f62bb271c620324e776ef9c"
+      },
+      {
+        "path": "/Users/zranxi/Projects/qlib-npu/z30084427/TCN_restart_20261125/reports/wgrad_v2_accumulation_adjudication.json",
+        "sha256": "c9f03d6e6cd6bcfb767e86ce17124781fb77dc85fc746bca464ffffd6cb57ef5"
+      },
+      {
+        "path": "/Users/zranxi/Projects/qlib-npu/z30084427/TCN_restart_20261125/reports/wgrad_v2_accumulation_review.md",
+        "sha256": "19a2c5b4b8a6dfea63f67e31f688288c89f1eeeefe25d8168d20cc767fac7480"
+      }
+    ]
+  },
+  {
+    "event": {
+      "event_id": "TCN-AlignedMatmulV1-arch35-source-20261130",
+      "source": "TCN",
+      "time": "2026-11-30T16:44:38.211228+08:00",
+      "targets": [
+        "GRU",
+        "ALSTM",
+        "Transformer"
+      ],
+      "specialty": "AlignedMatmulV1",
+      "confirmed": "Frozen 9.1 installed arch35 MatMulV3 code exposes distinct ASW/Stream-K/multi-multiply branches and uses SetHF32(isHf32,1) in several templates. High-level integer argument and basic enum do not share documented ordinal meanings.",
+      "evidence": [
+        "/Users/zranxi/Projects/qlib-npu/z30084427/TCN_restart_20261125/A100_DW_ARITHMETIC_SPEC.md",
+        "/Users/zranxi/Projects/qlib-npu/z30084427/TCN_restart_20261125/reports/aligned_matmul_v1_environment.txt"
+      ],
+      "scope": "Installed source only, actual tiling key unconfirmed.",
+      "reusable": "Check exact installed header overload and dispatch before reusing conversion settings.",
+      "closed": "Previously closed RNE/cache/precision sweep paths remain excluded.",
+      "unresolved": "A100 controlled G golden and native arithmetic mechanism.",
+      "next_action": "Use one local A100 witness; no candidate or training until evidence qualifies."
+    },
+    "evidence_identity_checked": [
+      {
+        "path": "/Users/zranxi/Projects/qlib-npu/z30084427/TCN_restart_20261125/A100_DW_ARITHMETIC_SPEC.md",
+        "sha256": "31661fb5c4c7fe4c2650840bfe5a7eb244ceb33d5e7a82b966972d90434c0ecc"
+      },
+      {
+        "path": "/Users/zranxi/Projects/qlib-npu/z30084427/TCN_restart_20261125/reports/aligned_matmul_v1_environment.txt",
+        "sha256": "e0d252ed751d3f1b93c7cb63f94bb55cd04823ec631fe748db2bdf4045a7a4b8"
+      }
+    ]
+  },
+  {
+    "event": {
+      "event_id": "TCN-AlignedMatmulV1-paired-training-20261130",
+      "source": "TCN",
+      "time": "2026-11-30T16:54:38.733675+08:00",
+      "targets": [
+        "GRU",
+        "ALSTM",
+        "Transformer"
+      ],
+      "specialty": "AlignedMatmulV1",
+      "confirmed": "On equal controlled gradients, scoped mature HF32 Mm reduced A100 native dW panel RMS by 24.0% and 65.0% with no wrapper layout copy. Model precheck passed; combined training stopped at epoch 1 confirmed validation four-place FAIL.",
+      "evidence": [
+        "/Users/zranxi/Projects/qlib-npu/z30084427/TCN_restart_20261125/reports/aligned_matmul_v1_a100.json",
+        "/Users/zranxi/Projects/qlib-npu/z30084427/TCN_restart_20261125/reports/aligned_matmul_v1_paired.json",
+        "/Users/zranxi/Projects/qlib-npu/z30084427/TCN_restart_20261125/reports/aligned_matmul_v1_training.json"
+      ],
+      "scope": "32 coordinates per gradient, synthetic G, first-layer dW only. Native training G equivalence and full wall time unmeasured.",
+      "closed": "Combined mode3 fwd + mature mode3 dW configuration; custom kernel unnecessary for measured local improvement.",
+      "reusable": "Equal-operand native pairing, independent extra-mantissa validation, scoped matmul and restoration verification."
+    },
+    "evidence_identity_checked": [
+      {
+        "path": "/Users/zranxi/Projects/qlib-npu/z30084427/TCN_restart_20261125/reports/aligned_matmul_v1_a100.json",
+        "sha256": "5f10227437e725971241dc16a64a16dab7101261abdae9a5972b7a4d3c872206"
+      },
+      {
+        "path": "/Users/zranxi/Projects/qlib-npu/z30084427/TCN_restart_20261125/reports/aligned_matmul_v1_paired.json",
+        "sha256": "552d6c6bfcf222008afdef0ed8934c18fe5065157d17ed5723c39110d9b8dd86"
+      },
+      {
+        "path": "/Users/zranxi/Projects/qlib-npu/z30084427/TCN_restart_20261125/reports/aligned_matmul_v1_training.json",
+        "sha256": "99f3fa27c2700fb1129cf21abcbce1f1877b99c75e1842e7aabb036319d3df45"
+      }
+    ]
+  },
+  {
+    "event": {
+      "event_id": "TCN-Conv1HF32Forward-20261130",
+      "time": "2026-11-30T15:59:42.288313+08:00",
+      "source": "TCN",
+      "specialty": "Scoped mature HF32 first layer",
+      "targets": [
+        "GRU",
+        "ALSTM",
+        "Transformer"
+      ],
+      "confirmed": "First-layer forward mode 3 lowered same-operands A100 32-point RMS from 1.10655e-4 to 1.80581e-7; restored fixed-G dW/db equal to base. Ended after epoch 8 confirmed four-place validation FAIL.",
+      "data": {
+        "train4": {
+          "PASS": 8,
+          "FAIL": 0,
+          "UNKNOWN": 0
+        },
+        "valid4": {
+          "PASS": 7,
+          "FAIL": 1,
+          "UNKNOWN": 0
+        },
+        "seconds": 106.03629225119948,
+        "exit_code": 42,
+        "training_attempts": 1,
+        "full_runs": 0
+      },
+      "evidence": [
+        "/Users/zranxi/Projects/qlib-npu/z30084427/TCN_restart_20261125/reports/conv1_hf32_review.md",
+        "/Users/zranxi/Projects/qlib-npu/z30084427/TCN_restart_20261125/reports/conv1_hf32_study.json"
+      ],
+      "closed": "Scoped mode 3 first-layer-only candidate for this stage",
+      "reusable": "Verify scoped restoration using fixed G, then use conservative decimal interval scoring for diagnostic stops.",
+      "scope": "32 forward coordinates and one synthetic G. Native backward, natural training outcome and signal scores unknown.",
+      "next_action": "Preserve local numeric evidence. Do not launch a second candidate under this authorization."
+    },
+    "evidence_identity_checked": [
+      {
+        "path": "/Users/zranxi/Projects/qlib-npu/z30084427/TCN_restart_20261125/reports/conv1_hf32_review.md",
+        "sha256": "58f54ae3aa5eb2a9ccc88bccb008ca5774653f1e1cb623a6a6b7722cd2525c3b"
+      },
+      {
+        "path": "/Users/zranxi/Projects/qlib-npu/z30084427/TCN_restart_20261125/reports/conv1_hf32_study.json",
+        "sha256": "551a788ec4801c5e87c60485af14fe29d00239114ac8958058954beb16f9dbde"
+      }
+    ]
+  },
+  {
+    "event": {
+      "event_id": "TCN-V102-A0-first-replay-tainted-20261201",
+      "source": "TCN",
+      "time": "2026-12-01T10:14:54.577787+08:00",
+      "specialty": "A100补证FIFO隔离中止",
+      "targets": [
+        "GRU",
+        "ALSTM",
+        "Transformer"
+      ],
+      "confirmed": "GPU3工单1在30.495s被FIFO守卫终止，child -15，queue125，未超时，租约正常释放，零完成轮次。",
+      "evidence": [
+        "/Users/zranxi/Projects/qlib-npu/z30084427/TCN_restart_20261125/reports/a0_native_replay_stop_20261201.json"
+      ],
+      "scope": "一次已授权原生补证，启动身份匹配，未取得逐轮MSE。",
+      "reusable": "保留设备巡检、守卫触发及退出事件后再归因。",
+      "unresolved": "原机fifo.log具体触发未回传。",
+      "next_action": "只读提取既有device_in_run及contention_or_health_failure，核实原因后决定是否申请重启。",
+      "closed": "一次授权已用，按现场守卫退出。"
+    },
+    "evidence_identity_checked": [
+      {
+        "path": "/Users/zranxi/Projects/qlib-npu/z30084427/TCN_restart_20261125/reports/a0_native_replay_stop_20261201.json",
+        "sha256": "eb162446d1ae1a4c02378830882937192b10dc70f5738bc75c03fd148105ffd6"
+      }
+    ]
+  },
+  {
+    "event": {
+      "event_id": "TCN-V102-A0-native-direct-qualified-20261201",
+      "time": "2026-12-01T11:08:20.378233+08:00",
+      "source": "TCN",
+      "specialty": "V102 A0 原生补证和训练边界配对",
+      "targets": [
+        "GRU",
+        "ALSTM",
+        "Transformer"
+      ],
+      "confirmed": "GPU 3 原生直跑退出 0，827 秒。40 轮、最佳 20、预测标签和最佳参数匹配 A0。第 21 轮补证 MSE 与 NPU 原值一致。第 13 轮参数和 Adam m 首次分叉，第 26 轮原始 MSE 首次分叉。",
+      "evidence": [
+        "/Users/zranxi/Projects/qlib-npu/z30084427/TCN_restart_20261125/reports/v102_a0_native_replay_20261201.md",
+        "/Users/zranxi/Projects/qlib-npu/z30084427/TCN_restart_20261125/reports/v102_a0_native_replay_20261201.json",
+        "/Users/zranxi/Projects/qlib-npu/z30084427/TCN_restart_20261125/reports/a0_native_direct_replay_receipt_20261201.txt"
+      ],
+      "scope": "只限定于冻结 A0、合格补证及冻结 V102。原 recorder 第 21 轮仍 UNKNOWN。",
+      "reusable": "先统一采样映射与可比边界，再按实际更新配对参数、优化器、预测和 MSE。",
+      "closed": "无需再跑 A100 收集同一份逐轮 MSE。",
+      "unresolved": "NPU 第 13 轮逐更新记录缺失。",
+      "next_action": "申请单次限定 NPU 前缀诊断，保护现有 22/22 八位版本。"
+    },
+    "evidence_identity_checked": [
+      {
+        "path": "/Users/zranxi/Projects/qlib-npu/z30084427/TCN_restart_20261125/reports/v102_a0_native_replay_20261201.md",
+        "sha256": "8cc2b20ba889c5f862defe45cce847588aabb40641267accc1df6183e39f375f"
+      },
+      {
+        "path": "/Users/zranxi/Projects/qlib-npu/z30084427/TCN_restart_20261125/reports/v102_a0_native_replay_20261201.json",
+        "sha256": "ab39912a2ca8955eb43e8931609aca4b9b43ff005402d1a904a221d349aff240"
+      },
+      {
+        "path": "/Users/zranxi/Projects/qlib-npu/z30084427/TCN_restart_20261125/reports/a0_native_direct_replay_receipt_20261201.txt",
+        "sha256": "55fce94b8aadc6c85c2e837eae8955235784f9ad1b01bf028b11ce83e258779e"
+      }
+    ]
+  },
+  {
+    "event": {
+      "event_id": "TCN-V102-E26-MSE-Prefix-Requests-20261201",
+      "time": "2026-12-01T15:01:12.611329+08:00",
+      "source": "TCN",
+      "specialty": "逐批 MSE 分解入口 CPU 预检",
+      "targets": [
+        "GRU",
+        "ALSTM",
+        "Transformer"
+      ],
+      "confirmed": "CPU 复验原生函数锚点、冻结NPU评估及68批摘要。申请A100一次650秒、950PR一次360秒限定到第26轮。",
+      "evidence": [
+        "/Users/zranxi/Projects/qlib-npu/z30084427/TCN_restart_20261125/reports/v102_mse_prefix_requests_20261201.md",
+        "/Users/zranxi/Projects/qlib-npu/z30084427/TCN_restart_20261125/reports/v102_mse_prefix_cpu_preflight_20261201.log",
+        "/Users/zranxi/Projects/qlib-npu/z30084427/TCN_restart_20261125/reports/v102_mse_a100_timing_basis_20261201.json"
+      ],
+      "scope": "CPU 预检和历史计时，尚无新设备或逐批实测。",
+      "closed": "保留第151步修复关闭，不重跑完整40轮。",
+      "reusable": "同时记录实际平方误差和原生归约，复验采样后拆分预测、平方、归约贡献。",
+      "unresolved": "第26轮配对原值和实测耗时。",
+      "next_action": "A100与950PR分别授权后各运行一次。"
+    },
+    "evidence_identity_checked": [
+      {
+        "path": "/Users/zranxi/Projects/qlib-npu/z30084427/TCN_restart_20261125/reports/v102_mse_prefix_requests_20261201.md",
+        "sha256": "e169f2b73337e292dafcb28838d82dd7b3776ce8bbacefae9ece8bb62e916a37"
+      },
+      {
+        "path": "/Users/zranxi/Projects/qlib-npu/z30084427/TCN_restart_20261125/reports/v102_mse_prefix_cpu_preflight_20261201.log",
+        "sha256": "ecda0c33c42d9fb3b0feee3d9423f49d994d28706689887549b27eda99e31f9e"
+      },
+      {
+        "path": "/Users/zranxi/Projects/qlib-npu/z30084427/TCN_restart_20261125/reports/v102_mse_a100_timing_basis_20261201.json",
+        "sha256": "ada96bb0fabb591a235af4fe3ba6607562a444e70a4cd7ed4bc844dca9c2b090"
+      }
+    ]
+  },
+  {
+    "event": {
+      "event_id": "TCN-V102-deep28-step-20261130",
+      "source": "TCN",
+      "time": "2026-11-30T17:57:37.397909+08:00",
+      "targets": [
+        "GRU",
+        "ALSTM",
+        "Transformer"
+      ],
+      "specialty": "V102 exact K7 SplitK and full-step performance",
+      "confirmed": "D2/4/8/16 preserves all 28 T26 partials and ordered FP32 merge. 12 historical A100 hash matches across 3 seeds; 2 real V102 replays preserve all 34 gradients and Adam. Full compatibility step 1949.394→661.500 ms.",
+      "evidence": [
+        "/Users/zranxi/Projects/qlib-npu/z30084427/TCN_restart_20261125/reports/legacy_tf32_deep28.md",
+        "/Users/zranxi/Projects/qlib-npu/z30084427/TCN_restart_20261125/candidates/legacy_tf32/deep28/legacy_wgrad_k7.asc",
+        "/Users/zranxi/Projects/qlib-npu/z30084427/TCN_restart_20261125/reports/legacy_tf32_deep28_device.log",
+        "/Users/zranxi/Projects/qlib-npu/z30084427/TCN_restart_20261125/reports/legacy_tf32_deep28_native.log"
+      ],
+      "scope": "2000 samples and 20 retained times, known K7 shapes and finite FP32 operands. Historical native A100; current A0 deep actual-training cross-device G remains UNKNOWN. No new A100 run or full qrun.",
+      "reusable": "Hoist operand conversion, run independent historical parts in parallel and merge in the original FP32 order. Use isolated whole-step replay to rank hotspots.",
+      "closed": "Repeating first-layer arithmetic identification and long unoptimized V102 qrun remain closed.",
+      "unresolved": "780 s end-to-end not feasible; current V102 native A0 recorder identity bridge missing.",
+      "next": "Optimize exact fprop (246.725 ms in synchronized profile), then dX (229.773 ms)."
+    },
+    "evidence_identity_checked": [
+      {
+        "path": "/Users/zranxi/Projects/qlib-npu/z30084427/TCN_restart_20261125/reports/legacy_tf32_deep28.md",
+        "sha256": "f51bb08fa530e0a3f03ee49ad524a3cd85775916f9ea90c6982b98cdbaffe544"
+      },
+      {
+        "path": "/Users/zranxi/Projects/qlib-npu/z30084427/TCN_restart_20261125/candidates/legacy_tf32/deep28/legacy_wgrad_k7.asc",
+        "sha256": "c30024a359cc7db2f3ecc09ae7029c64e9e4708a8902f1bf19f8818777127e1e"
+      },
+      {
+        "path": "/Users/zranxi/Projects/qlib-npu/z30084427/TCN_restart_20261125/reports/legacy_tf32_deep28_device.log",
+        "sha256": "528167055831b8c3d3e2ff77293c8b80eb3a38c63a8ab2fdc837b561fd8169ac"
+      },
+      {
+        "path": "/Users/zranxi/Projects/qlib-npu/z30084427/TCN_restart_20261125/reports/legacy_tf32_deep28_native.log",
+        "sha256": "f345bcecd0d60ce296481353b2cbee450df5db31c8b0aec79485da2f7cf844df"
+      }
+    ]
+  },
+  {
+    "event": {
+      "event_id": "TCN-V102-finalperf-qrun-ready-20261130",
+      "source": "TCN",
+      "time": "2026-11-30T19:10:30.178050+08:00",
+      "targets": [
+        "GRU",
+        "ALSTM",
+        "Transformer"
+      ],
+      "specialty": "V102 final performance and research qrun readiness",
+      "confirmed": "K7 dW 53.696 to 21.982 ms; full step 59.436 ms; eval 4.073 s/epoch. Historical 72 hashes and real two isolated batches plus 16 consecutive steps matched.",
+      "scope": "Ascend950PR, checked V102 finite data. Official A0 complete raw trajectory UNKNOWN. ROUND_DOWN scores retained. No full TCN qrun started.",
+      "evidence": [
+        "/Users/zranxi/Projects/qlib-npu/z30084427/TCN_restart_20261125/reports/v102_final_performance.md",
+        "/Users/zranxi/Projects/qlib-npu/z30084427/TCN_restart_20261125/reports/v102_final_performance.json",
+        "/Users/zranxi/Projects/qlib-npu/z30084427/TCN_restart_20261125/reports/v102_finalperf_address.log",
+        "/Users/zranxi/Projects/qlib-npu/z30084427/TCN_restart_20261125/reports/v102_finalperf_queue.log",
+        "/Users/zranxi/Projects/qlib-npu/z30084427/TCN_restart_20261125/reports/v102_finalperf_consecutive.log",
+        "/Users/zranxi/Projects/qlib-npu/z30084427/TCN_restart_20261125/reports/v102_finalperf_workflow.log"
+      ],
+      "reusable": "Static address decoding, dilation-specific output reuse, sample cache with original batch sampler and exact evaluation RNG.",
+      "closed": "RNA/T26/28-way arithmetic re-identification remains closed.",
+      "unresolved": "780 s gate and natural final trajectory not established. 900 s research request pending.",
+      "next": "One independent natural V102 research qrun after user authorization; D1 dW remains the largest optimization opportunity."
+    },
+    "evidence_identity_checked": [
+      {
+        "path": "/Users/zranxi/Projects/qlib-npu/z30084427/TCN_restart_20261125/reports/v102_final_performance.md",
+        "sha256": "bd2f84b783f9f63d73cdfabd74a0a1fc8dd44e6ed8ad722edfc1a87204214928"
+      },
+      {
+        "path": "/Users/zranxi/Projects/qlib-npu/z30084427/TCN_restart_20261125/reports/v102_final_performance.json",
+        "sha256": "665daac1fc2ce05dcfc7b099b881b5304c9528ec4c439d864c5f85ae9ed225b1"
+      },
+      {
+        "path": "/Users/zranxi/Projects/qlib-npu/z30084427/TCN_restart_20261125/reports/v102_finalperf_address.log",
+        "sha256": "b6e2a22dd3b708e3495f263812ed06ba8bdbdf7bb92a68a19e558659e8a880b3"
+      },
+      {
+        "path": "/Users/zranxi/Projects/qlib-npu/z30084427/TCN_restart_20261125/reports/v102_finalperf_queue.log",
+        "sha256": "60c3a4d060056d0346a77ce86ec93fdcf57a5454f5e0b65dfcb289b4e24333aa"
+      },
+      {
+        "path": "/Users/zranxi/Projects/qlib-npu/z30084427/TCN_restart_20261125/reports/v102_finalperf_consecutive.log",
+        "sha256": "b981d3a455a9712bccd6d18af51f7a21b96e9548140679e2352842539faf7fe0"
+      },
+      {
+        "path": "/Users/zranxi/Projects/qlib-npu/z30084427/TCN_restart_20261125/reports/v102_finalperf_workflow.log",
+        "sha256": "0965d24bb77cd4390ea21c2630e894a379660a83dcfd2acd04992633fe83be86"
+      }
+    ]
+  },
+  {
+    "event": {
+      "event_id": "TCN-V102-system-step-20261130",
+      "source": "TCN",
+      "time": "2026-11-30T18:49:52.471970+08:00",
+      "targets": [
+        "GRU",
+        "ALSTM",
+        "Transformer"
+      ],
+      "specialty": "V102 exact full compatibility step performance",
+      "confirmed": "V102 full step 661.500→90.119 ms; 72 historical native hashes across forward/dX/dW/db, and two real V102 batches exact in prediction, loss, 34 gradients, Adam, Philox.",
+      "evidence": [
+        "/Users/zranxi/Projects/qlib-npu/z30084427/TCN_restart_20261125/reports/legacy_tf32_system.md",
+        "/Users/zranxi/Projects/qlib-npu/z30084427/TCN_restart_20261125/reports/legacy_tf32_system_device.log",
+        "/Users/zranxi/Projects/qlib-npu/z30084427/TCN_restart_20261125/reports/legacy_tf32_system_followup.log",
+        "/Users/zranxi/Projects/qlib-npu/z30084427/TCN_restart_20261125/reports/legacy_tf32_system_epoch_compare.json",
+        "/Users/zranxi/Projects/qlib-npu/z30084427/TCN_restart_20261125/reports/legacy_tf32_system_workflow.log"
+      ],
+      "closed": "No repeat of first-layer RNA/T26 discovery or 28-part merge discovery. Mature db sum 0/22 exact.",
+      "reusable": "Prove skipped zero groups preserve the reachable accumulator; retain Philox coordinates and ordered partitions. Separate full-step timings from synchronized attribution.",
+      "unresolved": "Full A0 trajectory remains UNKNOWN. Current train plus evaluation estimate 1269 s before prediction/backtest with 780 s cap.",
+      "scope": "750/950 series generalization untested; executed Ascend950PR only. Historical native and two local isolated real-step witnesses; 5 historical checkpoint evaluations and zero full runs.",
+      "next": "Optimize scheduled dW address decoding and evaluate exact input/score pipeline to target 50 ms per update and 6 s evaluation per epoch."
+    },
+    "evidence_identity_checked": [
+      {
+        "path": "/Users/zranxi/Projects/qlib-npu/z30084427/TCN_restart_20261125/reports/legacy_tf32_system.md",
+        "sha256": "e7f86c75f247b5f09b13b7c922db55421395d764f3e2d47aeba27696a45e4bda"
+      },
+      {
+        "path": "/Users/zranxi/Projects/qlib-npu/z30084427/TCN_restart_20261125/reports/legacy_tf32_system_device.log",
+        "sha256": "edf21be8b4c0e896d0e8fe78dc503b72f535a0dd8cef04d50503e9fb37e2dc49"
+      },
+      {
+        "path": "/Users/zranxi/Projects/qlib-npu/z30084427/TCN_restart_20261125/reports/legacy_tf32_system_followup.log",
+        "sha256": "0dfc72444f56b232f07c207782ca77cba8132da3a3981dba51ecb0be342176a0"
+      },
+      {
+        "path": "/Users/zranxi/Projects/qlib-npu/z30084427/TCN_restart_20261125/reports/legacy_tf32_system_epoch_compare.json",
+        "sha256": "6cddb5fe360fa9c4c350ecc6fbab2b7c66edc12a99225c6979e247986361fb79"
+      },
+      {
+        "path": "/Users/zranxi/Projects/qlib-npu/z30084427/TCN_restart_20261125/reports/legacy_tf32_system_workflow.log",
+        "sha256": "1b2e614a59a4183f9cfa1ba53d6cc2b111d41fa4d4ec096b4702b1c2575985ab"
+      }
+    ]
+  },
+  {
+    "event": {
+      "event_id": "ALSTM-L1InputRNA-FullValidation-Prepared-20261201",
+      "time": "2026-12-01T15:21:21.902226+08:00",
+      "source": "ALSTM",
+      "targets": [
+        "GRU",
+        "Transformer",
+        "TCN"
+      ],
+      "specialty": "RNA整训必要性及可执行准备",
+      "confirmed": "复核FIFO110本地归档：Loss绝对误差2.774067039e-7降为5.54057453e-8，连续一致位数仍6；顶层H首点4升7位。已准备隔离整训脚本与原值评分。",
+      "evidence": [
+        "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/Compatibility-system/revision/NativeAct-V2/sequence_abc/layered/rna_full_validation/review.json",
+        "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/Compatibility-system/revision/NativeAct-V2/sequence_abc/layered/rna_full_validation/request.json",
+        "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/Compatibility-system/revision/NativeAct-V2/sequence_abc/layered/rna_full_validation/run.py"
+      ],
+      "scope": "历史回执重算与本地准备，无新增设备运行、无新业务精度结果",
+      "unresolved": "RNA完整22项业务和自然训练轨迹未知；ALSTM反向转换及归约UNKNOWN",
+      "closed": "不重复RNA前向、单cell；不以已达7-8位的两梯度首点阻塞整训",
+      "reusable": "训练期L1显式RNA，原评估预测路径保留；原值评分与舍入MSE区分",
+      "next_action": "申请一次950PR共享FIFO 900秒硬停完整qrun；不申请A100或额外张量回传"
+    },
+    "evidence_identity_checked": [
+      {
+        "path": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/Compatibility-system/revision/NativeAct-V2/sequence_abc/layered/rna_full_validation/review.json",
+        "sha256": "d9715d4f1b0baf43314b550e747fb0f3f22847ea0eef30df99012478e2b48dad"
+      },
+      {
+        "path": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/Compatibility-system/revision/NativeAct-V2/sequence_abc/layered/rna_full_validation/request.json",
+        "sha256": "50c4aef5ffc018e0266d1935a9b88a6b72fdeb750c77a413945501e0155e6432"
+      },
+      {
+        "path": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/Compatibility-system/revision/NativeAct-V2/sequence_abc/layered/rna_full_validation/run.py",
+        "sha256": "2f6711fb9adc72d2c117bdadfd14b32144b7d2dad11d2db44a628d2aa7ff5453"
+      }
+    ]
+  },
+  {
+    "event": {
+      "event_id": "ALSTM-cuDNN-Step0-NativeWitness-20261201",
+      "time": "2026-12-01T11:20:56.935112+08:00",
+      "source": "ALSTM",
+      "specialty": "GPU 2 第0步判别结果",
+      "targets": [
+        "GRU",
+        "TCN",
+        "Transformer"
+      ],
+      "confirmed": "原生基准复现，两个隔离层串接逐值复现全顶层，GPU 2 直跑退出0、零更新。判别刺激支持受测 X/W 低位丢失及循环候选偏置先受 reset 缩放。",
+      "evidence": [
+        "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/Compatibility-system/revision/NativeAct-V2/sequence_abc/step0/result/receipt.log",
+        "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/Compatibility-system/revision/NativeAct-V2/sequence_abc/step0/result/summary.json",
+        "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/Compatibility-system/revision/NativeAct-V2/sequence_abc/step0/result/decision.md"
+      ],
+      "unresolved": "描述符算法字段、原生真实层间写回、L1独立转换及累加组织未确定。",
+      "scope": "ALSTM 数值证据仅适用其真实宽64规格；用户统一规则适用四工程。",
+      "next_action": "保持 NativeAct-V2 与 MSPEC-07。无明确收益机制时跳过新 qrun。"
+    },
+    "evidence_identity_checked": [
+      {
+        "path": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/Compatibility-system/revision/NativeAct-V2/sequence_abc/step0/result/receipt.log",
+        "sha256": "63785bd7833b60e0a44dcd02b4dc2a58070f8389d0d8c2dec5b9dfb16d8441bb"
+      },
+      {
+        "path": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/Compatibility-system/revision/NativeAct-V2/sequence_abc/step0/result/summary.json",
+        "sha256": "e7e33d5337960fa7166647e19c1202e4b5cf464f18fac054be720697199f79c6"
+      },
+      {
+        "path": "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/runs/Compatibility-system/revision/NativeAct-V2/sequence_abc/step0/result/decision.md",
+        "sha256": "7c5208521715a8f84deb5409fb5f5688d7f268472dd426a742590654fe57dbca"
+      }
+    ]
+  },
+  {
+    "event": {
+      "event_id": "TF-CANNBot-Core-Backends-Actual-20261201",
+      "time": "2026-12-01T15:12:43.405588+08:00",
+      "source": "Transformer",
+      "targets": [
+        "GRU",
+        "ALSTM",
+        "TCN"
+      ],
+      "specialty": "V119 核心算子官方工作流实际改源与独立模型回接",
+      "confirmed": "Triton 专用工作流的 QK/PV 高低位准备和 K-major 布局通过 V118、V119、完整固定权重评估及加载身份。官方 Ascend C 实际改源两个变体。",
+      "data": {
+        "qk_ms": [
+          31.849,
+          24.001
+        ],
+        "pv_ms": [
+          36.757,
+          29.624
+        ],
+        "dw_ms": [
+          162.732,
+          154.338
+        ],
+        "qk_v119_step_s": [
+          1.598049,
+          1.526894
+        ],
+        "train_valid_predict_s": [
+          26.583,
+          7.64,
+          14.161
+        ],
+        "budget_14_16_18_s": [
+          1973.057,
+          2235.768,
+          2498.479
+        ]
+      },
+      "evidence": [
+        "/Users/zranxi/Projects/qlib-npu/z30084427/Transformer_remigration/cannbot_core/report.md",
+        "/Users/zranxi/Projects/qlib-npu/z30084427/Transformer_remigration/cannbot_core/contribution-audit.md",
+        "/Users/zranxi/Projects/qlib-npu/z30084427/Transformer_remigration/cannbot_core/qk/qk_kmajor.py",
+        "/Users/zranxi/Projects/qlib-npu/z30084427/Transformer_remigration/cannbot_core/qk/model-result.json",
+        "/Users/zranxi/Projects/qlib-npu/z30084427/Transformer_remigration/cannbot_core/ascend/board-receipts/official-named-cases.log",
+        "/Users/zranxi/Projects/qlib-npu/z30084427/Transformer_remigration/cannbot_core/dw/implementation/ffn_dw.asc",
+        "/Users/zranxi/Projects/qlib-npu/z30084427/Transformer_remigration/cannbot_core/combined/model-result.json",
+        "/Users/zranxi/Projects/qlib-npu/z30084427/Transformer_remigration/cannbot_core/combined/receipts/fifo-retry.log"
+      ],
+      "closed": "整数守卫严格乘积耗时约翻倍，未回接。dW 只保留单算子成果。2400秒 qrun 撤回。",
+      "reusable": "官方算子实际源码、独立 Golden、真实模型路由和编译/加载证据。",
+      "unresolved": "正式 A0 全程精度未验证，14轮完整预算约33分钟，Ascend C 统计置信终态未获。",
+      "scope": "950PR FIFO 短程及固定权重，保留 R3 与 C12/RSQ。",
+      "next_action": "保留 QK/PV，继续由官方工作流处理严格乘积准备与访存。"
+    },
+    "evidence_identity_checked": [
+      {
+        "path": "/Users/zranxi/Projects/qlib-npu/z30084427/Transformer_remigration/cannbot_core/report.md",
+        "sha256": "908d604b62644055bdb00f308b49981c5bac5260fcb6bfc34fb7ede9bb2db48c"
+      },
+      {
+        "path": "/Users/zranxi/Projects/qlib-npu/z30084427/Transformer_remigration/cannbot_core/contribution-audit.md",
+        "sha256": "aba99dcf79f99ee19b2d2af8e1d040e0a2653672604adda84d9b867336b4d43e"
+      },
+      {
+        "path": "/Users/zranxi/Projects/qlib-npu/z30084427/Transformer_remigration/cannbot_core/qk/qk_kmajor.py",
+        "sha256": "ef11896bd764b6851a79d22a2a0af906a1ba9f23c5d67550646afc32bd174247"
+      },
+      {
+        "path": "/Users/zranxi/Projects/qlib-npu/z30084427/Transformer_remigration/cannbot_core/qk/model-result.json",
+        "sha256": "5d58cf85ce03d7f49f1338aa34352c7bdc0c3fc69b5c1818c1ebc6a9ee5f93c0"
+      },
+      {
+        "path": "/Users/zranxi/Projects/qlib-npu/z30084427/Transformer_remigration/cannbot_core/ascend/board-receipts/official-named-cases.log",
+        "sha256": "52069b1ac033be7db4f232f3205f4b4be6f56dbc24f51812bed89af5e9e74b31"
+      },
+      {
+        "path": "/Users/zranxi/Projects/qlib-npu/z30084427/Transformer_remigration/cannbot_core/dw/implementation/ffn_dw.asc",
+        "sha256": "d7d066b2a0ce6b36fd1dcf66f95de156021bd32a1a14aa9ecaeee41b3285dd76"
+      },
+      {
+        "path": "/Users/zranxi/Projects/qlib-npu/z30084427/Transformer_remigration/cannbot_core/combined/model-result.json",
+        "sha256": "80820d3181afc4df1d4ef8709a532ad2685d245fbbf427af86dbf7590979d831"
+      },
+      {
+        "path": "/Users/zranxi/Projects/qlib-npu/z30084427/Transformer_remigration/cannbot_core/combined/receipts/fifo-retry.log",
+        "sha256": "0450bd507994b47def97da2a3e22376d71c3e87e7684f4269c4587d00d8ee306"
+      }
+    ]
+  },
+  {
+    "event": {
+      "event_id": "TF-CANNBot01-ffn-dx-simt-20261130",
+      "time": "2026-11-30T17:18:09.028777+08:00",
+      "source": "Transformer",
+      "project": "CANNBot-01 FFN dX",
+      "targets": [
+        "GRU",
+        "ALSTM",
+        "TCN"
+      ],
+      "confirmed": "Ascend C SIMT 直调复现 660 行同操作数 A100 原生 dX；R3 真实首批完整形状性能超预算。",
+      "data": {
+        "paired_warm_ms": 0.9429352357983589,
+        "historical_compat_warm_ms": 171.67625669389963,
+        "paired_rms": 0,
+        "real_rows": 163840,
+        "simt_real_warm_ms": 189.1419244930148,
+        "r3_real_warm_ms": 0.8415644988417625,
+        "parameter_updates": 0,
+        "qrun": 0
+      },
+      "evidence": [
+        "/Users/zranxi/Projects/qlib-npu/z30084427/Transformer_remigration/cannbot01/report.md",
+        "/Users/zranxi/Projects/qlib-npu/z30084427/Transformer_remigration/cannbot01/result.json",
+        "/Users/zranxi/Projects/qlib-npu/z30084427/Transformer_remigration/cannbot01/ffn_dx.asc",
+        "/Users/zranxi/Projects/qlib-npu/z30084427/Transformer_remigration/cannbot01/witness.log",
+        "/Users/zranxi/Projects/qlib-npu/z30084427/Transformer_remigration/cannbot01/production.log"
+      ],
+      "closed": "本 SIMT 原型不进入全量训练。",
+      "reusable": "融合历史逐组运算时同时保留实际分区、数据身份和每组截断；分别测量直接原生小形状见证及真实训练形状。",
+      "scope": "直接原生匹配只覆盖 660 行。真实 R3 首批通过 16 行 CPU 兼容面板匹配；实际无同状态原生 A100 dX。CANNBot 工具文档辅助，源码手写。",
+      "unresolved": "成熟矩阵指令或算子层是否可配置每四乘积指数对阶及逐组向零截断。",
+      "next_action": "以直接配对见证和真实形状检验具备该能力的矩阵实现。"
+    },
+    "evidence_identity_checked": [
+      {
+        "path": "/Users/zranxi/Projects/qlib-npu/z30084427/Transformer_remigration/cannbot01/report.md",
+        "sha256": "bf1e73eb97675eb3b727260573fe88aa1f0c4001484da05e490dc58c70446b9e"
+      },
+      {
+        "path": "/Users/zranxi/Projects/qlib-npu/z30084427/Transformer_remigration/cannbot01/result.json",
+        "sha256": "7bccb938234188a8df3c4112f7c7178d4d1f1dd2176d0cb2764e27d7e7473499"
+      },
+      {
+        "path": "/Users/zranxi/Projects/qlib-npu/z30084427/Transformer_remigration/cannbot01/ffn_dx.asc",
+        "sha256": "3a2f92efe50656420e3981d3a76a2358e14408b04b1ef58cc15c7856e827bfe7"
+      },
+      {
+        "path": "/Users/zranxi/Projects/qlib-npu/z30084427/Transformer_remigration/cannbot01/witness.log",
+        "sha256": "993748e209903449b453d0c3b058bbb4b5b984d34d6711fabbcaa54b3188847a"
+      },
+      {
+        "path": "/Users/zranxi/Projects/qlib-npu/z30084427/Transformer_remigration/cannbot01/production.log",
+        "sha256": "150a83751bd61d654ccac03a8a7b48d38510e3ac37f2d4b3eee4f67b5c69f692"
+      }
+    ]
+  },
+  {
+    "event": {
+      "event_id": "TF-CANNBot03-exact-ffn-dx-preflight-20261130",
+      "time": "2026-11-30T18:40:31.497149+08:00",
+      "source": "Transformer",
+      "project": "CANNBot-03 research preflight",
+      "targets": [
+        "GRU",
+        "ALSTM",
+        "TCN"
+      ],
+      "confirmed": "原生 Linear autograd 后置 hook 只替换第二个 Encoder 第一 FFN 投影的 dX。真实首批指纹精确复现、原始 dW/db 和 28 个有效参数的 Adam 更新通过。",
+      "data": {
+        "active_parameters": 28,
+        "first_batch_dx_ms": 124.93293762207031,
+        "preflight_updates": 1,
+        "full_runs": 0
+      },
+      "evidence": [
+        "/Users/zranxi/Projects/qlib-npu/z30084427/Transformer_remigration/cannbot03/report.md",
+        "/Users/zranxi/Projects/qlib-npu/z30084427/Transformer_remigration/cannbot03/preflight.json",
+        "/Users/zranxi/Projects/qlib-npu/z30084427/Transformer_remigration/cannbot03/launch.py"
+      ],
+      "closed": "无新增正式部署资格，保留原单层接入及既有关闭的生产路径。",
+      "reusable": "验证原生 autograd 节点和梯度槽位后，局部替换传向上游的梯度并保留参数梯度。区分备用模板参数与有效梯度。",
+      "scope": "仅真实首批，163840 行为兼容实现指纹，直接 A100 原生误差 UNKNOWN。正式 R3 第一阶段 7/8。",
+      "unresolved": "完整自然训练轨迹及 Rank ICIR 的收益未知。",
+      "next_action": "收到明确授权后至多一次独立完整研究 qrun，300 秒上限。"
+    },
+    "evidence_identity_checked": [
+      {
+        "path": "/Users/zranxi/Projects/qlib-npu/z30084427/Transformer_remigration/cannbot03/report.md",
+        "sha256": "8d16983cd2f68586b14d21f9c3fda279ba80132b947fc6b1012a1afa75e61934"
+      },
+      {
+        "path": "/Users/zranxi/Projects/qlib-npu/z30084427/Transformer_remigration/cannbot03/preflight.json",
+        "sha256": "aa88c3b0112f3fbac31822ace8606cae1f2476282f1f1c3a11d2b3de42f5920f"
+      },
+      {
+        "path": "/Users/zranxi/Projects/qlib-npu/z30084427/Transformer_remigration/cannbot03/launch.py",
+        "sha256": "f9ae8f20c60040e966b67eff425ae789bbe86ea072b337818544d2833e36a456"
+      }
+    ]
+  },
+  {
+    "event": {
+      "event_id": "TF-TSPEC21-feature-mm4-20261130",
+      "source": "Transformer",
+      "project": "TSPEC-21",
+      "targets": [
+        "GRU",
+        "ALSTM",
+        "TCN"
+      ],
+      "confirmed": "feature_layer保留权重转置视图时Mm4输出确实不同，但带bias的原生A100配对RMS为6.33793e-8，差于R3 5.50302e-8和拆分0 2.98821e-8。FP64方向相反。关闭模式4组合，未运行全量预测或训练。",
+      "evidence": [
+        "/Users/zranxi/Projects/qlib-npu/z30084427/Transformer_remigration/tspec21/report.md",
+        "/Users/zranxi/Projects/qlib-npu/z30084427/Transformer_remigration/tspec21/result.json",
+        "/Users/zranxi/Projects/qlib-npu/z30084427/Transformer_remigration/tspec21/feature_mm.py",
+        "/Users/zranxi/Projects/qlib-npu/z30084427/Transformer_remigration/tspec21/probe.py"
+      ],
+      "closed": "当前feature_layer的Mm4加独立bias",
+      "reusable": "保留转置存储描述，逐调用显式枚举并用带bias的原生配对误差裁决",
+      "scope": "原生配对限V158历史首批，生产整尾批实际成本已测。",
+      "next_action": "先验证本模型输入、权重及下游业务身份，再决定是否复用。",
+      "time": "2026-11-30T15:56:41.663407+08:00"
+    },
+    "evidence_identity_checked": [
+      {
+        "path": "/Users/zranxi/Projects/qlib-npu/z30084427/Transformer_remigration/tspec21/report.md",
+        "sha256": "40141fa26baad321070521eae5f0dab1364d6d7c4efb961ca21b7932e5136475"
+      },
+      {
+        "path": "/Users/zranxi/Projects/qlib-npu/z30084427/Transformer_remigration/tspec21/result.json",
+        "sha256": "31cb268eb1fed375f5eee216a22d61a735bad2f4a6b86854778356f41558dd59"
+      },
+      {
+        "path": "/Users/zranxi/Projects/qlib-npu/z30084427/Transformer_remigration/tspec21/feature_mm.py",
+        "sha256": "318d0eca9db4b4b7b1e19731b5d6717f4317bf2431b2096aac57c0643f577947"
+      },
+      {
+        "path": "/Users/zranxi/Projects/qlib-npu/z30084427/Transformer_remigration/tspec21/probe.py",
+        "sha256": "0c05afc5b46bd3f663700c388d7d24983e1deeb0d0c7e8a3d4bb3cdf6868b06a"
+      }
+    ]
+  },
+  {
+    "event": {
+      "event_id": "TF-TSPEC22-feature-mm0-20261130",
+      "source": "Transformer",
+      "project": "TSPEC-22",
+      "targets": [
+        "GRU",
+        "ALSTM",
+        "TCN"
+      ],
+      "confirmed": "Mm0+独立bias局部原生配对RMS下降45.7%；单次R3全量预测后信号3/1/0/0/0，Rank ICIR 0.3287297253298178、余距 0.0002702746701822。完整预测1.233497秒，无新增通过项。",
+      "evidence": [
+        "/Users/zranxi/Projects/qlib-npu/z30084427/Transformer_remigration/tspec22/result.json",
+        "/Users/zranxi/Projects/qlib-npu/z30084427/Transformer_remigration/tspec22/report.md",
+        "/Users/zranxi/Projects/qlib-npu/z30084427/Transformer_remigration/tspec22/predict.py",
+        "/Users/zranxi/Projects/qlib-npu/z30084427/Transformer_remigration/tspec22/score_saved.py",
+        "/Users/zranxi/Projects/qlib-npu/z30084427/Transformer_remigration/tspec22/receipt.log",
+        "/Users/zranxi/Projects/qlib-npu/z30084427/Transformer_remigration/tspec22/score.log"
+      ],
+      "closed": "当前特征投影Mm0拆分未达完整训练门槛",
+      "reusable": "固定权重全量信号裁决；落盘后保留原calc_ic索引对齐",
+      "scope": "训练0、回测0；历史R3第一阶段7/8。",
+      "next_action": "先验证本模型输入、权重及下游业务身份，再决定是否复用。",
+      "time": "2026-11-30T16:52:59.678820+08:00"
+    },
+    "evidence_identity_checked": [
+      {
+        "path": "/Users/zranxi/Projects/qlib-npu/z30084427/Transformer_remigration/tspec22/result.json",
+        "sha256": "2bb1f3c623176899d8d996ba0881c5563b517462f94887192da57b936e3b33ff"
+      },
+      {
+        "path": "/Users/zranxi/Projects/qlib-npu/z30084427/Transformer_remigration/tspec22/report.md",
+        "sha256": "312619fec6fae31a120456b32bca84b30b5867e5fa6f088b05d3922149d80282"
+      },
+      {
+        "path": "/Users/zranxi/Projects/qlib-npu/z30084427/Transformer_remigration/tspec22/predict.py",
+        "sha256": "764c428e3a3586893e0050165acf4f62cce66e4551bea95140bd67cdf78b665b"
+      },
+      {
+        "path": "/Users/zranxi/Projects/qlib-npu/z30084427/Transformer_remigration/tspec22/score_saved.py",
+        "sha256": "5e482d77b57e2ee67feb0b37816ceaf4d7a489f0c53bf95e2273b9e75e3f2186"
+      },
+      {
+        "path": "/Users/zranxi/Projects/qlib-npu/z30084427/Transformer_remigration/tspec22/receipt.log",
+        "sha256": "437aad0f740ab46222b9eb971e554243347daaaffcf249f02de4c48399f853d3"
+      },
+      {
+        "path": "/Users/zranxi/Projects/qlib-npu/z30084427/Transformer_remigration/tspec22/score.log",
+        "sha256": "21e2484d85980c4e438c15aeab430791c57d8e950719e1711f878e798ad88019"
+      }
+    ]
+  }
+]

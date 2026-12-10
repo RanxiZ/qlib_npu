@@ -1,0 +1,13 @@
+{
+  "state": "REVIEWED",
+  "phase": "current FIFO163 outcomes and existingGolden mapping final reviewed; next exactscript independently statically reviewed",
+  "ticket": 163,
+  "task_seconds": 23.525336407125,
+  "queue_seconds": 93.8804637324,
+  "updates": 0,
+  "remaining_device_authority": 0,
+  "main_R0": "FIFO144 full14 degraded OPEN",
+  "running": null,
+  "next_entry_sha256": "43d7f65ff7a124adf742659121af9a7e62a105a28e64158d8363063a41af8618",
+  "next_execution_status": "pending_user_authorization"
+}

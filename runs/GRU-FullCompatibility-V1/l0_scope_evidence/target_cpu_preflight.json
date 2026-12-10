@@ -1,0 +1,21 @@
+{
+  "time": "2026-12-02T16:34:43.940387+08:00",
+  "exit_code": 0,
+  "uploaded_sha256": "9cda2a19983bba69a4d23b2cc487498c351fee0db4a758f642c5e7ee5f2e3f3e",
+  "actual_imports": {
+    "effective_vjp": "/workspace/gru_alignment/fullcompat_effective_20261201_v1/effective_vjp.py",
+    "model_evidence_only": "/workspace/gru_alignment/fullcompat_queue_fix_20261201/model_evidence_only.py",
+    "real_sequence": "/workspace/gru_alignment/fullcompat_effective_20261201_v1/real_sequence.py",
+    "real_steps": "/workspace/gru_alignment/fullcompat_effective_20261201_v1/real_steps.py"
+  },
+  "dependencies": true,
+  "frozen_identities": true,
+  "library_sha": "ce8a8861e41a1fb31496b2e285aa11b087ef33cceb7d2a57cc585b2ca6e5d18e",
+  "cube_policy": "assert-only unchanged None",
+  "npu_initialized": false,
+  "optional_warning": "CatBoostModel skipped; no dependency installed",
+  "tool_chunks": [
+    "2341bf",
+    "21d56c"
+  ]
+}

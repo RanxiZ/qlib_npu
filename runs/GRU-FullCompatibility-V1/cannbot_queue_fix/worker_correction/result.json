@@ -1,0 +1,198 @@
+{
+  "ticket": 139,
+  "events": [
+    {
+      "event": "enqueued",
+      "utc": "2026-12-02T02:41:50.500732+00:00",
+      "ticket": 139,
+      "root": "/workspace/.model_device_queue/v1/npu-0000_91_00.0",
+      "pid": 25151,
+      "started_proc": "509819198",
+      "model": "GRU",
+      "task": "gru-queue-fix-worker-corrective-regression"
+    },
+    {
+      "event": "queue_check",
+      "utc": "2026-12-02T02:41:51.184251+00:00",
+      "head": {
+        "ticket": 139,
+        "pid": 25151,
+        "started_proc": "509819198",
+        "model": "GRU",
+        "task": "gru-queue-fix-worker-corrective-regression"
+      },
+      "active": null,
+      "inventory": {
+        "physical": "0000:91:00.0",
+        "health": "OK",
+        "util_percent": 0,
+        "used_mib": 5242,
+        "total_mib": 131072,
+        "pids": []
+      }
+    },
+    {
+      "event": "lease_acquired",
+      "utc": "2026-12-02T02:41:51.869754+00:00",
+      "ticket": 139,
+      "queue_wait_seconds": 1.3695824714377522,
+      "pid": 25151,
+      "started_proc": "509819198",
+      "model": "GRU",
+      "task": "gru-queue-fix-worker-corrective-regression"
+    },
+    {
+      "event": "device_start",
+      "utc": "2026-12-02T02:41:52.657846+00:00",
+      "inventory": {
+        "physical": "0000:91:00.0",
+        "health": "OK",
+        "util_percent": 0,
+        "used_mib": 5242,
+        "total_mib": 131072,
+        "pids": []
+      },
+      "command_name": "bash"
+    },
+    {
+      "event": "device_in_run",
+      "utc": "2026-12-02T02:42:23.361466+00:00",
+      "task_pid": 25353,
+      "inventory": {
+        "physical": "0000:91:00.0",
+        "health": "OK",
+        "util_percent": 0,
+        "used_mib": 5277,
+        "total_mib": 131072,
+        "pids": []
+      },
+      "external_pids": [],
+      "unknown_pids": []
+    },
+    {
+      "event": "device_in_run",
+      "utc": "2026-12-02T02:42:54.066684+00:00",
+      "task_pid": 25353,
+      "inventory": {
+        "physical": "0000:91:00.0",
+        "health": "OK",
+        "util_percent": 0,
+        "used_mib": 5279,
+        "total_mib": 131072,
+        "pids": []
+      },
+      "external_pids": [],
+      "unknown_pids": []
+    },
+    {
+      "event": "device_in_run",
+      "utc": "2026-12-02T02:43:24.674618+00:00",
+      "task_pid": 25353,
+      "inventory": {
+        "physical": "0000:91:00.0",
+        "health": "OK",
+        "util_percent": 0,
+        "used_mib": 5662,
+        "total_mib": 131072,
+        "pids": [
+          28626
+        ]
+      },
+      "external_pids": [],
+      "unknown_pids": []
+    },
+    {
+      "event": "device_in_run",
+      "utc": "2026-12-02T02:43:55.376127+00:00",
+      "task_pid": 25353,
+      "inventory": {
+        "physical": "0000:91:00.0",
+        "health": "OK",
+        "util_percent": 0,
+        "used_mib": 5325,
+        "total_mib": 131072,
+        "pids": []
+      },
+      "external_pids": [],
+      "unknown_pids": []
+    },
+    {
+      "event": "device_in_run",
+      "utc": "2026-12-02T02:44:26.087785+00:00",
+      "task_pid": 25353,
+      "inventory": {
+        "physical": "0000:91:00.0",
+        "health": "OK",
+        "util_percent": 0,
+        "used_mib": 5278,
+        "total_mib": 131072,
+        "pids": []
+      },
+      "external_pids": [],
+      "unknown_pids": []
+    },
+    {
+      "event": "device_in_run",
+      "utc": "2026-12-02T02:44:54.209582+00:00",
+      "task_pid": 25353,
+      "inventory": {
+        "physical": "0000:91:00.0",
+        "health": "OK",
+        "util_percent": 0,
+        "used_mib": 5246,
+        "total_mib": 131072,
+        "pids": [
+          32015
+        ]
+      },
+      "external_pids": [],
+      "unknown_pids": []
+    },
+    {
+      "event": "task_exit",
+      "utc": "2026-12-02T02:44:54.212097+00:00",
+      "code": -9,
+      "task_seconds": 181.5541816279292,
+      "tainted": false,
+      "timed_out": true
+    },
+    {
+      "event": "release_check",
+      "utc": "2026-12-02T02:44:55.063904+00:00",
+      "inventory": {
+        "physical": "0000:91:00.0",
+        "health": "OK",
+        "util_percent": 0,
+        "used_mib": 5245,
+        "total_mib": 131072,
+        "pids": []
+      }
+    },
+    {
+      "event": "lease_released",
+      "utc": "2026-12-02T02:44:55.064256+00:00",
+      "ticket": 139
+    }
+  ],
+  "worker_target_preflight": "PASS",
+  "device_cases_passed": 20,
+  "normal_async_cases_passed": 10,
+  "controlled_read_cases_passed": 10,
+  "all_output_cpu_exact_mature_match": true,
+  "library_sha256": "ce8a8861e41a1fb31496b2e285aa11b087ef33cceb7d2a57cc585b2ca6e5d18e",
+  "source_sha256": "c246571ade451f1b7b38d734aa9e0941a0acd6a719c44d210ba9ebbbbe59f2f0",
+  "first_case_pytest_seconds": 11.13,
+  "remaining19_pytest_seconds": 157.51,
+  "device_seconds": 181.5541816279292,
+  "queue_seconds": 1.3695824714377522,
+  "timed_out": true,
+  "tainted": false,
+  "fixed_u": "NOT_COMPLETED: no output records",
+  "real_loss": "NOT_RUN",
+  "parameter_updates": 0,
+  "builds": 0,
+  "a100_runs": 0,
+  "full_qruns": 0,
+  "full_qrun_ready": false,
+  "host_integration_defect": "OPEN pending model regression; independent async operator regression passed"
+}

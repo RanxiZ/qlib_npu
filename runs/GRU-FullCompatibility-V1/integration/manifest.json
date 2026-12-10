@@ -1,0 +1,8 @@
+{
+  "real_candidate_steps.py": "c15cfe133fc665ad3723f6c4671d7457068e5d98b8e7e37621f0db2639e0d73f",
+  "cpu_effective_check.py": "4e207852305ddc818d364f3f2d67f3d485e8204dad83049be45465565d3f6605",
+  "candidate.py": "0d6f94f1ddc2cb3a260557f25137eb588aa7fd7c842a9eb38830a03b57123c7f",
+  "effective_vjp.py": "14e928a220c575801620619d219f145b73c0fcf19cff0f4ce10d66b8a80a284e",
+  "l1_dw_rna.py": "43e8a386b6723d980d27625ac8f11d6ccc8ce2125a4dc9336ea5eed4215c2b6c",
+  "baseline_two_steps.json": "cbfcec4a81bd35974386dd8c8ea9cdb559fd063d08d5ca2c040bb291f7996a99"
+}

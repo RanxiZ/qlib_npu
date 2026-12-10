@@ -1,0 +1,4995 @@
+{
+  "reference": "b4d9ae54eb4143b99a5f6449f3f05260",
+  "scores": {
+    "A_old": {
+      "counts": {
+        "all": [
+          10,
+          10,
+          3,
+          2,
+          2
+        ],
+        "model_related": [
+          10,
+          10,
+          3,
+          2,
+          2
+        ],
+        "signal": [
+          4,
+          4,
+          1,
+          0,
+          0
+        ],
+        "backtest": [
+          6,
+          6,
+          2,
+          2,
+          2
+        ]
+      },
+      "unknown": {
+        "all": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "model_related": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "signal": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "backtest": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "metrics": {
+        "IC": {
+          "reference": "0.029291602022519465",
+          "value": "0.02929148302590223",
+          "signed_error": "-1.18996617235E-7",
+          "absolute_error": "1.18996617235E-7",
+          "relative_error": "0.000004062482384661483182978493037",
+          "checks": {
+            "4": {
+              "pass": true,
+              "target": {
+                "low": "0.0292",
+                "high": "0.0293",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.0292",
+              "candidate_prefix": "0.0292",
+              "distance": "0",
+              "at_excluded_boundary": false
+            },
+            "5": {
+              "pass": true,
+              "target": {
+                "low": "0.02929",
+                "high": "0.02930",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.02929",
+              "candidate_prefix": "0.02929",
+              "distance": "0",
+              "at_excluded_boundary": false
+            },
+            "6": {
+              "pass": true,
+              "target": {
+                "low": "0.029291",
+                "high": "0.029292",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.029291",
+              "candidate_prefix": "0.029291",
+              "distance": "0",
+              "at_excluded_boundary": false
+            },
+            "7": {
+              "pass": false,
+              "target": {
+                "low": "0.0292916",
+                "high": "0.0292917",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.0292916",
+              "candidate_prefix": "0.0292914",
+              "distance": "1.1697409777E-7",
+              "at_excluded_boundary": false
+            },
+            "8": {
+              "pass": false,
+              "target": {
+                "low": "0.02929160",
+                "high": "0.02929161",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.02929160",
+              "candidate_prefix": "0.02929148",
+              "distance": "1.1697409777E-7",
+              "at_excluded_boundary": false
+            }
+          }
+        },
+        "ICIR": {
+          "reference": "0.2332399205313488",
+          "value": "0.2332348526235332",
+          "signed_error": "-0.0000050679078156",
+          "absolute_error": "0.0000050679078156",
+          "relative_error": "0.00002172830364568248836576082099",
+          "checks": {
+            "4": {
+              "pass": true,
+              "target": {
+                "low": "0.2332",
+                "high": "0.2333",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.2332",
+              "candidate_prefix": "0.2332",
+              "distance": "0",
+              "at_excluded_boundary": false
+            },
+            "5": {
+              "pass": true,
+              "target": {
+                "low": "0.23323",
+                "high": "0.23324",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.23323",
+              "candidate_prefix": "0.23323",
+              "distance": "0",
+              "at_excluded_boundary": false
+            },
+            "6": {
+              "pass": false,
+              "target": {
+                "low": "0.233239",
+                "high": "0.233240",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.233239",
+              "candidate_prefix": "0.233234",
+              "distance": "0.0000041473764668",
+              "at_excluded_boundary": false
+            },
+            "7": {
+              "pass": false,
+              "target": {
+                "low": "0.2332399",
+                "high": "0.2332400",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.2332399",
+              "candidate_prefix": "0.2332348",
+              "distance": "0.0000050473764668",
+              "at_excluded_boundary": false
+            },
+            "8": {
+              "pass": false,
+              "target": {
+                "low": "0.23323992",
+                "high": "0.23323993",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.23323992",
+              "candidate_prefix": "0.23323485",
+              "distance": "0.0000050673764668",
+              "at_excluded_boundary": false
+            }
+          }
+        },
+        "Rank IC": {
+          "reference": "0.04088750658368071",
+          "value": "0.04088633958499939",
+          "signed_error": "-0.00000116699868132",
+          "absolute_error": "0.00000116699868132",
+          "relative_error": "0.00002854169351050083776663899620",
+          "checks": {
+            "4": {
+              "pass": true,
+              "target": {
+                "low": "0.0408",
+                "high": "0.0409",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.0408",
+              "candidate_prefix": "0.0408",
+              "distance": "0",
+              "at_excluded_boundary": false
+            },
+            "5": {
+              "pass": true,
+              "target": {
+                "low": "0.04088",
+                "high": "0.04089",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.04088",
+              "candidate_prefix": "0.04088",
+              "distance": "0",
+              "at_excluded_boundary": false
+            },
+            "6": {
+              "pass": false,
+              "target": {
+                "low": "0.040887",
+                "high": "0.040888",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.040887",
+              "candidate_prefix": "0.040886",
+              "distance": "6.6041500061E-7",
+              "at_excluded_boundary": false
+            },
+            "7": {
+              "pass": false,
+              "target": {
+                "low": "0.0408875",
+                "high": "0.0408876",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.0408875",
+              "candidate_prefix": "0.0408863",
+              "distance": "0.00000116041500061",
+              "at_excluded_boundary": false
+            },
+            "8": {
+              "pass": false,
+              "target": {
+                "low": "0.04088750",
+                "high": "0.04088751",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.04088750",
+              "candidate_prefix": "0.04088633",
+              "distance": "0.00000116041500061",
+              "at_excluded_boundary": false
+            }
+          }
+        },
+        "Rank ICIR": {
+          "reference": "0.3335932839909357",
+          "value": "0.3335912579766475",
+          "signed_error": "-0.0000020260142882",
+          "absolute_error": "0.0000020260142882",
+          "relative_error": "0.000006073306584478631988507567388",
+          "checks": {
+            "4": {
+              "pass": true,
+              "target": {
+                "low": "0.3335",
+                "high": "0.3336",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.3335",
+              "candidate_prefix": "0.3335",
+              "distance": "0",
+              "at_excluded_boundary": false
+            },
+            "5": {
+              "pass": true,
+              "target": {
+                "low": "0.33359",
+                "high": "0.33360",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.33359",
+              "candidate_prefix": "0.33359",
+              "distance": "0",
+              "at_excluded_boundary": false
+            },
+            "6": {
+              "pass": false,
+              "target": {
+                "low": "0.333593",
+                "high": "0.333594",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.333593",
+              "candidate_prefix": "0.333591",
+              "distance": "0.0000017420233525",
+              "at_excluded_boundary": false
+            },
+            "7": {
+              "pass": false,
+              "target": {
+                "low": "0.3335932",
+                "high": "0.3335933",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.3335932",
+              "candidate_prefix": "0.3335912",
+              "distance": "0.0000019420233525",
+              "at_excluded_boundary": false
+            },
+            "8": {
+              "pass": false,
+              "target": {
+                "low": "0.33359328",
+                "high": "0.33359329",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.33359328",
+              "candidate_prefix": "0.33359125",
+              "distance": "0.0000020220233525",
+              "at_excluded_boundary": false
+            }
+          }
+        },
+        "1day.excess_return_with_cost.mean": {
+          "reference": "0.00016320613088451243",
+          "value": "0.0001624821562324096",
+          "signed_error": "-7.2397465210283E-7",
+          "absolute_error": "7.2397465210283E-7",
+          "relative_error": "0.004435952547733193800011199091",
+          "checks": {
+            "4": {
+              "pass": true,
+              "target": {
+                "low": "0.0001",
+                "high": "0.0002",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.0001",
+              "candidate_prefix": "0.0001",
+              "distance": "0",
+              "at_excluded_boundary": false
+            },
+            "5": {
+              "pass": true,
+              "target": {
+                "low": "0.00016",
+                "high": "0.00017",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.00016",
+              "candidate_prefix": "0.00016",
+              "distance": "0",
+              "at_excluded_boundary": false
+            },
+            "6": {
+              "pass": false,
+              "target": {
+                "low": "0.000163",
+                "high": "0.000164",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.000163",
+              "candidate_prefix": "0.000162",
+              "distance": "5.178437675904E-7",
+              "at_excluded_boundary": false
+            },
+            "7": {
+              "pass": false,
+              "target": {
+                "low": "0.0001632",
+                "high": "0.0001633",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.0001632",
+              "candidate_prefix": "0.0001624",
+              "distance": "7.178437675904E-7",
+              "at_excluded_boundary": false
+            },
+            "8": {
+              "pass": false,
+              "target": {
+                "low": "0.00016320",
+                "high": "0.00016321",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.00016320",
+              "candidate_prefix": "0.00016248",
+              "distance": "7.178437675904E-7",
+              "at_excluded_boundary": false
+            }
+          }
+        },
+        "1day.excess_return_with_cost.std": {
+          "reference": "0.004718138344300478",
+          "value": "0.004713632229518322",
+          "signed_error": "-0.000004506114782156",
+          "absolute_error": "0.000004506114782156",
+          "relative_error": "0.0009550620294123840281200168369",
+          "checks": {
+            "4": {
+              "pass": true,
+              "target": {
+                "low": "0.0047",
+                "high": "0.0048",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.0047",
+              "candidate_prefix": "0.0047",
+              "distance": "0",
+              "at_excluded_boundary": false
+            },
+            "5": {
+              "pass": true,
+              "target": {
+                "low": "0.00471",
+                "high": "0.00472",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.00471",
+              "candidate_prefix": "0.00471",
+              "distance": "0",
+              "at_excluded_boundary": false
+            },
+            "6": {
+              "pass": false,
+              "target": {
+                "low": "0.004718",
+                "high": "0.004719",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.004718",
+              "candidate_prefix": "0.004713",
+              "distance": "0.000004367770481678",
+              "at_excluded_boundary": false
+            },
+            "7": {
+              "pass": false,
+              "target": {
+                "low": "0.0047181",
+                "high": "0.0047182",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.0047181",
+              "candidate_prefix": "0.0047136",
+              "distance": "0.000004467770481678",
+              "at_excluded_boundary": false
+            },
+            "8": {
+              "pass": false,
+              "target": {
+                "low": "0.00471813",
+                "high": "0.00471814",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.00471813",
+              "candidate_prefix": "0.00471363",
+              "distance": "0.000004497770481678",
+              "at_excluded_boundary": false
+            }
+          }
+        },
+        "1day.excess_return_with_cost.annualized_return": {
+          "reference": "0.038843059150513955",
+          "value": "0.038670753183313485",
+          "signed_error": "-0.000172305967200470",
+          "absolute_error": "0.000172305967200470",
+          "relative_error": "0.004435952547733103045472406697",
+          "checks": {
+            "4": {
+              "pass": false,
+              "target": {
+                "low": "0.0388",
+                "high": "0.0389",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.0388",
+              "candidate_prefix": "0.0386",
+              "distance": "0.000129246816686515",
+              "at_excluded_boundary": false
+            },
+            "5": {
+              "pass": false,
+              "target": {
+                "low": "0.03884",
+                "high": "0.03885",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.03884",
+              "candidate_prefix": "0.03867",
+              "distance": "0.000169246816686515",
+              "at_excluded_boundary": false
+            },
+            "6": {
+              "pass": false,
+              "target": {
+                "low": "0.038843",
+                "high": "0.038844",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.038843",
+              "candidate_prefix": "0.038670",
+              "distance": "0.000172246816686515",
+              "at_excluded_boundary": false
+            },
+            "7": {
+              "pass": false,
+              "target": {
+                "low": "0.0388430",
+                "high": "0.0388431",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.0388430",
+              "candidate_prefix": "0.0386707",
+              "distance": "0.000172246816686515",
+              "at_excluded_boundary": false
+            },
+            "8": {
+              "pass": false,
+              "target": {
+                "low": "0.03884305",
+                "high": "0.03884306",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.03884305",
+              "candidate_prefix": "0.03867075",
+              "distance": "0.000172296816686515",
+              "at_excluded_boundary": false
+            }
+          }
+        },
+        "1day.excess_return_with_cost.information_ratio": {
+          "reference": "0.533647251059",
+          "value": "0.5317879076143373",
+          "signed_error": "-0.0018593434446627",
+          "absolute_error": "0.0018593434446627",
+          "relative_error": "0.003484218162789957159163539901",
+          "checks": {
+            "4": {
+              "pass": false,
+              "target": {
+                "low": "0.5336",
+                "high": "0.5337",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.5336",
+              "candidate_prefix": "0.5317",
+              "distance": "0.0018120923856627",
+              "at_excluded_boundary": false
+            },
+            "5": {
+              "pass": false,
+              "target": {
+                "low": "0.53364",
+                "high": "0.53365",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.53364",
+              "candidate_prefix": "0.53178",
+              "distance": "0.0018520923856627",
+              "at_excluded_boundary": false
+            },
+            "6": {
+              "pass": false,
+              "target": {
+                "low": "0.533647",
+                "high": "0.533648",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.533647",
+              "candidate_prefix": "0.531787",
+              "distance": "0.0018590923856627",
+              "at_excluded_boundary": false
+            },
+            "7": {
+              "pass": false,
+              "target": {
+                "low": "0.5336472",
+                "high": "0.5336473",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.5336472",
+              "candidate_prefix": "0.5317879",
+              "distance": "0.0018592923856627",
+              "at_excluded_boundary": false
+            },
+            "8": {
+              "pass": false,
+              "target": {
+                "low": "0.53364725",
+                "high": "0.53364726",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.53364725",
+              "candidate_prefix": "0.53178790",
+              "distance": "0.0018593423856627",
+              "at_excluded_boundary": false
+            }
+          }
+        },
+        "1day.excess_return_with_cost.max_drawdown": {
+          "reference": "-0.12958890361158812",
+          "value": "-0.12958890361158812",
+          "signed_error": "0E-17",
+          "absolute_error": "0E-17",
+          "relative_error": "0",
+          "checks": {
+            "4": {
+              "pass": true,
+              "target": {
+                "low": "-0.1296",
+                "high": "-0.1295",
+                "low_included": false,
+                "high_included": true,
+                "sign": "negative"
+              },
+              "reference_prefix": "-0.1295",
+              "candidate_prefix": "-0.1295",
+              "distance": "0",
+              "at_excluded_boundary": false
+            },
+            "5": {
+              "pass": true,
+              "target": {
+                "low": "-0.12959",
+                "high": "-0.12958",
+                "low_included": false,
+                "high_included": true,
+                "sign": "negative"
+              },
+              "reference_prefix": "-0.12958",
+              "candidate_prefix": "-0.12958",
+              "distance": "0",
+              "at_excluded_boundary": false
+            },
+            "6": {
+              "pass": true,
+              "target": {
+                "low": "-0.129589",
+                "high": "-0.129588",
+                "low_included": false,
+                "high_included": true,
+                "sign": "negative"
+              },
+              "reference_prefix": "-0.129588",
+              "candidate_prefix": "-0.129588",
+              "distance": "0",
+              "at_excluded_boundary": false
+            },
+            "7": {
+              "pass": true,
+              "target": {
+                "low": "-0.1295890",
+                "high": "-0.1295889",
+                "low_included": false,
+                "high_included": true,
+                "sign": "negative"
+              },
+              "reference_prefix": "-0.1295889",
+              "candidate_prefix": "-0.1295889",
+              "distance": "0",
+              "at_excluded_boundary": false
+            },
+            "8": {
+              "pass": true,
+              "target": {
+                "low": "-0.12958891",
+                "high": "-0.12958890",
+                "low_included": false,
+                "high_included": true,
+                "sign": "negative"
+              },
+              "reference_prefix": "-0.12958890",
+              "candidate_prefix": "-0.12958890",
+              "distance": "0",
+              "at_excluded_boundary": false
+            }
+          }
+        },
+        "1day.excess_return_without_cost.mean": {
+          "reference": "0.00034662210290025195",
+          "value": "0.0003458818897989315",
+          "signed_error": "-7.4021310132045E-7",
+          "absolute_error": "7.4021310132045E-7",
+          "relative_error": "0.002135504617642523568024850749",
+          "checks": {
+            "4": {
+              "pass": true,
+              "target": {
+                "low": "0.0003",
+                "high": "0.0004",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.0003",
+              "candidate_prefix": "0.0003",
+              "distance": "0",
+              "at_excluded_boundary": false
+            },
+            "5": {
+              "pass": true,
+              "target": {
+                "low": "0.00034",
+                "high": "0.00035",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.00034",
+              "candidate_prefix": "0.00034",
+              "distance": "0",
+              "at_excluded_boundary": false
+            },
+            "6": {
+              "pass": false,
+              "target": {
+                "low": "0.000346",
+                "high": "0.000347",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.000346",
+              "candidate_prefix": "0.000345",
+              "distance": "1.181102010685E-7",
+              "at_excluded_boundary": false
+            },
+            "7": {
+              "pass": false,
+              "target": {
+                "low": "0.0003466",
+                "high": "0.0003467",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.0003466",
+              "candidate_prefix": "0.0003458",
+              "distance": "7.181102010685E-7",
+              "at_excluded_boundary": false
+            },
+            "8": {
+              "pass": false,
+              "target": {
+                "low": "0.00034662",
+                "high": "0.00034663",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.00034662",
+              "candidate_prefix": "0.00034588",
+              "distance": "7.381102010685E-7",
+              "at_excluded_boundary": false
+            }
+          }
+        },
+        "1day.excess_return_without_cost.std": {
+          "reference": "0.004718581724902069",
+          "value": "0.004714060298027642",
+          "signed_error": "-0.000004521426874427",
+          "absolute_error": "0.000004521426874427",
+          "relative_error": "0.0009582173496255040879399360707",
+          "checks": {
+            "4": {
+              "pass": true,
+              "target": {
+                "low": "0.0047",
+                "high": "0.0048",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.0047",
+              "candidate_prefix": "0.0047",
+              "distance": "0",
+              "at_excluded_boundary": false
+            },
+            "5": {
+              "pass": true,
+              "target": {
+                "low": "0.00471",
+                "high": "0.00472",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.00471",
+              "candidate_prefix": "0.00471",
+              "distance": "0",
+              "at_excluded_boundary": false
+            },
+            "6": {
+              "pass": false,
+              "target": {
+                "low": "0.004718",
+                "high": "0.004719",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.004718",
+              "candidate_prefix": "0.004714",
+              "distance": "0.000003939701972358",
+              "at_excluded_boundary": false
+            },
+            "7": {
+              "pass": false,
+              "target": {
+                "low": "0.0047185",
+                "high": "0.0047186",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.0047185",
+              "candidate_prefix": "0.0047140",
+              "distance": "0.000004439701972358",
+              "at_excluded_boundary": false
+            },
+            "8": {
+              "pass": false,
+              "target": {
+                "low": "0.00471858",
+                "high": "0.00471859",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.00471858",
+              "candidate_prefix": "0.00471406",
+              "distance": "0.000004519701972358",
+              "at_excluded_boundary": false
+            }
+          }
+        },
+        "1day.excess_return_without_cost.annualized_return": {
+          "reference": "0.08249606049025997",
+          "value": "0.0823198897721457",
+          "signed_error": "-0.00017617071811427",
+          "absolute_error": "0.00017617071811427",
+          "relative_error": "0.002135504617642558568490395365",
+          "checks": {
+            "4": {
+              "pass": false,
+              "target": {
+                "low": "0.0824",
+                "high": "0.0825",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.0824",
+              "candidate_prefix": "0.0823",
+              "distance": "0.0000801102278543",
+              "at_excluded_boundary": false
+            },
+            "5": {
+              "pass": false,
+              "target": {
+                "low": "0.08249",
+                "high": "0.08250",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.08249",
+              "candidate_prefix": "0.08231",
+              "distance": "0.0001701102278543",
+              "at_excluded_boundary": false
+            },
+            "6": {
+              "pass": false,
+              "target": {
+                "low": "0.082496",
+                "high": "0.082497",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.082496",
+              "candidate_prefix": "0.082319",
+              "distance": "0.0001761102278543",
+              "at_excluded_boundary": false
+            },
+            "7": {
+              "pass": false,
+              "target": {
+                "low": "0.0824960",
+                "high": "0.0824961",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.0824960",
+              "candidate_prefix": "0.0823198",
+              "distance": "0.0001761102278543",
+              "at_excluded_boundary": false
+            },
+            "8": {
+              "pass": false,
+              "target": {
+                "low": "0.08249606",
+                "high": "0.08249607",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.08249606",
+              "candidate_prefix": "0.08231988",
+              "distance": "0.0001761702278543",
+              "at_excluded_boundary": false
+            }
+          }
+        },
+        "1day.excess_return_without_cost.information_ratio": {
+          "reference": "1.133269628582748",
+          "value": "1.1319341650134251",
+          "signed_error": "-0.0013354635693229",
+          "absolute_error": "0.0013354635693229",
+          "relative_error": "0.001178416447101836715140749239",
+          "checks": {
+            "4": {
+              "pass": false,
+              "target": {
+                "low": "1.1332",
+                "high": "1.1333",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "1.1332",
+              "candidate_prefix": "1.1319",
+              "distance": "0.0012658349865749",
+              "at_excluded_boundary": false
+            },
+            "5": {
+              "pass": false,
+              "target": {
+                "low": "1.13326",
+                "high": "1.13327",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "1.13326",
+              "candidate_prefix": "1.13193",
+              "distance": "0.0013258349865749",
+              "at_excluded_boundary": false
+            },
+            "6": {
+              "pass": false,
+              "target": {
+                "low": "1.133269",
+                "high": "1.133270",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "1.133269",
+              "candidate_prefix": "1.131934",
+              "distance": "0.0013348349865749",
+              "at_excluded_boundary": false
+            },
+            "7": {
+              "pass": false,
+              "target": {
+                "low": "1.1332696",
+                "high": "1.1332697",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "1.1332696",
+              "candidate_prefix": "1.1319341",
+              "distance": "0.0013354349865749",
+              "at_excluded_boundary": false
+            },
+            "8": {
+              "pass": false,
+              "target": {
+                "low": "1.13326962",
+                "high": "1.13326963",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "1.13326962",
+              "candidate_prefix": "1.13193416",
+              "distance": "0.0013354549865749",
+              "at_excluded_boundary": false
+            }
+          }
+        },
+        "1day.excess_return_without_cost.max_drawdown": {
+          "reference": "-0.10634137317468367",
+          "value": "-0.10634137317468367",
+          "signed_error": "0E-17",
+          "absolute_error": "0E-17",
+          "relative_error": "0",
+          "checks": {
+            "4": {
+              "pass": true,
+              "target": {
+                "low": "-0.1064",
+                "high": "-0.1063",
+                "low_included": false,
+                "high_included": true,
+                "sign": "negative"
+              },
+              "reference_prefix": "-0.1063",
+              "candidate_prefix": "-0.1063",
+              "distance": "0",
+              "at_excluded_boundary": false
+            },
+            "5": {
+              "pass": true,
+              "target": {
+                "low": "-0.10635",
+                "high": "-0.10634",
+                "low_included": false,
+                "high_included": true,
+                "sign": "negative"
+              },
+              "reference_prefix": "-0.10634",
+              "candidate_prefix": "-0.10634",
+              "distance": "0",
+              "at_excluded_boundary": false
+            },
+            "6": {
+              "pass": true,
+              "target": {
+                "low": "-0.106342",
+                "high": "-0.106341",
+                "low_included": false,
+                "high_included": true,
+                "sign": "negative"
+              },
+              "reference_prefix": "-0.106341",
+              "candidate_prefix": "-0.106341",
+              "distance": "0",
+              "at_excluded_boundary": false
+            },
+            "7": {
+              "pass": true,
+              "target": {
+                "low": "-0.1063414",
+                "high": "-0.1063413",
+                "low_included": false,
+                "high_included": true,
+                "sign": "negative"
+              },
+              "reference_prefix": "-0.1063413",
+              "candidate_prefix": "-0.1063413",
+              "distance": "0",
+              "at_excluded_boundary": false
+            },
+            "8": {
+              "pass": true,
+              "target": {
+                "low": "-0.10634138",
+                "high": "-0.10634137",
+                "low_included": false,
+                "high_included": true,
+                "sign": "negative"
+              },
+              "reference_prefix": "-0.10634137",
+              "candidate_prefix": "-0.10634137",
+              "distance": "0",
+              "at_excluded_boundary": false
+            }
+          }
+        }
+      },
+      "failed4": [
+        "1day.excess_return_with_cost.annualized_return",
+        "1day.excess_return_with_cost.information_ratio",
+        "1day.excess_return_without_cost.annualized_return",
+        "1day.excess_return_without_cost.information_ratio"
+      ]
+    },
+    "B_old": {
+      "counts": {
+        "all": [
+          9,
+          7,
+          2,
+          2,
+          2
+        ],
+        "model_related": [
+          9,
+          7,
+          2,
+          2,
+          2
+        ],
+        "signal": [
+          3,
+          1,
+          0,
+          0,
+          0
+        ],
+        "backtest": [
+          6,
+          6,
+          2,
+          2,
+          2
+        ]
+      },
+      "unknown": {
+        "all": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "model_related": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "signal": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "backtest": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "metrics": {
+        "IC": {
+          "reference": "0.029291602022519465",
+          "value": "0.029292363091936353",
+          "signed_error": "7.61069416888E-7",
+          "absolute_error": "7.61069416888E-7",
+          "relative_error": "0.00002598251254072371044189086442",
+          "checks": {
+            "4": {
+              "pass": true,
+              "target": {
+                "low": "0.0292",
+                "high": "0.0293",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.0292",
+              "candidate_prefix": "0.0292",
+              "distance": "0",
+              "at_excluded_boundary": false
+            },
+            "5": {
+              "pass": true,
+              "target": {
+                "low": "0.02929",
+                "high": "0.02930",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.02929",
+              "candidate_prefix": "0.02929",
+              "distance": "0",
+              "at_excluded_boundary": false
+            },
+            "6": {
+              "pass": false,
+              "target": {
+                "low": "0.029291",
+                "high": "0.029292",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.029291",
+              "candidate_prefix": "0.029292",
+              "distance": "3.63091936353E-7",
+              "at_excluded_boundary": false
+            },
+            "7": {
+              "pass": false,
+              "target": {
+                "low": "0.0292916",
+                "high": "0.0292917",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.0292916",
+              "candidate_prefix": "0.0292923",
+              "distance": "6.63091936353E-7",
+              "at_excluded_boundary": false
+            },
+            "8": {
+              "pass": false,
+              "target": {
+                "low": "0.02929160",
+                "high": "0.02929161",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.02929160",
+              "candidate_prefix": "0.02929236",
+              "distance": "7.53091936353E-7",
+              "at_excluded_boundary": false
+            }
+          }
+        },
+        "ICIR": {
+          "reference": "0.2332399205313488",
+          "value": "0.23324351652861067",
+          "signed_error": "0.00000359599726187",
+          "absolute_error": "0.00000359599726187",
+          "relative_error": "0.00001541758912315645846782044678",
+          "checks": {
+            "4": {
+              "pass": true,
+              "target": {
+                "low": "0.2332",
+                "high": "0.2333",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.2332",
+              "candidate_prefix": "0.2332",
+              "distance": "0",
+              "at_excluded_boundary": false
+            },
+            "5": {
+              "pass": false,
+              "target": {
+                "low": "0.23323",
+                "high": "0.23324",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.23323",
+              "candidate_prefix": "0.23324",
+              "distance": "0.00000351652861067",
+              "at_excluded_boundary": false
+            },
+            "6": {
+              "pass": false,
+              "target": {
+                "low": "0.233239",
+                "high": "0.233240",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.233239",
+              "candidate_prefix": "0.233243",
+              "distance": "0.00000351652861067",
+              "at_excluded_boundary": false
+            },
+            "7": {
+              "pass": false,
+              "target": {
+                "low": "0.2332399",
+                "high": "0.2332400",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.2332399",
+              "candidate_prefix": "0.2332435",
+              "distance": "0.00000351652861067",
+              "at_excluded_boundary": false
+            },
+            "8": {
+              "pass": false,
+              "target": {
+                "low": "0.23323992",
+                "high": "0.23323993",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.23323992",
+              "candidate_prefix": "0.23324351",
+              "distance": "0.00000358652861067",
+              "at_excluded_boundary": false
+            }
+          }
+        },
+        "Rank IC": {
+          "reference": "0.04088750658368071",
+          "value": "0.04089105100815189",
+          "signed_error": "0.00000354442447118",
+          "absolute_error": "0.00000354442447118",
+          "relative_error": "0.00008668722471315171758086832551",
+          "checks": {
+            "4": {
+              "pass": true,
+              "target": {
+                "low": "0.0408",
+                "high": "0.0409",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.0408",
+              "candidate_prefix": "0.0408",
+              "distance": "0",
+              "at_excluded_boundary": false
+            },
+            "5": {
+              "pass": false,
+              "target": {
+                "low": "0.04088",
+                "high": "0.04089",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.04088",
+              "candidate_prefix": "0.04089",
+              "distance": "0.00000105100815189",
+              "at_excluded_boundary": false
+            },
+            "6": {
+              "pass": false,
+              "target": {
+                "low": "0.040887",
+                "high": "0.040888",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.040887",
+              "candidate_prefix": "0.040891",
+              "distance": "0.00000305100815189",
+              "at_excluded_boundary": false
+            },
+            "7": {
+              "pass": false,
+              "target": {
+                "low": "0.0408875",
+                "high": "0.0408876",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.0408875",
+              "candidate_prefix": "0.0408910",
+              "distance": "0.00000345100815189",
+              "at_excluded_boundary": false
+            },
+            "8": {
+              "pass": false,
+              "target": {
+                "low": "0.04088750",
+                "high": "0.04088751",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.04088750",
+              "candidate_prefix": "0.04089105",
+              "distance": "0.00000354100815189",
+              "at_excluded_boundary": false
+            }
+          }
+        },
+        "Rank ICIR": {
+          "reference": "0.3335932839909357",
+          "value": "0.33364641945920964",
+          "signed_error": "0.00005313546827394",
+          "absolute_error": "0.00005313546827394",
+          "relative_error": "0.0001592821882930466356131577955",
+          "checks": {
+            "4": {
+              "pass": false,
+              "target": {
+                "low": "0.3335",
+                "high": "0.3336",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.3335",
+              "candidate_prefix": "0.3336",
+              "distance": "0.00004641945920964",
+              "at_excluded_boundary": false
+            },
+            "5": {
+              "pass": false,
+              "target": {
+                "low": "0.33359",
+                "high": "0.33360",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.33359",
+              "candidate_prefix": "0.33364",
+              "distance": "0.00004641945920964",
+              "at_excluded_boundary": false
+            },
+            "6": {
+              "pass": false,
+              "target": {
+                "low": "0.333593",
+                "high": "0.333594",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.333593",
+              "candidate_prefix": "0.333646",
+              "distance": "0.00005241945920964",
+              "at_excluded_boundary": false
+            },
+            "7": {
+              "pass": false,
+              "target": {
+                "low": "0.3335932",
+                "high": "0.3335933",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.3335932",
+              "candidate_prefix": "0.3336464",
+              "distance": "0.00005311945920964",
+              "at_excluded_boundary": false
+            },
+            "8": {
+              "pass": false,
+              "target": {
+                "low": "0.33359328",
+                "high": "0.33359329",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.33359328",
+              "candidate_prefix": "0.33364641",
+              "distance": "0.00005312945920964",
+              "at_excluded_boundary": false
+            }
+          }
+        },
+        "1day.excess_return_with_cost.mean": {
+          "reference": "0.00016320613088451243",
+          "value": "0.0001646650124963237",
+          "signed_error": "0.00000145888161181127",
+          "absolute_error": "0.00000145888161181127",
+          "relative_error": "0.008938889758029988816123405287",
+          "checks": {
+            "4": {
+              "pass": true,
+              "target": {
+                "low": "0.0001",
+                "high": "0.0002",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.0001",
+              "candidate_prefix": "0.0001",
+              "distance": "0",
+              "at_excluded_boundary": false
+            },
+            "5": {
+              "pass": true,
+              "target": {
+                "low": "0.00016",
+                "high": "0.00017",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.00016",
+              "candidate_prefix": "0.00016",
+              "distance": "0",
+              "at_excluded_boundary": false
+            },
+            "6": {
+              "pass": false,
+              "target": {
+                "low": "0.000163",
+                "high": "0.000164",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.000163",
+              "candidate_prefix": "0.000164",
+              "distance": "6.650124963237E-7",
+              "at_excluded_boundary": false
+            },
+            "7": {
+              "pass": false,
+              "target": {
+                "low": "0.0001632",
+                "high": "0.0001633",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.0001632",
+              "candidate_prefix": "0.0001646",
+              "distance": "0.0000013650124963237",
+              "at_excluded_boundary": false
+            },
+            "8": {
+              "pass": false,
+              "target": {
+                "low": "0.00016320",
+                "high": "0.00016321",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.00016320",
+              "candidate_prefix": "0.00016466",
+              "distance": "0.0000014550124963237",
+              "at_excluded_boundary": false
+            }
+          }
+        },
+        "1day.excess_return_with_cost.std": {
+          "reference": "0.004718138344300478",
+          "value": "0.0047125098261248",
+          "signed_error": "-0.000005628518175678",
+          "absolute_error": "0.000005628518175678",
+          "relative_error": "0.001192953187241163230334508766",
+          "checks": {
+            "4": {
+              "pass": true,
+              "target": {
+                "low": "0.0047",
+                "high": "0.0048",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.0047",
+              "candidate_prefix": "0.0047",
+              "distance": "0",
+              "at_excluded_boundary": false
+            },
+            "5": {
+              "pass": true,
+              "target": {
+                "low": "0.00471",
+                "high": "0.00472",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.00471",
+              "candidate_prefix": "0.00471",
+              "distance": "0",
+              "at_excluded_boundary": false
+            },
+            "6": {
+              "pass": false,
+              "target": {
+                "low": "0.004718",
+                "high": "0.004719",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.004718",
+              "candidate_prefix": "0.004712",
+              "distance": "0.0000054901738752",
+              "at_excluded_boundary": false
+            },
+            "7": {
+              "pass": false,
+              "target": {
+                "low": "0.0047181",
+                "high": "0.0047182",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.0047181",
+              "candidate_prefix": "0.0047125",
+              "distance": "0.0000055901738752",
+              "at_excluded_boundary": false
+            },
+            "8": {
+              "pass": false,
+              "target": {
+                "low": "0.00471813",
+                "high": "0.00471814",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.00471813",
+              "candidate_prefix": "0.00471250",
+              "distance": "0.0000056201738752",
+              "at_excluded_boundary": false
+            }
+          }
+        },
+        "1day.excess_return_with_cost.annualized_return": {
+          "reference": "0.038843059150513955",
+          "value": "0.03919027297412504",
+          "signed_error": "0.000347213823611085",
+          "absolute_error": "0.000347213823611085",
+          "relative_error": "0.008938889758030060125025236599",
+          "checks": {
+            "4": {
+              "pass": false,
+              "target": {
+                "low": "0.0388",
+                "high": "0.0389",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.0388",
+              "candidate_prefix": "0.0391",
+              "distance": "0.00029027297412504",
+              "at_excluded_boundary": false
+            },
+            "5": {
+              "pass": false,
+              "target": {
+                "low": "0.03884",
+                "high": "0.03885",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.03884",
+              "candidate_prefix": "0.03919",
+              "distance": "0.00034027297412504",
+              "at_excluded_boundary": false
+            },
+            "6": {
+              "pass": false,
+              "target": {
+                "low": "0.038843",
+                "high": "0.038844",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.038843",
+              "candidate_prefix": "0.039190",
+              "distance": "0.00034627297412504",
+              "at_excluded_boundary": false
+            },
+            "7": {
+              "pass": false,
+              "target": {
+                "low": "0.0388430",
+                "high": "0.0388431",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.0388430",
+              "candidate_prefix": "0.0391902",
+              "distance": "0.00034717297412504",
+              "at_excluded_boundary": false
+            },
+            "8": {
+              "pass": false,
+              "target": {
+                "low": "0.03884305",
+                "high": "0.03884306",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.03884305",
+              "candidate_prefix": "0.03919027",
+              "distance": "0.00034721297412504",
+              "at_excluded_boundary": false
+            }
+          }
+        },
+        "1day.excess_return_with_cost.information_ratio": {
+          "reference": "0.533647251059",
+          "value": "0.5390605389940011",
+          "signed_error": "0.0054132879350011",
+          "absolute_error": "0.0054132879350011",
+          "relative_error": "0.01014394419583097841620095270",
+          "checks": {
+            "4": {
+              "pass": false,
+              "target": {
+                "low": "0.5336",
+                "high": "0.5337",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.5336",
+              "candidate_prefix": "0.5390",
+              "distance": "0.0053605389940011",
+              "at_excluded_boundary": false
+            },
+            "5": {
+              "pass": false,
+              "target": {
+                "low": "0.53364",
+                "high": "0.53365",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.53364",
+              "candidate_prefix": "0.53906",
+              "distance": "0.0054105389940011",
+              "at_excluded_boundary": false
+            },
+            "6": {
+              "pass": false,
+              "target": {
+                "low": "0.533647",
+                "high": "0.533648",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.533647",
+              "candidate_prefix": "0.539060",
+              "distance": "0.0054125389940011",
+              "at_excluded_boundary": false
+            },
+            "7": {
+              "pass": false,
+              "target": {
+                "low": "0.5336472",
+                "high": "0.5336473",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.5336472",
+              "candidate_prefix": "0.5390605",
+              "distance": "0.0054132389940011",
+              "at_excluded_boundary": false
+            },
+            "8": {
+              "pass": false,
+              "target": {
+                "low": "0.53364725",
+                "high": "0.53364726",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.53364725",
+              "candidate_prefix": "0.53906053",
+              "distance": "0.0054132789940011",
+              "at_excluded_boundary": false
+            }
+          }
+        },
+        "1day.excess_return_with_cost.max_drawdown": {
+          "reference": "-0.12958890361158812",
+          "value": "-0.129588903611588",
+          "signed_error": "1.2E-16",
+          "absolute_error": "1.2E-16",
+          "relative_error": "9.260052107522371267070260629E-16",
+          "checks": {
+            "4": {
+              "pass": true,
+              "target": {
+                "low": "-0.1296",
+                "high": "-0.1295",
+                "low_included": false,
+                "high_included": true,
+                "sign": "negative"
+              },
+              "reference_prefix": "-0.1295",
+              "candidate_prefix": "-0.1295",
+              "distance": "0",
+              "at_excluded_boundary": false
+            },
+            "5": {
+              "pass": true,
+              "target": {
+                "low": "-0.12959",
+                "high": "-0.12958",
+                "low_included": false,
+                "high_included": true,
+                "sign": "negative"
+              },
+              "reference_prefix": "-0.12958",
+              "candidate_prefix": "-0.12958",
+              "distance": "0",
+              "at_excluded_boundary": false
+            },
+            "6": {
+              "pass": true,
+              "target": {
+                "low": "-0.129589",
+                "high": "-0.129588",
+                "low_included": false,
+                "high_included": true,
+                "sign": "negative"
+              },
+              "reference_prefix": "-0.129588",
+              "candidate_prefix": "-0.129588",
+              "distance": "0",
+              "at_excluded_boundary": false
+            },
+            "7": {
+              "pass": true,
+              "target": {
+                "low": "-0.1295890",
+                "high": "-0.1295889",
+                "low_included": false,
+                "high_included": true,
+                "sign": "negative"
+              },
+              "reference_prefix": "-0.1295889",
+              "candidate_prefix": "-0.1295889",
+              "distance": "0",
+              "at_excluded_boundary": false
+            },
+            "8": {
+              "pass": true,
+              "target": {
+                "low": "-0.12958891",
+                "high": "-0.12958890",
+                "low_included": false,
+                "high_included": true,
+                "sign": "negative"
+              },
+              "reference_prefix": "-0.12958890",
+              "candidate_prefix": "-0.12958890",
+              "distance": "0",
+              "at_excluded_boundary": false
+            }
+          }
+        },
+        "1day.excess_return_without_cost.mean": {
+          "reference": "0.00034662210290025195",
+          "value": "0.00034806979259606913",
+          "signed_error": "0.00000144768969581718",
+          "absolute_error": "0.00000144768969581718",
+          "relative_error": "0.004176564863302396503009303511",
+          "checks": {
+            "4": {
+              "pass": true,
+              "target": {
+                "low": "0.0003",
+                "high": "0.0004",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.0003",
+              "candidate_prefix": "0.0003",
+              "distance": "0",
+              "at_excluded_boundary": false
+            },
+            "5": {
+              "pass": true,
+              "target": {
+                "low": "0.00034",
+                "high": "0.00035",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.00034",
+              "candidate_prefix": "0.00034",
+              "distance": "0",
+              "at_excluded_boundary": false
+            },
+            "6": {
+              "pass": false,
+              "target": {
+                "low": "0.000346",
+                "high": "0.000347",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.000346",
+              "candidate_prefix": "0.000348",
+              "distance": "0.00000106979259606913",
+              "at_excluded_boundary": false
+            },
+            "7": {
+              "pass": false,
+              "target": {
+                "low": "0.0003466",
+                "high": "0.0003467",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.0003466",
+              "candidate_prefix": "0.0003480",
+              "distance": "0.00000136979259606913",
+              "at_excluded_boundary": false
+            },
+            "8": {
+              "pass": false,
+              "target": {
+                "low": "0.00034662",
+                "high": "0.00034663",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.00034662",
+              "candidate_prefix": "0.00034806",
+              "distance": "0.00000143979259606913",
+              "at_excluded_boundary": false
+            }
+          }
+        },
+        "1day.excess_return_without_cost.std": {
+          "reference": "0.004718581724902069",
+          "value": "0.004712985303123917",
+          "signed_error": "-0.000005596421778152",
+          "absolute_error": "0.000005596421778152",
+          "relative_error": "0.001186038963491333824833492698",
+          "checks": {
+            "4": {
+              "pass": true,
+              "target": {
+                "low": "0.0047",
+                "high": "0.0048",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.0047",
+              "candidate_prefix": "0.0047",
+              "distance": "0",
+              "at_excluded_boundary": false
+            },
+            "5": {
+              "pass": true,
+              "target": {
+                "low": "0.00471",
+                "high": "0.00472",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.00471",
+              "candidate_prefix": "0.00471",
+              "distance": "0",
+              "at_excluded_boundary": false
+            },
+            "6": {
+              "pass": false,
+              "target": {
+                "low": "0.004718",
+                "high": "0.004719",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.004718",
+              "candidate_prefix": "0.004712",
+              "distance": "0.000005014696876083",
+              "at_excluded_boundary": false
+            },
+            "7": {
+              "pass": false,
+              "target": {
+                "low": "0.0047185",
+                "high": "0.0047186",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.0047185",
+              "candidate_prefix": "0.0047129",
+              "distance": "0.000005514696876083",
+              "at_excluded_boundary": false
+            },
+            "8": {
+              "pass": false,
+              "target": {
+                "low": "0.00471858",
+                "high": "0.00471859",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.00471858",
+              "candidate_prefix": "0.00471298",
+              "distance": "0.000005594696876083",
+              "at_excluded_boundary": false
+            }
+          }
+        },
+        "1day.excess_return_without_cost.annualized_return": {
+          "reference": "0.08249606049025997",
+          "value": "0.08284061063786445",
+          "signed_error": "0.00034455014760448",
+          "absolute_error": "0.00034455014760448",
+          "relative_error": "0.004176564863302289047675315288",
+          "checks": {
+            "4": {
+              "pass": false,
+              "target": {
+                "low": "0.0824",
+                "high": "0.0825",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.0824",
+              "candidate_prefix": "0.0828",
+              "distance": "0.00034061063786445",
+              "at_excluded_boundary": false
+            },
+            "5": {
+              "pass": false,
+              "target": {
+                "low": "0.08249",
+                "high": "0.08250",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.08249",
+              "candidate_prefix": "0.08284",
+              "distance": "0.00034061063786445",
+              "at_excluded_boundary": false
+            },
+            "6": {
+              "pass": false,
+              "target": {
+                "low": "0.082496",
+                "high": "0.082497",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.082496",
+              "candidate_prefix": "0.082840",
+              "distance": "0.00034361063786445",
+              "at_excluded_boundary": false
+            },
+            "7": {
+              "pass": false,
+              "target": {
+                "low": "0.0824960",
+                "high": "0.0824961",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.0824960",
+              "candidate_prefix": "0.0828406",
+              "distance": "0.00034451063786445",
+              "at_excluded_boundary": false
+            },
+            "8": {
+              "pass": false,
+              "target": {
+                "low": "0.08249606",
+                "high": "0.08249607",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.08249606",
+              "candidate_prefix": "0.08284061",
+              "distance": "0.00034454063786445",
+              "at_excluded_boundary": false
+            }
+          }
+        },
+        "1day.excess_return_without_cost.information_ratio": {
+          "reference": "1.133269628582748",
+          "value": "1.1393541210749438",
+          "signed_error": "0.0060844924921958",
+          "absolute_error": "0.0060844924921958",
+          "relative_error": "0.005368971636348347029786695620",
+          "checks": {
+            "4": {
+              "pass": false,
+              "target": {
+                "low": "1.1332",
+                "high": "1.1333",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "1.1332",
+              "candidate_prefix": "1.1393",
+              "distance": "0.0060541210749438",
+              "at_excluded_boundary": false
+            },
+            "5": {
+              "pass": false,
+              "target": {
+                "low": "1.13326",
+                "high": "1.13327",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "1.13326",
+              "candidate_prefix": "1.13935",
+              "distance": "0.0060841210749438",
+              "at_excluded_boundary": false
+            },
+            "6": {
+              "pass": false,
+              "target": {
+                "low": "1.133269",
+                "high": "1.133270",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "1.133269",
+              "candidate_prefix": "1.139354",
+              "distance": "0.0060841210749438",
+              "at_excluded_boundary": false
+            },
+            "7": {
+              "pass": false,
+              "target": {
+                "low": "1.1332696",
+                "high": "1.1332697",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "1.1332696",
+              "candidate_prefix": "1.1393541",
+              "distance": "0.0060844210749438",
+              "at_excluded_boundary": false
+            },
+            "8": {
+              "pass": false,
+              "target": {
+                "low": "1.13326962",
+                "high": "1.13326963",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "1.13326962",
+              "candidate_prefix": "1.13935412",
+              "distance": "0.0060844910749438",
+              "at_excluded_boundary": false
+            }
+          }
+        },
+        "1day.excess_return_without_cost.max_drawdown": {
+          "reference": "-0.10634137317468367",
+          "value": "-0.1063413731746837",
+          "signed_error": "-3E-17",
+          "absolute_error": "3E-17",
+          "relative_error": "2.821103311381914545326158198E-16",
+          "checks": {
+            "4": {
+              "pass": true,
+              "target": {
+                "low": "-0.1064",
+                "high": "-0.1063",
+                "low_included": false,
+                "high_included": true,
+                "sign": "negative"
+              },
+              "reference_prefix": "-0.1063",
+              "candidate_prefix": "-0.1063",
+              "distance": "0",
+              "at_excluded_boundary": false
+            },
+            "5": {
+              "pass": true,
+              "target": {
+                "low": "-0.10635",
+                "high": "-0.10634",
+                "low_included": false,
+                "high_included": true,
+                "sign": "negative"
+              },
+              "reference_prefix": "-0.10634",
+              "candidate_prefix": "-0.10634",
+              "distance": "0",
+              "at_excluded_boundary": false
+            },
+            "6": {
+              "pass": true,
+              "target": {
+                "low": "-0.106342",
+                "high": "-0.106341",
+                "low_included": false,
+                "high_included": true,
+                "sign": "negative"
+              },
+              "reference_prefix": "-0.106341",
+              "candidate_prefix": "-0.106341",
+              "distance": "0",
+              "at_excluded_boundary": false
+            },
+            "7": {
+              "pass": true,
+              "target": {
+                "low": "-0.1063414",
+                "high": "-0.1063413",
+                "low_included": false,
+                "high_included": true,
+                "sign": "negative"
+              },
+              "reference_prefix": "-0.1063413",
+              "candidate_prefix": "-0.1063413",
+              "distance": "0",
+              "at_excluded_boundary": false
+            },
+            "8": {
+              "pass": true,
+              "target": {
+                "low": "-0.10634138",
+                "high": "-0.10634137",
+                "low_included": false,
+                "high_included": true,
+                "sign": "negative"
+              },
+              "reference_prefix": "-0.10634137",
+              "candidate_prefix": "-0.10634137",
+              "distance": "0",
+              "at_excluded_boundary": false
+            }
+          }
+        }
+      },
+      "failed4": [
+        "Rank ICIR",
+        "1day.excess_return_with_cost.annualized_return",
+        "1day.excess_return_with_cost.information_ratio",
+        "1day.excess_return_without_cost.annualized_return",
+        "1day.excess_return_without_cost.information_ratio"
+      ]
+    },
+    "A": {
+      "counts": {
+        "all": [
+          9,
+          9,
+          3,
+          2,
+          2
+        ],
+        "model_related": [
+          9,
+          9,
+          3,
+          2,
+          2
+        ],
+        "signal": [
+          3,
+          3,
+          1,
+          0,
+          0
+        ],
+        "backtest": [
+          6,
+          6,
+          2,
+          2,
+          2
+        ]
+      },
+      "unknown": {
+        "all": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "model_related": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "signal": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "backtest": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "metrics": {
+        "IC": {
+          "reference": "0.029291602022519465",
+          "value": "0.02929145971411333",
+          "signed_error": "-1.42308406135E-7",
+          "absolute_error": "1.42308406135E-7",
+          "relative_error": "0.000004858334686699378957306171579",
+          "checks": {
+            "4": {
+              "pass": true,
+              "target": {
+                "low": "0.0292",
+                "high": "0.0293",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.0292",
+              "candidate_prefix": "0.0292",
+              "distance": "0",
+              "at_excluded_boundary": false
+            },
+            "5": {
+              "pass": true,
+              "target": {
+                "low": "0.02929",
+                "high": "0.02930",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.02929",
+              "candidate_prefix": "0.02929",
+              "distance": "0",
+              "at_excluded_boundary": false
+            },
+            "6": {
+              "pass": true,
+              "target": {
+                "low": "0.029291",
+                "high": "0.029292",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.029291",
+              "candidate_prefix": "0.029291",
+              "distance": "0",
+              "at_excluded_boundary": false
+            },
+            "7": {
+              "pass": false,
+              "target": {
+                "low": "0.0292916",
+                "high": "0.0292917",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.0292916",
+              "candidate_prefix": "0.0292914",
+              "distance": "1.4028588667E-7",
+              "at_excluded_boundary": false
+            },
+            "8": {
+              "pass": false,
+              "target": {
+                "low": "0.02929160",
+                "high": "0.02929161",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.02929160",
+              "candidate_prefix": "0.02929145",
+              "distance": "1.4028588667E-7",
+              "at_excluded_boundary": false
+            }
+          }
+        },
+        "ICIR": {
+          "reference": "0.2332399205313488",
+          "value": "0.23323481807121973",
+          "signed_error": "-0.00000510246012907",
+          "absolute_error": "0.00000510246012907",
+          "relative_error": "0.00002187644429583914098040775973",
+          "checks": {
+            "4": {
+              "pass": true,
+              "target": {
+                "low": "0.2332",
+                "high": "0.2333",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.2332",
+              "candidate_prefix": "0.2332",
+              "distance": "0",
+              "at_excluded_boundary": false
+            },
+            "5": {
+              "pass": true,
+              "target": {
+                "low": "0.23323",
+                "high": "0.23324",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.23323",
+              "candidate_prefix": "0.23323",
+              "distance": "0",
+              "at_excluded_boundary": false
+            },
+            "6": {
+              "pass": false,
+              "target": {
+                "low": "0.233239",
+                "high": "0.233240",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.233239",
+              "candidate_prefix": "0.233234",
+              "distance": "0.00000418192878027",
+              "at_excluded_boundary": false
+            },
+            "7": {
+              "pass": false,
+              "target": {
+                "low": "0.2332399",
+                "high": "0.2332400",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.2332399",
+              "candidate_prefix": "0.2332348",
+              "distance": "0.00000508192878027",
+              "at_excluded_boundary": false
+            },
+            "8": {
+              "pass": false,
+              "target": {
+                "low": "0.23323992",
+                "high": "0.23323993",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.23323992",
+              "candidate_prefix": "0.23323481",
+              "distance": "0.00000510192878027",
+              "at_excluded_boundary": false
+            }
+          }
+        },
+        "Rank IC": {
+          "reference": "0.04088750658368071",
+          "value": "0.04088826436525895",
+          "signed_error": "7.5778157824E-7",
+          "absolute_error": "7.5778157824E-7",
+          "relative_error": "0.00001853332818642579582828992134",
+          "checks": {
+            "4": {
+              "pass": true,
+              "target": {
+                "low": "0.0408",
+                "high": "0.0409",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.0408",
+              "candidate_prefix": "0.0408",
+              "distance": "0",
+              "at_excluded_boundary": false
+            },
+            "5": {
+              "pass": true,
+              "target": {
+                "low": "0.04088",
+                "high": "0.04089",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.04088",
+              "candidate_prefix": "0.04088",
+              "distance": "0",
+              "at_excluded_boundary": false
+            },
+            "6": {
+              "pass": false,
+              "target": {
+                "low": "0.040887",
+                "high": "0.040888",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.040887",
+              "candidate_prefix": "0.040888",
+              "distance": "2.6436525895E-7",
+              "at_excluded_boundary": false
+            },
+            "7": {
+              "pass": false,
+              "target": {
+                "low": "0.0408875",
+                "high": "0.0408876",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.0408875",
+              "candidate_prefix": "0.0408882",
+              "distance": "6.6436525895E-7",
+              "at_excluded_boundary": false
+            },
+            "8": {
+              "pass": false,
+              "target": {
+                "low": "0.04088750",
+                "high": "0.04088751",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.04088750",
+              "candidate_prefix": "0.04088826",
+              "distance": "7.5436525895E-7",
+              "at_excluded_boundary": false
+            }
+          }
+        },
+        "Rank ICIR": {
+          "reference": "0.3335932839909357",
+          "value": "0.3336091585270797",
+          "signed_error": "0.0000158745361440",
+          "absolute_error": "0.0000158745361440",
+          "relative_error": "0.00004758649800764975320633475240",
+          "checks": {
+            "4": {
+              "pass": false,
+              "target": {
+                "low": "0.3335",
+                "high": "0.3336",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.3335",
+              "candidate_prefix": "0.3336",
+              "distance": "0.0000091585270797",
+              "at_excluded_boundary": false
+            },
+            "5": {
+              "pass": false,
+              "target": {
+                "low": "0.33359",
+                "high": "0.33360",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.33359",
+              "candidate_prefix": "0.33360",
+              "distance": "0.0000091585270797",
+              "at_excluded_boundary": false
+            },
+            "6": {
+              "pass": false,
+              "target": {
+                "low": "0.333593",
+                "high": "0.333594",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.333593",
+              "candidate_prefix": "0.333609",
+              "distance": "0.0000151585270797",
+              "at_excluded_boundary": false
+            },
+            "7": {
+              "pass": false,
+              "target": {
+                "low": "0.3335932",
+                "high": "0.3335933",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.3335932",
+              "candidate_prefix": "0.3336091",
+              "distance": "0.0000158585270797",
+              "at_excluded_boundary": false
+            },
+            "8": {
+              "pass": false,
+              "target": {
+                "low": "0.33359328",
+                "high": "0.33359329",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.33359328",
+              "candidate_prefix": "0.33360915",
+              "distance": "0.0000158685270797",
+              "at_excluded_boundary": false
+            }
+          }
+        },
+        "1day.excess_return_with_cost.mean": {
+          "reference": "0.00016320613088451243",
+          "value": "0.00016248215623241005",
+          "signed_error": "-7.2397465210238E-7",
+          "absolute_error": "7.2397465210238E-7",
+          "relative_error": "0.004435952547730436550650766498",
+          "checks": {
+            "4": {
+              "pass": true,
+              "target": {
+                "low": "0.0001",
+                "high": "0.0002",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.0001",
+              "candidate_prefix": "0.0001",
+              "distance": "0",
+              "at_excluded_boundary": false
+            },
+            "5": {
+              "pass": true,
+              "target": {
+                "low": "0.00016",
+                "high": "0.00017",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.00016",
+              "candidate_prefix": "0.00016",
+              "distance": "0",
+              "at_excluded_boundary": false
+            },
+            "6": {
+              "pass": false,
+              "target": {
+                "low": "0.000163",
+                "high": "0.000164",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.000163",
+              "candidate_prefix": "0.000162",
+              "distance": "5.1784376758995E-7",
+              "at_excluded_boundary": false
+            },
+            "7": {
+              "pass": false,
+              "target": {
+                "low": "0.0001632",
+                "high": "0.0001633",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.0001632",
+              "candidate_prefix": "0.0001624",
+              "distance": "7.1784376758995E-7",
+              "at_excluded_boundary": false
+            },
+            "8": {
+              "pass": false,
+              "target": {
+                "low": "0.00016320",
+                "high": "0.00016321",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.00016320",
+              "candidate_prefix": "0.00016248",
+              "distance": "7.1784376758995E-7",
+              "at_excluded_boundary": false
+            }
+          }
+        },
+        "1day.excess_return_with_cost.std": {
+          "reference": "0.004718138344300478",
+          "value": "0.004713632229518316",
+          "signed_error": "-0.000004506114782162",
+          "absolute_error": "0.000004506114782162",
+          "relative_error": "0.0009550620294136557161380776074",
+          "checks": {
+            "4": {
+              "pass": true,
+              "target": {
+                "low": "0.0047",
+                "high": "0.0048",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.0047",
+              "candidate_prefix": "0.0047",
+              "distance": "0",
+              "at_excluded_boundary": false
+            },
+            "5": {
+              "pass": true,
+              "target": {
+                "low": "0.00471",
+                "high": "0.00472",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.00471",
+              "candidate_prefix": "0.00471",
+              "distance": "0",
+              "at_excluded_boundary": false
+            },
+            "6": {
+              "pass": false,
+              "target": {
+                "low": "0.004718",
+                "high": "0.004719",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.004718",
+              "candidate_prefix": "0.004713",
+              "distance": "0.000004367770481684",
+              "at_excluded_boundary": false
+            },
+            "7": {
+              "pass": false,
+              "target": {
+                "low": "0.0047181",
+                "high": "0.0047182",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.0047181",
+              "candidate_prefix": "0.0047136",
+              "distance": "0.000004467770481684",
+              "at_excluded_boundary": false
+            },
+            "8": {
+              "pass": false,
+              "target": {
+                "low": "0.00471813",
+                "high": "0.00471814",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.00471813",
+              "candidate_prefix": "0.00471363",
+              "distance": "0.000004497770481684",
+              "at_excluded_boundary": false
+            }
+          }
+        },
+        "1day.excess_return_with_cost.annualized_return": {
+          "reference": "0.038843059150513955",
+          "value": "0.03867075318331359",
+          "signed_error": "-0.000172305967200365",
+          "absolute_error": "0.000172305967200365",
+          "relative_error": "0.004435952547730399859824923762",
+          "checks": {
+            "4": {
+              "pass": false,
+              "target": {
+                "low": "0.0388",
+                "high": "0.0389",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.0388",
+              "candidate_prefix": "0.0386",
+              "distance": "0.00012924681668641",
+              "at_excluded_boundary": false
+            },
+            "5": {
+              "pass": false,
+              "target": {
+                "low": "0.03884",
+                "high": "0.03885",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.03884",
+              "candidate_prefix": "0.03867",
+              "distance": "0.00016924681668641",
+              "at_excluded_boundary": false
+            },
+            "6": {
+              "pass": false,
+              "target": {
+                "low": "0.038843",
+                "high": "0.038844",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.038843",
+              "candidate_prefix": "0.038670",
+              "distance": "0.00017224681668641",
+              "at_excluded_boundary": false
+            },
+            "7": {
+              "pass": false,
+              "target": {
+                "low": "0.0388430",
+                "high": "0.0388431",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.0388430",
+              "candidate_prefix": "0.0386707",
+              "distance": "0.00017224681668641",
+              "at_excluded_boundary": false
+            },
+            "8": {
+              "pass": false,
+              "target": {
+                "low": "0.03884305",
+                "high": "0.03884306",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.03884305",
+              "candidate_prefix": "0.03867075",
+              "distance": "0.00017229681668641",
+              "at_excluded_boundary": false
+            }
+          }
+        },
+        "1day.excess_return_with_cost.information_ratio": {
+          "reference": "0.533647251059",
+          "value": "0.5317879076143393",
+          "signed_error": "-0.0018593434446607",
+          "absolute_error": "0.0018593434446607",
+          "relative_error": "0.003484218162786209365099144205",
+          "checks": {
+            "4": {
+              "pass": false,
+              "target": {
+                "low": "0.5336",
+                "high": "0.5337",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.5336",
+              "candidate_prefix": "0.5317",
+              "distance": "0.0018120923856607",
+              "at_excluded_boundary": false
+            },
+            "5": {
+              "pass": false,
+              "target": {
+                "low": "0.53364",
+                "high": "0.53365",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.53364",
+              "candidate_prefix": "0.53178",
+              "distance": "0.0018520923856607",
+              "at_excluded_boundary": false
+            },
+            "6": {
+              "pass": false,
+              "target": {
+                "low": "0.533647",
+                "high": "0.533648",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.533647",
+              "candidate_prefix": "0.531787",
+              "distance": "0.0018590923856607",
+              "at_excluded_boundary": false
+            },
+            "7": {
+              "pass": false,
+              "target": {
+                "low": "0.5336472",
+                "high": "0.5336473",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.5336472",
+              "candidate_prefix": "0.5317879",
+              "distance": "0.0018592923856607",
+              "at_excluded_boundary": false
+            },
+            "8": {
+              "pass": false,
+              "target": {
+                "low": "0.53364725",
+                "high": "0.53364726",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.53364725",
+              "candidate_prefix": "0.53178790",
+              "distance": "0.0018593423856607",
+              "at_excluded_boundary": false
+            }
+          }
+        },
+        "1day.excess_return_with_cost.max_drawdown": {
+          "reference": "-0.12958890361158812",
+          "value": "-0.129588903611588",
+          "signed_error": "1.2E-16",
+          "absolute_error": "1.2E-16",
+          "relative_error": "9.260052107522371267070260629E-16",
+          "checks": {
+            "4": {
+              "pass": true,
+              "target": {
+                "low": "-0.1296",
+                "high": "-0.1295",
+                "low_included": false,
+                "high_included": true,
+                "sign": "negative"
+              },
+              "reference_prefix": "-0.1295",
+              "candidate_prefix": "-0.1295",
+              "distance": "0",
+              "at_excluded_boundary": false
+            },
+            "5": {
+              "pass": true,
+              "target": {
+                "low": "-0.12959",
+                "high": "-0.12958",
+                "low_included": false,
+                "high_included": true,
+                "sign": "negative"
+              },
+              "reference_prefix": "-0.12958",
+              "candidate_prefix": "-0.12958",
+              "distance": "0",
+              "at_excluded_boundary": false
+            },
+            "6": {
+              "pass": true,
+              "target": {
+                "low": "-0.129589",
+                "high": "-0.129588",
+                "low_included": false,
+                "high_included": true,
+                "sign": "negative"
+              },
+              "reference_prefix": "-0.129588",
+              "candidate_prefix": "-0.129588",
+              "distance": "0",
+              "at_excluded_boundary": false
+            },
+            "7": {
+              "pass": true,
+              "target": {
+                "low": "-0.1295890",
+                "high": "-0.1295889",
+                "low_included": false,
+                "high_included": true,
+                "sign": "negative"
+              },
+              "reference_prefix": "-0.1295889",
+              "candidate_prefix": "-0.1295889",
+              "distance": "0",
+              "at_excluded_boundary": false
+            },
+            "8": {
+              "pass": true,
+              "target": {
+                "low": "-0.12958891",
+                "high": "-0.12958890",
+                "low_included": false,
+                "high_included": true,
+                "sign": "negative"
+              },
+              "reference_prefix": "-0.12958890",
+              "candidate_prefix": "-0.12958890",
+              "distance": "0",
+              "at_excluded_boundary": false
+            }
+          }
+        },
+        "1day.excess_return_without_cost.mean": {
+          "reference": "0.00034662210290025195",
+          "value": "0.00034588188979893194",
+          "signed_error": "-7.4021310132001E-7",
+          "absolute_error": "7.4021310132001E-7",
+          "relative_error": "0.002135504617641254174075883163",
+          "checks": {
+            "4": {
+              "pass": true,
+              "target": {
+                "low": "0.0003",
+                "high": "0.0004",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.0003",
+              "candidate_prefix": "0.0003",
+              "distance": "0",
+              "at_excluded_boundary": false
+            },
+            "5": {
+              "pass": true,
+              "target": {
+                "low": "0.00034",
+                "high": "0.00035",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.00034",
+              "candidate_prefix": "0.00034",
+              "distance": "0",
+              "at_excluded_boundary": false
+            },
+            "6": {
+              "pass": false,
+              "target": {
+                "low": "0.000346",
+                "high": "0.000347",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.000346",
+              "candidate_prefix": "0.000345",
+              "distance": "1.1811020106806E-7",
+              "at_excluded_boundary": false
+            },
+            "7": {
+              "pass": false,
+              "target": {
+                "low": "0.0003466",
+                "high": "0.0003467",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.0003466",
+              "candidate_prefix": "0.0003458",
+              "distance": "7.1811020106806E-7",
+              "at_excluded_boundary": false
+            },
+            "8": {
+              "pass": false,
+              "target": {
+                "low": "0.00034662",
+                "high": "0.00034663",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.00034662",
+              "candidate_prefix": "0.00034588",
+              "distance": "7.3811020106806E-7",
+              "at_excluded_boundary": false
+            }
+          }
+        },
+        "1day.excess_return_without_cost.std": {
+          "reference": "0.004718581724902069",
+          "value": "0.004714060298027636",
+          "signed_error": "-0.000004521426874433",
+          "absolute_error": "0.000004521426874433",
+          "relative_error": "0.0009582173496267756564640829161",
+          "checks": {
+            "4": {
+              "pass": true,
+              "target": {
+                "low": "0.0047",
+                "high": "0.0048",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.0047",
+              "candidate_prefix": "0.0047",
+              "distance": "0",
+              "at_excluded_boundary": false
+            },
+            "5": {
+              "pass": true,
+              "target": {
+                "low": "0.00471",
+                "high": "0.00472",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.00471",
+              "candidate_prefix": "0.00471",
+              "distance": "0",
+              "at_excluded_boundary": false
+            },
+            "6": {
+              "pass": false,
+              "target": {
+                "low": "0.004718",
+                "high": "0.004719",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.004718",
+              "candidate_prefix": "0.004714",
+              "distance": "0.000003939701972364",
+              "at_excluded_boundary": false
+            },
+            "7": {
+              "pass": false,
+              "target": {
+                "low": "0.0047185",
+                "high": "0.0047186",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.0047185",
+              "candidate_prefix": "0.0047140",
+              "distance": "0.000004439701972364",
+              "at_excluded_boundary": false
+            },
+            "8": {
+              "pass": false,
+              "target": {
+                "low": "0.00471858",
+                "high": "0.00471859",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.00471858",
+              "candidate_prefix": "0.00471406",
+              "distance": "0.000004519701972364",
+              "at_excluded_boundary": false
+            }
+          }
+        },
+        "1day.excess_return_without_cost.annualized_return": {
+          "reference": "0.08249606049025997",
+          "value": "0.0823198897721458",
+          "signed_error": "-0.00017617071811417",
+          "absolute_error": "0.00017617071811417",
+          "relative_error": "0.002135504617641346389394742590",
+          "checks": {
+            "4": {
+              "pass": false,
+              "target": {
+                "low": "0.0824",
+                "high": "0.0825",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.0824",
+              "candidate_prefix": "0.0823",
+              "distance": "0.0000801102278542",
+              "at_excluded_boundary": false
+            },
+            "5": {
+              "pass": false,
+              "target": {
+                "low": "0.08249",
+                "high": "0.08250",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.08249",
+              "candidate_prefix": "0.08231",
+              "distance": "0.0001701102278542",
+              "at_excluded_boundary": false
+            },
+            "6": {
+              "pass": false,
+              "target": {
+                "low": "0.082496",
+                "high": "0.082497",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.082496",
+              "candidate_prefix": "0.082319",
+              "distance": "0.0001761102278542",
+              "at_excluded_boundary": false
+            },
+            "7": {
+              "pass": false,
+              "target": {
+                "low": "0.0824960",
+                "high": "0.0824961",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.0824960",
+              "candidate_prefix": "0.0823198",
+              "distance": "0.0001761102278542",
+              "at_excluded_boundary": false
+            },
+            "8": {
+              "pass": false,
+              "target": {
+                "low": "0.08249606",
+                "high": "0.08249607",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.08249606",
+              "candidate_prefix": "0.08231988",
+              "distance": "0.0001761702278542",
+              "at_excluded_boundary": false
+            }
+          }
+        },
+        "1day.excess_return_without_cost.information_ratio": {
+          "reference": "1.133269628582748",
+          "value": "1.131934165013428",
+          "signed_error": "-0.001335463569320",
+          "absolute_error": "0.001335463569320",
+          "relative_error": "0.001178416447099277747771592173",
+          "checks": {
+            "4": {
+              "pass": false,
+              "target": {
+                "low": "1.1332",
+                "high": "1.1333",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "1.1332",
+              "candidate_prefix": "1.1319",
+              "distance": "0.001265834986572",
+              "at_excluded_boundary": false
+            },
+            "5": {
+              "pass": false,
+              "target": {
+                "low": "1.13326",
+                "high": "1.13327",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "1.13326",
+              "candidate_prefix": "1.13193",
+              "distance": "0.001325834986572",
+              "at_excluded_boundary": false
+            },
+            "6": {
+              "pass": false,
+              "target": {
+                "low": "1.133269",
+                "high": "1.133270",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "1.133269",
+              "candidate_prefix": "1.131934",
+              "distance": "0.001334834986572",
+              "at_excluded_boundary": false
+            },
+            "7": {
+              "pass": false,
+              "target": {
+                "low": "1.1332696",
+                "high": "1.1332697",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "1.1332696",
+              "candidate_prefix": "1.1319341",
+              "distance": "0.001335434986572",
+              "at_excluded_boundary": false
+            },
+            "8": {
+              "pass": false,
+              "target": {
+                "low": "1.13326962",
+                "high": "1.13326963",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "1.13326962",
+              "candidate_prefix": "1.13193416",
+              "distance": "0.001335454986572",
+              "at_excluded_boundary": false
+            }
+          }
+        },
+        "1day.excess_return_without_cost.max_drawdown": {
+          "reference": "-0.10634137317468367",
+          "value": "-0.10634137317468387",
+          "signed_error": "-2.0E-16",
+          "absolute_error": "2.0E-16",
+          "relative_error": "1.880735540921276363550772132E-15",
+          "checks": {
+            "4": {
+              "pass": true,
+              "target": {
+                "low": "-0.1064",
+                "high": "-0.1063",
+                "low_included": false,
+                "high_included": true,
+                "sign": "negative"
+              },
+              "reference_prefix": "-0.1063",
+              "candidate_prefix": "-0.1063",
+              "distance": "0",
+              "at_excluded_boundary": false
+            },
+            "5": {
+              "pass": true,
+              "target": {
+                "low": "-0.10635",
+                "high": "-0.10634",
+                "low_included": false,
+                "high_included": true,
+                "sign": "negative"
+              },
+              "reference_prefix": "-0.10634",
+              "candidate_prefix": "-0.10634",
+              "distance": "0",
+              "at_excluded_boundary": false
+            },
+            "6": {
+              "pass": true,
+              "target": {
+                "low": "-0.106342",
+                "high": "-0.106341",
+                "low_included": false,
+                "high_included": true,
+                "sign": "negative"
+              },
+              "reference_prefix": "-0.106341",
+              "candidate_prefix": "-0.106341",
+              "distance": "0",
+              "at_excluded_boundary": false
+            },
+            "7": {
+              "pass": true,
+              "target": {
+                "low": "-0.1063414",
+                "high": "-0.1063413",
+                "low_included": false,
+                "high_included": true,
+                "sign": "negative"
+              },
+              "reference_prefix": "-0.1063413",
+              "candidate_prefix": "-0.1063413",
+              "distance": "0",
+              "at_excluded_boundary": false
+            },
+            "8": {
+              "pass": true,
+              "target": {
+                "low": "-0.10634138",
+                "high": "-0.10634137",
+                "low_included": false,
+                "high_included": true,
+                "sign": "negative"
+              },
+              "reference_prefix": "-0.10634137",
+              "candidate_prefix": "-0.10634137",
+              "distance": "0",
+              "at_excluded_boundary": false
+            }
+          }
+        }
+      },
+      "failed4": [
+        "Rank ICIR",
+        "1day.excess_return_with_cost.annualized_return",
+        "1day.excess_return_with_cost.information_ratio",
+        "1day.excess_return_without_cost.annualized_return",
+        "1day.excess_return_without_cost.information_ratio"
+      ]
+    },
+    "B": {
+      "counts": {
+        "all": [
+          9,
+          7,
+          2,
+          2,
+          2
+        ],
+        "model_related": [
+          9,
+          7,
+          2,
+          2,
+          2
+        ],
+        "signal": [
+          3,
+          1,
+          0,
+          0,
+          0
+        ],
+        "backtest": [
+          6,
+          6,
+          2,
+          2,
+          2
+        ]
+      },
+      "unknown": {
+        "all": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "model_related": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "signal": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "backtest": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "metrics": {
+        "IC": {
+          "reference": "0.029291602022519465",
+          "value": "0.029292365588094314",
+          "signed_error": "7.63565574849E-7",
+          "absolute_error": "7.63565574849E-7",
+          "relative_error": "0.00002606773007027641113835162785",
+          "checks": {
+            "4": {
+              "pass": true,
+              "target": {
+                "low": "0.0292",
+                "high": "0.0293",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.0292",
+              "candidate_prefix": "0.0292",
+              "distance": "0",
+              "at_excluded_boundary": false
+            },
+            "5": {
+              "pass": true,
+              "target": {
+                "low": "0.02929",
+                "high": "0.02930",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.02929",
+              "candidate_prefix": "0.02929",
+              "distance": "0",
+              "at_excluded_boundary": false
+            },
+            "6": {
+              "pass": false,
+              "target": {
+                "low": "0.029291",
+                "high": "0.029292",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.029291",
+              "candidate_prefix": "0.029292",
+              "distance": "3.65588094314E-7",
+              "at_excluded_boundary": false
+            },
+            "7": {
+              "pass": false,
+              "target": {
+                "low": "0.0292916",
+                "high": "0.0292917",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.0292916",
+              "candidate_prefix": "0.0292923",
+              "distance": "6.65588094314E-7",
+              "at_excluded_boundary": false
+            },
+            "8": {
+              "pass": false,
+              "target": {
+                "low": "0.02929160",
+                "high": "0.02929161",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.02929160",
+              "candidate_prefix": "0.02929236",
+              "distance": "7.55588094314E-7",
+              "at_excluded_boundary": false
+            }
+          }
+        },
+        "ICIR": {
+          "reference": "0.2332399205313488",
+          "value": "0.23324359291371952",
+          "signed_error": "0.00000367238237072",
+          "absolute_error": "0.00000367238237072",
+          "relative_error": "0.00001574508498525410224453521969",
+          "checks": {
+            "4": {
+              "pass": true,
+              "target": {
+                "low": "0.2332",
+                "high": "0.2333",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.2332",
+              "candidate_prefix": "0.2332",
+              "distance": "0",
+              "at_excluded_boundary": false
+            },
+            "5": {
+              "pass": false,
+              "target": {
+                "low": "0.23323",
+                "high": "0.23324",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.23323",
+              "candidate_prefix": "0.23324",
+              "distance": "0.00000359291371952",
+              "at_excluded_boundary": false
+            },
+            "6": {
+              "pass": false,
+              "target": {
+                "low": "0.233239",
+                "high": "0.233240",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.233239",
+              "candidate_prefix": "0.233243",
+              "distance": "0.00000359291371952",
+              "at_excluded_boundary": false
+            },
+            "7": {
+              "pass": false,
+              "target": {
+                "low": "0.2332399",
+                "high": "0.2332400",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.2332399",
+              "candidate_prefix": "0.2332435",
+              "distance": "0.00000359291371952",
+              "at_excluded_boundary": false
+            },
+            "8": {
+              "pass": false,
+              "target": {
+                "low": "0.23323992",
+                "high": "0.23323993",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.23323992",
+              "candidate_prefix": "0.23324359",
+              "distance": "0.00000366291371952",
+              "at_excluded_boundary": false
+            }
+          }
+        },
+        "Rank IC": {
+          "reference": "0.04088750658368071",
+          "value": "0.04089079720451199",
+          "signed_error": "0.00000329062083128",
+          "absolute_error": "0.00000329062083128",
+          "relative_error": "0.00008047986062797417401694757925",
+          "checks": {
+            "4": {
+              "pass": true,
+              "target": {
+                "low": "0.0408",
+                "high": "0.0409",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.0408",
+              "candidate_prefix": "0.0408",
+              "distance": "0",
+              "at_excluded_boundary": false
+            },
+            "5": {
+              "pass": false,
+              "target": {
+                "low": "0.04088",
+                "high": "0.04089",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.04088",
+              "candidate_prefix": "0.04089",
+              "distance": "7.9720451199E-7",
+              "at_excluded_boundary": false
+            },
+            "6": {
+              "pass": false,
+              "target": {
+                "low": "0.040887",
+                "high": "0.040888",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.040887",
+              "candidate_prefix": "0.040890",
+              "distance": "0.00000279720451199",
+              "at_excluded_boundary": false
+            },
+            "7": {
+              "pass": false,
+              "target": {
+                "low": "0.0408875",
+                "high": "0.0408876",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.0408875",
+              "candidate_prefix": "0.0408907",
+              "distance": "0.00000319720451199",
+              "at_excluded_boundary": false
+            },
+            "8": {
+              "pass": false,
+              "target": {
+                "low": "0.04088750",
+                "high": "0.04088751",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.04088750",
+              "candidate_prefix": "0.04089079",
+              "distance": "0.00000328720451199",
+              "at_excluded_boundary": false
+            }
+          }
+        },
+        "Rank ICIR": {
+          "reference": "0.3335932839909357",
+          "value": "0.33364271130493933",
+          "signed_error": "0.00004942731400363",
+          "absolute_error": "0.00004942731400363",
+          "relative_error": "0.0001481663941561036481973934772",
+          "checks": {
+            "4": {
+              "pass": false,
+              "target": {
+                "low": "0.3335",
+                "high": "0.3336",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.3335",
+              "candidate_prefix": "0.3336",
+              "distance": "0.00004271130493933",
+              "at_excluded_boundary": false
+            },
+            "5": {
+              "pass": false,
+              "target": {
+                "low": "0.33359",
+                "high": "0.33360",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.33359",
+              "candidate_prefix": "0.33364",
+              "distance": "0.00004271130493933",
+              "at_excluded_boundary": false
+            },
+            "6": {
+              "pass": false,
+              "target": {
+                "low": "0.333593",
+                "high": "0.333594",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.333593",
+              "candidate_prefix": "0.333642",
+              "distance": "0.00004871130493933",
+              "at_excluded_boundary": false
+            },
+            "7": {
+              "pass": false,
+              "target": {
+                "low": "0.3335932",
+                "high": "0.3335933",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.3335932",
+              "candidate_prefix": "0.3336427",
+              "distance": "0.00004941130493933",
+              "at_excluded_boundary": false
+            },
+            "8": {
+              "pass": false,
+              "target": {
+                "low": "0.33359328",
+                "high": "0.33359329",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.33359328",
+              "candidate_prefix": "0.33364271",
+              "distance": "0.00004942130493933",
+              "at_excluded_boundary": false
+            }
+          }
+        },
+        "1day.excess_return_with_cost.mean": {
+          "reference": "0.00016320613088451243",
+          "value": "0.0001646650124963236",
+          "signed_error": "0.00000145888161181117",
+          "absolute_error": "0.00000145888161181117",
+          "relative_error": "0.008938889758029376094043309156",
+          "checks": {
+            "4": {
+              "pass": true,
+              "target": {
+                "low": "0.0001",
+                "high": "0.0002",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.0001",
+              "candidate_prefix": "0.0001",
+              "distance": "0",
+              "at_excluded_boundary": false
+            },
+            "5": {
+              "pass": true,
+              "target": {
+                "low": "0.00016",
+                "high": "0.00017",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.00016",
+              "candidate_prefix": "0.00016",
+              "distance": "0",
+              "at_excluded_boundary": false
+            },
+            "6": {
+              "pass": false,
+              "target": {
+                "low": "0.000163",
+                "high": "0.000164",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.000163",
+              "candidate_prefix": "0.000164",
+              "distance": "6.650124963236E-7",
+              "at_excluded_boundary": false
+            },
+            "7": {
+              "pass": false,
+              "target": {
+                "low": "0.0001632",
+                "high": "0.0001633",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.0001632",
+              "candidate_prefix": "0.0001646",
+              "distance": "0.0000013650124963236",
+              "at_excluded_boundary": false
+            },
+            "8": {
+              "pass": false,
+              "target": {
+                "low": "0.00016320",
+                "high": "0.00016321",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.00016320",
+              "candidate_prefix": "0.00016466",
+              "distance": "0.0000014550124963236",
+              "at_excluded_boundary": false
+            }
+          }
+        },
+        "1day.excess_return_with_cost.std": {
+          "reference": "0.004718138344300478",
+          "value": "0.004712509826124786",
+          "signed_error": "-0.000005628518175692",
+          "absolute_error": "0.000005628518175692",
+          "relative_error": "0.001192953187244130502376650564",
+          "checks": {
+            "4": {
+              "pass": true,
+              "target": {
+                "low": "0.0047",
+                "high": "0.0048",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.0047",
+              "candidate_prefix": "0.0047",
+              "distance": "0",
+              "at_excluded_boundary": false
+            },
+            "5": {
+              "pass": true,
+              "target": {
+                "low": "0.00471",
+                "high": "0.00472",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.00471",
+              "candidate_prefix": "0.00471",
+              "distance": "0",
+              "at_excluded_boundary": false
+            },
+            "6": {
+              "pass": false,
+              "target": {
+                "low": "0.004718",
+                "high": "0.004719",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.004718",
+              "candidate_prefix": "0.004712",
+              "distance": "0.000005490173875214",
+              "at_excluded_boundary": false
+            },
+            "7": {
+              "pass": false,
+              "target": {
+                "low": "0.0047181",
+                "high": "0.0047182",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.0047181",
+              "candidate_prefix": "0.0047125",
+              "distance": "0.000005590173875214",
+              "at_excluded_boundary": false
+            },
+            "8": {
+              "pass": false,
+              "target": {
+                "low": "0.00471813",
+                "high": "0.00471814",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.00471813",
+              "candidate_prefix": "0.00471250",
+              "distance": "0.000005620173875214",
+              "at_excluded_boundary": false
+            }
+          }
+        },
+        "1day.excess_return_with_cost.annualized_return": {
+          "reference": "0.038843059150513955",
+          "value": "0.039190272974125015",
+          "signed_error": "0.000347213823611060",
+          "absolute_error": "0.000347213823611060",
+          "relative_error": "0.008938889758029416509394883519",
+          "checks": {
+            "4": {
+              "pass": false,
+              "target": {
+                "low": "0.0388",
+                "high": "0.0389",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.0388",
+              "candidate_prefix": "0.0391",
+              "distance": "0.000290272974125015",
+              "at_excluded_boundary": false
+            },
+            "5": {
+              "pass": false,
+              "target": {
+                "low": "0.03884",
+                "high": "0.03885",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.03884",
+              "candidate_prefix": "0.03919",
+              "distance": "0.000340272974125015",
+              "at_excluded_boundary": false
+            },
+            "6": {
+              "pass": false,
+              "target": {
+                "low": "0.038843",
+                "high": "0.038844",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.038843",
+              "candidate_prefix": "0.039190",
+              "distance": "0.000346272974125015",
+              "at_excluded_boundary": false
+            },
+            "7": {
+              "pass": false,
+              "target": {
+                "low": "0.0388430",
+                "high": "0.0388431",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.0388430",
+              "candidate_prefix": "0.0391902",
+              "distance": "0.000347172974125015",
+              "at_excluded_boundary": false
+            },
+            "8": {
+              "pass": false,
+              "target": {
+                "low": "0.03884305",
+                "high": "0.03884306",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.03884305",
+              "candidate_prefix": "0.03919027",
+              "distance": "0.000347212974125015",
+              "at_excluded_boundary": false
+            }
+          }
+        },
+        "1day.excess_return_with_cost.information_ratio": {
+          "reference": "0.533647251059",
+          "value": "0.5390605389940022",
+          "signed_error": "0.0054132879350022",
+          "absolute_error": "0.0054132879350022",
+          "relative_error": "0.01014394419583303970293637034",
+          "checks": {
+            "4": {
+              "pass": false,
+              "target": {
+                "low": "0.5336",
+                "high": "0.5337",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.5336",
+              "candidate_prefix": "0.5390",
+              "distance": "0.0053605389940022",
+              "at_excluded_boundary": false
+            },
+            "5": {
+              "pass": false,
+              "target": {
+                "low": "0.53364",
+                "high": "0.53365",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.53364",
+              "candidate_prefix": "0.53906",
+              "distance": "0.0054105389940022",
+              "at_excluded_boundary": false
+            },
+            "6": {
+              "pass": false,
+              "target": {
+                "low": "0.533647",
+                "high": "0.533648",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.533647",
+              "candidate_prefix": "0.539060",
+              "distance": "0.0054125389940022",
+              "at_excluded_boundary": false
+            },
+            "7": {
+              "pass": false,
+              "target": {
+                "low": "0.5336472",
+                "high": "0.5336473",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.5336472",
+              "candidate_prefix": "0.5390605",
+              "distance": "0.0054132389940022",
+              "at_excluded_boundary": false
+            },
+            "8": {
+              "pass": false,
+              "target": {
+                "low": "0.53364725",
+                "high": "0.53364726",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.53364725",
+              "candidate_prefix": "0.53906053",
+              "distance": "0.0054132789940022",
+              "at_excluded_boundary": false
+            }
+          }
+        },
+        "1day.excess_return_with_cost.max_drawdown": {
+          "reference": "-0.12958890361158812",
+          "value": "-0.129588903611588",
+          "signed_error": "1.2E-16",
+          "absolute_error": "1.2E-16",
+          "relative_error": "9.260052107522371267070260629E-16",
+          "checks": {
+            "4": {
+              "pass": true,
+              "target": {
+                "low": "-0.1296",
+                "high": "-0.1295",
+                "low_included": false,
+                "high_included": true,
+                "sign": "negative"
+              },
+              "reference_prefix": "-0.1295",
+              "candidate_prefix": "-0.1295",
+              "distance": "0",
+              "at_excluded_boundary": false
+            },
+            "5": {
+              "pass": true,
+              "target": {
+                "low": "-0.12959",
+                "high": "-0.12958",
+                "low_included": false,
+                "high_included": true,
+                "sign": "negative"
+              },
+              "reference_prefix": "-0.12958",
+              "candidate_prefix": "-0.12958",
+              "distance": "0",
+              "at_excluded_boundary": false
+            },
+            "6": {
+              "pass": true,
+              "target": {
+                "low": "-0.129589",
+                "high": "-0.129588",
+                "low_included": false,
+                "high_included": true,
+                "sign": "negative"
+              },
+              "reference_prefix": "-0.129588",
+              "candidate_prefix": "-0.129588",
+              "distance": "0",
+              "at_excluded_boundary": false
+            },
+            "7": {
+              "pass": true,
+              "target": {
+                "low": "-0.1295890",
+                "high": "-0.1295889",
+                "low_included": false,
+                "high_included": true,
+                "sign": "negative"
+              },
+              "reference_prefix": "-0.1295889",
+              "candidate_prefix": "-0.1295889",
+              "distance": "0",
+              "at_excluded_boundary": false
+            },
+            "8": {
+              "pass": true,
+              "target": {
+                "low": "-0.12958891",
+                "high": "-0.12958890",
+                "low_included": false,
+                "high_included": true,
+                "sign": "negative"
+              },
+              "reference_prefix": "-0.12958890",
+              "candidate_prefix": "-0.12958890",
+              "distance": "0",
+              "at_excluded_boundary": false
+            }
+          }
+        },
+        "1day.excess_return_without_cost.mean": {
+          "reference": "0.00034662210290025195",
+          "value": "0.00034806979259606886",
+          "signed_error": "0.00000144768969581691",
+          "absolute_error": "0.00000144768969581691",
+          "relative_error": "0.004176564863301617556722437037",
+          "checks": {
+            "4": {
+              "pass": true,
+              "target": {
+                "low": "0.0003",
+                "high": "0.0004",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.0003",
+              "candidate_prefix": "0.0003",
+              "distance": "0",
+              "at_excluded_boundary": false
+            },
+            "5": {
+              "pass": true,
+              "target": {
+                "low": "0.00034",
+                "high": "0.00035",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.00034",
+              "candidate_prefix": "0.00034",
+              "distance": "0",
+              "at_excluded_boundary": false
+            },
+            "6": {
+              "pass": false,
+              "target": {
+                "low": "0.000346",
+                "high": "0.000347",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.000346",
+              "candidate_prefix": "0.000348",
+              "distance": "0.00000106979259606886",
+              "at_excluded_boundary": false
+            },
+            "7": {
+              "pass": false,
+              "target": {
+                "low": "0.0003466",
+                "high": "0.0003467",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.0003466",
+              "candidate_prefix": "0.0003480",
+              "distance": "0.00000136979259606886",
+              "at_excluded_boundary": false
+            },
+            "8": {
+              "pass": false,
+              "target": {
+                "low": "0.00034662",
+                "high": "0.00034663",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.00034662",
+              "candidate_prefix": "0.00034806",
+              "distance": "0.00000143979259606886",
+              "at_excluded_boundary": false
+            }
+          }
+        },
+        "1day.excess_return_without_cost.std": {
+          "reference": "0.004718581724902069",
+          "value": "0.004712985303123903",
+          "signed_error": "-0.000005596421778166",
+          "absolute_error": "0.000005596421778166",
+          "relative_error": "0.001186038963494300818056502004",
+          "checks": {
+            "4": {
+              "pass": true,
+              "target": {
+                "low": "0.0047",
+                "high": "0.0048",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.0047",
+              "candidate_prefix": "0.0047",
+              "distance": "0",
+              "at_excluded_boundary": false
+            },
+            "5": {
+              "pass": true,
+              "target": {
+                "low": "0.00471",
+                "high": "0.00472",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.00471",
+              "candidate_prefix": "0.00471",
+              "distance": "0",
+              "at_excluded_boundary": false
+            },
+            "6": {
+              "pass": false,
+              "target": {
+                "low": "0.004718",
+                "high": "0.004719",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.004718",
+              "candidate_prefix": "0.004712",
+              "distance": "0.000005014696876097",
+              "at_excluded_boundary": false
+            },
+            "7": {
+              "pass": false,
+              "target": {
+                "low": "0.0047185",
+                "high": "0.0047186",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.0047185",
+              "candidate_prefix": "0.0047129",
+              "distance": "0.000005514696876097",
+              "at_excluded_boundary": false
+            },
+            "8": {
+              "pass": false,
+              "target": {
+                "low": "0.00471858",
+                "high": "0.00471859",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.00471858",
+              "candidate_prefix": "0.00471298",
+              "distance": "0.000005594696876097",
+              "at_excluded_boundary": false
+            }
+          }
+        },
+        "1day.excess_return_without_cost.annualized_return": {
+          "reference": "0.08249606049025997",
+          "value": "0.0828406106378644",
+          "signed_error": "0.00034455014760443",
+          "absolute_error": "0.00034455014760443",
+          "relative_error": "0.004176564863301682958127488901",
+          "checks": {
+            "4": {
+              "pass": false,
+              "target": {
+                "low": "0.0824",
+                "high": "0.0825",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.0824",
+              "candidate_prefix": "0.0828",
+              "distance": "0.0003406106378644",
+              "at_excluded_boundary": false
+            },
+            "5": {
+              "pass": false,
+              "target": {
+                "low": "0.08249",
+                "high": "0.08250",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.08249",
+              "candidate_prefix": "0.08284",
+              "distance": "0.0003406106378644",
+              "at_excluded_boundary": false
+            },
+            "6": {
+              "pass": false,
+              "target": {
+                "low": "0.082496",
+                "high": "0.082497",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.082496",
+              "candidate_prefix": "0.082840",
+              "distance": "0.0003436106378644",
+              "at_excluded_boundary": false
+            },
+            "7": {
+              "pass": false,
+              "target": {
+                "low": "0.0824960",
+                "high": "0.0824961",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.0824960",
+              "candidate_prefix": "0.0828406",
+              "distance": "0.0003445106378644",
+              "at_excluded_boundary": false
+            },
+            "8": {
+              "pass": false,
+              "target": {
+                "low": "0.08249606",
+                "high": "0.08249607",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "0.08249606",
+              "candidate_prefix": "0.08284061",
+              "distance": "0.0003445406378644",
+              "at_excluded_boundary": false
+            }
+          }
+        },
+        "1day.excess_return_without_cost.information_ratio": {
+          "reference": "1.133269628582748",
+          "value": "1.1393541210749463",
+          "signed_error": "0.0060844924921983",
+          "absolute_error": "0.0060844924921983",
+          "relative_error": "0.005368971636350553036139417229",
+          "checks": {
+            "4": {
+              "pass": false,
+              "target": {
+                "low": "1.1332",
+                "high": "1.1333",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "1.1332",
+              "candidate_prefix": "1.1393",
+              "distance": "0.0060541210749463",
+              "at_excluded_boundary": false
+            },
+            "5": {
+              "pass": false,
+              "target": {
+                "low": "1.13326",
+                "high": "1.13327",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "1.13326",
+              "candidate_prefix": "1.13935",
+              "distance": "0.0060841210749463",
+              "at_excluded_boundary": false
+            },
+            "6": {
+              "pass": false,
+              "target": {
+                "low": "1.133269",
+                "high": "1.133270",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "1.133269",
+              "candidate_prefix": "1.139354",
+              "distance": "0.0060841210749463",
+              "at_excluded_boundary": false
+            },
+            "7": {
+              "pass": false,
+              "target": {
+                "low": "1.1332696",
+                "high": "1.1332697",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "1.1332696",
+              "candidate_prefix": "1.1393541",
+              "distance": "0.0060844210749463",
+              "at_excluded_boundary": false
+            },
+            "8": {
+              "pass": false,
+              "target": {
+                "low": "1.13326962",
+                "high": "1.13326963",
+                "low_included": true,
+                "high_included": false,
+                "sign": "positive"
+              },
+              "reference_prefix": "1.13326962",
+              "candidate_prefix": "1.13935412",
+              "distance": "0.0060844910749463",
+              "at_excluded_boundary": false
+            }
+          }
+        },
+        "1day.excess_return_without_cost.max_drawdown": {
+          "reference": "-0.10634137317468367",
+          "value": "-0.10634137317468387",
+          "signed_error": "-2.0E-16",
+          "absolute_error": "2.0E-16",
+          "relative_error": "1.880735540921276363550772132E-15",
+          "checks": {
+            "4": {
+              "pass": true,
+              "target": {
+                "low": "-0.1064",
+                "high": "-0.1063",
+                "low_included": false,
+                "high_included": true,
+                "sign": "negative"
+              },
+              "reference_prefix": "-0.1063",
+              "candidate_prefix": "-0.1063",
+              "distance": "0",
+              "at_excluded_boundary": false
+            },
+            "5": {
+              "pass": true,
+              "target": {
+                "low": "-0.10635",
+                "high": "-0.10634",
+                "low_included": false,
+                "high_included": true,
+                "sign": "negative"
+              },
+              "reference_prefix": "-0.10634",
+              "candidate_prefix": "-0.10634",
+              "distance": "0",
+              "at_excluded_boundary": false
+            },
+            "6": {
+              "pass": true,
+              "target": {
+                "low": "-0.106342",
+                "high": "-0.106341",
+                "low_included": false,
+                "high_included": true,
+                "sign": "negative"
+              },
+              "reference_prefix": "-0.106341",
+              "candidate_prefix": "-0.106341",
+              "distance": "0",
+              "at_excluded_boundary": false
+            },
+            "7": {
+              "pass": true,
+              "target": {
+                "low": "-0.1063414",
+                "high": "-0.1063413",
+                "low_included": false,
+                "high_included": true,
+                "sign": "negative"
+              },
+              "reference_prefix": "-0.1063413",
+              "candidate_prefix": "-0.1063413",
+              "distance": "0",
+              "at_excluded_boundary": false
+            },
+            "8": {
+              "pass": true,
+              "target": {
+                "low": "-0.10634138",
+                "high": "-0.10634137",
+                "low_included": false,
+                "high_included": true,
+                "sign": "negative"
+              },
+              "reference_prefix": "-0.10634137",
+              "candidate_prefix": "-0.10634137",
+              "distance": "0",
+              "at_excluded_boundary": false
+            }
+          }
+        }
+      },
+      "failed4": [
+        "Rank ICIR",
+        "1day.excess_return_with_cost.annualized_return",
+        "1day.excess_return_with_cost.information_ratio",
+        "1day.excess_return_without_cost.annualized_return",
+        "1day.excess_return_without_cost.information_ratio"
+      ]
+    }
+  },
+  "contrasts": {
+    "IC": {
+      "inference_on_gspec16": "-2.331178890E-8",
+      "inference_on_v2": "2.496157961E-9",
+      "weight_under_original": "8.80066034123E-7",
+      "weight_under_v2": "9.05873980984E-7",
+      "interaction": "2.5807946861E-8"
+    },
+    "ICIR": {
+      "inference_on_gspec16": "-3.455231347E-8",
+      "inference_on_v2": "7.638510885E-8",
+      "weight_under_original": "0.00000866390507747",
+      "weight_under_v2": "0.00000877484249979",
+      "interaction": "1.1093742232E-7"
+    },
+    "Rank IC": {
+      "inference_on_gspec16": "0.00000192478025956",
+      "inference_on_v2": "-2.5380363990E-7",
+      "weight_under_original": "0.00000471142315250",
+      "weight_under_v2": "0.00000253283925304",
+      "interaction": "-0.00000217858389946"
+    },
+    "Rank ICIR": {
+      "inference_on_gspec16": "0.0000179005504322",
+      "inference_on_v2": "-0.00000370815427031",
+      "weight_under_original": "0.00005516148256214",
+      "weight_under_v2": "0.00003355277785963",
+      "interaction": "-0.00002160870470251"
+    },
+    "1day.excess_return_with_cost.mean": {
+      "inference_on_gspec16": "4.5E-19",
+      "inference_on_v2": "-1E-19",
+      "weight_under_original": "0.0000021828562639141",
+      "weight_under_v2": "0.00000218285626391355",
+      "interaction": "-5.5E-19"
+    },
+    "1day.excess_return_with_cost.std": {
+      "inference_on_gspec16": "-6E-18",
+      "inference_on_v2": "-1.4E-17",
+      "weight_under_original": "-0.000001122403393522",
+      "weight_under_v2": "-0.000001122403393530",
+      "interaction": "-8E-18"
+    },
+    "1day.excess_return_with_cost.annualized_return": {
+      "inference_on_gspec16": "1.05E-16",
+      "inference_on_v2": "-2.5E-17",
+      "weight_under_original": "0.000519519790811555",
+      "weight_under_v2": "0.000519519790811425",
+      "interaction": "-1.30E-16"
+    },
+    "1day.excess_return_with_cost.information_ratio": {
+      "inference_on_gspec16": "2.0E-15",
+      "inference_on_v2": "1.1E-15",
+      "weight_under_original": "0.0072726313796638",
+      "weight_under_v2": "0.0072726313796629",
+      "interaction": "-9E-16"
+    },
+    "1day.excess_return_with_cost.max_drawdown": {
+      "inference_on_gspec16": "1.2E-16",
+      "inference_on_v2": "0E-15",
+      "weight_under_original": "1.2E-16",
+      "weight_under_v2": "0E-15",
+      "interaction": "-1.2E-16"
+    },
+    "1day.excess_return_without_cost.mean": {
+      "inference_on_gspec16": "4.4E-19",
+      "inference_on_v2": "-2.7E-19",
+      "weight_under_original": "0.00000218790279713763",
+      "weight_under_v2": "0.00000218790279713692",
+      "interaction": "-7.1E-19"
+    },
+    "1day.excess_return_without_cost.std": {
+      "inference_on_gspec16": "-6E-18",
+      "inference_on_v2": "-1.4E-17",
+      "weight_under_original": "-0.000001074994903725",
+      "weight_under_v2": "-0.000001074994903733",
+      "interaction": "-8E-18"
+    },
+    "1day.excess_return_without_cost.annualized_return": {
+      "inference_on_gspec16": "1E-16",
+      "inference_on_v2": "-5E-17",
+      "weight_under_original": "0.00052072086571875",
+      "weight_under_v2": "0.0005207208657186",
+      "interaction": "-1.5E-16"
+    },
+    "1day.excess_return_without_cost.information_ratio": {
+      "inference_on_gspec16": "2.9E-15",
+      "inference_on_v2": "2.5E-15",
+      "weight_under_original": "0.0074199560615187",
+      "weight_under_v2": "0.0074199560615183",
+      "interaction": "-4E-16"
+    },
+    "1day.excess_return_without_cost.max_drawdown": {
+      "inference_on_gspec16": "-2.0E-16",
+      "inference_on_v2": "-1.7E-16",
+      "weight_under_original": "-3E-17",
+      "weight_under_v2": "0E-17",
+      "interaction": "3E-17"
+    }
+  },
+  "changes": {
+    "A": {
+      "4": {
+        "new": [],
+        "lost": [
+          "Rank ICIR"
+        ]
+      },
+      "5": {
+        "new": [],
+        "lost": [
+          "Rank ICIR"
+        ]
+      },
+      "6": {
+        "new": [],
+        "lost": []
+      },
+      "7": {
+        "new": [],
+        "lost": []
+      },
+      "8": {
+        "new": [],
+        "lost": []
+      }
+    },
+    "B": {
+      "4": {
+        "new": [],
+        "lost": []
+      },
+      "5": {
+        "new": [],
+        "lost": []
+      },
+      "6": {
+        "new": [],
+        "lost": []
+      },
+      "7": {
+        "new": [],
+        "lost": []
+      },
+      "8": {
+        "new": [],
+        "lost": []
+      }
+    }
+  },
+  "observed": {
+    "ARM": [
+      {
+        "arm": "A",
+        "recorder": "de447b0b0e1f415989dd434e26eaaba1",
+        "checkpoint_named_sha": "63c408608847bdbc07ce826af628ba2b101d28e462d40b417e2bcfa5e0682fb2",
+        "calls": 680,
+        "predictions": 261207,
+        "days": 871,
+        "seconds": 1.135875073261559,
+        "peak_bytes": 961374720,
+        "pred_sha": "fe7d4f8c9195dd24244ee430611e84dd2dc0eab4e420cb33497675e4dc1e49d7",
+        "metrics": {
+          "IC": "0.02929145971411333",
+          "ICIR": "0.23323481807121973",
+          "Rank IC": "0.04088826436525895",
+          "Rank ICIR": "0.3336091585270797"
+        },
+        "versus_own_archived": {
+          "rms": 2.077906520084386e-06,
+          "max_abs": 6.605684757232666e-05,
+          "unequal": 237145
+        },
+        "ic_delta": {
+          "rms": 1.973693180374457e-06,
+          "max_abs": 1.02852616123833e-05,
+          "unequal": 871
+        },
+        "rank_ic_delta": {
+          "rms": 2.5687877330950584e-05,
+          "max_abs": 0.00018558367362425665,
+          "unequal": 157
+        },
+        "rank_days": 165,
+        "rank_rows": 377,
+        "top50_days": 0,
+        "tie_ranks_changed": true
+      },
+      {
+        "arm": "B",
+        "recorder": "eae4ed756d184e39b4b4af697b175ffd",
+        "checkpoint_named_sha": "7cb432f27bdebc3472a8d821b3a719667f05166f90115207d526a61957c5315f",
+        "calls": 680,
+        "predictions": 261207,
+        "days": 871,
+        "seconds": 1.0352646801620722,
+        "peak_bytes": 961374720,
+        "pred_sha": "f7c8e7eeba204bb55911f9dd3d25f471276ad561b2a66a131f1b5d1ac993b11e",
+        "metrics": {
+          "IC": "0.029292365588094314",
+          "ICIR": "0.23324359291371952",
+          "Rank IC": "0.04089079720451199",
+          "Rank ICIR": "0.33364271130493933"
+        },
+        "versus_own_archived": {
+          "rms": 2.1104843954698985e-06,
+          "max_abs": 6.990507245063782e-05,
+          "unequal": 237204
+        },
+        "ic_delta": {
+          "rms": 2.027340529772188e-06,
+          "max_abs": 1.3674411254625818e-05,
+          "unequal": 871
+        },
+        "rank_ic_delta": {
+          "rms": 2.6016668238970658e-05,
+          "max_abs": 0.000142061843082103,
+          "unequal": 158
+        },
+        "rank_days": 162,
+        "rank_rows": 346,
+        "top50_days": 0,
+        "tie_ranks_changed": true
+      }
+    ],
+    "BACKTEST": [
+      {
+        "arm": "A",
+        "reused": false,
+        "seconds": 27.40566212963313,
+        "metrics": {
+          "1day.excess_return_without_cost.mean": "0.00034588188979893194",
+          "1day.excess_return_without_cost.std": "0.004714060298027636",
+          "1day.excess_return_without_cost.annualized_return": "0.0823198897721458",
+          "1day.excess_return_without_cost.information_ratio": "1.131934165013428",
+          "1day.excess_return_without_cost.max_drawdown": "-0.10634137317468387",
+          "1day.excess_return_with_cost.mean": "0.00016248215623241005",
+          "1day.excess_return_with_cost.std": "0.004713632229518316",
+          "1day.excess_return_with_cost.annualized_return": "0.03867075318331359",
+          "1day.excess_return_with_cost.information_ratio": "0.5317879076143393",
+          "1day.excess_return_with_cost.max_drawdown": "-0.129588903611588"
+        }
+      },
+      {
+        "arm": "B",
+        "reused": false,
+        "seconds": 29.017025330103934,
+        "metrics": {
+          "1day.excess_return_without_cost.mean": "0.00034806979259606886",
+          "1day.excess_return_without_cost.std": "0.004712985303123903",
+          "1day.excess_return_without_cost.annualized_return": "0.0828406106378644",
+          "1day.excess_return_without_cost.information_ratio": "1.1393541210749463",
+          "1day.excess_return_without_cost.max_drawdown": "-0.10634137317468387",
+          "1day.excess_return_with_cost.mean": "0.0001646650124963236",
+          "1day.excess_return_with_cost.std": "0.004712509826124786",
+          "1day.excess_return_with_cost.annualized_return": "0.039190272974125015",
+          "1day.excess_return_with_cost.information_ratio": "0.5390605389940022",
+          "1day.excess_return_with_cost.max_drawdown": "-0.129588903611588"
+        }
+      }
+    ],
+    "SAME_INFERENCE_WEIGHT_DELTA": [
+      {
+        "rms": 1.0798123430901532e-05,
+        "max_abs": 9.614229202270508e-05,
+        "unequal": 261152
+      }
+    ],
+    "ORIGINAL_INFERENCE_WEIGHT_DELTA": [
+      {
+        "rms": 1.0803995395258946e-05,
+        "max_abs": 9.617209434509277e-05,
+        "unequal": 261157
+      }
+    ],
+    "PREDICTION_INTERACTION": [
+      {
+        "rms": 2.9555177899075716e-06,
+        "max_abs": 8.328258991241455e-05,
+        "unequal": 250237
+      }
+    ]
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "train_eval": {
+    "counts_vs_A100": {
+      "4": {
+        "PASS": 15,
+        "FAIL": 0,
+        "UNKNOWN": 0
+      },
+      "5": {
+        "PASS": 15,
+        "FAIL": 0,
+        "UNKNOWN": 0
+      },
+      "6": {
+        "PASS": 0,
+        "FAIL": 0,
+        "UNKNOWN": 15
+      },
+      "7": {
+        "PASS": 0,
+        "FAIL": 4,
+        "UNKNOWN": 11
+      },
+      "8": {
+        "PASS": 0,
+        "FAIL": 4,
+        "UNKNOWN": 11
+      }
+    },
+    "max_actual_absolute_error": "UNKNOWN: frozen A100 MSE only rounded6dec",
+    "maximum_absolute_error_enclosing_interval": {
+      "min": "3.369420263E-7",
+      "max": "0.0000013369420263"
+    }
+  },
+  "valid": {
+    "counts_vs_A100": {
+      "4": {
+        "PASS": 15,
+        "FAIL": 0,
+        "UNKNOWN": 0
+      },
+      "5": {
+        "PASS": 13,
+        "FAIL": 1,
+        "UNKNOWN": 1
+      },
+      "6": {
+        "PASS": 0,
+        "FAIL": 2,
+        "UNKNOWN": 13
+      },
+      "7": {
+        "PASS": 0,
+        "FAIL": 5,
+        "UNKNOWN": 10
+      },
+      "8": {
+        "PASS": 0,
+        "FAIL": 5,
+        "UNKNOWN": 10
+      }
+    },
+    "max_actual_absolute_error": "UNKNOWN: frozen A100 MSE only rounded6dec",
+    "maximum_absolute_error_enclosing_interval": {
+      "min": "6.919972343E-7",
+      "max": "0.0000016919972343"
+    }
+  }
+}

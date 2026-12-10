@@ -1,0 +1,195 @@
+[
+  {
+    "name": "model-train-precision-diagnose",
+    "root": "z30084427/Transformer_remigration/toolchain/upstream/cannbot/plugins-community/model-train-precision-diagnose",
+    "clients": [
+      ".claude-plugin",
+      ".codex-plugin"
+    ],
+    "manifests": [
+      {
+        "path": "z30084427/Transformer_remigration/toolchain/upstream/cannbot/plugins-community/model-train-precision-diagnose/.claude-plugin/plugin.json",
+        "version": "1.0.0",
+        "name": "model-train-precision-diagnose"
+      },
+      {
+        "path": "z30084427/Transformer_remigration/toolchain/upstream/cannbot/plugins-community/model-train-precision-diagnose/.codex-plugin/plugin.json",
+        "version": "1.0.0",
+        "name": "model-train-precision-diagnose"
+      }
+    ]
+  },
+  {
+    "name": "catlass-op-generator",
+    "root": "z30084427/Transformer_remigration/toolchain/upstream/cannbot/plugins-official/catlass-op-generator",
+    "clients": [
+      ".cursor-plugin",
+      ".agents",
+      ".claude-plugin",
+      ".codex-plugin"
+    ],
+    "manifests": [
+      {
+        "path": "z30084427/Transformer_remigration/toolchain/upstream/cannbot/plugins-official/catlass-op-generator/.cursor-plugin/plugin.json",
+        "version": "0.1.0",
+        "name": "catlass-op-generator"
+      },
+      {
+        "path": "z30084427/Transformer_remigration/toolchain/upstream/cannbot/plugins-official/catlass-op-generator/.claude-plugin/marketplace.json",
+        "version": null,
+        "name": "catlass-op-generator-dev"
+      },
+      {
+        "path": "z30084427/Transformer_remigration/toolchain/upstream/cannbot/plugins-official/catlass-op-generator/.claude-plugin/plugin.json",
+        "version": "0.1.0",
+        "name": "catlass-op-generator"
+      },
+      {
+        "path": "z30084427/Transformer_remigration/toolchain/upstream/cannbot/plugins-official/catlass-op-generator/.codex-plugin/plugin.json",
+        "version": "0.1.0",
+        "name": "catlass-op-generator"
+      }
+    ]
+  },
+  {
+    "name": "ops-direct-invoke-flash",
+    "root": "z30084427/Transformer_remigration/toolchain/upstream/cannbot/plugins-official/ops-direct-invoke-flash",
+    "clients": [
+      ".claude-plugin",
+      ".codex-plugin"
+    ],
+    "manifests": [
+      {
+        "path": "z30084427/Transformer_remigration/toolchain/upstream/cannbot/plugins-official/ops-direct-invoke-flash/.claude-plugin/plugin.json",
+        "version": "1.2.2",
+        "name": "ops-direct-invoke-flash"
+      },
+      {
+        "path": "z30084427/Transformer_remigration/toolchain/upstream/cannbot/plugins-official/ops-direct-invoke-flash/.codex-plugin/plugin.json",
+        "version": "1.2.2",
+        "name": "ops-direct-invoke-flash"
+      }
+    ]
+  },
+  {
+    "name": "ops-direct-invoke",
+    "root": "z30084427/Transformer_remigration/toolchain/upstream/cannbot/plugins-official/ops-direct-invoke",
+    "clients": [
+      ".claude-plugin",
+      ".codex-plugin"
+    ],
+    "manifests": [
+      {
+        "path": "z30084427/Transformer_remigration/toolchain/upstream/cannbot/plugins-official/ops-direct-invoke/.claude-plugin/plugin.json",
+        "version": "3.0.0",
+        "name": "ops-direct-invoke"
+      },
+      {
+        "path": "z30084427/Transformer_remigration/toolchain/upstream/cannbot/plugins-official/ops-direct-invoke/.codex-plugin/plugin.json",
+        "version": "3.0.0",
+        "name": "ops-direct-invoke"
+      }
+    ]
+  },
+  {
+    "name": "ascendc-port-orchestrator",
+    "root": "z30084427/Transformer_remigration/toolchain/upstream/cannbot/plugins-community/ascendc-port-orchestrator",
+    "clients": [
+      ".opencode",
+      ".claude-plugin"
+    ],
+    "manifests": [
+      {
+        "path": "z30084427/Transformer_remigration/toolchain/upstream/cannbot/plugins-community/ascendc-port-orchestrator/.claude-plugin/plugin.json",
+        "version": "0.1.4",
+        "name": "ascendc-port-orchestrator"
+      }
+    ]
+  },
+  {
+    "name": "tilelang-op-orchestrator",
+    "root": "z30084427/Transformer_remigration/toolchain/upstream/cannbot/plugins-official/tilelang-op-orchestrator",
+    "clients": [
+      ".claude-plugin",
+      ".codex-plugin"
+    ],
+    "manifests": [
+      {
+        "path": "z30084427/Transformer_remigration/toolchain/upstream/cannbot/plugins-official/tilelang-op-orchestrator/.claude-plugin/plugin.json",
+        "version": "1.2.0",
+        "name": "tilelang-op-orchestrator"
+      },
+      {
+        "path": "z30084427/Transformer_remigration/toolchain/upstream/cannbot/plugins-official/tilelang-op-orchestrator/.codex-plugin/plugin.json",
+        "version": "1.2.0",
+        "name": "tilelang-op-orchestrator"
+      }
+    ]
+  },
+  {
+    "name": "ops-registry-invoke",
+    "root": "z30084427/Transformer_remigration/toolchain/upstream/cannbot/plugins-official/ops-registry-invoke",
+    "clients": [
+      ".opencode",
+      ".agents",
+      ".claude",
+      ".codex",
+      ".pi"
+    ],
+    "manifests": []
+  },
+  {
+    "name": "ops-perf-optimize",
+    "root": "z30084427/Transformer_remigration/toolchain/upstream/cannbot/plugins-official/ops-perf-optimize",
+    "clients": [
+      ".claude-plugin",
+      ".codex-plugin"
+    ],
+    "manifests": [
+      {
+        "path": "z30084427/Transformer_remigration/toolchain/upstream/cannbot/plugins-official/ops-perf-optimize/.claude-plugin/plugin.json",
+        "version": "4.1.0",
+        "name": "ops-perf-optimize"
+      },
+      {
+        "path": "z30084427/Transformer_remigration/toolchain/upstream/cannbot/plugins-official/ops-perf-optimize/.codex-plugin/plugin.json",
+        "version": "4.1.0",
+        "name": "ops-perf-optimize"
+      }
+    ]
+  },
+  {
+    "name": "ascendc-ops-perf-evolution",
+    "root": "z30084427/Transformer_remigration/toolchain/upstream/cannbot/plugins-community/ascendc-ops-perf-evolution",
+    "clients": [
+      ".claude-plugin"
+    ],
+    "manifests": [
+      {
+        "path": "z30084427/Transformer_remigration/toolchain/upstream/cannbot/plugins-community/ascendc-ops-perf-evolution/.claude-plugin/plugin.json",
+        "version": "1.0.1",
+        "name": "ascendc-ops-perf-evolution"
+      }
+    ]
+  },
+  {
+    "name": "triton-op-generator",
+    "root": "z30084427/Transformer_remigration/toolchain/upstream/cannbot/plugins-official/triton-op-generator",
+    "clients": [
+      ".claude-plugin",
+      ".codex-plugin"
+    ],
+    "manifests": [
+      {
+        "path": "z30084427/Transformer_remigration/toolchain/upstream/cannbot/plugins-official/triton-op-generator/.claude-plugin/plugin.json",
+        "version": "1.0.0",
+        "name": "triton-op-generator"
+      },
+      {
+        "path": "z30084427/Transformer_remigration/toolchain/upstream/cannbot/plugins-official/triton-op-generator/.codex-plugin/plugin.json",
+        "version": "1.0.0",
+        "name": "triton-op-generator"
+      }
+    ]
+  }
+]

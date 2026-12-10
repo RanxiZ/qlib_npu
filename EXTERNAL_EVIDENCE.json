@@ -1,0 +1,1392 @@
+[
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/candidate_01.sha256",
+    "sha256": "9622f5354a2a0c086fbc76a9b7bd6d323f5965fda2c31c9f6649bf826509086d",
+    "reason": "binary/archive/tensor/session or unapproved format"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/source/.pylintrc",
+    "sha256": "09dd2fd7e8f8f26137e7d8361aeb578d8211cb0d67d3b8da20305ced85f80a02",
+    "reason": "binary/archive/tensor/session or unapproved format"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/source/Dockerfile",
+    "sha256": "fb1f3bb50f5f78d6cbb086531dac5c50e03aa681f322050c7a426c26f2f63da0",
+    "reason": "binary/archive/tensor/session or unapproved format"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/source/MANIFEST.in",
+    "sha256": "5505166c26c71e4320d6c04f5455fba44757be63cbe891f1079bde2204eacf61",
+    "reason": "binary/archive/tensor/session or unapproved format"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/source/.commitlintrc.js",
+    "sha256": "85e7b08255dbcec7c2aab3fe560cdbfee13579df97a074cc0aa9a8c35362503b",
+    "reason": "binary/archive/tensor/session or unapproved format"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/source/.dockerignore",
+    "sha256": "c40650572ae74965144582fc07c7408c78b92705d36e4ef8c195cd672c3b7132",
+    "reason": "binary/archive/tensor/session or unapproved format"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/source/.gitignore",
+    "sha256": "b59f98bbb8f233e65669ef0ab3ba652f8ede469194b5f341a8d936758980c6b9",
+    "reason": "binary/archive/tensor/session or unapproved format"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/source/qlib/data/_libs/rolling.pyx",
+    "sha256": "58b2e418a78558135cb1ecad88bfcff68cae98b2bb2695d8d2fade8b30c5dbf1",
+    "reason": "binary/archive/tensor/session or unapproved format"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/source/qlib/data/_libs/expanding.pyx",
+    "sha256": "0ee3d9d251aa3def6f27884e32a0d7da4122cca05d7868805ebd85fece48dd53",
+    "reason": "binary/archive/tensor/session or unapproved format"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/source/docs/make.bat",
+    "sha256": "bca6b3244f115b8f42cbc2bb866f1061b95eb6f01df1891e2ac68f03f7569d7b",
+    "reason": "binary/archive/tensor/session or unapproved format"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/source/docs/_static/img/change doc.gif",
+    "sha256": "3ca880e78c7a9130d37da961b828e13198fc3796be7ff2a98673cd0447c6e80a",
+    "reason": "binary/archive/tensor/session or unapproved format"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/source/docs/_static/img/RL_framework.png",
+    "sha256": "f124ef58435fd9d751c9c9096bf7559dc5abe1b3d4a388c5e7387ea89780db82",
+    "reason": "binary/archive/tensor/session or unapproved format"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/source/docs/_static/img/QlibRL_framework.png",
+    "sha256": "c12f7ce509f5860e64ae6d1136e752552f6af3e54c7d3341241147abe7cbcf86",
+    "reason": "binary/archive/tensor/session or unapproved format"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/source/docs/_static/img/rdagent_logo.png",
+    "sha256": "426c1d8348be4f1056c114136440e7bcbd7a5f3cd7aa4fec37346a9cc10d446b",
+    "reason": "binary/archive/tensor/session or unapproved format"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/source/docs/_static/img/Task-Gen-Recorder-Collector.svg",
+    "sha256": "e5f407544fe6d7ebaf328c3859040d6c19ef945e9603631fb070f2fd21d53419",
+    "reason": "binary/archive/tensor/session or unapproved format"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/source/docs/_static/img/topk_drop.png",
+    "sha256": "8ff69926069cdb623269e7494d7cb06dd48ef63d89285bb1c52a9a9fcbb30b68",
+    "reason": "binary/archive/tensor/session or unapproved format"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/source/docs/_static/img/framework.svg",
+    "sha256": "db52fd576e0973837ac4a006a8f84a255e7891f22d72b5ea6754898d9bb85375",
+    "reason": "binary/archive/tensor/session or unapproved format"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/source/docs/_static/img/framework.png",
+    "sha256": "dd95e3f2ae93e9971a20a4243f256501fb9666b3a81ecf86a2472962c4717f5a",
+    "reason": "binary/archive/tensor/session or unapproved format"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/source/docs/_static/img/framework-abstract.jpg",
+    "sha256": "583732782084fcd92a0d54b464f72f37a1dd981e01803c056a7ba32d53c51aa4",
+    "reason": "binary/archive/tensor/session or unapproved format"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/source/docs/_static/img/online_serving.png",
+    "sha256": "1bcbfbb3518a53486100f0c56adde088be4fa72218582e138113c782598d0948",
+    "reason": "binary/archive/tensor/session or unapproved format"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/source/docs/_static/img/analysis/analysis_model_NDQ.png",
+    "sha256": "269520af31efd406956bf5dac9348de5f98772e838def36940211a9209a9d508",
+    "reason": "binary/archive/tensor/session or unapproved format"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/source/docs/_static/img/analysis/cumulative_return_sell.png",
+    "sha256": "49f29d51461417b7051496f68b6ffd27094e5423ed76015b4fc3c4f9d9f51a04",
+    "reason": "binary/archive/tensor/session or unapproved format"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/source/docs/_static/img/analysis/risk_analysis_annualized_return.png",
+    "sha256": "6ab49a6a8bed1b3b017672a3fb12625f84a344659ca48f0cd97f716180829699",
+    "reason": "binary/archive/tensor/session or unapproved format"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/source/docs/_static/img/analysis/risk_analysis_bar.png",
+    "sha256": "350a88336663f947cf148cbbe9f5a6263b46613062c452e76b25f7a237b5cab1",
+    "reason": "binary/archive/tensor/session or unapproved format"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/source/docs/_static/img/analysis/rank_label_buy.png",
+    "sha256": "d49096e23eed1040d0033482ca4908793b77b67f18ecb3b3baf0e5a3c64a1b90",
+    "reason": "binary/archive/tensor/session or unapproved format"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/source/docs/_static/img/analysis/risk_analysis_max_drawdown.png",
+    "sha256": "6c2b7ce9c15ccee6377fc37b872e0f2fdb2a2a1328ff00af774a719c66b25d67",
+    "reason": "binary/archive/tensor/session or unapproved format"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/source/docs/_static/img/analysis/analysis_model_auto_correlation.png",
+    "sha256": "260841199958a57f7f7cb77ca996816a64c1b8e910c9644cf1d9614fe9a0cfc9",
+    "reason": "binary/archive/tensor/session or unapproved format"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/source/docs/_static/img/analysis/cumulative_return_buy.png",
+    "sha256": "e37abd3e18915ecf7cb50cb3c65a69bdecd881ac42748df5e248146f5eead007",
+    "reason": "binary/archive/tensor/session or unapproved format"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/source/docs/_static/img/analysis/rank_label_hold.png",
+    "sha256": "8d9c8a535db79e1e82f90a378476ffe7a823fd4655dadd3f589451edcf75b768",
+    "reason": "binary/archive/tensor/session or unapproved format"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/source/docs/_static/img/analysis/analysis_model_cumulative_return.png",
+    "sha256": "fe6c02eeb11e0d75ffed78850f9b97d10ae034d4521b54776e6d151574faeb7a",
+    "reason": "binary/archive/tensor/session or unapproved format"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/source/docs/_static/img/analysis/analysis_model_monthly_IC.png",
+    "sha256": "abf738d2c4b0380ca078c7403d30732043f8241cac6a66908483ac3ed67131e9",
+    "reason": "binary/archive/tensor/session or unapproved format"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/source/docs/_static/img/analysis/risk_analysis_information_ratio.png",
+    "sha256": "dfa2b10e7a640da90dc19fb36cda57db425bbb3ad846f4a27727470e62b61381",
+    "reason": "binary/archive/tensor/session or unapproved format"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/source/docs/_static/img/analysis/analysis_model_long_short.png",
+    "sha256": "38563fbd6919a608c5a968bfd0c3cd0fa8df74bbabf767899196b1dedb19016f",
+    "reason": "binary/archive/tensor/session or unapproved format"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/source/docs/_static/img/analysis/score_ic.png",
+    "sha256": "b5a56bf9ec4a02068b3de069a19655a15dafa6735b146c71f12f16db9d228a4a",
+    "reason": "binary/archive/tensor/session or unapproved format"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/source/docs/_static/img/analysis/analysis_model_IC.png",
+    "sha256": "dbfcfb72842071d56ff2745fc6480de0f968d6f0aa30b926ed9f437c9f95c12f",
+    "reason": "binary/archive/tensor/session or unapproved format"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/source/docs/_static/img/analysis/cumulative_return_hold.png",
+    "sha256": "ca08269720a69c946309a857297d80feb40a9d054b6838c173f76de34e6ad605",
+    "reason": "binary/archive/tensor/session or unapproved format"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/source/docs/_static/img/analysis/cumulative_return_buy_minus_sell.png",
+    "sha256": "79eb462d4a6e9f75c4bfd9b56ac4c515a21fca0acebf6dbcbaebd0b7bdbe2e90",
+    "reason": "binary/archive/tensor/session or unapproved format"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/source/docs/_static/img/analysis/risk_analysis_std.png",
+    "sha256": "5c59a9bc7376aa044a3a8c1a2c0c9dded65bc159365c8641473087f1f43d9282",
+    "reason": "binary/archive/tensor/session or unapproved format"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/source/docs/_static/img/analysis/report.png",
+    "sha256": "1f0db397b0029ea9e2ea8ff44819c342918bcdff481d794db75e2cc73afc3768",
+    "reason": "binary/archive/tensor/session or unapproved format"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/source/docs/_static/img/analysis/rank_label_sell.png",
+    "sha256": "65ed90d53c96cfa277689666c92b8074d61626cc58f62069086ad0def855afaa",
+    "reason": "binary/archive/tensor/session or unapproved format"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/source/docs/_static/img/qrcode/gitter_qr.png",
+    "sha256": "5b8bc770b01da9940b3691382a8fea9a81abcbe596f02e900dc6026a27dacbd4",
+    "reason": "binary/archive/tensor/session or unapproved format"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/source/docs/_static/img/logo/yel_bg_rec+word.png",
+    "sha256": "6786e95090a4aedbeeff32dee4ba8dc02cb318135f3fddf5333aab3ef5c4d576",
+    "reason": "binary/archive/tensor/session or unapproved format"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/source/docs/_static/img/logo/yellow_bg_rec+word .png",
+    "sha256": "943c0290244369eef62c75233f568f486c0cf4ca14cc5e25eb5a4450a5c6aa6c",
+    "reason": "binary/archive/tensor/session or unapproved format"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/source/docs/_static/img/logo/white_bg_rec+word.png",
+    "sha256": "9b37c2aa56f1066d262a09b4fea649143b190b0cf1edb2867655f64d7d4bfdfb",
+    "reason": "binary/archive/tensor/session or unapproved format"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/source/docs/_static/img/logo/2.png",
+    "sha256": "8958a45bd02d3d5f4a9dce7c6b40456e3bf91dace7dc2ac878fde44fa0bcf1af",
+    "reason": "binary/archive/tensor/session or unapproved format"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/source/docs/_static/img/logo/3.png",
+    "sha256": "8397f0e12e919e675c253fd3917b649e6eb96269acce6ecec8e16b322afff3d7",
+    "reason": "binary/archive/tensor/session or unapproved format"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/source/docs/_static/img/logo/yellow_bg_rec.png",
+    "sha256": "60c420e61c7c3ab3b8c2eac890f13ff8e3bb9006ed5b58d82d9f950234100606",
+    "reason": "binary/archive/tensor/session or unapproved format"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/source/docs/_static/img/logo/1.png",
+    "sha256": "f23e2e35d8f655bf27d3007b5e168617147e2485154456bfaa42e4b5935753d7",
+    "reason": "binary/archive/tensor/session or unapproved format"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/source/examples/workflow_by_code.ipynb",
+    "sha256": "4cccaab71f104bfc9ba4291f7e2397ac8ac7579be340d10d472dcda19e24b312",
+    "reason": "binary/archive/tensor/session or unapproved format"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/source/examples/tutorial/detailed_workflow.ipynb",
+    "sha256": "b9219f12acb72c353938804bbca04d841ca22f8fb7b14094ea23e7a8a0e92ba3",
+    "reason": "binary/archive/tensor/session or unapproved format"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/source/examples/benchmarks/TRA/Reports.ipynb",
+    "sha256": "7f435d294021d8ea6563498fc55a4f0c532c10c1c54ba2121bc1c1327dcd8f7f",
+    "reason": "binary/archive/tensor/session or unapproved format"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/source/examples/benchmarks/GRU/csi300_gru_ts.pkl",
+    "sha256": "c8d677e91468b3490622602d7762d2f69e4e0d160a47c38362354a1a7234d508",
+    "reason": "binary/archive/tensor/session or unapproved format"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/source/examples/benchmarks/GRU/model_gru_csi300.pkl",
+    "sha256": "477b8bef5726bc0c131a9525d7cad1076b4544ca917e5489868f02956ca98975",
+    "reason": "binary/archive/tensor/session or unapproved format"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/source/examples/benchmarks/TCTS/workflow.png",
+    "sha256": "e1153e4cb0c88ab1ff4e3a3ad63520c30c3f5a2bb66efbac25c2076ecb1821b3",
+    "reason": "binary/archive/tensor/session or unapproved format"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/source/examples/benchmarks/LSTM/model_lstm_csi300.pkl",
+    "sha256": "201717818454e1bb1721fbadd1a1c2694a18ea0bf21cc9f44d306c1f4764c4fd",
+    "reason": "binary/archive/tensor/session or unapproved format"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/source/examples/benchmarks/LSTM/csi300_lstm_ts.pkl",
+    "sha256": "84dfa2296478be4c7a75ae1a99002206d82eb5f63e414904d2e4ef844c18a489",
+    "reason": "binary/archive/tensor/session or unapproved format"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/source/examples/rl/simple_example.ipynb",
+    "sha256": "d57c9c9cab4bd144da14a3ea24b6bc4188dac0d24ea86938cab6a4576b2a207a",
+    "reason": "binary/archive/tensor/session or unapproved format"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/source/.git/config",
+    "sha256": "6ce4a6aee4e682f81702de322f2dfb565b6405f1f56aa517e224b82d5984fa41",
+    "reason": "external source/cache; restore by pinned upstream/provenance"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/source/.git/shallow",
+    "sha256": "44d61883b44540c363e3cf66ab119577fd7bf518b5d197c36b947ce887388ae3",
+    "reason": "external source/cache; restore by pinned upstream/provenance"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/source/.git/HEAD",
+    "sha256": "8072b3af1114a202e143121c1ad2220775ef77f4338b33930d95af1c9ccc470d",
+    "reason": "external source/cache; restore by pinned upstream/provenance"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/source/.git/description",
+    "sha256": "85ab6c163d43a17ea9cf7788308bca1466f1b0a8d1cc92e26e9bf63da4062aee",
+    "reason": "external source/cache; restore by pinned upstream/provenance"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/source/.git/index",
+    "sha256": "90a3d17b07eaa1ac18786be4ad8ceb6c51e289d80be99debb920d407b6604e33",
+    "reason": "external source/cache; restore by pinned upstream/provenance"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/source/.git/packed-refs",
+    "sha256": "c139a0f56fc396b3c9f8df00ebacdaacde41990b527455d5d212b551719a132c",
+    "reason": "external source/cache; restore by pinned upstream/provenance"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/source/.git/objects/pack/pack-cda8e35f1176a89cf7bbfcdf2328939d267cae56.idx",
+    "sha256": "18af2b3cbaf6176ba03e80085fbe5b3392c9f363873398589d9c6c4b2bcc390a",
+    "reason": "external source/cache; restore by pinned upstream/provenance"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/source/.git/objects/pack/pack-cda8e35f1176a89cf7bbfcdf2328939d267cae56.pack",
+    "sha256": "3d841c905983920a7e0a65d5994ae9c2d639178c732a7a25d5be2132a819f334",
+    "reason": "external source/cache; restore by pinned upstream/provenance"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/source/.git/objects/pack/pack-cda8e35f1176a89cf7bbfcdf2328939d267cae56.rev",
+    "sha256": "c867fb3ca7df99dfa03779a105c1471094f724fa8b3bc3e45903e2eae22b9fa1",
+    "reason": "external source/cache; restore by pinned upstream/provenance"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/source/.git/info/exclude",
+    "sha256": "6671fe83b7a07c8932ee89164d1f2793b2318058eb8b98dc5c06ee0a5a3b0ec1",
+    "reason": "external source/cache; restore by pinned upstream/provenance"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/source/.git/logs/HEAD",
+    "sha256": "6193af0cecac2d3b90fa7d5217948f93e5037929850277902348b88f9b0e6bc7",
+    "reason": "external source/cache; restore by pinned upstream/provenance"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/source/.git/logs/refs/heads/gru-phase2-train",
+    "sha256": "82ae799dcc01b0d0dd14d35432597bfb23d610dbeaae98d079380be9a7ef730c",
+    "reason": "external source/cache; restore by pinned upstream/provenance"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/source/.git/logs/refs/heads/qlib_npu_GRU",
+    "sha256": "28618bdd4bd7411e22ead9f432095b3a903c5861a3ee09d63f175d54032d7190",
+    "reason": "external source/cache; restore by pinned upstream/provenance"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/source/.git/hooks/commit-msg.sample",
+    "sha256": "1f74d5e9292979b573ebd59741d46cb93ff391acdd083d340b94370753d92437",
+    "reason": "external source/cache; restore by pinned upstream/provenance"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/source/.git/hooks/pre-rebase.sample",
+    "sha256": "4febce867790052338076f4e66cc47efb14879d18097d1d61c8261859eaaa7b3",
+    "reason": "external source/cache; restore by pinned upstream/provenance"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/source/.git/hooks/sendemail-validate.sample",
+    "sha256": "44ebfc923dc5466bc009602f0ecf067b9c65459abfe8868ddc49b78e6ced7a92",
+    "reason": "external source/cache; restore by pinned upstream/provenance"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/source/.git/hooks/pre-commit.sample",
+    "sha256": "57185b7b9f05239d7ab52db045f5b89eb31348d7b2177eab214f5eb872e1971b",
+    "reason": "external source/cache; restore by pinned upstream/provenance"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/source/.git/hooks/applypatch-msg.sample",
+    "sha256": "0223497a0b8b033aa58a3a521b8629869386cf7ab0e2f101963d328aa62193f7",
+    "reason": "external source/cache; restore by pinned upstream/provenance"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/source/.git/hooks/fsmonitor-watchman.sample",
+    "sha256": "e0549964e93897b519bd8e333c037e51fff0f88ba13e086a331592bf801fa1d0",
+    "reason": "external source/cache; restore by pinned upstream/provenance"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/source/.git/hooks/pre-receive.sample",
+    "sha256": "a4c3d2b9c7bb3fd8d1441c31bd4ee71a595d66b44fcf49ddb310252320169989",
+    "reason": "external source/cache; restore by pinned upstream/provenance"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/source/.git/hooks/prepare-commit-msg.sample",
+    "sha256": "e9ddcaa4189fddd25ed97fc8c789eca7b6ca16390b2392ae3276f0c8e1aa4619",
+    "reason": "external source/cache; restore by pinned upstream/provenance"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/source/.git/hooks/post-update.sample",
+    "sha256": "81765af2daef323061dcbc5e61fc16481cb74b3bac9ad8a174b186523586f6c5",
+    "reason": "external source/cache; restore by pinned upstream/provenance"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/source/.git/hooks/pre-merge-commit.sample",
+    "sha256": "d3825a70337940ebbd0a5c072984e13245920cdf8898bd225c8d27a6dfc9cb53",
+    "reason": "external source/cache; restore by pinned upstream/provenance"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/source/.git/hooks/pre-applypatch.sample",
+    "sha256": "e15c5b469ea3e0a695bea6f2c82bcf8e62821074939ddd85b77e0007ff165475",
+    "reason": "external source/cache; restore by pinned upstream/provenance"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/source/.git/hooks/pre-push.sample",
+    "sha256": "ecce9c7e04d3f5dd9d8ada81753dd1d549a9634b26770042b58dda00217d086a",
+    "reason": "external source/cache; restore by pinned upstream/provenance"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/source/.git/hooks/update.sample",
+    "sha256": "8d5f2fa83e103cf08b57eaa67521df9194f45cbdbcb37da52ad586097a14d106",
+    "reason": "external source/cache; restore by pinned upstream/provenance"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/source/.git/hooks/push-to-checkout.sample",
+    "sha256": "a53d0741798b287c6dd7afa64aee473f305e65d3f49463bb9d7408ec3b12bf5f",
+    "reason": "external source/cache; restore by pinned upstream/provenance"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/source/.git/refs/heads/gru-phase2-train",
+    "sha256": "44d61883b44540c363e3cf66ab119577fd7bf518b5d197c36b947ce887388ae3",
+    "reason": "external source/cache; restore by pinned upstream/provenance"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/source/.git/refs/heads/qlib_npu_GRU",
+    "sha256": "44d61883b44540c363e3cf66ab119577fd7bf518b5d197c36b947ce887388ae3",
+    "reason": "external source/cache; restore by pinned upstream/provenance"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/Acceleration/scores.json",
+    "sha256": "17f068d62ff7ceb927e0c629f556914ba0904b960e5e13689c6add1ef61f518c",
+    "reason": "per-row values/internal diagnostic inputs or session data"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/SourceFirst-20261202/official/qlib/qlib/cli/run.py",
+    "sha256": "101e1c11b518b943b8d7cab1b7bf6d5fb7d62e060581ce76601204a9b5d8a569",
+    "reason": "external source/cache; restore by pinned upstream/provenance"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/SourceFirst-20261202/official/qlib/qlib/contrib/model/pytorch_gru_ts.py",
+    "sha256": "d92bdbaceb46d8e7311b3a50abd122ee931b84f8a9f457ffd99afbacd6d57d2c",
+    "reason": "external source/cache; restore by pinned upstream/provenance"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/SourceFirst-20261202/official/pytorch_release/tools/autograd/derivatives.yaml",
+    "sha256": "a1da16a212d85af1d0474f727040fdb190d32f6296bfd7029338f27cc7f9b28e",
+    "reason": "external source/cache; restore by pinned upstream/provenance"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/SourceFirst-20261202/official/pytorch_release/torch/nn/modules/rnn.py",
+    "sha256": "548a86b2ad4138162a5db13bb2a66dc7297595a4fb4b245e057145fcd3f16a35",
+    "reason": "external source/cache; restore by pinned upstream/provenance"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/SourceFirst-20261202/official/pytorch_release/torch/optim/adam.py",
+    "sha256": "691246e104a54c3ff985922a4f551aea088c06c3358a18861e59c34a920d21e1",
+    "reason": "external source/cache; restore by pinned upstream/provenance"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/SourceFirst-20261202/official/pytorch_release/aten/src/ATen/native/RNN.cpp",
+    "sha256": "52c89ddb9ebc5410a8e9805e6e5c2ecce2aaf6a0f0820246b150b2a61bac5d71",
+    "reason": "external source/cache; restore by pinned upstream/provenance"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/SourceFirst-20261202/official/pytorch_release/aten/src/ATen/native/cuda/RNN.cu",
+    "sha256": "419ab674ee599d2d06911e917573795521eabfcc96585aaed5adc03e7dcc312f",
+    "reason": "external source/cache; restore by pinned upstream/provenance"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/SourceFirst-20261202/official/pytorch_release/aten/src/ATen/native/cudnn/RNN.cpp",
+    "sha256": "1c2e193c9ae449ed69d4837406ff6eb497ff528ef322ba436cb7bee333e42404",
+    "reason": "external source/cache; restore by pinned upstream/provenance"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/SourceFirst-20261202/official/torch_npu_release/torch_npu/csrc/core/npu/NPUStream.cpp",
+    "sha256": "d7dfc2514608c4d962daad143aa1692d8a7b55ffe2cbad5427a1078951484988",
+    "reason": "external source/cache; restore by pinned upstream/provenance"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/SourceFirst-20261202/official/torch_npu_release/torch_npu/csrc/framework/OpParamMaker.cpp",
+    "sha256": "d3122a47aad53b9411e777b21261e42accf71a2074e9c692602462b24b956e08",
+    "reason": "external source/cache; restore by pinned upstream/provenance"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/SourceFirst-20261202/official/torch_npu_release/torch_npu/csrc/framework/OpCommand.cpp",
+    "sha256": "570b1dbe19ce6a039cf768ddc1f89bf4e24f4d2ced8a19ab098acbe015272255",
+    "reason": "external source/cache; restore by pinned upstream/provenance"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/P2-09/remote_archive.tar.gz",
+    "sha256": "4a173b8b0ad526a6b0f31d33a5a526484be310053c7cccc773e581ba23ccdbf4",
+    "reason": "binary/archive/tensor/session or unapproved format"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/P2-hidden/evidence.sha256",
+    "sha256": "3b3e9dd6f81fde1def012732523b48eab4adcb8b2eb659976a56d7b5b4840423",
+    "reason": "binary/archive/tensor/session or unapproved format"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/P2-07/fixed_adam.jsonl",
+    "sha256": "0735cb3d7a9ff2416cd93d75bff8edab52937c5d9369215dba2a2511df618fad",
+    "reason": "binary/archive/tensor/session or unapproved format"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/P2-07/stats.jsonl",
+    "sha256": "ad68b3f485371534df14993882ae8f5ed46a0c7c983368691063fa18c56e89cc",
+    "reason": "binary/archive/tensor/session or unapproved format"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/GRU-FullCompatibility-V1/cannbot_queue_fix/session.jsonl",
+    "sha256": "50fdd4edecc7561501475a5202c9bbd48b220f441bdc776522f6b361bbbbf480",
+    "reason": "binary/archive/tensor/session or unapproved format"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/GRU-FullCompatibility-V1/cannbot_queue_fix/session.stderr",
+    "sha256": "a1e73291fac0cb7d55893c765e58622b2876b4135ca89525e4bfe292522a76d0",
+    "reason": "binary/archive/tensor/session or unapproved format"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/GRU-FullCompatibility-V1/cannbot_queue_fix/implementation/change.diff",
+    "sha256": "4a40fa6e66344b7434730f40a80c4d2855019c3ea8e1cea61d9d7bee7e4de2b9",
+    "reason": "binary/archive/tensor/session or unapproved format"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/GRU-FullCompatibility-V1/cannbot_queue_fix/implementation/host_change.diff",
+    "sha256": "5676aa38fda1f4d41ddbc0f3badd271d492c4a749681c184f7d0d6d41a2750f7",
+    "reason": "binary/archive/tensor/session or unapproved format"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/GRU-FullCompatibility-V1/qrun_request/scalar_export.stderr",
+    "sha256": "99cda6f73fe507cb29141f367dbea97ebfe98ef2c41c5d44298b11b2ea4b8598",
+    "reason": "binary/archive/tensor/session or unapproved format"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/StateUpdate/frozen.sha256",
+    "sha256": "9eb0b37e68a2f4882ad73b08f62b5a89f13bf0b9878753bca66ac1e37b4c4323",
+    "reason": "binary/archive/tensor/session or unapproved format"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/StateUpdate/device.jsonl",
+    "sha256": "180748ec3eb8eb65c3d9f85a8ebe7b8e31f4c185fd80dacc8c565bd62b98fb8c",
+    "reason": "binary/archive/tensor/session or unapproved format"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/GSPEC-06/scores.json",
+    "sha256": "9fa31e429f72bc3a543ac11589ddfc89276889a5cd9b20db4781833306db9af4",
+    "reason": "per-row values/internal diagnostic inputs or session data"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/Truncation-01/scores.json",
+    "sha256": "ada4044adce47c5214e241be5349fb46d6e04b97e6ee600acdacc43284e12283",
+    "reason": "per-row values/internal diagnostic inputs or session data"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/D-Pilot/days_frozen.json",
+    "sha256": "fcdb4b23638304389d4c69abb033fab85c4d782648af3b87ba89c6af8aab1209",
+    "reason": "per-row values/internal diagnostic inputs or session data"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/D-Pilot/implementation_cuda.sha256",
+    "sha256": "a1db1d56ebaac3e6844af701ccb6a7cfb5bf0da634faf86f2ce2a94f1cf0ae47",
+    "reason": "binary/archive/tensor/session or unapproved format"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/D-Pilot/days_pilot.json",
+    "sha256": "e95eb1f149fdc0db7ff82e901f8ede16e3cf99c0a332a62559688652d611d2f9",
+    "reason": "per-row values/internal diagnostic inputs or session data"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/D-Pilot/implementation.sha256",
+    "sha256": "7bed00d841d923a7582ea4fae3d005c8c3eaca0faa3fae0f4849db08701ca8aa",
+    "reason": "binary/archive/tensor/session or unapproved format"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/D-Pilot/FP64/joint.sha256",
+    "sha256": "342f61f6021e3164352c63f5f36ec3cd6fbc6c9dc31b14cb4ecde9d020fd87d6",
+    "reason": "binary/archive/tensor/session or unapproved format"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/D-Pilot/FP64/frozen.sha256",
+    "sha256": "a88dcddb73d9c1203b7ff625e9ee580c535c50bb86ca2010400fdd92402ab63d",
+    "reason": "binary/archive/tensor/session or unapproved format"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/D-Pilot/JointAudit/six_frozen.sha256",
+    "sha256": "027108db0be52338dafc528ae885de4eef92787ded13fc81754ecd2837c3c309",
+    "reason": "binary/archive/tensor/session or unapproved format"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/D-Pilot/JointAudit/hidelab_six_days.jsonl",
+    "sha256": "075ea48d95a2e929f136dda4ad2bb3e133d8d13a53501fef71bdf3adfe62361b",
+    "reason": "binary/archive/tensor/session or unapproved format"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/JointProjection/paths",
+    "sha256": "edfbdad8437e5067989cd119a63a7b642df963c6d7e54cb55791e3e965b30f65",
+    "reason": "binary/archive/tensor/session or unapproved format"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/P2-common/device_retry.jsonl",
+    "sha256": "eecabc93145c1ea13ae59ef0492e761caf268e5630fa23d7636f3edaaf8aecd2",
+    "reason": "binary/archive/tensor/session or unapproved format"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/P2-common/optimizer_control.jsonl",
+    "sha256": "9a7dd357d944ecdbddd412f1b68f4214fbc7c9c7678094cefb6f00f1f8113bd8",
+    "reason": "binary/archive/tensor/session or unapproved format"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/P2-common/writeback.jsonl",
+    "sha256": "e42aeb0c66f3e9e0248539b3eabea846f2fbd2b4eac9a5f3fce5e7f0a08ee282",
+    "reason": "binary/archive/tensor/session or unapproved format"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/P2-common/npu_optimizer_control.jsonl",
+    "sha256": "f6f22ab62b0c9fb3def350eb0349eb5f786bf4390ae9c1987b48b7bde18c2a28",
+    "reason": "binary/archive/tensor/session or unapproved format"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/GRU-P02-I-20261202/tooling/installer/LICENSE",
+    "sha256": "bd29d6745b89941711f9ed53c90ba5e1293d7d40cd9556bc8a2ef0437c5577a5",
+    "reason": "external source/cache; restore by pinned upstream/provenance"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/GRU-P02-I-20261202/tooling/installer/index.js",
+    "sha256": "73841f5060e61b3c0b83aeba42ee7cb2a1fca46455275716c2321edb6c3344df",
+    "reason": "external source/cache; restore by pinned upstream/provenance"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/GRU-P02-I-20261202/tooling/installer/README.md",
+    "sha256": "e13861eda3a7c4dc0a95d9e347cf733cb45389a5d3a0f12b920b0e5ea6a3e048",
+    "reason": "external source/cache; restore by pinned upstream/provenance"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/GRU-P02-I-20261202/tooling/installer/format_cpp.sh",
+    "sha256": "792946b7b409bb3fb1a821961e78c51f7b7a212a87585d6d3050aa68e52bda7c",
+    "reason": "external source/cache; restore by pinned upstream/provenance"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/GRU-P02-I-20261202/tooling/installer/package.json",
+    "sha256": "ef79f1ca07d12d3b0dde55c56bfa5e227b839f526072fe6be85a0b13cbfddb6c",
+    "reason": "external source/cache; restore by pinned upstream/provenance"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/GRU-P02-I-20261202/tooling/installer/run_codespell.sh",
+    "sha256": "45c9d2d8999c2870097731fda7a1df8088f32bc7a4cb5bfc58f9c864a05001ed",
+    "reason": "external source/cache; restore by pinned upstream/provenance"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/GRU-P02-I-20261202/tooling/installer/test/codex-plugin-overlap.test.js",
+    "sha256": "d2e9077f27166ff4ea9e10345eec9e2dcbe4396485fb2a6baa360de3664e9a30",
+    "reason": "external source/cache; restore by pinned upstream/provenance"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/GRU-P02-I-20261202/tooling/installer/test/skills-source.test.js",
+    "sha256": "eb18cbf62b16fc0b669c9b204ef802c14b6b7ec6572914b449757e8bdd6195d2",
+    "reason": "external source/cache; restore by pinned upstream/provenance"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/GRU-P02-I-20261202/tooling/installer/test/source-plugin-init.test.js",
+    "sha256": "cc4845ca2721977e08c08337acb2dadce3506b6bde45ba029260d7a15579fab4",
+    "reason": "external source/cache; restore by pinned upstream/provenance"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/GRU-P02-I-20261202/tooling/installer/test/pypto-pro-install.test.js",
+    "sha256": "66941293f87a1af694fc7fe843214a39e4340b026c10931a23de062b8640090f",
+    "reason": "external source/cache; restore by pinned upstream/provenance"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/GRU-P02-I-20261202/tooling/installer/test/harness.test.js",
+    "sha256": "25a26e4cb74ce67d672e3e16fe1923a9da5c26c7cfc299af7a75859967762257",
+    "reason": "external source/cache; restore by pinned upstream/provenance"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/GRU-P02-I-20261202/tooling/installer/test/tilelang-hook.test.js",
+    "sha256": "8972833e95cd9b28b026b2af609e0a08de2b9db157cf46a671c564e71ffe5e06",
+    "reason": "external source/cache; restore by pinned upstream/provenance"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/GRU-P02-I-20261202/tooling/installer/test/catlass-install.test.js",
+    "sha256": "ebf63e098a28ad838d2d743e971ac8a3d30ce2c2d46b5a4ef1f0acea811ad9d0",
+    "reason": "external source/cache; restore by pinned upstream/provenance"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/GRU-P02-I-20261202/tooling/installer/test/tilelang-coverage.test.js",
+    "sha256": "bf1f4ee24fcc139f7bc10d02328fef93f40354f4246c40996e67e68d1609327b",
+    "reason": "external source/cache; restore by pinned upstream/provenance"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/GRU-P02-I-20261202/tooling/installer/test/assembly-output.test.js",
+    "sha256": "21170116498230f19e8210bcb829e090103a2fbbbf34d59c30ff6f149fdac511",
+    "reason": "external source/cache; restore by pinned upstream/provenance"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/GRU-P02-I-20261202/tooling/installer/test/autoresearch-install.test.js",
+    "sha256": "122814bb6d91b4daa50a58e6a0f404f81313c581097520e2c90b075a64062e77",
+    "reason": "external source/cache; restore by pinned upstream/provenance"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/GRU-P02-I-20261202/tooling/installer/test/plugin-assets-overlap.test.js",
+    "sha256": "35318f94360a1843fabe6bc508ca19509e591e18512b9e3974f80aff5292aa54",
+    "reason": "external source/cache; restore by pinned upstream/provenance"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/GRU-P02-I-20261202/tooling/installer/test/hook-matchers.test.js",
+    "sha256": "ed0cf9b179d4884209dd61942f307b35956024c64988e3f55e4a3017487555a8",
+    "reason": "external source/cache; restore by pinned upstream/provenance"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/GRU-P02-I-20261202/tooling/installer/test/dependency-exposure-windows.test.js",
+    "sha256": "d9e112220d9a74c295d9aa44406a863fb078f31b43908088d78457f3a19523f0",
+    "reason": "external source/cache; restore by pinned upstream/provenance"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/GRU-P02-I-20261202/tooling/installer/test/tilelang-init.test.js",
+    "sha256": "4f600f5121d4d1e1c003cfc746fd15668b1d3076c548a09ebff5395ba3b72be9",
+    "reason": "external source/cache; restore by pinned upstream/provenance"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/GRU-P02-I-20261202/tooling/installer/test/knowledge-install.test.js",
+    "sha256": "fa68fc04951d9d4bd7ee3192ad1747399daa459b6d182f99663aab2aee3adc1e",
+    "reason": "external source/cache; restore by pinned upstream/provenance"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/GRU-P02-I-20261202/tooling/installer/test/tilelang-coexist.test.js",
+    "sha256": "c3659d3837000a040b88b4d80136246bf987842082018018eff0d661892b99ef",
+    "reason": "external source/cache; restore by pinned upstream/provenance"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/GRU-P02-I-20261202/tooling/installer/test/torch-compile-install.test.js",
+    "sha256": "f6bd2982733c1c961b2676f3b4a8d69564dfb80317196539c43575af21a15f19",
+    "reason": "external source/cache; restore by pinned upstream/provenance"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/GRU-P02-I-20261202/tooling/installer/test/codex-marketplace-preflight.test.js",
+    "sha256": "400868ff8528ed2a6b34f64556e12297f23e78ee515068014656796695bebd98",
+    "reason": "external source/cache; restore by pinned upstream/provenance"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/GRU-P02-I-20261202/tooling/installer/test/duplicate-bundled-skills.test.js",
+    "sha256": "ada2daaeaaacdabe3c9270ed14235913d5c4349a1ec3a40bee4201cc62998512",
+    "reason": "external source/cache; restore by pinned upstream/provenance"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/GRU-P02-I-20261202/tooling/installer/test/literal-instruction-markers.test.js",
+    "sha256": "7db248a1d9fa45f1d3f083149af6c40993ca422336f49e8320e055f8993efb53",
+    "reason": "external source/cache; restore by pinned upstream/provenance"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/GRU-P02-I-20261202/tooling/installer/test/install.test.js",
+    "sha256": "52290f51e03ad07f51f82e93d50bd3d2d43d71b7e91b60c5220348adfca79d5a",
+    "reason": "external source/cache; restore by pinned upstream/provenance"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/GRU-P02-I-20261202/tooling/installer/test/plugin-entry.test.js",
+    "sha256": "4ed0015da964cd2ba67dd71f92157bc41f6d920e20ede00f748c1b93dab20d96",
+    "reason": "external source/cache; restore by pinned upstream/provenance"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/GRU-P02-I-20261202/tooling/installer/test/fixtures/tilelang-original-files.json",
+    "sha256": "ed17f1dbe162cfe981e7316b5ce1fe08f42ad03438c2f3bd377e3d541c13721c",
+    "reason": "external source/cache; restore by pinned upstream/provenance"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/GRU-P02-I-20261202/tooling/installer/bin/source-plugin-init.sh",
+    "sha256": "1ab523283c1497f613a0092c2579c3b87aeac6473b221f00f45a3cb656668078",
+    "reason": "external source/cache; restore by pinned upstream/provenance"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/GRU-P02-I-20261202/tooling/installer/bin/cannbot.js",
+    "sha256": "ca6d8b30960c7bf65692dad139bedc21089d6f59f66f76ab26e3964a661a51de",
+    "reason": "external source/cache; restore by pinned upstream/provenance"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/GRU-P02-I-20261202/tooling/installer/docs/cannbot-workflows.md",
+    "sha256": "a5b2858af6591167ceb7221facb3e29853d222c36aa9bb59892c228a6823f2ee",
+    "reason": "external source/cache; restore by pinned upstream/provenance"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/GRU-P02-I-20261202/tooling/installer/scripts/assemble-plugins.js",
+    "sha256": "82e3f4050f4533e47edadb195491cd2589581ea6622a40f9048fdb8e4eb35ef6",
+    "reason": "external source/cache; restore by pinned upstream/provenance"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/GRU-P02-I-20261202/tooling/installer/scripts/smoke-package.js",
+    "sha256": "0335fdfce33d01308c7510dccba7e9385a0803a653b3912d7dbaffdccdf100ab",
+    "reason": "external source/cache; restore by pinned upstream/provenance"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/GRU-P02-I-20261202/tooling/installer/scripts/smoke-tilelang-package.js",
+    "sha256": "6374e70fe5214f46eae20ca9b99ff645059b1ecfe5d0180de00a3c34e3b0a3e2",
+    "reason": "external source/cache; restore by pinned upstream/provenance"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/GRU-P02-I-20261202/tooling/installer/lib/skills-source.js",
+    "sha256": "440fb73040c80c562c900a70c884e96c279a15464942346d04f565eaca6ed7da",
+    "reason": "external source/cache; restore by pinned upstream/provenance"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/GRU-P02-I-20261202/tooling/installer/lib/workspace-install.js",
+    "sha256": "592200f9af5946e6954c717ae35bcb67697eb07b19c0333d7cda8d30e3e8bc6e",
+    "reason": "external source/cache; restore by pinned upstream/provenance"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/GRU-P02-I-20261202/tooling/installer/lib/plugin-bundle.js",
+    "sha256": "aff9afadcaaa29fa9151b301723bb4235d25a501feda2dd81b19ae8102b00140",
+    "reason": "external source/cache; restore by pinned upstream/provenance"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/GRU-P02-I-20261202/project/.cannbot/plugins/model-train-precision-diagnose/LICENSE",
+    "sha256": "89b1c114df62cfd183004f38d18d07f186436c3b37203dd69c3e84becf9d2282",
+    "reason": "external source/cache; restore by pinned upstream/provenance"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/GRU-P02-I-20261202/project/.cannbot/plugins/model-train-precision-diagnose/SKILLS_LICENSE",
+    "sha256": "cb282ac2b66d7d6734c3fb354db792b28cf23ab29fbc16d5cfd8bd542bedeb1e",
+    "reason": "external source/cache; restore by pinned upstream/provenance"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/GRU-P02-I-20261202/project/.cannbot/plugins/model-train-precision-diagnose/quickstart.md",
+    "sha256": "9050df95b8b4bc63377f021b4b31a6dd6f4fa91a58447912799e37f772dd9971",
+    "reason": "external source/cache; restore by pinned upstream/provenance"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/GRU-P02-I-20261202/project/.cannbot/plugins/model-train-precision-diagnose/workflows/precision-diagnose-workflow.md",
+    "sha256": "84643d57378c9cfff7535803c530780dd1b7008ee077d4f60f0ec11c5039e676",
+    "reason": "external source/cache; restore by pinned upstream/provenance"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/GRU-P02-I-20261202/project/.cannbot/plugins/model-train-precision-diagnose/workflows/references/intake-routing.md",
+    "sha256": "ac065568c75ac1a70ee18a613778dcf191b66acf613fe87b86969aae6ae388e9",
+    "reason": "external source/cache; restore by pinned upstream/provenance"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/GRU-P02-I-20261202/project/.cannbot/plugins/model-train-precision-diagnose/workflows/references/record-templates.md",
+    "sha256": "ea1386832e3db1d996788a4681875bff7a613b73e498a51e872df77de910daf9",
+    "reason": "external source/cache; restore by pinned upstream/provenance"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/GRU-P02-I-20261202/project/.cannbot/plugins/model-train-precision-diagnose/workflows/references/tool-semantics-and-version-probe.md",
+    "sha256": "15e9c4559485b7438d98fbf623f51df0cbe238baadf333ed96e78cc7bb4449d3",
+    "reason": "external source/cache; restore by pinned upstream/provenance"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/GRU-P02-I-20261202/project/.cannbot/plugins/model-train-precision-diagnose/workflows/references/cluster-execution-and-artifact-plane.md",
+    "sha256": "e247c88cf4de823b3db39403ea2669b7d40078ed7bb0b0932fc401ea387891a4",
+    "reason": "external source/cache; restore by pinned upstream/provenance"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/GRU-P02-I-20261202/project/.cannbot/plugins/model-train-precision-diagnose/workflows/references/subagent-prompt-templates.md",
+    "sha256": "7cef77ca8573c56af318e29f0453ce3143051bfad74ebbc968c7e107401c20a4",
+    "reason": "external source/cache; restore by pinned upstream/provenance"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/GRU-P02-I-20261202/project/.cannbot/plugins/model-train-precision-diagnose/workflows/references/preflight-checklist.md",
+    "sha256": "305d79e98c17589422b6c406b4617dc310a04552fef02a2f42f65825f207211d",
+    "reason": "external source/cache; restore by pinned upstream/provenance"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/GRU-P02-I-20261202/project/.cannbot/plugins/model-train-precision-diagnose/workflows/references/reviewer-contract.md",
+    "sha256": "d303d25e96a7042d8e495c625e34762cf88381357a49b6ce247a9a99733b9f33",
+    "reason": "external source/cache; restore by pinned upstream/provenance"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/GRU-P02-I-20261202/project/.cannbot/plugins/model-train-precision-diagnose/workflows/references/scope-reduction.md",
+    "sha256": "b7e14675b34a020cbd8d29fe8862416831907c185c288f87122199617f9922cf",
+    "reason": "external source/cache; restore by pinned upstream/provenance"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/GRU-P02-I-20261202/project/.cannbot/plugins/model-train-precision-diagnose/workflows/references/optional-hardware-and-silent-error-checks.md",
+    "sha256": "b01642ca54a4d5b34cb72480f54d3f23e928357be757fedaccc197fca6923575",
+    "reason": "external source/cache; restore by pinned upstream/provenance"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/GRU-P02-I-20261202/project/.cannbot/plugins/model-train-precision-diagnose/workflows/references/evidence-and-risk-policy.md",
+    "sha256": "888ebca6bbd35b0f937db96e94e53eb37c5f1d3390066f0826dab6998607f301",
+    "reason": "external source/cache; restore by pinned upstream/provenance"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/GRU-P02-I-20261202/project/.cannbot/plugins/model-train-precision-diagnose/workflows/references/dump-integrity-and-compare-gate.md",
+    "sha256": "ab7969a6bb68b7e60fa58766c31c1849a9b801aac23febe845bcfad6e9067df1",
+    "reason": "external source/cache; restore by pinned upstream/provenance"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/GRU-P02-I-20261202/project/.cannbot/plugins/model-train-precision-diagnose/agents/model-train-precision-reviewer-agent.md",
+    "sha256": "56e6e579d1a64f0657a04057a1a74d4e9308838cbd6c8a99d5b07573b311f15c",
+    "reason": "external source/cache; restore by pinned upstream/provenance"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/GRU-P02-I-20261202/project/.cannbot/plugins/model-train-precision-diagnose/agents/model-train-precision-numerical-mismatch-agent.md",
+    "sha256": "2813e0eeeb23f8ff1c54eaa0f2048f15e392d6a07b40b4f24fccc6de293e6d60",
+    "reason": "external source/cache; restore by pinned upstream/provenance"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/GRU-P02-I-20261202/project/.cannbot/plugins/model-train-precision-diagnose/agents/model-train-precision-scope-reducer-agent.md",
+    "sha256": "78f75d368980c12f5275a7d7a14e4a78daa039971c059d50b806df38b59da45c",
+    "reason": "external source/cache; restore by pinned upstream/provenance"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/GRU-P02-I-20261202/project/.cannbot/plugins/model-train-precision-diagnose/agents/model-train-precision-nonfinite-agent.md",
+    "sha256": "2fd30a0d2ad909b6bba8fd80289745a2ceeec88d7a3c9c05d96ca2986a67a2b0",
+    "reason": "external source/cache; restore by pinned upstream/provenance"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/GRU-P02-I-20261202/project/.cannbot/plugins/model-train-precision-diagnose/agents/model-train-precision-determinism-agent.md",
+    "sha256": "9d0a692d80bf70af34ae1d85fc42e0c95ce0115d849038ee0273e342b7fd7a86",
+    "reason": "external source/cache; restore by pinned upstream/provenance"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/GRU-P02-I-20261202/project/precision_diagnosis/GRU-P01-M-20261202/attempts/P02-L-SecondBatch-Approved/source_evidence/installed_NPUStream.h",
+    "sha256": "4d0b32e2bffeda7a69713a5e679e1298015dcde35c3c07ac48823f26a649d21c",
+    "reason": "external source/cache; restore by pinned upstream/provenance"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/GRU-P02-I-20261202/project/precision_diagnosis/GRU-P01-M-20261202/attempts/P02-L-SecondBatch-Approved/source_evidence/source_identity.json",
+    "sha256": "11af00dace637541706c0d5dd2dab9403ff9efe9cbbb956170deaee683370be9",
+    "reason": "external source/cache; restore by pinned upstream/provenance"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/GRU-P02-I-20261202/project/precision_diagnosis/GRU-P01-M-20261202/attempts/P02-L-SecondBatch-Approved/source_evidence/installed_streams.py",
+    "sha256": "241741b356db5006797dbec119007afb33b73b0e1753bfb06ab27c989c5bfac4",
+    "reason": "external source/cache; restore by pinned upstream/provenance"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/GRU-P02-I-20261202/project/precision_diagnosis/GRU-P01-M-20261202/attempts/P02-L-SecondBatch-Approved/source_evidence/installed_version.py",
+    "sha256": "f11e02e3acade31a81657136784872a1d70e2f232cab0ef19d3a605aec47424d",
+    "reason": "external source/cache; restore by pinned upstream/provenance"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/GRU-P02-I-20261202/project/precision_diagnosis/GRU-P01-M-20261202/attempts/P02-L-SecondBatch-Approved/source_evidence/fetch_receipt.json",
+    "sha256": "632143839452060a90fb09a98dd9db27ddd8e78d76f91d8117329d79dba10bc4",
+    "reason": "external source/cache; restore by pinned upstream/provenance"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/GRU-P02-I-20261202/project/precision_diagnosis/GRU-P01-M-20261202/attempts/P02-L-SecondBatch-Approved/source_evidence/cell.py",
+    "sha256": "294add41787b4392c4fcc3dcc7d70aee6d8d6e7cd22def2ea6b330bb6985b380",
+    "reason": "external source/cache; restore by pinned upstream/provenance"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/GRU-P02-I-20261202/project/precision_diagnosis/GRU-P01-M-20261202/attempts/P02-L-SecondBatch-Approved/source_evidence/torch_npu__npu__utils.py",
+    "sha256": "608b5984180706f4179c7d6427242ec9163b840b5d4fb56459f92d359c3a84b0",
+    "reason": "external source/cache; restore by pinned upstream/provenance"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/GRU-P02-I-20261202/project/precision_diagnosis/GRU-P01-M-20261202/attempts/P02-L-SecondBatch-Approved/source_evidence/torch_npu__csrc__npu__Stream.cpp",
+    "sha256": "45c76e9cc10d1b0b8882cc23b7f4b83b7685113777f6218923b666577b6a0950",
+    "reason": "external source/cache; restore by pinned upstream/provenance"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/GRU-P02-I-20261202/project/precision_diagnosis/GRU-P01-M-20261202/attempts/P02-L-SecondBatch-Approved/source_evidence/manifest.json",
+    "sha256": "73f039b518dcf61f3e7413acb9b70ceea4f3740b66ce470322cb0de9537852ce",
+    "reason": "external source/cache; restore by pinned upstream/provenance"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/GRU-P02-I-20261202/project/precision_diagnosis/GRU-P01-M-20261202/attempts/P02-L-SecondBatch-Approved/source_evidence/torch_npu__npu____init__.py",
+    "sha256": "355df777433fd8c85670db75d8aacf7fa076332092470d59b6ba26202ed7fd2f",
+    "reason": "external source/cache; restore by pinned upstream/provenance"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/GRU-P02-I-20261202/project/precision_diagnosis/GRU-P01-M-20261202/attempts/P02-L-SecondBatch-Approved/source_evidence/torch_npu__csrc__core__npu__NPUStream.cpp",
+    "sha256": "cdb8042a4cf8e680d2f0d0ed03944a63401d46a6bbaf6696c7f262aee03c4df1",
+    "reason": "external source/cache; restore by pinned upstream/provenance"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/GRU-P02-I-20261202/.cannbot/plugins/model-train-precision-diagnose/LICENSE",
+    "sha256": "89b1c114df62cfd183004f38d18d07f186436c3b37203dd69c3e84becf9d2282",
+    "reason": "external source/cache; restore by pinned upstream/provenance"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/GRU-P02-I-20261202/.cannbot/plugins/model-train-precision-diagnose/SKILLS_LICENSE",
+    "sha256": "cb282ac2b66d7d6734c3fb354db792b28cf23ab29fbc16d5cfd8bd542bedeb1e",
+    "reason": "external source/cache; restore by pinned upstream/provenance"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/GRU-P02-I-20261202/.cannbot/plugins/model-train-precision-diagnose/quickstart.md",
+    "sha256": "9050df95b8b4bc63377f021b4b31a6dd6f4fa91a58447912799e37f772dd9971",
+    "reason": "external source/cache; restore by pinned upstream/provenance"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/GRU-P02-I-20261202/.cannbot/plugins/model-train-precision-diagnose/workflows/precision-diagnose-workflow.md",
+    "sha256": "84643d57378c9cfff7535803c530780dd1b7008ee077d4f60f0ec11c5039e676",
+    "reason": "external source/cache; restore by pinned upstream/provenance"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/GRU-P02-I-20261202/.cannbot/plugins/model-train-precision-diagnose/workflows/references/intake-routing.md",
+    "sha256": "ac065568c75ac1a70ee18a613778dcf191b66acf613fe87b86969aae6ae388e9",
+    "reason": "external source/cache; restore by pinned upstream/provenance"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/GRU-P02-I-20261202/.cannbot/plugins/model-train-precision-diagnose/workflows/references/record-templates.md",
+    "sha256": "ea1386832e3db1d996788a4681875bff7a613b73e498a51e872df77de910daf9",
+    "reason": "external source/cache; restore by pinned upstream/provenance"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/GRU-P02-I-20261202/.cannbot/plugins/model-train-precision-diagnose/workflows/references/tool-semantics-and-version-probe.md",
+    "sha256": "15e9c4559485b7438d98fbf623f51df0cbe238baadf333ed96e78cc7bb4449d3",
+    "reason": "external source/cache; restore by pinned upstream/provenance"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/GRU-P02-I-20261202/.cannbot/plugins/model-train-precision-diagnose/workflows/references/cluster-execution-and-artifact-plane.md",
+    "sha256": "e247c88cf4de823b3db39403ea2669b7d40078ed7bb0b0932fc401ea387891a4",
+    "reason": "external source/cache; restore by pinned upstream/provenance"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/GRU-P02-I-20261202/.cannbot/plugins/model-train-precision-diagnose/workflows/references/subagent-prompt-templates.md",
+    "sha256": "7cef77ca8573c56af318e29f0453ce3143051bfad74ebbc968c7e107401c20a4",
+    "reason": "external source/cache; restore by pinned upstream/provenance"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/GRU-P02-I-20261202/.cannbot/plugins/model-train-precision-diagnose/workflows/references/preflight-checklist.md",
+    "sha256": "305d79e98c17589422b6c406b4617dc310a04552fef02a2f42f65825f207211d",
+    "reason": "external source/cache; restore by pinned upstream/provenance"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/GRU-P02-I-20261202/.cannbot/plugins/model-train-precision-diagnose/workflows/references/reviewer-contract.md",
+    "sha256": "d303d25e96a7042d8e495c625e34762cf88381357a49b6ce247a9a99733b9f33",
+    "reason": "external source/cache; restore by pinned upstream/provenance"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/GRU-P02-I-20261202/.cannbot/plugins/model-train-precision-diagnose/workflows/references/scope-reduction.md",
+    "sha256": "b7e14675b34a020cbd8d29fe8862416831907c185c288f87122199617f9922cf",
+    "reason": "external source/cache; restore by pinned upstream/provenance"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/GRU-P02-I-20261202/.cannbot/plugins/model-train-precision-diagnose/workflows/references/optional-hardware-and-silent-error-checks.md",
+    "sha256": "b01642ca54a4d5b34cb72480f54d3f23e928357be757fedaccc197fca6923575",
+    "reason": "external source/cache; restore by pinned upstream/provenance"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/GRU-P02-I-20261202/.cannbot/plugins/model-train-precision-diagnose/workflows/references/evidence-and-risk-policy.md",
+    "sha256": "888ebca6bbd35b0f937db96e94e53eb37c5f1d3390066f0826dab6998607f301",
+    "reason": "external source/cache; restore by pinned upstream/provenance"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/GRU-P02-I-20261202/.cannbot/plugins/model-train-precision-diagnose/workflows/references/dump-integrity-and-compare-gate.md",
+    "sha256": "ab7969a6bb68b7e60fa58766c31c1849a9b801aac23febe845bcfad6e9067df1",
+    "reason": "external source/cache; restore by pinned upstream/provenance"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/GRU-P02-I-20261202/.cannbot/plugins/model-train-precision-diagnose/agents/model-train-precision-reviewer-agent.md",
+    "sha256": "56e6e579d1a64f0657a04057a1a74d4e9308838cbd6c8a99d5b07573b311f15c",
+    "reason": "external source/cache; restore by pinned upstream/provenance"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/GRU-P02-I-20261202/.cannbot/plugins/model-train-precision-diagnose/agents/model-train-precision-numerical-mismatch-agent.md",
+    "sha256": "2813e0eeeb23f8ff1c54eaa0f2048f15e392d6a07b40b4f24fccc6de293e6d60",
+    "reason": "external source/cache; restore by pinned upstream/provenance"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/GRU-P02-I-20261202/.cannbot/plugins/model-train-precision-diagnose/agents/model-train-precision-scope-reducer-agent.md",
+    "sha256": "78f75d368980c12f5275a7d7a14e4a78daa039971c059d50b806df38b59da45c",
+    "reason": "external source/cache; restore by pinned upstream/provenance"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/GRU-P02-I-20261202/.cannbot/plugins/model-train-precision-diagnose/agents/model-train-precision-nonfinite-agent.md",
+    "sha256": "2fd30a0d2ad909b6bba8fd80289745a2ceeec88d7a3c9c05d96ca2986a67a2b0",
+    "reason": "external source/cache; restore by pinned upstream/provenance"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/GRU-P02-I-20261202/.cannbot/plugins/model-train-precision-diagnose/agents/model-train-precision-determinism-agent.md",
+    "sha256": "9d0a692d80bf70af34ae1d85fc42e0c95ce0115d849038ee0273e342b7fd7a86",
+    "reason": "external source/cache; restore by pinned upstream/provenance"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/InferenceHF32/scores.json",
+    "sha256": "f1bb5e3886841146333db44a83914a707d659a1a3fb8960f2e08fcfd969a6566",
+    "reason": "per-row values/internal diagnostic inputs or session data"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/GSPEC-04/scores.json",
+    "sha256": "e55120ee5389791a4b87d2ca0f7332bb932ba470598a093b2642fabe9dc61cb3",
+    "reason": "per-row values/internal diagnostic inputs or session data"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/GSPEC-03/scores.json",
+    "sha256": "59567d08423077fca725f16159d043215bbf11c2a1ff1972a9ca83b9036661fd",
+    "reason": "per-row values/internal diagnostic inputs or session data"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/Trajectory-01/scores.json",
+    "sha256": "4c9bf0c3924c13237df4a39c4812081bd935c43e84e8ca712e7279c903e06dbd",
+    "reason": "per-row values/internal diagnostic inputs or session data"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/Trajectory-01/auxiliary_scores.json",
+    "sha256": "3333ca8b5c822964de7ebb06abab85c48a449be0ff5280880fe196f97ffbb432",
+    "reason": "per-row values/internal diagnostic inputs or session data"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/GSPEC-02/mixed_scores.json",
+    "sha256": "2be58b7471dfc4d0c087224208e0b24c71f9544ba7e16554e1976c92c065dafe",
+    "reason": "per-row values/internal diagnostic inputs or session data"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/GSPEC-16/scores.json",
+    "sha256": "f890856c9c3b97e1060dbda93698479da41c1ca8c707f76cb8cae162d38e555a",
+    "reason": "per-row values/internal diagnostic inputs or session data"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/AlignedGRUCell/a100_comparison.jsonl",
+    "sha256": "bbefa7b5fe1e83628292299e154a0666382e4c086d479bd9cbdfbb1731bd3379",
+    "reason": "binary/archive/tensor/session or unapproved format"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/AlignedGRUCell/cannbot_native/execution.tar",
+    "sha256": "2ab9cced5dc8487f1c1bac3aafc0f4562455a0860cea595b7dc7f7d0274a2b4f",
+    "reason": "binary/archive/tensor/session or unapproved format"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/AlignedGRUCell/cannbot_native/tooling/msprof_op_effect_adapter.py",
+    "sha256": "2c49a9e840ba850aad0aef9fa4d2bb5c28b25f75f978423589869213a365f20d",
+    "reason": "external source/cache; restore by pinned upstream/provenance"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/AlignedGRUCell/cannbot_native/tooling/validate_implementation_conformance.py",
+    "sha256": "ea25d5817717aeffefe777010df4f67bac9f8061d8de383935863e5ff0fa7911",
+    "reason": "external source/cache; restore by pinned upstream/provenance"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/AlignedGRUCell/cannbot_native/tooling/dsl_evidence.py",
+    "sha256": "c3ad82e878d15e37969e7b350b34b77f5658e3bd8da66cb3d78ffd3101803471",
+    "reason": "external source/cache; restore by pinned upstream/provenance"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/AlignedGRUCell/cannbot_native/tooling/summarize_performance_effects.py",
+    "sha256": "3ef1f6d976ac126691636b9fa02e44d4729c353b06394858332be1873bf2e322",
+    "reason": "external source/cache; restore by pinned upstream/provenance"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/AlignedGRUCell/cannbot_native/tooling/validate_source_isolation.py",
+    "sha256": "04864a14058c3ecfaf86e5eadb0558c8f0ab49b7607ed0e7751ebaaaadb424bd",
+    "reason": "external source/cache; restore by pinned upstream/provenance"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/AlignedGRUCell/cannbot_native/tooling/performance_effect_evidence.py",
+    "sha256": "d8a78040eea7802c8fd502bf36cd706e19206b3ede5d5bca01c6739ac3f433dc",
+    "reason": "external source/cache; restore by pinned upstream/provenance"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/AlignedGRUCell/cannbot_native/tooling/validate_postprocess_performance.py",
+    "sha256": "00f2457477c400df76b9251e8f722c5b0ad584183a43622550c7264dd5b1294a",
+    "reason": "external source/cache; restore by pinned upstream/provenance"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/AlignedGRUCell/cannbot_native/tooling/validate_integration_safety.py",
+    "sha256": "98be46782880c3851d65f614906c3c06528cd6a2004323d033158ddbdf5fb0d2",
+    "reason": "external source/cache; restore by pinned upstream/provenance"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/AlignedGRUCell/cannbot_native/tooling/validate_execution_identity.py",
+    "sha256": "15afa47d41cd32529b43629704588139c8733b0de5300ddb1604cdb81101da52",
+    "reason": "external source/cache; restore by pinned upstream/provenance"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/AlignedGRUCell/cannbot_native/tooling/preflight_dependencies.py",
+    "sha256": "5273877072a950275fc5f523480ae1a31826ff92a8ddcf5c11617b02b2a442b8",
+    "reason": "external source/cache; restore by pinned upstream/provenance"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/AlignedGRUCell/cannbot_native/tooling/validate_schedule_contract.py",
+    "sha256": "0e45e45d615f922ffd0ca81434fb1273ee1f13651812f610c9ff356148c1efe5",
+    "reason": "external source/cache; restore by pinned upstream/provenance"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/AlignedGRUCell/cannbot_native/tooling/prepare_case_sets.py",
+    "sha256": "87c20fc37277ee7fcf2b9b9b27b617cdafb921baf620f35a5b0be21ead8d2677",
+    "reason": "external source/cache; restore by pinned upstream/provenance"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/AlignedGRUCell/cannbot_native/tooling/workflow_state.py",
+    "sha256": "645c947d58dbb728148bb47c3e9d975606a2cd2fff9ebd6058180f6ae6557a82",
+    "reason": "external source/cache; restore by pinned upstream/provenance"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/AlignedGRUCell/cannbot_native/tooling/search_policy.py",
+    "sha256": "1b53ed1852772bbbcb8f2065d0318537ebfd5febffa9b2c5a199d971a43753b4",
+    "reason": "external source/cache; restore by pinned upstream/provenance"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/AlignedGRUCell/cannbot_native/tooling/workflow_backend.py",
+    "sha256": "4e14c8b0ceda1a34f69bd0193a8b72e4f56bc868b302482095bf536ae8e21ef6",
+    "reason": "external source/cache; restore by pinned upstream/provenance"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/AlignedGRUCell/cannbot_native/tooling/discover_references.py",
+    "sha256": "02f725372550581208e8c5ddfd093eded971912df66b06e54fbf517efafe38f6",
+    "reason": "external source/cache; restore by pinned upstream/provenance"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/AlignedGRUCell/cannbot_native/tooling/workflow_state_cli.py",
+    "sha256": "7a07d668ec553f4809ff4be4fdc7a358ecac6b5eb7b8769ac45c53ccb6bb2e36",
+    "reason": "external source/cache; restore by pinned upstream/provenance"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/AlignedGRUCell/cannbot_native/tooling/build_performance_targets.py",
+    "sha256": "faa9c7a4812cd0fdea90edbfd5a234a20e26d6d68eb23f85d25c3eff257189ad",
+    "reason": "external source/cache; restore by pinned upstream/provenance"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/AlignedGRUCell/cannbot_native/tooling/cli_output.py",
+    "sha256": "4f2a87f49ad14d25569f8ae24035bb88a35d9c583f1c4c1340287201a3a9e83b",
+    "reason": "external source/cache; restore by pinned upstream/provenance"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/AlignedGRUCell/cannbot_native/baseline/functional-full-cases.csv",
+    "sha256": "86938791e244d5b512f869e295ca2d0e0f775a60e80a7ed8f74a238c351328c6",
+    "reason": "binary/archive/tensor/session or unapproved format"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/AlignedGRUCell/cannbot_native/baseline/functional-acceptance-cases.csv",
+    "sha256": "86938791e244d5b512f869e295ca2d0e0f775a60e80a7ed8f74a238c351328c6",
+    "reason": "binary/archive/tensor/session or unapproved format"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/AlignedGRUCell/cannbot_native/baseline/performance-tuning-cases.csv",
+    "sha256": "86938791e244d5b512f869e295ca2d0e0f775a60e80a7ed8f74a238c351328c6",
+    "reason": "binary/archive/tensor/session or unapproved format"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/AlignedGRUCell/cannbot_native/baseline/performance-full-cases.csv",
+    "sha256": "86938791e244d5b512f869e295ca2d0e0f775a60e80a7ed8f74a238c351328c6",
+    "reason": "binary/archive/tensor/session or unapproved format"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/AlignedGRUCell/cannbot_native/inputs/cases.csv",
+    "sha256": "9c620419a38efb08bd127e9de44c6a1e47085e51f02e29d1d7f3002104320c0a",
+    "reason": "binary/archive/tensor/session or unapproved format"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/AlignedGRUCell/cannbot_native/inputs/reference/a100_comparison.jsonl",
+    "sha256": "bbefa7b5fe1e83628292299e154a0666382e4c086d479bd9cbdfbb1731bd3379",
+    "reason": "binary/archive/tensor/session or unapproved format"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/AlignedGRUCell/cannbot_native/native_act_v2/sfu_cpu_inputs.txt",
+    "sha256": "af73647237167e4d9f6fff60d918f157ef8f1fe489d3fae41e9fbdb5ffb0a88e",
+    "reason": "per-row values/internal diagnostic inputs or session data"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/AlignedGRUCell/cannbot_native/native_act_v2/sfu_cpu_outputs.txt",
+    "sha256": "bde1c75580b1b29aea97d7abcf68dd78b1f90110458ba8d7319829be5387e9f6",
+    "reason": "per-row values/internal diagnostic inputs or session data"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/AlignedGRUCell/cannbot_native/native_act_v2/controlled_sequence/ttk_l1_cases.csv",
+    "sha256": "3caa1142b579f48dc903dfc425cd195025beaac1220768f25bdd2169777a1699",
+    "reason": "binary/archive/tensor/session or unapproved format"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/AlignedGRUCell/cannbot_native/native_act_v2/layered_vjp/l1_dw_source.tar",
+    "sha256": "3a04a58fb6ca9a141b02750f2390745d965f03e2c60ae31441fb07fa5b7a3dd9",
+    "reason": "binary/archive/tensor/session or unapproved format"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/AlignedGRUCell/cannbot_native/native_act_v2/layered_vjp/cannbot_l1_dw/cannbot_session.jsonl",
+    "sha256": "2767ffb3af904450ead5e963e9b2f0dfe7a0caba96b6eaadca8a66b29ac2fbff",
+    "reason": "binary/archive/tensor/session or unapproved format"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/NativeQualification/scores.json",
+    "sha256": "4ebc82330f3a278315c08993eb02765a2a7ec3f0ffe90af3ada7eb293694fa4b",
+    "reason": "per-row values/internal diagnostic inputs or session data"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/CubeMathType/split_scores.json",
+    "sha256": "d4a50896ea9d7620c0304fb96bfcbcc4eed61242f21a1f0a388e53988170e86d",
+    "reason": "per-row values/internal diagnostic inputs or session data"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/P2-08/trace.json",
+    "sha256": "b3fdad4ea1353f201b8741c6f9d9dbb20f58c86e43e425369a66547c146684a0",
+    "reason": "conservative exclusion of large arrays/internal diagnostics; original retained locally"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/D-Pilot/business_joint.json",
+    "sha256": "830efee773bde5446d315754c5a8144c4cfe241afa2e2936890aef66c90a2dcb",
+    "reason": "conservative exclusion of large arrays/internal diagnostics; original retained locally"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/D-Pilot/JointAudit/hidelab_days.json",
+    "sha256": "59cb4b7f78cab16bdf24c25a8ebab4f5918b8fb15d9260908bd691b92fef765b",
+    "reason": "conservative exclusion of large arrays/internal diagnostics; original retained locally"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/CANNBot-Lead-Policy-20261202/hicann__cannbot__master__plugins-official__catlass-op-generator__quickstart.md",
+    "sha256": "1b9738ecdaebdc0af5e4359b5a301f1d6f6f0f66df4918cf9f217f819dc8c0ba",
+    "reason": "third-party document copy or long numeric diagnostic payload; excluded"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/CANNBot-Lead-Policy-20261202/diagnose__workflows__references__scope-reduction.md",
+    "sha256": "b7e14675b34a020cbd8d29fe8862416831907c185c288f87122199617f9922cf",
+    "reason": "third-party document copy or long numeric diagnostic payload; excluded"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/CANNBot-Lead-Policy-20261202/hicann__cannbot__master__plugins-community__ascendc-port-orchestrator__quickstart.md",
+    "sha256": "86e426632da41bfc9692d35d08c0f7ae6cc75093e92833b5a0fa7c5e8f80aab9",
+    "reason": "third-party document copy or long numeric diagnostic payload; excluded"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/CANNBot-Lead-Policy-20261202/hicann__cannbot__master__plugins-community__model-train-precision-diagnose__workflows__precision-diagnose-workflow.md",
+    "sha256": "84643d57378c9cfff7535803c530780dd1b7008ee077d4f60f0ec11c5039e676",
+    "reason": "third-party document copy or long numeric diagnostic payload; excluded"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/CANNBot-Lead-Policy-20261202/diagnose__AGENTS.md",
+    "sha256": "10768b35190ded546a8a5b660ab45f7c0bd2fc5b2daa5c2330a9e5cef894398d",
+    "reason": "third-party document copy or long numeric diagnostic payload; excluded"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/CANNBot-Lead-Policy-20261202/hicann__cannbot__master__plugins-community__model-train-precision-diagnose__quickstart.md",
+    "sha256": "9050df95b8b4bc63377f021b4b31a6dd6f4fa91a58447912799e37f772dd9971",
+    "reason": "third-party document copy or long numeric diagnostic payload; excluded"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/CANNBot-Lead-Policy-20261202/diagnose__workflows__references__dump-integrity-and-compare-gate.md",
+    "sha256": "ab7969a6bb68b7e60fa58766c31c1849a9b801aac23febe845bcfad6e9067df1",
+    "reason": "third-party document copy or long numeric diagnostic payload; excluded"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/CANNBot-Lead-Policy-20261202/diagnose__workflows__references__subagent-prompt-templates.md",
+    "sha256": "7cef77ca8573c56af318e29f0453ce3143051bfad74ebbc968c7e107401c20a4",
+    "reason": "third-party document copy or long numeric diagnostic payload; excluded"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/CANNBot-Lead-Policy-20261202/hicann__cannbot-skills__master__docs__feature-list.md",
+    "sha256": "05daf3bc7d2537bcddde62603af7c7475bff15aae5a9474829e7057d3a7e132b",
+    "reason": "third-party document copy or long numeric diagnostic payload; excluded"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/CANNBot-Lead-Policy-20261202/hicann__cannbot__master__plugins-community__ascendc-ops-perf-evolution__quickstart.md",
+    "sha256": "06d7dbb5ec169f574a169856fba5131f1b278c93ca3c7401a12bcb8cf491f5cc",
+    "reason": "third-party document copy or long numeric diagnostic payload; excluded"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/CANNBot-Lead-Policy-20261202/diagnose__workflows__references__preflight-checklist.md",
+    "sha256": "305d79e98c17589422b6c406b4617dc310a04552fef02a2f42f65825f207211d",
+    "reason": "third-party document copy or long numeric diagnostic payload; excluded"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/CANNBot-Lead-Policy-20261202/diagnose__workflows__references__tool-semantics-and-version-probe.md",
+    "sha256": "15e9c4559485b7438d98fbf623f51df0cbe238baadf333ed96e78cc7bb4449d3",
+    "reason": "third-party document copy or long numeric diagnostic payload; excluded"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/CANNBot-Lead-Policy-20261202/diagnose__workflows__references__evidence-and-risk-policy.md",
+    "sha256": "888ebca6bbd35b0f937db96e94e53eb37c5f1d3390066f0826dab6998607f301",
+    "reason": "third-party document copy or long numeric diagnostic payload; excluded"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/CANNBot-Lead-Policy-20261202/hicann__cannbot__master__plugins-official__ops-direct-invoke-flash__quickstart.md",
+    "sha256": "5b1b7425b45ca5854d13aa1eb0003734aa499a4dd4af9afe03226c7ce825085f",
+    "reason": "third-party document copy or long numeric diagnostic payload; excluded"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/CANNBot-Lead-Policy-20261202/hicann__cannbot__master__README.md",
+    "sha256": "7ab446de63ef082b5f1f96c7b0655594981d80f48791b1f50bd16d6b9c6c015a",
+    "reason": "third-party document copy or long numeric diagnostic payload; excluded"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/CANNBot-Lead-Policy-20261202/diagnose__workflows__references__record-templates.md",
+    "sha256": "ea1386832e3db1d996788a4681875bff7a613b73e498a51e872df77de910daf9",
+    "reason": "third-party document copy or long numeric diagnostic payload; excluded"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/CANNBot-Lead-Policy-20261202/diagnose__workflows__references__cluster-execution-and-artifact-plane.md",
+    "sha256": "e247c88cf4de823b3db39403ea2669b7d40078ed7bb0b0932fc401ea387891a4",
+    "reason": "third-party document copy or long numeric diagnostic payload; excluded"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/CANNBot-Lead-Policy-20261202/hicann__cannbot__master__plugins-community__model-train-precision-diagnose__workflows__references__reviewer-contract.md",
+    "sha256": "d303d25e96a7042d8e495c625e34762cf88381357a49b6ce247a9a99733b9f33",
+    "reason": "third-party document copy or long numeric diagnostic payload; excluded"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/CANNBot-Lead-Policy-20261202/hicann__cannbot__master__plugins-community__model-train-precision-diagnose__workflows__references__intake-routing.md",
+    "sha256": "ac065568c75ac1a70ee18a613778dcf191b66acf613fe87b86969aae6ae388e9",
+    "reason": "third-party document copy or long numeric diagnostic payload; excluded"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/CommonGrouping/npu.log",
+    "sha256": "691ab1f6fdb4596b9473cb3cbf89818711bebf43d5ba075bdeeff0b4d594cb21",
+    "reason": "third-party document copy or long numeric diagnostic payload; excluded"
+  },
+  {
+    "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/PSPEC-01/after_init.log",
+    "sha256": "3ae260e4ea1766791769870ace93b499299bf4b15ae4b17f96bec4778b7b64a8",
+    "reason": "third-party document copy or long numeric diagnostic payload; excluded"
+  }
+]

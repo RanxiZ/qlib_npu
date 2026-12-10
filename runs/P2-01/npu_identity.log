@@ -1,0 +1,15 @@
+e05922d09c25376bd9ba56450f8c7b57f641eb88
+26b44bcbf060a2a9dded8a3ccc482fbeb00f1df227a948f302c69d027b6407f5  /workspace/gru_alignment/GRU-N01_qf3bn2t1/npu.yaml
+c1493c69421f8ff71c1df706969b4b050675a6dc0e824fa3a72ff74f61531594  qlib/contrib/model/GRU_NPU.py
+c7ea94b3293ea04b390befa15f86eac1ee13ad0f381879ba021a63c59f4610eb  qlib/contrib/model/npu_rnn.py
+ModuleNotFoundError. CatBoostModel are skipped. (optional: maybe installing CatBoostModel can fix it.)
+3.12.13 (main, Aug  3 2026, 07:03:35) [GCC 11.4.0] /workspace/gru_publish_20261124/qlib/__init__.py /workspace/gru_publish_20261124/qlib/cli/run.py /workspace/gru_publish_20261124/qlib/contrib/model/GRU_NPU.py 2.10.0+cpu 2.10.0.post4 False
+exec /usr/local/python3.12.13/bin/python3.12 -c 'import sys; from qlib.cli.run import run; sys.argv[0]="qrun"; sys.exit(run())' "$@"
+| 0      | Ascend950PR      | OK            | 291.7       66                0     / 0             |
+|        |                  | 0000:91:00.0  | 37          0    / 0          5664  / 131072        |
++========+==================+===============+=====================================================+
++---------------------------+---------------+-----------------------------------------------------+
+| NPU ID                    | Process id    | Process name             | Process memory(MB)       |
++===========================+===============+=====================================================+
+| 0                         | 35770         | python3                  | 479                     |
++===========================+===============+=====================================================+

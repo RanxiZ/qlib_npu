@@ -1,0 +1,7 @@
+{
+  "entry_import_smoke": "PASS with qlib stubs; target dependencies checked separately",
+  "storage_range": "PASS",
+  "both_trace_roles": "PASS",
+  "returns_original_object": "PASS",
+  "device_run": false
+}

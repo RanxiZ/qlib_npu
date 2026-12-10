@@ -1,0 +1,244 @@
+{
+  "checked_date": "2026-12-02 Asia/Shanghai",
+  "official_urls": [
+    "https://github.com/hicann/cannbot",
+    "https://github.com/hicann/cannbot/blob/master/plugins-community/model-train-precision-diagnose/quickstart.md",
+    "https://github.com/hicann/cannbot-skills/blob/master/docs/feature-list.md"
+  ],
+  "actual_http_downloads": [
+    {
+      "url": "https://raw.githubusercontent.com/hicann/cannbot/master/README.md",
+      "checked_at": "2026-12-02T15:15:13.120592+08:00",
+      "branch": "master; not automatically equated to frozen checkout",
+      "http_status": 200,
+      "status": "retrieved",
+      "file": "hicann__cannbot__master__README.md",
+      "bytes": 4370,
+      "sha256": "7ab446de63ef082b5f1f96c7b0655594981d80f48791b1f50bd16d6b9c6c015a",
+      "frozen_plugin_version": null,
+      "local_frozen_path": "z30084427/Transformer_remigration/toolchain/upstream/cannbot/README.md",
+      "matches_local_frozen_document": true
+    },
+    {
+      "url": "https://raw.githubusercontent.com/hicann/cannbot/master/plugins-community/model-train-precision-diagnose/quickstart.md",
+      "checked_at": "2026-12-02T15:15:13.120989+08:00",
+      "branch": "master; not automatically equated to frozen checkout",
+      "http_status": 200,
+      "status": "retrieved",
+      "file": "hicann__cannbot__master__plugins-community__model-train-precision-diagnose__quickstart.md",
+      "bytes": 6267,
+      "sha256": "9050df95b8b4bc63377f021b4b31a6dd6f4fa91a58447912799e37f772dd9971",
+      "frozen_plugin_version": "1.0.0",
+      "local_frozen_path": "z30084427/Transformer_remigration/toolchain/upstream/cannbot/plugins-community/model-train-precision-diagnose/quickstart.md",
+      "matches_local_frozen_document": true
+    },
+    {
+      "url": "https://raw.githubusercontent.com/hicann/cannbot/master/plugins-community/model-train-precision-diagnose/workflows/precision-diagnose-workflow.md",
+      "checked_at": "2026-12-02T15:15:13.121117+08:00",
+      "branch": "master; not automatically equated to frozen checkout",
+      "http_status": 200,
+      "status": "retrieved",
+      "file": "hicann__cannbot__master__plugins-community__model-train-precision-diagnose__workflows__precision-diagnose-workflow.md",
+      "bytes": 9229,
+      "sha256": "84643d57378c9cfff7535803c530780dd1b7008ee077d4f60f0ec11c5039e676",
+      "frozen_plugin_version": "1.0.0",
+      "local_frozen_path": "z30084427/Transformer_remigration/toolchain/upstream/cannbot/plugins-community/model-train-precision-diagnose/workflows/precision-diagnose-workflow.md",
+      "matches_local_frozen_document": true
+    },
+    {
+      "url": "https://raw.githubusercontent.com/hicann/cannbot/master/plugins-community/model-train-precision-diagnose/workflows/references/intake-routing.md",
+      "checked_at": "2026-12-02T15:15:13.121222+08:00",
+      "branch": "master; not automatically equated to frozen checkout",
+      "http_status": 200,
+      "status": "retrieved",
+      "file": "hicann__cannbot__master__plugins-community__model-train-precision-diagnose__workflows__references__intake-routing.md",
+      "bytes": 3471,
+      "sha256": "ac065568c75ac1a70ee18a613778dcf191b66acf613fe87b86969aae6ae388e9",
+      "frozen_plugin_version": "1.0.0",
+      "local_frozen_path": "z30084427/Transformer_remigration/toolchain/upstream/cannbot/plugins-community/model-train-precision-diagnose/workflows/references/intake-routing.md",
+      "matches_local_frozen_document": true
+    },
+    {
+      "url": "https://raw.githubusercontent.com/hicann/cannbot/master/plugins-community/model-train-precision-diagnose/workflows/references/reviewer-contract.md",
+      "checked_at": "2026-12-02T15:15:13.121315+08:00",
+      "branch": "master; not automatically equated to frozen checkout",
+      "http_status": 200,
+      "status": "retrieved",
+      "file": "hicann__cannbot__master__plugins-community__model-train-precision-diagnose__workflows__references__reviewer-contract.md",
+      "bytes": 6014,
+      "sha256": "d303d25e96a7042d8e495c625e34762cf88381357a49b6ce247a9a99733b9f33",
+      "frozen_plugin_version": "1.0.0",
+      "local_frozen_path": "z30084427/Transformer_remigration/toolchain/upstream/cannbot/plugins-community/model-train-precision-diagnose/workflows/references/reviewer-contract.md",
+      "matches_local_frozen_document": true
+    },
+    {
+      "url": "https://raw.githubusercontent.com/hicann/cannbot/master/plugins-official/catlass-op-generator/quickstart.md",
+      "checked_at": "2026-12-02T15:15:13.121433+08:00",
+      "branch": "master; not automatically equated to frozen checkout",
+      "http_status": 200,
+      "status": "retrieved",
+      "file": "hicann__cannbot__master__plugins-official__catlass-op-generator__quickstart.md",
+      "bytes": 5431,
+      "sha256": "1b9738ecdaebdc0af5e4359b5a301f1d6f6f0f66df4918cf9f217f819dc8c0ba",
+      "frozen_plugin_version": null,
+      "local_frozen_path": "z30084427/Transformer_remigration/toolchain/upstream/cannbot/plugins-official/catlass-op-generator/quickstart.md",
+      "matches_local_frozen_document": true
+    },
+    {
+      "url": "https://raw.githubusercontent.com/hicann/cannbot/master/plugins-official/ops-direct-invoke-flash/quickstart.md",
+      "checked_at": "2026-12-02T15:15:13.611108+08:00",
+      "branch": "master; not automatically equated to frozen checkout",
+      "http_status": 200,
+      "status": "retrieved",
+      "file": "hicann__cannbot__master__plugins-official__ops-direct-invoke-flash__quickstart.md",
+      "bytes": 7070,
+      "sha256": "5b1b7425b45ca5854d13aa1eb0003734aa499a4dd4af9afe03226c7ce825085f",
+      "frozen_plugin_version": null,
+      "local_frozen_path": "z30084427/Transformer_remigration/toolchain/upstream/cannbot/plugins-official/ops-direct-invoke-flash/quickstart.md",
+      "matches_local_frozen_document": true
+    },
+    {
+      "url": "https://raw.githubusercontent.com/hicann/cannbot/master/plugins-community/ascendc-port-orchestrator/quickstart.md",
+      "checked_at": "2026-12-02T15:15:13.639197+08:00",
+      "branch": "master; not automatically equated to frozen checkout",
+      "http_status": 200,
+      "status": "retrieved",
+      "file": "hicann__cannbot__master__plugins-community__ascendc-port-orchestrator__quickstart.md",
+      "bytes": 13939,
+      "sha256": "86e426632da41bfc9692d35d08c0f7ae6cc75093e92833b5a0fa7c5e8f80aab9",
+      "frozen_plugin_version": null,
+      "local_frozen_path": "z30084427/Transformer_remigration/toolchain/upstream/cannbot/plugins-community/ascendc-port-orchestrator/quickstart.md",
+      "matches_local_frozen_document": true
+    },
+    {
+      "url": "https://raw.githubusercontent.com/hicann/cannbot/master/plugins-community/ascendc-ops-perf-evolution/quickstart.md",
+      "checked_at": "2026-12-02T15:15:13.648323+08:00",
+      "branch": "master; not automatically equated to frozen checkout",
+      "http_status": 200,
+      "status": "retrieved",
+      "file": "hicann__cannbot__master__plugins-community__ascendc-ops-perf-evolution__quickstart.md",
+      "bytes": 8703,
+      "sha256": "06d7dbb5ec169f574a169856fba5131f1b278c93ca3c7401a12bcb8cf491f5cc",
+      "frozen_plugin_version": null,
+      "local_frozen_path": "z30084427/Transformer_remigration/toolchain/upstream/cannbot/plugins-community/ascendc-ops-perf-evolution/quickstart.md",
+      "matches_local_frozen_document": true
+    },
+    {
+      "url": "https://raw.githubusercontent.com/hicann/cannbot-skills/master/docs/feature-list.md",
+      "checked_at": "2026-12-02T15:15:13.673042+08:00",
+      "branch": "master; not automatically equated to frozen checkout",
+      "http_status": 200,
+      "status": "retrieved",
+      "file": "hicann__cannbot-skills__master__docs__feature-list.md",
+      "bytes": 27317,
+      "sha256": "05daf3bc7d2537bcddde62603af7c7475bff15aae5a9474829e7057d3a7e132b",
+      "frozen_plugin_version": null
+    },
+    {
+      "url": "https://api.github.com/repos/hicann/cannbot/commits/master",
+      "checked_at": "2026-12-02T15:15:13.680362+08:00",
+      "branch": "master; not automatically equated to frozen checkout",
+      "status": "blocked",
+      "error": "HTTP Error 403: rate limit exceeded"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/hicann/cannbot/master/plugins-community/model-train-precision-diagnose/AGENTS.md",
+      "checked_at": "2026-12-02T15:16:12.764522+08:00",
+      "http_status": 200,
+      "status": "retrieved",
+      "file": "diagnose__AGENTS.md",
+      "sha256": "10768b35190ded546a8a5b660ab45f7c0bd2fc5b2daa5c2330a9e5cef894398d",
+      "matches_local_frozen_document": true
+    },
+    {
+      "url": "https://raw.githubusercontent.com/hicann/cannbot/master/plugins-community/model-train-precision-diagnose/workflows/references/preflight-checklist.md",
+      "checked_at": "2026-12-02T15:16:12.764849+08:00",
+      "http_status": 200,
+      "status": "retrieved",
+      "file": "diagnose__workflows__references__preflight-checklist.md",
+      "sha256": "305d79e98c17589422b6c406b4617dc310a04552fef02a2f42f65825f207211d",
+      "matches_local_frozen_document": true
+    },
+    {
+      "url": "https://raw.githubusercontent.com/hicann/cannbot/master/plugins-community/model-train-precision-diagnose/workflows/references/scope-reduction.md",
+      "checked_at": "2026-12-02T15:16:12.764965+08:00",
+      "http_status": 200,
+      "status": "retrieved",
+      "file": "diagnose__workflows__references__scope-reduction.md",
+      "sha256": "b7e14675b34a020cbd8d29fe8862416831907c185c288f87122199617f9922cf",
+      "matches_local_frozen_document": true
+    },
+    {
+      "url": "https://raw.githubusercontent.com/hicann/cannbot/master/plugins-community/model-train-precision-diagnose/workflows/references/record-templates.md",
+      "checked_at": "2026-12-02T15:16:12.765056+08:00",
+      "http_status": 200,
+      "status": "retrieved",
+      "file": "diagnose__workflows__references__record-templates.md",
+      "sha256": "ea1386832e3db1d996788a4681875bff7a613b73e498a51e872df77de910daf9",
+      "matches_local_frozen_document": true
+    },
+    {
+      "url": "https://raw.githubusercontent.com/hicann/cannbot/master/plugins-community/model-train-precision-diagnose/workflows/references/subagent-prompt-templates.md",
+      "checked_at": "2026-12-02T15:16:12.765140+08:00",
+      "http_status": 200,
+      "status": "retrieved",
+      "file": "diagnose__workflows__references__subagent-prompt-templates.md",
+      "sha256": "7cef77ca8573c56af318e29f0453ce3143051bfad74ebbc968c7e107401c20a4",
+      "matches_local_frozen_document": true
+    },
+    {
+      "url": "https://raw.githubusercontent.com/hicann/cannbot/master/plugins-community/model-train-precision-diagnose/workflows/references/tool-semantics-and-version-probe.md",
+      "checked_at": "2026-12-02T15:16:13.284794+08:00",
+      "http_status": 200,
+      "status": "retrieved",
+      "file": "diagnose__workflows__references__tool-semantics-and-version-probe.md",
+      "sha256": "15e9c4559485b7438d98fbf623f51df0cbe238baadf333ed96e78cc7bb4449d3",
+      "matches_local_frozen_document": true
+    },
+    {
+      "url": "https://raw.githubusercontent.com/hicann/cannbot/master/plugins-community/model-train-precision-diagnose/workflows/references/evidence-and-risk-policy.md",
+      "checked_at": "2026-12-02T15:16:13.291935+08:00",
+      "http_status": 200,
+      "status": "retrieved",
+      "file": "diagnose__workflows__references__evidence-and-risk-policy.md",
+      "sha256": "888ebca6bbd35b0f937db96e94e53eb37c5f1d3390066f0826dab6998607f301",
+      "matches_local_frozen_document": true
+    },
+    {
+      "url": "https://raw.githubusercontent.com/hicann/cannbot/master/plugins-community/model-train-precision-diagnose/workflows/references/dump-integrity-and-compare-gate.md",
+      "checked_at": "2026-12-02T15:16:13.292104+08:00",
+      "http_status": 200,
+      "status": "retrieved",
+      "file": "diagnose__workflows__references__dump-integrity-and-compare-gate.md",
+      "sha256": "ab7969a6bb68b7e60fa58766c31c1849a9b801aac23febe845bcfad6e9067df1",
+      "matches_local_frozen_document": true
+    },
+    {
+      "url": "https://raw.githubusercontent.com/hicann/cannbot/master/plugins-community/model-train-precision-diagnose/workflows/references/cluster-execution-and-artifact-plane.md",
+      "checked_at": "2026-12-02T15:16:13.318757+08:00",
+      "http_status": 200,
+      "status": "retrieved",
+      "file": "diagnose__workflows__references__cluster-execution-and-artifact-plane.md",
+      "sha256": "e247c88cf4de823b3db39403ea2669b7d40078ed7bb0b0932fc401ea387891a4",
+      "matches_local_frozen_document": true
+    }
+  ],
+  "online_version": "master snapshot body SHA recorded; commit API403 rate limited, remote HEAD UNKNOWN",
+  "installed_plugin": "model-train-precision-diagnose1.0.0",
+  "frozen_source_commit": "8f85393b0a1d3ffc547c28caa35a46a0298715f4",
+  "frozen_skills_commit": "ac7e9c906b5b30a969f54e51f840ad94720864e6",
+  "supported_client": "Official quickstart explicitly lists Codex/Claude/OpenCode/TRAE/DSH; current uses disclosed genericCodex official-role bridge, not nativeClaude hooks",
+  "official_call": "Source installer project codex + installed Primary AGENTS workflow; Intake→route→Preflight→mandatory Scope Reducer→one Symptom→Reviewer. Direct approved task must be launched by Symptom agent per official workflow.",
+  "dependencies": "Existing pinned source/submodule,4Skills/5roles; targetPython3.12.13 Torch2.10.0 torch-npu2.10.0.post4 CANN9.1.0; no upgrade",
+  "actual_capability": "Existing evidence fullbusiness+new approved secondbatch sameoperand evidence; no default dump/msProbe or E08 repeat",
+  "difference_from_frozen": "All downloaded diagnosisquickstart/workflow/intake/reviewer and9required References checked against local document bytes; individual matches recorded. No automatic plugin/stack upgrade.",
+  "actual_entry": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/GRU-P02-I-20261202/project",
+  "execution_limits": "Oneexact5e1af961 singlefile upload; CPUpreflight; oneFIFO120s<=2updates; no otheruploads/compile/A100/qrun; professionalReviewer must approve unchangedentry scope, any change newSHA requires user approval",
+  "official_soc_and_software_scope": "Official training diagnostic docs target PyTorch on Ascend NPU; no blanket exact CANN9.1.0/950PR/Torch2.10.0.post4 compatibility guarantee inferred. Frozen actual environment independently recorded; approved entry CPU preflight passed.",
+  "native_client_boundary": "Codex is listed in official project installation; current session dispatches unchanged official roles via explicitly verified generic tool adapter. Native Claude hooks and native custom-role isolation are not claimed.",
+  "peer_native_capability_update": {
+    "event": "TF-CodexAuth-Reuse-NativeBridge-CPU24-20261202",
+    "fact": "Peer currentCodex native hooks feature stabletrue; native workflow trust/actualrun stillpending",
+    "impact": "Do not treat historical installer lack-of-hooks message as currentCodex global capability. GRU currentactual execution remains disclosedgenericofficialrole bridge, not nativeevent execution. No newtrust/login/upgrade performed."
+  }
+}

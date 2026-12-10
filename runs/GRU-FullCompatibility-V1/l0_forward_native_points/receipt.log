@@ -1,0 +1,80 @@
+Warning: Permanently added '[113.47.8.48]:2222' (ED25519) to the list of known hosts.
+Warning: Permanently added '179.67.57.132' (ED25519) to the list of known hosts.
+{"event": "enqueued", "utc": "2026-12-02T09:29:50.411509+00:00", "ticket": 177, "root": "/workspace/.model_device_queue/v1/npu-0000_91_00.0", "pid": 252602, "started_proc": "512267186", "model": "GRU", "task": "gru-l0-b-native-forward-points"}
+{"event": "queue_check", "utc": "2026-12-02T09:29:51.118399+00:00", "head": {"ticket": 176, "pid": 251571, "started_proc": "512260400", "model": "LightGBM", "task": "hist-r1p0-official-evaluate-anchor"}, "active": {"ticket": 175, "pid": 251129, "started_proc": "512257559", "model": "LightGBM", "task": "histogram-r1p1-64-quick"}, "inventory": {"physical": "0000:91:00.0", "health": "OK", "util_percent": 0, "used_mib": 5242, "total_mib": 131072, "pids": []}}
+{"event": "queue_check", "utc": "2026-12-02T09:30:21.724311+00:00", "head": {"ticket": 176, "pid": 251571, "started_proc": "512260400", "model": "LightGBM", "task": "hist-r1p0-official-evaluate-anchor"}, "active": {"ticket": 175, "pid": 251129, "started_proc": "512257559", "model": "LightGBM", "task": "histogram-r1p1-64-quick"}, "inventory": {"physical": "0000:91:00.0", "health": "OK", "util_percent": 0, "used_mib": 5818, "total_mib": 131072, "pids": [253138]}}
+{"event": "queue_check", "utc": "2026-12-02T09:30:52.365771+00:00", "head": {"ticket": 176, "pid": 251571, "started_proc": "512260400", "model": "LightGBM", "task": "hist-r1p0-official-evaluate-anchor"}, "active": {"ticket": 175, "pid": 251129, "started_proc": "512257559", "model": "LightGBM", "task": "histogram-r1p1-64-quick"}, "inventory": {"physical": "0000:91:00.0", "health": "OK", "util_percent": 0, "used_mib": 5493, "total_mib": 131072, "pids": [253995]}}
+{"event": "queue_check", "utc": "2026-12-02T09:31:23.066654+00:00", "head": {"ticket": 176, "pid": 251571, "started_proc": "512260400", "model": "LightGBM", "task": "hist-r1p0-official-evaluate-anchor"}, "active": null, "inventory": {"physical": "0000:91:00.0", "health": "OK", "util_percent": 0, "used_mib": 5243, "total_mib": 131072, "pids": []}}
+{"event": "queue_check", "utc": "2026-12-02T09:31:53.791922+00:00", "head": {"ticket": 177, "pid": 252602, "started_proc": "512267186", "model": "GRU", "task": "gru-l0-b-native-forward-points"}, "active": {"ticket": 176, "pid": 251571, "started_proc": "512260400", "model": "LightGBM", "task": "hist-r1p0-official-evaluate-anchor"}, "inventory": {"physical": "0000:91:00.0", "health": "OK", "util_percent": 0, "used_mib": 5242, "total_mib": 131072, "pids": []}}
+{"event": "queue_check", "utc": "2026-12-02T09:32:24.489540+00:00", "head": {"ticket": 177, "pid": 252602, "started_proc": "512267186", "model": "GRU", "task": "gru-l0-b-native-forward-points"}, "active": null, "inventory": {"physical": "0000:91:00.0", "health": "OK", "util_percent": 0, "used_mib": 5242, "total_mib": 131072, "pids": []}}
+{"event": "lease_acquired", "utc": "2026-12-02T09:32:25.176996+00:00", "ticket": 177, "queue_wait_seconds": 154.76623157504946, "pid": 252602, "started_proc": "512267186", "model": "GRU", "task": "gru-l0-b-native-forward-points"}
+{"event": "device_start", "utc": "2026-12-02T09:32:25.864955+00:00", "inventory": {"physical": "0000:91:00.0", "health": "OK", "util_percent": 0, "used_mib": 5242, "total_mib": 131072, "pids": []}, "command_name": "python3.12"}
+ModuleNotFoundError. CatBoostModel are skipped. (optional: maybe installing CatBoostModel can fix it.)
+RESULT preflight {"dependencies": true, "frozen_identities": true, "npu_initialized": false}
+L0_SCOPE_RESULT preflight {"actual_imports": {"effective_vjp": "/workspace/gru_alignment/fullcompat_effective_20261201_v1/effective_vjp.py", "model_evidence_only": "/workspace/gru_alignment/fullcompat_queue_fix_20261201/model_evidence_only.py", "real_sequence": "/workspace/gru_alignment/fullcompat_effective_20261201_v1/real_sequence.py", "real_steps": "/workspace/gru_alignment/fullcompat_effective_20261201_v1/real_steps.py"}, "cube_policy": "assert-only unchanged None", "library_sha": "ce8a8861e41a1fb31496b2e285aa11b087ef33cceb7d2a57cc585b2ca6e5d18e", "npu_initialized": false}
+[255602:MainThread](2026-12-02 09:32:30,611) INFO - qlib.Initialization - [config.py:478] - default_conf: client.
+[255602:MainThread](2026-12-02 09:32:30,613) INFO - qlib.Initialization - [__init__.py:82] - qlib successfully initialized based on client settings.
+[255602:MainThread](2026-12-02 09:32:30,613) INFO - qlib.Initialization - [__init__.py:84] - data_path={'__DEFAULT_FREQ': PosixPath('/root/.qlib/qlib_data/cn_data')}
+[255602:MainThread](2026-12-02 09:32:30,614) INFO - qlib.GRU_NPU - [GRU_NPU.py:75] - GRU_NPU pytorch version...
+[255602:MainThread](2026-12-02 09:32:30,614) INFO - qlib.GRU_NPU - [GRU_NPU.py:103] - GRU_NPU parameters setting:
+d_feat : 20
+hidden_size : 64
+num_layers : 2
+dropout : 0.0
+n_epochs : 200
+lr : 0.0002
+metric : loss
+batch_size : 800
+early_stop : 10
+optimizer : adam
+loss_type : mse
+device : npu:0
+n_jobs : 20
+use_GPU : True
+seed : 20261123
+[255602:MainThread](2026-12-02 09:32:30,617) INFO - qlib.GRU_NPU - [GRU_NPU.py:148] - model:
+GRUNPUModel(
+  (rnn): GRU(20, 64, num_layers=2, batch_first=True)
+  (fc_out): Linear(in_features=64, out_features=1, bias=True)
+)
+[255602:MainThread](2026-12-02 09:32:30,617) INFO - qlib.GRU_NPU - [GRU_NPU.py:149] - model size: 0.0396 MB
+[255602:MainThread](2026-12-02 09:32:44,078) INFO - qlib.timer - [log.py:127] - Time cost: 11.419s | Loading data Done
+[255602:MainThread](2026-12-02 09:32:44,221) INFO - qlib.timer - [log.py:127] - Time cost: 0.009s | FilterCol Done
+/usr/local/python3.12.13/lib/python3.12/site-packages/qlib/data/dataset/processor.py:296: SettingWithCopyWarning: 
+A value is trying to be set on a copy of a slice from a DataFrame.
+Try using .loc[row_indexer,col_indexer] = value instead
+
+See the caveats in the documentation: https://pandas.pydata.org/pandas-docs/stable/user_guide/indexing.html#returning-a-view-versus-a-copy
+  df[self.cols] = X
+[255602:MainThread](2026-12-02 09:32:44,492) INFO - qlib.timer - [log.py:127] - Time cost: 0.271s | RobustZScoreNorm Done
+/usr/local/python3.12.13/lib/python3.12/site-packages/qlib/data/dataset/processor.py:192: SettingWithCopyWarning: 
+A value is trying to be set on a copy of a slice from a DataFrame.
+Try using .loc[row_indexer,col_indexer] = value instead
+
+See the caveats in the documentation: https://pandas.pydata.org/pandas-docs/stable/user_guide/indexing.html#returning-a-view-versus-a-copy
+  df[self.fields_group] = df[self.fields_group].fillna(self.fill_value)
+[255602:MainThread](2026-12-02 09:32:44,560) INFO - qlib.timer - [log.py:127] - Time cost: 0.067s | Fillna Done
+[255602:MainThread](2026-12-02 09:32:44,606) INFO - qlib.timer - [log.py:127] - Time cost: 0.014s | DropnaLabel Done
+/usr/local/python3.12.13/lib/python3.12/site-packages/qlib/data/dataset/processor.py:358: SettingWithCopyWarning: 
+A value is trying to be set on a copy of a slice from a DataFrame.
+Try using .loc[row_indexer,col_indexer] = value instead
+
+See the caveats in the documentation: https://pandas.pydata.org/pandas-docs/stable/user_guide/indexing.html#returning-a-view-versus-a-copy
+  df[cols] = t
+[255602:MainThread](2026-12-02 09:32:44,744) INFO - qlib.timer - [log.py:127] - Time cost: 0.137s | CSRankNorm Done
+[255602:MainThread](2026-12-02 09:32:44,745) INFO - qlib.timer - [log.py:127] - Time cost: 0.666s | fit & process data Done
+[255602:MainThread](2026-12-02 09:32:44,745) INFO - qlib.timer - [log.py:127] - Time cost: 12.087s | Init data Done
+[255602:MainThread](2026-12-02 09:32:46,059) INFO - qlib.GRU_NPU - [GRU_NPU.py:282] - training...
+[255602:MainThread](2026-12-02 09:32:46,059) INFO - qlib.GRU_NPU - [GRU_NPU.py:286] - Epoch0:
+[255602:MainThread](2026-12-02 09:32:46,060) INFO - qlib.GRU_NPU - [GRU_NPU.py:287] - training...
+L0_NATIVE_POINT forward_identity {"actual_B_sha": {"L0": "2b664ba454959f41beb8e73fa7c5d1fd7da6105bc6d357f48db3edc4818d10d2", "L1": "80740e0f0d9bf3064a4bdb44e76c8b9aec2e484affe11dc649e2826447b13702"}, "both_layer_match": true, "expected_FIFO163_B_sha": {"L0": "2b664ba454959f41beb8e73fa7c5d1fd7da6105bc6d357f48db3edc4818d10d2", "L1": "80740e0f0d9bf3064a4bdb44e76c8b9aec2e484affe11dc649e2826447b13702"}, "first_batch": "598add0a9585efc275e1d91849d03e230901233908277e61c0550b09897809a5", "initial_state": "b8f18913bffb07db3c11c5ec6d68f5b9ba1b731d05e96fe93cd70d1133777b8a", "input_layout": {"device": "npu:0", "dtype": "torch.float32", "shape": [800, 20, 20], "stride": [400, 20, 1], "training": true}}
+L0_NATIVE_POINT forward_sample {"A_bridge": "FIFO163 A whole top-layerSHA equals FIFO143 native_sample sequenceSHA81a46184337795ff517ddb610c51c8419d1bf363f9a6db15cdce244384fa493d; no currentA rerun", "FIFO163_B_fullSHA_matches": true, "a100": [0.04257328435778618, 0.10502011328935623, -0.11330891400575638, -0.20141206681728363], "bridge_limit": "If false, do not attach current point error to old FIFO163 B; keep observation/context difference explicit", "full_sha": "80740e0f0d9bf3064a4bdb44e76c8b9aec2e484affe11dc649e2826447b13702", "historical_A_sample_rms": 1.260004054319717e-05, "indices": [0, 341333, 682666, 1023999], "name": "sequence", "native_whole_tensor_error": "UNKNOWN; only native selected points available", "npu": [0.042572446167469025, 0.10500150918960571, -0.11331991106271744, -0.2014250010251999], "sample_max": 1.86040997505188e-05, "sample_rms": 1.260004054319717e-05, "shape": [800, 20, 64]}
+L0_NATIVE_POINT forward_sample {"a100": [-0.09362909197807312, 0.04342601075768471, 0.031829651445150375, -0.20141206681728363], "full_sha": "8842582ffb4e6afb5a6f000958a61f792ae20ceaf01a10b8121a9f7750808ccb", "indices": [0, 34133, 68266, 102399], "name": "final", "native_whole_tensor_error": "UNKNOWN; only native selected points available", "npu": [-0.09364406764507294, 0.04341469705104828, 0.031830236315727234, -0.2014250010251999], "sample_max": 1.4975666999816895e-05, "sample_rms": 1.1400727695604459e-05, "shape": [2, 800, 64]}
+/workspace/gru_alignment/fullcompat_queue_fix_20261201/l0_forward_native_points.py:70: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:836.)
+  emit('training_forward',initial_state=h.INITIAL,first_batch=h.FIRST_BATCH,input_layout=input_meta[0],loss=float(value),loss_a100='UNKNOWN',pred_summary=frozen.summary(pred[0].detach().cpu().contiguous()),
+L0_NATIVE_POINT training_forward {"RNA_dw_calls": 0, "first_batch": "598add0a9585efc275e1d91849d03e230901233908277e61c0550b09897809a5", "initial_state": "b8f18913bffb07db3c11c5ec6d68f5b9ba1b731d05e96fe93cd70d1133777b8a", "input_layout": {"device": "npu:0", "dtype": "torch.float32", "shape": [800, 20, 20], "stride": [400, 20, 1], "training": true}, "loss": 1.0422556781932644, "loss_a100": "UNKNOWN", "observation": "normal train_epoch forward and realLoss; retained complete sequence snapshots and CPU readback; no backward", "pred_summary": {"max": 0.39793145656585693, "mean": 0.17542212034350085, "min": -0.1384384036064148, "rms": 0.19508424794679866, "sha": "e31670a3cea5a4745b492273716dd2a4da6b3e19035b2339d09d56f7c58f33a1", "shape": [800]}}
+L0_NATIVE_POINT complete {"arms": 1, "backward_calls": 0, "initial_unchanged": true, "optimizer_empty": true, "rng_unchanged": true, "scoring": "forward selected-point native error only; not trueLoss/gradient/business accuracy", "updates": 0}
+{"event": "task_exit", "utc": "2026-12-02T09:32:50.353271+00:00", "code": 0, "task_seconds": 24.488262622617185, "tainted": false, "timed_out": false}
+{"event": "release_check", "utc": "2026-12-02T09:32:51.030757+00:00", "inventory": {"physical": "0000:91:00.0", "health": "OK", "util_percent": 0, "used_mib": 5277, "total_mib": 131072, "pids": []}}
+{"event": "lease_released", "utc": "2026-12-02T09:32:51.030911+00:00", "ticket": 177}

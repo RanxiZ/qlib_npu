@@ -1,0 +1,64 @@
+[
+  {
+    "model": "GRU",
+    "pending": "第二批RNA补证及FIFO144全业务退化诊断",
+    "previous_owner": "CANNBot Scope/Numerical/Primary；曾有Codex专业式检查",
+    "professional_route": "model-train-precision-diagnose1.0.0",
+    "actual_state": "FIFO147唯一工单已clean0完成25.447345秒/2更新；专业Scope/Numerical/Reviewer联合真实归档与生产源码，剩余设备权限0",
+    "required_adjustment": "已落实CANNBot主导：专业Reviewer预审、Symptom亲自拉起、后Scope回环及专业终审；Codex只部署/身份/归档命令工程执行/业务验收",
+    "official_entry": "https://github.com/hicann/cannbot/blob/master/plugins-community/model-train-precision-diagnose/quickstart.md",
+    "state_boundary": "Local source/event audit; other conversations and current remote state not fully observed"
+  },
+  {
+    "model": "ALSTM",
+    "pending": "独立Attention及联合反向、R1回接",
+    "previous_owner": "Codex编排及已有专业安装",
+    "professional_route": "model-train-precision-diagnose及其选择的修复插件",
+    "actual_state": "最新ALSTM IndependentDiagnosis事件及原Reviewer：本地官方完整工作流REVIEWED；专业根因证据不足，无新设备",
+    "required_adjustment": "CANNBot实际主导诊断/选型/方案，不复制GRU完整失败组合",
+    "official_entry": "https://github.com/hicann/cannbot/blob/master/plugins-community/model-train-precision-diagnose/quickstart.md",
+    "state_boundary": "Local source/event audit; other conversations and current remote state not fully observed",
+    "state_evidence": "ALSTM-IndependentDiagnosis-Reviewed-20261202"
+  },
+  {
+    "model": "Transformer",
+    "pending": "Profiler入口/PGID兼容及真实性能基线",
+    "previous_owner": "Codex消费者适配/参数修正，已有进化工具桥",
+    "professional_route": "ops-profiling及适用性能完整工作流",
+    "actual_state": "最新P02官方本地诊断REVIEWED；P03G v2本地准备完成，尚无当前完整业务结果或新profile",
+    "required_adjustment": "停止Codex独立专业性能策略/变体，技术修复与审核交CANNBot",
+    "official_entry": "https://github.com/hicann/cannbot/blob/master/plugins-community/ascendc-ops-perf-evolution/quickstart.md",
+    "state_boundary": "Local source/event audit; other conversations and current remote state not fully observed",
+    "state_evidence": "TF-P02-OfflineDiagnosis-P03G-v2-PREBase-20261202"
+  },
+  {
+    "model": "TCN",
+    "pending": "V102标准qrun交付及必要回接",
+    "previous_owner": "Codex工程交付",
+    "professional_route": "交付运行Codex；专业机制/性能由适用CANNBot能力",
+    "actual_state": "V102及22项八位保护；历史state不能当当前授权",
+    "required_adjustment": "不重启关闭精度研究；专业任务先官方核查并实际调用",
+    "official_entry": "https://github.com/hicann/cannbot/blob/master/README.md",
+    "state_boundary": "Local source/event audit; other conversations and current remote state not fully observed"
+  },
+  {
+    "model": "LightGBM",
+    "pending": "npa1真实输入适配、histogram基线及进化",
+    "previous_owner": "已有Codex capture/replay准备",
+    "professional_route": "CANNBot确认ops-profiling/perf-evolution适用方式",
+    "actual_state": "adapter compiled/device均false；intake记录146运行，未独立核查现场",
+    "required_adjustment": "停止新增Codex专业编辑，保留既有源码交CANNBot；不干预已授权运行",
+    "official_entry": "https://github.com/hicann/cannbot/blob/master/plugins-community/ascendc-ops-perf-evolution/quickstart.md",
+    "state_boundary": "Local source/event audit; other conversations and current remote state not fully observed"
+  },
+  {
+    "model": "XGBoost",
+    "pending": "精度闭环/泛化/最终验收遗留项",
+    "previous_owner": "历史Codex方案及native插桩",
+    "professional_route": "按原生训练/算子需求由CANNBot选型",
+    "actual_state": "旧prepared_not_executed仅历史证据；当前活动及权限UNKNOWN",
+    "required_adjustment": "不套LightGBM门槛、不继承旧预算；新专业任务交CANNBot",
+    "official_entry": "https://github.com/hicann/cannbot/blob/master/README.md",
+    "state_boundary": "Local source/event audit; other conversations and current remote state not fully observed"
+  }
+]

@@ -1,0 +1,89 @@
+GRU_SM80_STATIC_BEGIN
+IDENTITY 2.10.0a0+b4e4ee81d3.nv25.12 13.1 Unknown /usr/local/lib/python3.12/dist-packages/torch/lib/libtorch_cuda.so
+LOCAL /tmp/gru-sm80-27idj4yf
+TOOL ['Cuda compilation tools, release 13.1, V13.1.80', 'Build cuda_13.1.r13.1/compiler.36836380_0']
+SYMBOLS ["_ZN2at6native38_GLOBAL__N__58d1cd26_6_RNN_cu_eca79a6d6kernel16gru_cell_forwardIffiLi1EEEvNS_4cuda6detail10TensorInfoIT_T1_EES9_S9_S9_S9_S9_S9_S8_S8_", "_ZN2at6native38_GLOBAL__N__58d1cd26_6_RNN_cu_eca79a6d6kernel17gru_cell_backwardIffiLi1EEEvNS_4cuda6detail10TensorInfoIT_T1_EES9_S9_S9_S9_S8_S8_"]
+cuobjdump warning : Function listed in --function '_ZN2at6native38_GLOBAL__N__58d1cd26_6_RNN_cu_eca79a6d6kernel16gru_cell_forwardIffiLi1EEEvNS_4cuda6detail10TensorInfoIT_T1_EES9_S9_S9_S9_S9_S9_S8_S8_' not found
+cuobjdump warning : Function listed in --function '_ZN2at6native38_GLOBAL__N__58d1cd26_6_RNN_cu_eca79a6d6kernel17gru_cell_backwardIffiLi1EEEvNS_4cuda6detail10TensorInfoIT_T1_EES9_S9_S9_S9_S8_S8_' not found
+cuobjdump warning : Function listed in --function '_ZN2at6native38_GLOBAL__N__58d1cd26_6_RNN_cu_eca79a6d6kernel16gru_cell_forwardIffiLi1EEEvNS_4cuda6detail10TensorInfoIT_T1_EES9_S9_S9_S9_S9_S9_S8_S8_' not found
+cuobjdump warning : Function listed in --function '_ZN2at6native38_GLOBAL__N__58d1cd26_6_RNN_cu_eca79a6d6kernel17gru_cell_backwardIffiLi1EEEvNS_4cuda6detail10TensorInfoIT_T1_EES9_S9_S9_S9_S8_S8_' not found
+cuobjdump warning : Function listed in --function '_ZN2at6native38_GLOBAL__N__58d1cd26_6_RNN_cu_eca79a6d6kernel16gru_cell_forwardIffiLi1EEEvNS_4cuda6detail10TensorInfoIT_T1_EES9_S9_S9_S9_S9_S9_S8_S8_' not found
+cuobjdump warning : Function listed in --function '_ZN2at6native38_GLOBAL__N__58d1cd26_6_RNN_cu_eca79a6d6kernel17gru_cell_backwardIffiLi1EEEvNS_4cuda6detail10TensorInfoIT_T1_EES9_S9_S9_S9_S8_S8_' not found
+cuobjdump warning : Function listed in --function '_ZN2at6native38_GLOBAL__N__58d1cd26_6_RNN_cu_eca79a6d6kernel16gru_cell_forwardIffiLi1EEEvNS_4cuda6detail10TensorInfoIT_T1_EES9_S9_S9_S9_S9_S9_S8_S8_' not found
+cuobjdump warning : Function listed in --function '_ZN2at6native38_GLOBAL__N__58d1cd26_6_RNN_cu_eca79a6d6kernel17gru_cell_backwardIffiLi1EEEvNS_4cuda6detail10TensorInfoIT_T1_EES9_S9_S9_S9_S8_S8_' not found
+cuobjdump warning : Function listed in --function '_ZN2at6native38_GLOBAL__N__58d1cd26_6_RNN_cu_eca79a6d6kernel16gru_cell_forwardIffiLi1EEEvNS_4cuda6detail10TensorInfoIT_T1_EES9_S9_S9_S9_S9_S9_S8_S8_' not found
+cuobjdump warning : Function listed in --function '_ZN2at6native38_GLOBAL__N__58d1cd26_6_RNN_cu_eca79a6d6kernel17gru_cell_backwardIffiLi1EEEvNS_4cuda6detail10TensorInfoIT_T1_EES9_S9_S9_S9_S8_S8_' not found
+cuobjdump warning : Function listed in --function '_ZN2at6native38_GLOBAL__N__58d1cd26_6_RNN_cu_eca79a6d6kernel16gru_cell_forwardIffiLi1EEEvNS_4cuda6detail10TensorInfoIT_T1_EES9_S9_S9_S9_S9_S9_S8_S8_' not found
+cuobjdump warning : Function listed in --function '_ZN2at6native38_GLOBAL__N__58d1cd26_6_RNN_cu_eca79a6d6kernel17gru_cell_backwardIffiLi1EEEvNS_4cuda6detail10TensorInfoIT_T1_EES9_S9_S9_S9_S8_S8_' not found
+cuobjdump warning : Function listed in --function '_ZN2at6native38_GLOBAL__N__58d1cd26_6_RNN_cu_eca79a6d6kernel16gru_cell_forwardIffiLi1EEEvNS_4cuda6detail10TensorInfoIT_T1_EES9_S9_S9_S9_S9_S9_S8_S8_' not found
+cuobjdump warning : Function listed in --function '_ZN2at6native38_GLOBAL__N__58d1cd26_6_RNN_cu_eca79a6d6kernel17gru_cell_backwardIffiLi1EEEvNS_4cuda6detail10TensorInfoIT_T1_EES9_S9_S9_S9_S8_S8_' not found
+cuobjdump warning : Function listed in --function '_ZN2at6native38_GLOBAL__N__58d1cd26_6_RNN_cu_eca79a6d6kernel16gru_cell_forwardIffiLi1EEEvNS_4cuda6detail10TensorInfoIT_T1_EES9_S9_S9_S9_S9_S9_S8_S8_' not found
+cuobjdump warning : Function listed in --function '_ZN2at6native38_GLOBAL__N__58d1cd26_6_RNN_cu_eca79a6d6kernel17gru_cell_backwardIffiLi1EEEvNS_4cuda6detail10TensorInfoIT_T1_EES9_S9_S9_S9_S8_S8_' not found
+cuobjdump warning : Function listed in --function '_ZN2at6native38_GLOBAL__N__58d1cd26_6_RNN_cu_eca79a6d6kernel16gru_cell_forwardIffiLi1EEEvNS_4cuda6detail10TensorInfoIT_T1_EES9_S9_S9_S9_S9_S9_S8_S8_' not found
+cuobjdump warning : Function listed in --function '_ZN2at6native38_GLOBAL__N__58d1cd26_6_RNN_cu_eca79a6d6kernel17gru_cell_backwardIffiLi1EEEvNS_4cuda6detail10TensorInfoIT_T1_EES9_S9_S9_S9_S8_S8_' not found
+cuobjdump warning : Function listed in --function '_ZN2at6native38_GLOBAL__N__58d1cd26_6_RNN_cu_eca79a6d6kernel16gru_cell_forwardIffiLi1EEEvNS_4cuda6detail10TensorInfoIT_T1_EES9_S9_S9_S9_S9_S9_S8_S8_' not found
+cuobjdump warning : Function listed in --function '_ZN2at6native38_GLOBAL__N__58d1cd26_6_RNN_cu_eca79a6d6kernel17gru_cell_backwardIffiLi1EEEvNS_4cuda6detail10TensorInfoIT_T1_EES9_S9_S9_S9_S8_S8_' not found
+cuobjdump warning : Function listed in --function '_ZN2at6native38_GLOBAL__N__58d1cd26_6_RNN_cu_eca79a6d6kernel16gru_cell_forwardIffiLi1EEEvNS_4cuda6detail10TensorInfoIT_T1_EES9_S9_S9_S9_S9_S9_S8_S8_' not found
+cuobjdump warning : Function listed in --function '_ZN2at6native38_GLOBAL__N__58d1cd26_6_RNN_cu_eca79a6d6kernel17gru_cell_backwardIffiLi1EEEvNS_4cuda6detail10TensorInfoIT_T1_EES9_S9_S9_S9_S8_S8_' not found
+cuobjdump warning : Function listed in --function '_ZN2at6native38_GLOBAL__N__58d1cd26_6_RNN_cu_eca79a6d6kernel16gru_cell_forwardIffiLi1EEEvNS_4cuda6detail10TensorInfoIT_T1_EES9_S9_S9_S9_S9_S9_S8_S8_' not found
+cuobjdump warning : Function listed in --function '_ZN2at6native38_GLOBAL__N__58d1cd26_6_RNN_cu_eca79a6d6kernel17gru_cell_backwardIffiLi1EEEvNS_4cuda6detail10TensorInfoIT_T1_EES9_S9_S9_S9_S8_S8_' not found
+cuobjdump warning : Function listed in --function '_ZN2at6native38_GLOBAL__N__58d1cd26_6_RNN_cu_eca79a6d6kernel16gru_cell_forwardIffiLi1EEEvNS_4cuda6detail10TensorInfoIT_T1_EES9_S9_S9_S9_S9_S9_S8_S8_' not found
+cuobjdump warning : Function listed in --function '_ZN2at6native38_GLOBAL__N__58d1cd26_6_RNN_cu_eca79a6d6kernel17gru_cell_backwardIffiLi1EEEvNS_4cuda6detail10TensorInfoIT_T1_EES9_S9_S9_S9_S8_S8_' not found
+cuobjdump warning : Function listed in --function '_ZN2at6native38_GLOBAL__N__58d1cd26_6_RNN_cu_eca79a6d6kernel16gru_cell_forwardIffiLi1EEEvNS_4cuda6detail10TensorInfoIT_T1_EES9_S9_S9_S9_S9_S9_S8_S8_' not found
+cuobjdump warning : Function listed in --function '_ZN2at6native38_GLOBAL__N__58d1cd26_6_RNN_cu_eca79a6d6kernel17gru_cell_backwardIffiLi1EEEvNS_4cuda6detail10TensorInfoIT_T1_EES9_S9_S9_S9_S8_S8_' not found
+cuobjdump warning : Function listed in --function '_ZN2at6native38_GLOBAL__N__58d1cd26_6_RNN_cu_eca79a6d6kernel16gru_cell_forwardIffiLi1EEEvNS_4cuda6detail10TensorInfoIT_T1_EES9_S9_S9_S9_S9_S9_S8_S8_' not found
+cuobjdump warning : Function listed in --function '_ZN2at6native38_GLOBAL__N__58d1cd26_6_RNN_cu_eca79a6d6kernel17gru_cell_backwardIffiLi1EEEvNS_4cuda6detail10TensorInfoIT_T1_EES9_S9_S9_S9_S8_S8_' not found
+cuobjdump warning : Function listed in --function '_ZN2at6native38_GLOBAL__N__58d1cd26_6_RNN_cu_eca79a6d6kernel16gru_cell_forwardIffiLi1EEEvNS_4cuda6detail10TensorInfoIT_T1_EES9_S9_S9_S9_S9_S9_S8_S8_' not found
+SASS 4cd31d154d11ae765815b140bcdf9794bacd517125cc5fb325b624bab2905c40 144678
+OPS _ZN2at6native38_GLOBAL__N__58d1cd26_6_RNN_cu_eca79a6d6kernel17gru_cell_backwardIffiLi1EEEvNS_4cuda6detail10TensorInfoIT_T1_EES9_S9_S9_S9_S8_S8_ {"FADD": 3, "FFMA": 1, "FMUL": 10, "MUFU.RCP": 1}
+OPS _ZN2at6native38_GLOBAL__N__58d1cd26_6_RNN_cu_eca79a6d6kernel16gru_cell_forwardIffiLi1EEEvNS_4cuda6detail10TensorInfoIT_T1_EES9_S9_S9_S9_S9_S9_S8_S8_ {"CALL.REL.NOINC": 2, "FADD": 12, "FADD.FTZ": 4, "FFMA": 23, "FFMA.RM": 3, "FFMA.RP": 1, "FFMA.SAT": 2, "FMUL": 2, "FSETP.GE.AND": 2, "FSETP.NEU.FTZ.AND": 1, "MUFU.EX2": 3, "MUFU.RCP": 8}
+WINDOW 00a0 I2F.RP R0, R9
+WINDOW 00b0 MOV R22, RZ
+WINDOW 00c0 MUFU.RCP R0, R0
+WINDOW 00d0 IADD3 R4, R0, 0xffffffe, RZ
+WINDOW 00e0 F2I.FTZ.U32.TRUNC.NTZ R5, R4
+WINDOW 05a0 FFMA R12, -R9, 1.4426950216293334961, -R12
+WINDOW 05b0 FFMA R12, -R9, 1.925963033500011079e-08, R12
+WINDOW 05c0 MUFU.EX2 R12, R12
+WINDOW 05d0 SHF.L.U32 R5, R5, 0x17, RZ
+WINDOW 05e0 FFMA R18, R5, R12, 1
+WINDOW 0630 MOV R8, R18
+WINDOW 0640 MOV R6, 0x660
+WINDOW 0650 CALL.REL.NOINC 0xb40
+WINDOW 0660 MOV R5, R11
+WINDOW 0670 BRA 0x6c0
+WINDOW 0680 MUFU.RCP R5, R18
+WINDOW 0690 FFMA R6, R18, R5, -1
+WINDOW 06a0 FADD.FTZ R6, -R6, -RZ
+WINDOW 0770 FFMA R9, -R0, 1.4426950216293334961, -R9
+WINDOW 0780 FFMA R9, -R0, 1.925963033500011079e-08, R9
+WINDOW 0790 MUFU.EX2 R9, R9
+WINDOW 07a0 FFMA R8, R4, R9, 1
+WINDOW 07b0 IADD3 R0, R8, 0x1800000, RZ
+WINDOW 07e0 @P0 BRA 0x830
+WINDOW 07f0 MOV R6, 0x810
+WINDOW 0800 CALL.REL.NOINC 0xb40
+WINDOW 0810 MOV R0, R11
+WINDOW 0820 BRA 0x870
+WINDOW 0830 MUFU.RCP R0, R8
+WINDOW 0840 FFMA R4, R8, R0, -1
+WINDOW 0850 FADD.FTZ R9, -R4, -RZ
+WINDOW 0940 FSETP.GE.AND P0, PT, |R2|, 9.010913848876953125, PT
+WINDOW 0950 IMAD.WIDE R6, R7, R18, c[0x0][0x670]
+WINDOW 0960 MUFU.EX2 R4, R4
+WINDOW 0970 FFMA R11, R12.reuse, R11, -0.052303962409496307373
+WINDOW 0980 IMAD R21, R21, c[0x0][0x748], RZ
+WINDOW 09c0 FADD R8, R4, 1
+WINDOW 09d0 FFMA R15, R12, R13, RZ
+WINDOW 09e0 MUFU.RCP R8, R8
+WINDOW 09f0 FFMA R9, R8, -2, R9
+WINDOW 0a00 FSEL R11, R9, 1, !P0
+WINDOW 0ba0 ISETP.NE.AND P0, PT, R9, RZ, PT
+WINDOW 0bb0 @P0 FFMA R11, R8, 1.84467440737095516160e+19, RZ
+WINDOW 0bc0 @!P0 MUFU.RCP R9, R8
+WINDOW 0bd0 @P0 MUFU.RCP R12, R11
+WINDOW 0be0 @P0 FFMA R13, R11, R12, -1
+WINDOW 0bf0 @P0 FADD.FTZ R13, -R13, -RZ
+WINDOW 0c80 IADD3 R9, R9, -0xfc, RZ
+GRU_SM80_STATIC_END status=0
+root@node-14-13:/home#

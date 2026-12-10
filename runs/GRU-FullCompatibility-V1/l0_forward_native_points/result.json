@@ -1,0 +1,355 @@
+{
+  "exit_code": 0,
+  "ticket": 177,
+  "events": [
+    {
+      "event": "enqueued",
+      "utc": "2026-12-02T09:29:50.411509+00:00",
+      "ticket": 177,
+      "root": "/workspace/.model_device_queue/v1/npu-0000_91_00.0",
+      "pid": 252602,
+      "started_proc": "512267186",
+      "model": "GRU",
+      "task": "gru-l0-b-native-forward-points"
+    },
+    {
+      "event": "queue_check",
+      "utc": "2026-12-02T09:29:51.118399+00:00",
+      "head": {
+        "ticket": 176,
+        "pid": 251571,
+        "started_proc": "512260400",
+        "model": "LightGBM",
+        "task": "hist-r1p0-official-evaluate-anchor"
+      },
+      "active": {
+        "ticket": 175,
+        "pid": 251129,
+        "started_proc": "512257559",
+        "model": "LightGBM",
+        "task": "histogram-r1p1-64-quick"
+      },
+      "inventory": {
+        "physical": "0000:91:00.0",
+        "health": "OK",
+        "util_percent": 0,
+        "used_mib": 5242,
+        "total_mib": 131072,
+        "pids": []
+      }
+    },
+    {
+      "event": "queue_check",
+      "utc": "2026-12-02T09:30:21.724311+00:00",
+      "head": {
+        "ticket": 176,
+        "pid": 251571,
+        "started_proc": "512260400",
+        "model": "LightGBM",
+        "task": "hist-r1p0-official-evaluate-anchor"
+      },
+      "active": {
+        "ticket": 175,
+        "pid": 251129,
+        "started_proc": "512257559",
+        "model": "LightGBM",
+        "task": "histogram-r1p1-64-quick"
+      },
+      "inventory": {
+        "physical": "0000:91:00.0",
+        "health": "OK",
+        "util_percent": 0,
+        "used_mib": 5818,
+        "total_mib": 131072,
+        "pids": [
+          253138
+        ]
+      }
+    },
+    {
+      "event": "queue_check",
+      "utc": "2026-12-02T09:30:52.365771+00:00",
+      "head": {
+        "ticket": 176,
+        "pid": 251571,
+        "started_proc": "512260400",
+        "model": "LightGBM",
+        "task": "hist-r1p0-official-evaluate-anchor"
+      },
+      "active": {
+        "ticket": 175,
+        "pid": 251129,
+        "started_proc": "512257559",
+        "model": "LightGBM",
+        "task": "histogram-r1p1-64-quick"
+      },
+      "inventory": {
+        "physical": "0000:91:00.0",
+        "health": "OK",
+        "util_percent": 0,
+        "used_mib": 5493,
+        "total_mib": 131072,
+        "pids": [
+          253995
+        ]
+      }
+    },
+    {
+      "event": "queue_check",
+      "utc": "2026-12-02T09:31:23.066654+00:00",
+      "head": {
+        "ticket": 176,
+        "pid": 251571,
+        "started_proc": "512260400",
+        "model": "LightGBM",
+        "task": "hist-r1p0-official-evaluate-anchor"
+      },
+      "active": null,
+      "inventory": {
+        "physical": "0000:91:00.0",
+        "health": "OK",
+        "util_percent": 0,
+        "used_mib": 5243,
+        "total_mib": 131072,
+        "pids": []
+      }
+    },
+    {
+      "event": "queue_check",
+      "utc": "2026-12-02T09:31:53.791922+00:00",
+      "head": {
+        "ticket": 177,
+        "pid": 252602,
+        "started_proc": "512267186",
+        "model": "GRU",
+        "task": "gru-l0-b-native-forward-points"
+      },
+      "active": {
+        "ticket": 176,
+        "pid": 251571,
+        "started_proc": "512260400",
+        "model": "LightGBM",
+        "task": "hist-r1p0-official-evaluate-anchor"
+      },
+      "inventory": {
+        "physical": "0000:91:00.0",
+        "health": "OK",
+        "util_percent": 0,
+        "used_mib": 5242,
+        "total_mib": 131072,
+        "pids": []
+      }
+    },
+    {
+      "event": "queue_check",
+      "utc": "2026-12-02T09:32:24.489540+00:00",
+      "head": {
+        "ticket": 177,
+        "pid": 252602,
+        "started_proc": "512267186",
+        "model": "GRU",
+        "task": "gru-l0-b-native-forward-points"
+      },
+      "active": null,
+      "inventory": {
+        "physical": "0000:91:00.0",
+        "health": "OK",
+        "util_percent": 0,
+        "used_mib": 5242,
+        "total_mib": 131072,
+        "pids": []
+      }
+    },
+    {
+      "event": "lease_acquired",
+      "utc": "2026-12-02T09:32:25.176996+00:00",
+      "ticket": 177,
+      "queue_wait_seconds": 154.76623157504946,
+      "pid": 252602,
+      "started_proc": "512267186",
+      "model": "GRU",
+      "task": "gru-l0-b-native-forward-points"
+    },
+    {
+      "event": "device_start",
+      "utc": "2026-12-02T09:32:25.864955+00:00",
+      "inventory": {
+        "physical": "0000:91:00.0",
+        "health": "OK",
+        "util_percent": 0,
+        "used_mib": 5242,
+        "total_mib": 131072,
+        "pids": []
+      },
+      "command_name": "python3.12"
+    },
+    {
+      "event": "task_exit",
+      "utc": "2026-12-02T09:32:50.353271+00:00",
+      "code": 0,
+      "task_seconds": 24.488262622617185,
+      "tainted": false,
+      "timed_out": false
+    },
+    {
+      "event": "release_check",
+      "utc": "2026-12-02T09:32:51.030757+00:00",
+      "inventory": {
+        "physical": "0000:91:00.0",
+        "health": "OK",
+        "util_percent": 0,
+        "used_mib": 5277,
+        "total_mib": 131072,
+        "pids": []
+      }
+    },
+    {
+      "event": "lease_released",
+      "utc": "2026-12-02T09:32:51.030911+00:00",
+      "ticket": 177
+    }
+  ],
+  "records": [
+    {
+      "tag": "forward_identity",
+      "actual_B_sha": {
+        "L0": "2b664ba454959f41beb8e73fa7c5d1fd7da6105bc6d357f48db3edc4818d10d2",
+        "L1": "80740e0f0d9bf3064a4bdb44e76c8b9aec2e484affe11dc649e2826447b13702"
+      },
+      "both_layer_match": true,
+      "expected_FIFO163_B_sha": {
+        "L0": "2b664ba454959f41beb8e73fa7c5d1fd7da6105bc6d357f48db3edc4818d10d2",
+        "L1": "80740e0f0d9bf3064a4bdb44e76c8b9aec2e484affe11dc649e2826447b13702"
+      },
+      "first_batch": "598add0a9585efc275e1d91849d03e230901233908277e61c0550b09897809a5",
+      "initial_state": "b8f18913bffb07db3c11c5ec6d68f5b9ba1b731d05e96fe93cd70d1133777b8a",
+      "input_layout": {
+        "device": "npu:0",
+        "dtype": "torch.float32",
+        "shape": [
+          800,
+          20,
+          20
+        ],
+        "stride": [
+          400,
+          20,
+          1
+        ],
+        "training": true
+      }
+    },
+    {
+      "tag": "forward_sample",
+      "A_bridge": "FIFO163 A whole top-layerSHA equals FIFO143 native_sample sequenceSHA81a46184337795ff517ddb610c51c8419d1bf363f9a6db15cdce244384fa493d; no currentA rerun",
+      "FIFO163_B_fullSHA_matches": true,
+      "a100": [
+        0.04257328435778618,
+        0.10502011328935623,
+        -0.11330891400575638,
+        -0.20141206681728363
+      ],
+      "bridge_limit": "If false, do not attach current point error to old FIFO163 B; keep observation/context difference explicit",
+      "full_sha": "80740e0f0d9bf3064a4bdb44e76c8b9aec2e484affe11dc649e2826447b13702",
+      "historical_A_sample_rms": 1.260004054319717e-05,
+      "indices": [
+        0,
+        341333,
+        682666,
+        1023999
+      ],
+      "name": "sequence",
+      "native_whole_tensor_error": "UNKNOWN; only native selected points available",
+      "npu": [
+        0.042572446167469025,
+        0.10500150918960571,
+        -0.11331991106271744,
+        -0.2014250010251999
+      ],
+      "sample_max": 1.86040997505188e-05,
+      "sample_rms": 1.260004054319717e-05,
+      "shape": [
+        800,
+        20,
+        64
+      ]
+    },
+    {
+      "tag": "forward_sample",
+      "a100": [
+        -0.09362909197807312,
+        0.04342601075768471,
+        0.031829651445150375,
+        -0.20141206681728363
+      ],
+      "full_sha": "8842582ffb4e6afb5a6f000958a61f792ae20ceaf01a10b8121a9f7750808ccb",
+      "indices": [
+        0,
+        34133,
+        68266,
+        102399
+      ],
+      "name": "final",
+      "native_whole_tensor_error": "UNKNOWN; only native selected points available",
+      "npu": [
+        -0.09364406764507294,
+        0.04341469705104828,
+        0.031830236315727234,
+        -0.2014250010251999
+      ],
+      "sample_max": 1.4975666999816895e-05,
+      "sample_rms": 1.1400727695604459e-05,
+      "shape": [
+        2,
+        800,
+        64
+      ]
+    },
+    {
+      "tag": "training_forward",
+      "RNA_dw_calls": 0,
+      "first_batch": "598add0a9585efc275e1d91849d03e230901233908277e61c0550b09897809a5",
+      "initial_state": "b8f18913bffb07db3c11c5ec6d68f5b9ba1b731d05e96fe93cd70d1133777b8a",
+      "input_layout": {
+        "device": "npu:0",
+        "dtype": "torch.float32",
+        "shape": [
+          800,
+          20,
+          20
+        ],
+        "stride": [
+          400,
+          20,
+          1
+        ],
+        "training": true
+      },
+      "loss": 1.0422556781932644,
+      "loss_a100": "UNKNOWN",
+      "observation": "normal train_epoch forward and realLoss; retained complete sequence snapshots and CPU readback; no backward",
+      "pred_summary": {
+        "max": 0.39793145656585693,
+        "mean": 0.17542212034350085,
+        "min": -0.1384384036064148,
+        "rms": 0.19508424794679866,
+        "sha": "e31670a3cea5a4745b492273716dd2a4da6b3e19035b2339d09d56f7c58f33a1",
+        "shape": [
+          800
+        ]
+      }
+    },
+    {
+      "tag": "complete",
+      "arms": 1,
+      "backward_calls": 0,
+      "initial_unchanged": true,
+      "optimizer_empty": true,
+      "rng_unchanged": true,
+      "scoring": "forward selected-point native error only; not trueLoss/gradient/business accuracy",
+      "updates": 0
+    }
+  ],
+  "receipt_sha256": "bed8f7824b6a26bb18b31719659233aaa753892489c49e6a419fbaf323d86227",
+  "limits": "Selected native points only; whole hidden/Loss/gradient/business native accuracy unknown; historical A bridge not rerun; R0 FIFO144 OPEN"
+}

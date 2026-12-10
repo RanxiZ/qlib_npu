@@ -1,0 +1,26 @@
+{
+  "task": "/root/p02_official_diagnosis/approved_secondbatch_symptom",
+  "professional_role": "actual installed official Numerical Mismatch + actual Skill via verifiedCodexgenericbridge",
+  "mainR0": "FIFO144all14regression,not locallypromoted",
+  "actual_device_task": 163,
+  "postdeviceScope_consumed": true,
+  "actual_work": [
+    "directlysubmittedapprovedsingleFIFO",
+    "parsedtwoarms/28tensorcompletecomparisons/zeroupdate/guard",
+    "verifiedA23/23priorfirstbatchSHAbridge",
+    "readP2-06actualtrueLosshistorysummary",
+    "parsedA100actualfixedUforward/backwardGoldenkeys/indices/timecoordinates",
+    "verifiedobjective-independentAforwardfullSHAbridge",
+    "preparedminimalBtrainingforwardpointscript/guard/request/SHA/AST"
+  ],
+  "kernel_changes": false,
+  "new_numeric_cpu_experiment": false,
+  "new_A100": 0,
+  "new_compile": 0,
+  "new_fullqrun": 0,
+  "next_source_sha256": "43d7f65ff7a124adf742659121af9a7e62a105a28e64158d8363063a41af8618",
+  "next_source_target_import": "NOT_RUN",
+  "next_source_upload": "NOT_RUN",
+  "next_resource_authorization": "PENDING; no automaticretry/additionalrun",
+  "handoff": "officialReviewer"
+}

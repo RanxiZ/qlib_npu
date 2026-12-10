@@ -1,0 +1,195 @@
+{
+  "collections": {
+    "functional_acceptance": {
+      "count": 3,
+      "path": "/workspace/gru_alignment/aligned_gru_cannbot_rxDT4c/baseline/functional-acceptance-cases.csv",
+      "selection": {
+        "algorithm": "coverage-v1",
+        "l0_count": 3,
+        "limit": 40,
+        "selected": [
+          {
+            "case_id": "aligned_h64_train800",
+            "coverage_tags": [
+              "dtype=float32",
+              "level=L0",
+              "mode=forward_backward",
+              "shape=unspecified"
+            ],
+            "source_row": 2
+          },
+          {
+            "case_id": "aligned_h64_infer16000",
+            "coverage_tags": [
+              "dtype=float32",
+              "level=L0",
+              "mode=forward",
+              "shape=unspecified"
+            ],
+            "source_row": 3
+          },
+          {
+            "case_id": "aligned_h64_tail5207",
+            "coverage_tags": [
+              "dtype=float32",
+              "level=L0",
+              "mode=forward",
+              "shape=unspecified"
+            ],
+            "source_row": 4
+          }
+        ],
+        "source_count": 3
+      },
+      "sha256": "86938791e244d5b512f869e295ca2d0e0f775a60e80a7ed8f74a238c351328c6"
+    },
+    "functional_full": {
+      "count": 3,
+      "path": "/workspace/gru_alignment/aligned_gru_cannbot_rxDT4c/baseline/functional-full-cases.csv",
+      "sha256": "86938791e244d5b512f869e295ca2d0e0f775a60e80a7ed8f74a238c351328c6",
+      "validation": {
+        "duplicate_case_ids": [],
+        "golden_fields": [],
+        "interface_fields": [
+          "dtype"
+        ],
+        "issues": [
+          "missing_golden_fields",
+          "missing_threshold_fields"
+        ],
+        "level_fields": [],
+        "status": "needs_review",
+        "threshold_fields": []
+      }
+    },
+    "performance_full": {
+      "count": 3,
+      "path": "/workspace/gru_alignment/aligned_gru_cannbot_rxDT4c/baseline/performance-full-cases.csv",
+      "sha256": "86938791e244d5b512f869e295ca2d0e0f775a60e80a7ed8f74a238c351328c6"
+    },
+    "performance_tuning": {
+      "count": 3,
+      "path": "/workspace/gru_alignment/aligned_gru_cannbot_rxDT4c/baseline/performance-tuning-cases.csv",
+      "selection": {
+        "algorithm": "coverage-v1",
+        "confirmation": "confirmed",
+        "limit": 50,
+        "selected": [
+          {
+            "case_id": "aligned_h64_train800",
+            "coverage_tags": [
+              "dtype=float32",
+              "level=L0",
+              "mode=forward_backward",
+              "shape=unspecified"
+            ],
+            "source_row": 2
+          },
+          {
+            "case_id": "aligned_h64_infer16000",
+            "coverage_tags": [
+              "dtype=float32",
+              "level=L0",
+              "mode=forward",
+              "shape=unspecified"
+            ],
+            "source_row": 3
+          },
+          {
+            "case_id": "aligned_h64_tail5207",
+            "coverage_tags": [
+              "dtype=float32",
+              "level=L0",
+              "mode=forward",
+              "shape=unspecified"
+            ],
+            "source_row": 4
+          }
+        ],
+        "source_count": 3
+      },
+      "sha256": "86938791e244d5b512f869e295ca2d0e0f775a60e80a7ed8f74a238c351328c6"
+    }
+  },
+  "configuration": {
+    "backend": "ascendc",
+    "dsl": null,
+    "environments": {
+      "cann": {
+        "setup_command": "source /usr/local/Ascend/cann-9.1.0/set_env.sh",
+        "snapshot_at_confirmation": {
+          "ASCEND_AICPU_PATH": "/usr/local/Ascend/cann-9.1.0",
+          "ASCEND_HOME_PATH": "/usr/local/Ascend/cann-9.1.0",
+          "ASCEND_OPP_PATH": "/usr/local/Ascend/cann-9.1.0/opp"
+        }
+      },
+      "python": {
+        "activation_command": null,
+        "executable": "/usr/local/python3.12.13/bin/python3.12",
+        "version": "Python 3.12.13"
+      }
+    },
+    "functional_mode": "reuse_performance",
+    "generalization": null,
+    "operator": "AlignedGRUCell",
+    "optimization_intent": "safe_incremental",
+    "optimization_objective": {
+      "comparison": "le",
+      "max_rounds": 1,
+      "metric": "train800_forward_backward",
+      "mode": "target",
+      "unit": "us",
+      "value": 191.1938
+    },
+    "performance_effect_policy": {
+      "id": "confidence_effect_v1",
+      "version": 1
+    },
+    "performance_reference": {
+      "kind": "baseline",
+      "target_ratio": 1.0
+    },
+    "precision_diagnosis_policy": "persistent",
+    "reference_perf": null,
+    "schedule_policy": {
+      "id": "schedule_contract_v1",
+      "version": 1
+    },
+    "search_policy": {
+      "id": "architecture_search_v1",
+      "version": 1
+    },
+    "target_socs": [
+      "Ascend950"
+    ],
+    "tuning_mode": "standard",
+    "workflow_layout": "five-stage-v1"
+  },
+  "created_at": "2026-11-30T11:52:37.410017Z",
+  "functional_preparation": {
+    "status": "complete"
+  },
+  "inputs": {
+    "code": {
+      "file_count": 8,
+      "identity_method": "source-tree-v1",
+      "kind": "directory",
+      "path": "/workspace/gru_alignment/aligned_gru_cannbot_rxDT4c/inputs/source",
+      "sha256": "f02368e3744231fb85bec98b83f866963addb5e8b47f8763d439d5b79b29b2c0"
+    },
+    "competitor_performance": null,
+    "functional_cases": null,
+    "performance_cases": {
+      "kind": "file",
+      "path": "/workspace/gru_alignment/aligned_gru_cannbot_rxDT4c/inputs/cases.csv",
+      "sha256": "9c620419a38efb08bd127e9de44c6a1e47085e51f02e29d1d7f3002104320c0a"
+    }
+  },
+  "request": {
+    "kind": "file",
+    "path": "/workspace/gru_alignment/aligned_gru_cannbot_rxDT4c/optimization-request.json",
+    "sha256": "c1836e0c550eccfc69f39773560d62dded41a8b74a9636aa90434685db99b9ee"
+  },
+  "schema_version": 2,
+  "updated_at": "2026-11-30T11:52:37.410040Z"
+}

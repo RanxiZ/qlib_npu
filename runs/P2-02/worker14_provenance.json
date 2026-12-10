@@ -1,0 +1,39 @@
+{
+  "recorder": "0af455d280c64f8e8207600a15f6056e",
+  "mtime_ns": 1795575180776943971,
+  "rows": [
+    [
+      "update",
+      2208712487530483615,
+      "0b0ee9a44423260113bf5b7f4f2a0640168f74aa2c14cf52b9bc8b1af0239881",
+      0,
+      [
+        -47.184000997,
+        -46.232000977
+      ]
+    ],
+    [
+      "train_eval",
+      313138467947940997,
+      "a3ffd3817005ceed868e85cdc05c12a931d8e17cc85bbf012729532f9a367d14",
+      0,
+      [
+        -27.46000058,
+        -26.49600056
+      ]
+    ],
+    [
+      "valid",
+      4688800667843063347,
+      "57b58839d8dd5dd7bc80647556f4e1a426a4251d9ae00bb8bda451dc950b1fc6",
+      20,
+      [
+        1.220000025,
+        3.276000069
+      ]
+    ]
+  ],
+  "worker_phases_matching": 44,
+  "total_phases": 45,
+  "valid_epoch14": "original states overwritten by prediction worker files; consumed evidence retained"
+}

@@ -1,0 +1,77 @@
+GRU_LAYERED_VJP_BEGIN
+local=/tmp/gru_layered_vjp.Vp8Ap4
+RESULT precheck {"uuid": "GPU-ae9c7ba9-1d46-547f-775d-7b602db4391c", "pids": [], "util": 0}
+[649284:MainThread](2026-12-01 06:21:02,588) INFO - qlib.Initialization - [config.py:473] - default_conf: client.
+[649284:MainThread](2026-12-01 06:21:03,793) INFO - qlib.Initialization - [__init__.py:82] - qlib successfully initialized based on client settings.
+[649284:MainThread](2026-12-01 06:21:03,794) INFO - qlib.Initialization - [__init__.py:84] - data_path={'__DEFAULT_FREQ': PosixPath('/root/.qlib/qlib_data/cn_data')}
+ModuleNotFoundError. CatBoostModel are skipped. (optional: maybe installing CatBoostModel can fix it.)
+ModuleNotFoundError. XGBModel is skipped(optional: maybe installing xgboost can fix it).
+[649284:MainThread](2026-12-01 06:21:04,175) INFO - qlib.GRU - [pytorch_gru_ts.py:61] - GRU pytorch version...
+[649284:MainThread](2026-12-01 06:21:04,176) INFO - qlib.GRU - [pytorch_gru_ts.py:79] - GRU parameters setting:
+d_feat : 20
+hidden_size : 64
+num_layers : 2
+dropout : 0.0
+n_epochs : 200
+lr : 0.0002
+metric : loss
+batch_size : 800
+early_stop : 10
+optimizer : adam
+loss_type : mse
+device : cuda:0
+n_jobs : 20
+use_GPU : True
+seed : 20261123
+[649284:MainThread](2026-12-01 06:21:04,181) INFO - qlib.GRU - [pytorch_gru_ts.py:124] - model:
+GRUModel(
+  (rnn): GRU(20, 64, num_layers=2, batch_first=True)
+  (fc_out): Linear(in_features=64, out_features=1, bias=True)
+)
+[649284:MainThread](2026-12-01 06:21:04,182) INFO - qlib.GRU - [pytorch_gru_ts.py:125] - model size: 0.0396 MB
+[649284:MainThread](2026-12-01 06:21:20,859) INFO - qlib.timer - [log.py:127] - Time cost: 13.918s | Loading data Done
+[649284:MainThread](2026-12-01 06:21:21,082) INFO - qlib.timer - [log.py:127] - Time cost: 0.015s | FilterCol Done
+/usr/local/lib/python3.12/dist-packages/qlib/data/dataset/processor.py:296: SettingWithCopyWarning: 
+A value is trying to be set on a copy of a slice from a DataFrame.
+Try using .loc[row_indexer,col_indexer] = value instead
+
+See the caveats in the documentation: https://pandas.pydata.org/pandas-docs/stable/user_guide/indexing.html#returning-a-view-versus-a-copy
+  df[self.cols] = X
+[649284:MainThread](2026-12-01 06:21:21,517) INFO - qlib.timer - [log.py:127] - Time cost: 0.435s | RobustZScoreNorm Done
+/usr/local/lib/python3.12/dist-packages/qlib/data/dataset/processor.py:192: SettingWithCopyWarning: 
+A value is trying to be set on a copy of a slice from a DataFrame.
+Try using .loc[row_indexer,col_indexer] = value instead
+
+See the caveats in the documentation: https://pandas.pydata.org/pandas-docs/stable/user_guide/indexing.html#returning-a-view-versus-a-copy
+  df[self.fields_group] = df[self.fields_group].fillna(self.fill_value)
+[649284:MainThread](2026-12-01 06:21:21,691) INFO - qlib.timer - [log.py:127] - Time cost: 0.173s | Fillna Done
+[649284:MainThread](2026-12-01 06:21:21,779) INFO - qlib.timer - [log.py:127] - Time cost: 0.030s | DropnaLabel Done
+/usr/local/lib/python3.12/dist-packages/qlib/data/dataset/processor.py:358: SettingWithCopyWarning: 
+A value is trying to be set on a copy of a slice from a DataFrame.
+Try using .loc[row_indexer,col_indexer] = value instead
+
+See the caveats in the documentation: https://pandas.pydata.org/pandas-docs/stable/user_guide/indexing.html#returning-a-view-versus-a-copy
+  df[cols] = t
+[649284:MainThread](2026-12-01 06:21:22,018) INFO - qlib.timer - [log.py:127] - Time cost: 0.238s | CSRankNorm Done
+[649284:MainThread](2026-12-01 06:21:22,020) INFO - qlib.timer - [log.py:127] - Time cost: 1.160s | fit & process data Done
+[649284:MainThread](2026-12-01 06:21:22,021) INFO - qlib.timer - [log.py:127] - Time cost: 15.081s | Init data Done
+[649284:MainThread](2026-12-01 06:21:23,737) INFO - qlib.GRU - [pytorch_gru_ts.py:249] - training...
+[649284:MainThread](2026-12-01 06:21:23,738) INFO - qlib.GRU - [pytorch_gru_ts.py:253] - Epoch0:
+[649284:MainThread](2026-12-01 06:21:23,738) INFO - qlib.GRU - [pytorch_gru_ts.py:254] - training...
+RESULT identity {"reference":"b4d9ae54eb4143b99a5f6449f3f05260","seed":20261123,"batch":"598add0a9585efc275e1d91849d03e230901233908277e61c0550b09897809a5","state":"b8f18913bffb07db3c11c5ec6d68f5b9ba1b731d05e96fe93cd70d1133777b8a","h0":"d58201a30b35a60612306667b083ca4dfaf9efa107386fff36188e42c34c3c19","dY":"6d578f2f715e2093350f0813132b6b433ce44b186dcaadd72056b26675b7dcb6"}
+RESULT dispatch {"arm":"native","ops":["aten::_cudnn_rnn","aten::_cudnn_rnn_backward"],"kernels":["ampere_sgemm_32x128_tn","void GRU_elementWise_bp1<float, float, float>(int, int, float*, float*, float*, float*, float*, float*, float*, int, int)","void GRU_elementWise_bp2<float, float, float, 3, (cudnnRNNBiasMode_t)2>(int, int, float*, float*, cudnn::reduced_divisor, float*)","void RNN_blockPersist_bp_GRU_FMA<float, float, float, 64>(block_bp_args_gru<float, float>)","void RNN_blockPersist_fp_GRU<float, float, float, 64>(float const*, float*, float const*, float*, float const*, float const*, float*, int, int, int, int, int, int)","void cutlass::Kernel2<cutlass_80_tensorop_s1688gemm_64x256_16x4_tn_align4>(cutlass_80_tensorop_s1688gemm_64x256_16x4_tn_align4::Params)","void cutlass::Kernel2<cutlass_80_tensorop_s1688gemm_64x64_16x6_nn_align4>(cutlass_80_tensorop_s1688gemm_64x64_16x6_nn_align4::Params)","void cutlass::Kernel2<cutlass_80_tensorop_s1688gemm_64x64_32x6_nt_align4>(cutlass_80_tensorop_s1688gemm_64x64_32x6_nt_align4::Params)","void persistRNN_addBias<float, float>(cudnnRNNMode_t, int, int, float*, float*)"],"persistent_anchors":true,"profiled_seconds":0.1133564948104322,"y_stride":[64,51200,1],"x_stride":[400,20,1]}
+RESULT archive_anchor {"matches":{"sequence":true,"final":true,"dX":true,"dH0":true,"d.weight_ih_l0":true,"d.weight_hh_l0":true,"d.bias_ih_l0":true,"d.bias_hh_l0":true,"d.weight_ih_l1":true,"d.weight_hh_l1":true,"d.bias_ih_l1":true,"d.bias_hh_l1":true}}
+[649284:MainThread](2026-12-01 06:21:27,046) ERROR - qlib.workflow - [utils.py:41] - An exception has been raised[NameError: name 'I' is not defined].
+  File "/tmp/gru_layered_vjp.Vp8Ap4/probe.py", line 228, in <module>
+    main()
+  File "/tmp/gru_layered_vjp.Vp8Ap4/probe.py", line 222, in main
+    m.fit(ds,save_path=str(work/"unused.pt"))
+  File "/usr/local/lib/python3.12/dist-packages/qlib/contrib/model/pytorch_gru_ts.py", line 255, in fit
+    self.train_epoch(train_loader)
+  File "/tmp/gru_layered_vjp.Vp8Ap4/probe.py", line 215, in first
+    real_case(net,x,h,u,work,expected["tensors"])
+  File "/tmp/gru_layered_vjp.Vp8Ap4/probe.py", line 118, in real_case
+    src=params[f"{key}_l{I}"]
+                         ^
+NameError: name 'I' is not defined
+GRU_LAYERED_VJP_END status=1

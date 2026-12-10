@@ -1,0 +1,86 @@
+Warning: Permanently added '[113.47.8.48]:2222' (ED25519) to the list of known hosts.
+Warning: Permanently added '179.67.57.132' (ED25519) to the list of known hosts.
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+{"event": "enqueued", "utc": "2026-11-30T13:25:09.409298+00:00", "ticket": 39, "root": "/workspace/.model_device_queue/v1/npu-0000_91_00.0", "pid": 415831, "started_proc": "496399077", "model": "GRU", "task": "aligned-gru-native-two-steps"}
+{"event": "queue_check", "utc": "2026-11-30T13:25:10.140762+00:00", "head": {"ticket": 39, "pid": 415831, "started_proc": "496399077", "model": "GRU", "task": "aligned-gru-native-two-steps"}, "active": null, "inventory": {"physical": "0000:91:00.0", "health": "OK", "util_percent": 0, "used_mib": 5242, "total_mib": 131072, "pids": []}}
+{"event": "lease_acquired", "utc": "2026-11-30T13:25:10.834828+00:00", "ticket": 39, "queue_wait_seconds": 1.4261197075247765, "pid": 415831, "started_proc": "496399077", "model": "GRU", "task": "aligned-gru-native-two-steps"}
+{"event": "device_start", "utc": "2026-11-30T13:25:11.510985+00:00", "inventory": {"physical": "0000:91:00.0", "health": "OK", "util_percent": 0, "used_mib": 5242, "total_mib": 131072, "pids": []}, "command_name": "bash"}
+[416040:MainThread](2026-11-30 13:25:16,128) INFO - qlib.Initialization - [config.py:478] - default_conf: client.
+[416040:MainThread](2026-11-30 13:25:16,130) INFO - qlib.Initialization - [__init__.py:82] - qlib successfully initialized based on client settings.
+[416040:MainThread](2026-11-30 13:25:16,131) INFO - qlib.Initialization - [__init__.py:84] - data_path={'__DEFAULT_FREQ': PosixPath('/root/.qlib/qlib_data/cn_data')}
+[416040:MainThread](2026-11-30 13:25:16,131) INFO - qlib.GRU_NPU - [GRU_NPU.py:75] - GRU_NPU pytorch version...
+[416040:MainThread](2026-11-30 13:25:16,131) INFO - qlib.GRU_NPU - [GRU_NPU.py:103] - GRU_NPU parameters setting:
+d_feat : 20
+hidden_size : 64
+num_layers : 2
+dropout : 0.0
+n_epochs : 200
+lr : 0.0002
+metric : loss
+batch_size : 800
+early_stop : 10
+optimizer : adam
+loss_type : mse
+device : npu:0
+n_jobs : 20
+use_GPU : True
+seed : 20261123
+[416040:MainThread](2026-11-30 13:25:16,134) INFO - qlib.GRU_NPU - [GRU_NPU.py:148] - model:
+GRUNPUModel(
+  (rnn): GRU(20, 64, num_layers=2, batch_first=True)
+  (fc_out): Linear(in_features=64, out_features=1, bias=True)
+)
+[416040:MainThread](2026-11-30 13:25:16,134) INFO - qlib.GRU_NPU - [GRU_NPU.py:149] - model size: 0.0396 MB
+ModuleNotFoundError. CatBoostModel are skipped. (optional: maybe installing CatBoostModel can fix it.)
+[416040:MainThread](2026-11-30 13:25:29,748) INFO - qlib.timer - [log.py:127] - Time cost: 11.415s | Loading data Done
+[416040:MainThread](2026-11-30 13:25:29,893) INFO - qlib.timer - [log.py:127] - Time cost: 0.009s | FilterCol Done
+/usr/local/python3.12.13/lib/python3.12/site-packages/qlib/data/dataset/processor.py:296: SettingWithCopyWarning: 
+A value is trying to be set on a copy of a slice from a DataFrame.
+Try using .loc[row_indexer,col_indexer] = value instead
+
+See the caveats in the documentation: https://pandas.pydata.org/pandas-docs/stable/user_guide/indexing.html#returning-a-view-versus-a-copy
+  df[self.cols] = X
+[416040:MainThread](2026-11-30 13:25:30,164) INFO - qlib.timer - [log.py:127] - Time cost: 0.270s | RobustZScoreNorm Done
+/usr/local/python3.12.13/lib/python3.12/site-packages/qlib/data/dataset/processor.py:192: SettingWithCopyWarning: 
+A value is trying to be set on a copy of a slice from a DataFrame.
+Try using .loc[row_indexer,col_indexer] = value instead
+
+See the caveats in the documentation: https://pandas.pydata.org/pandas-docs/stable/user_guide/indexing.html#returning-a-view-versus-a-copy
+  df[self.fields_group] = df[self.fields_group].fillna(self.fill_value)
+[416040:MainThread](2026-11-30 13:25:30,232) INFO - qlib.timer - [log.py:127] - Time cost: 0.068s | Fillna Done
+[416040:MainThread](2026-11-30 13:25:30,280) INFO - qlib.timer - [log.py:127] - Time cost: 0.015s | DropnaLabel Done
+/usr/local/python3.12.13/lib/python3.12/site-packages/qlib/data/dataset/processor.py:358: SettingWithCopyWarning: 
+A value is trying to be set on a copy of a slice from a DataFrame.
+Try using .loc[row_indexer,col_indexer] = value instead
+
+See the caveats in the documentation: https://pandas.pydata.org/pandas-docs/stable/user_guide/indexing.html#returning-a-view-versus-a-copy
+  df[cols] = t
+[416040:MainThread](2026-11-30 13:25:30,417) INFO - qlib.timer - [log.py:127] - Time cost: 0.137s | CSRankNorm Done
+[416040:MainThread](2026-11-30 13:25:30,418) INFO - qlib.timer - [log.py:127] - Time cost: 0.669s | fit & process data Done
+[416040:MainThread](2026-11-30 13:25:30,418) INFO - qlib.timer - [log.py:127] - Time cost: 12.086s | Init data Done
+[416040:MainThread](2026-11-30 13:25:31,722) INFO - qlib.GRU_NPU - [GRU_NPU.py:282] - training...
+GRU_NATIVE_ACT_REAL_STEPS_BEGIN
+[416040:MainThread](2026-11-30 13:25:31,722) INFO - qlib.GRU_NPU - [GRU_NPU.py:286] - Epoch0:
+[416040:MainThread](2026-11-30 13:25:31,723) INFO - qlib.GRU_NPU - [GRU_NPU.py:287] - training...
+[416040:MainThread](2026-11-30 13:25:32,731) ERROR - qlib.workflow - [utils.py:41] - An exception has been raised[AttributeError: 'GRU_NPU' object has no attribute '_backend_confirmed'].
+  File "/workspace/gru_alignment/native_bias.cILeeL/real_steps_retry.py", line 186, in <module>
+    main()
+  File "/workspace/gru_alignment/native_bias.cILeeL/real_steps_retry.py", line 179, in main
+    model.fit(dataset)
+  File "/workspace/gru_alignment/native_bias.cILeeL/frozen_qlib/GRU_NPU.py", line 288, in fit
+    self.train_epoch(train_loader)
+  File "/workspace/gru_alignment/native_bias.cILeeL/real_steps_retry.py", line 156, in audit
+    states.append(step(arm, batch, arm_id, train_epoch))
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/gru_alignment/native_bias.cILeeL/real_steps_retry.py", line 105, in step
+    train_epoch(model, [batch])
+  File "/workspace/gru_alignment/native_bias.cILeeL/frozen_qlib/GRU_NPU.py", line 202, in train_epoch
+    if not self._backend_confirmed:
+           ^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'GRU_NPU' object has no attribute '_backend_confirmed'
+{"event": "task_exit", "utc": "2026-11-30T13:25:36.350894+00:00", "code": 1, "task_seconds": 24.839841454289854, "tainted": false, "timed_out": false}
+{"event": "release_check", "utc": "2026-11-30T13:25:36.962553+00:00", "inventory": {"physical": "0000:91:00.0", "health": "OK", "util_percent": 0, "used_mib": 5277, "total_mib": 131072, "pids": []}}
+{"event": "lease_released", "utc": "2026-11-30T13:25:36.962868+00:00", "ticket": 39}

@@ -1,0 +1,11 @@
+E resume status=0; GPU A100-SXM4-80GB, torch 2.10.0a0+b4e4ee81d3.nv25.12, CUDA 13.1, cuDNN 91700, TF32 flags True/True.
+Batch X/Y/weight hashes match the recovery script. CPU scope count=1; loss=1.0422572418957343.
+X 800x20x20, W 192x20, bias 192, Y/G 800x20x192. All public tensor dtypes float32.
+G SHA256 9657aae1ad78f3799afebb45b8f41a2f7b1f9c24070561665044f879d8ce6038
+dW SHA256 94144ab465844c2641ca6fd6bd42cea3ecd124e03978505acd4bb3b34226f117
+db SHA256 5a2df6e0f6f18593e0f58cbc1385392e62fe66cf74e5cf5bd868a32fd536881c
+Clipped dW/db fingerprints equal raw.
+Y addmm [16000,20] x [20,192]: ampere_sgemm_32x128_tn, RMS 2.797432342552004e-08, max 4.1633143688102336e-07.
+dW mm [192,16000] x [16000,20]: cutlass_80_tensorop_s1688gemm_64x64_32x6_nt_align4 plus cublasLt::splitKreduce_kernel, RMS 2.326404294458257e-07, max 2.1872163795679748e-06.
+db sum [16000,192]: CUDA float reduce_kernel, RMS 2.494687440710357e-10, max 1.605177147451231e-09.
+Residual reference: E actual same operands, FP64. N trace saved in original process; projection-level native attribution and direct N gradient comparison unavailable.

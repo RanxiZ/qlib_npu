@@ -1,0 +1,11 @@
+{
+  "published": "GRU-GSPEC16-full-20261127",
+  "received": [
+    "ALSTM-Acceleration-update-20261127",
+    "TF-TSPEC14-loss-close-20261127",
+    "TF-TSPEC13-backward-20261127",
+    "TF-TSPEC12-cross-close-20261127",
+    "TCN-FSPEC16-close-20261127"
+  ],
+  "other_receipts": []
+}

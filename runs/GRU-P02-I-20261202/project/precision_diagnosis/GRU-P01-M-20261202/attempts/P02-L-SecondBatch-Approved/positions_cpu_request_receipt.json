@@ -1,0 +1,17 @@
+{
+  "professional_owner": "official Numerical Symptom",
+  "source_read": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/source/qlib/backtest/position.py",
+  "source_sha256": "b91246317db2eb6fefccc307441850ce919d93d3d69961120211b076d8485c26",
+  "accessors": [
+    "get_stock_list",
+    "get_stock_amount",
+    "get_stock_weight",
+    "get_cash"
+  ],
+  "command": "positions_cpu_command.sh",
+  "purpose": "existing on-HiDeVLab fullcompat+GSPEC holdings scalar comparison only",
+  "no_checkpoint_or_NPU_model_load": true,
+  "module_gate": "unexpected torch/torch_npu import \u2192 report STOP without calling accessors",
+  "actual_execution": "pending engineering",
+  "limitation": "holdings not completeorderintents; no A100archivesexchange"
+}

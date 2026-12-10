@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "scope": "aten-gru-cell-fp32-h64",
+  "version": "NativeAct-V2",
+  "wrapper": "cell.py",
+  "files": {
+    "activation.h": "b2eb3b294d9db4dcc13f70288653903efad6fe1b93942b6486636bbd15d9db7e",
+    "activation_tables.py": "3ba17eecb9539d8b5b6bba85535c10b786c097a2f2d52e908fcf4e4413e6383e",
+    "aligned_gru.asc": "9bd1b935094d71e9940126068d33e1aad4cec2567a4932e540ab24aa1d01e1b8",
+    "bias_sum.h": "a36e8961d07653e5ef418d708f0cefe75416129a145791383c205e73fdbc5162",
+    "cell.py": "294add41787b4392c4fcc3dcc7d70aee6d8d6e7cd22def2ea6b330bb6985b380",
+    "ex2_tables.h": "633ca77de17e9d83ac86980df6f7b5ebdcf24690b41e9d24fb72dae4fa538554",
+    "libaligned_gru.so": "e2effbf4ac7f79fa17160e92e002c4f322d4562eef20325b3e2ce3e14e8ba5ed",
+    "rcp_tables.h": "ceb11d890b71f9ba4f6135b6e224ed2b8b1b043c0153afa20670f60d991775d8",
+    "sigmoid.h": "2a3b23c69f6a318a7bc627a28d40b38985c06eb87e7f9da87a64683c37df0725",
+    "sm80_small_tanh.h": "afe152bc58a0db4f54a906df0ef9c2cd0846aa7c5a27203fb9fcca32fa1fc921"
+  },
+  "implementation": "manual-ascendc",
+  "changed_mechanism": "Full Tanh, reset/update Sigmoid, and shape-specific ordered dual bias sums; elementwise VJP retained",
+  "native_evidence": "SM80 GRU SASS 4cd31d154d11ae765815b140bcdf9794bacd517125cc5fb325b624bab2905c40 and frozen ATen comparison",
+  "execution_evidence": "FIFO 32 and 38: 7 full output SHA matches for each B800, 16000, 5207 after ordered reduction. Ticket 38 late training identity error was before updates.",
+  "unknown": "ALSTM paired execution, full user metric and A100 cuDNN sequence performance; general input and shape bit equality"
+}

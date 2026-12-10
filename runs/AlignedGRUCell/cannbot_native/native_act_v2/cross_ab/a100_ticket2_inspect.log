@@ -1,0 +1,6 @@
+GRU_CUDNN_SEQUENCE_BEGIN
+/workspace/.model_device_queue/v1/run.py: OK
+/tmp/gru_cudnn_sequence.DE6UgG/probe.py: OK
+{"event":"inspect","utc":"2026-12-01T01:57:10.758607+00:00","root":"/workspace/.model_device_queue/v1/gpu-GPU-ae9c7ba9-1d46-547f-775d-7b602db4391c","inventory":{"physical":"GPU-ae9c7ba9-1d46-547f-775d-7b602db4391c","health":"reported","util_percent":0,"used_mib":4,"total_mib":81920,"pids":[]},"active":{"ticket":2,"pid":629834,"started_proc":"179085086","model":"GRU","task":"cudnn-sequence-abc"},"queue":[]}
+工单 2 仍在队列记录中。请由队列维护者按流程核实并恢复；本脚本未提交工单。
+GRU_CUDNN_SEQUENCE_END status=78

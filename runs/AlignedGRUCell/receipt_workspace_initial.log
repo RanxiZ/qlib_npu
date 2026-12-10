@@ -1,0 +1,17 @@
+ENV 2.10.0+cpu 2.10.0.post4 Ascend950PR_9579
+ModuleNotFoundError. CatBoostModel are skipped. (optional: maybe installing CatBoostModel can fix it.)
+ENV 2.10.0+cpu 2.10.0.post4 Ascend950PR_9579
+Traceback (most recent call last):
+  File "/workspace/gru_alignment/aligned_gru_Q2UJeE/probe.py", line 142, in <module>
+    main()
+  File "/workspace/gru_alignment/aligned_gru_Q2UJeE/probe.py", line 118, in main
+    inspect_pair("portable",v[:5],v[-1],points=True)
+  File "/workspace/gru_alignment/aligned_gru_Q2UJeE/probe.py", line 55, in inspect_pair
+    base = native(args,dy)
+           ^^^^^^^^^^^^^^^
+  File "/workspace/gru_alignment/aligned_gru_Q2UJeE/witness.py", line 23, in native
+    return (out.detach(), saved.detach(), *gradients)
+                          ^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'detach'
+[ERROR] 2026-11-30-11:22:27 (PID:158398, Device:0, RankID:-1) ERR99999 UNKNOWN applicaiton exception
+EXIT_STATUS=1

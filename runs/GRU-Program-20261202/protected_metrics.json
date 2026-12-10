@@ -1,0 +1,222 @@
+{
+  "scoring": "Decimal ROUND_DOWN, sign and integer retained",
+  "counts": {
+    "4": 10,
+    "5": 10,
+    "6": 3,
+    "7": 2,
+    "8": 2
+  },
+  "metrics": [
+    {
+      "metric": "IC",
+      "a100": "0.029291602022519465",
+      "GSPEC-16": "0.02929148302590223",
+      "candidate": "UNKNOWN",
+      "absolute_error": "1.18996617235E-7",
+      "digits": 6,
+      "truncation": {
+        "4": true,
+        "5": true,
+        "6": true,
+        "7": false,
+        "8": false
+      }
+    },
+    {
+      "metric": "ICIR",
+      "a100": "0.2332399205313488",
+      "GSPEC-16": "0.2332348526235332",
+      "candidate": "UNKNOWN",
+      "absolute_error": "0.0000050679078156",
+      "digits": 5,
+      "truncation": {
+        "4": true,
+        "5": true,
+        "6": false,
+        "7": false,
+        "8": false
+      }
+    },
+    {
+      "metric": "Rank IC",
+      "a100": "0.04088750658368071",
+      "GSPEC-16": "0.04088633958499939",
+      "candidate": "UNKNOWN",
+      "absolute_error": "0.00000116699868132",
+      "digits": 5,
+      "truncation": {
+        "4": true,
+        "5": true,
+        "6": false,
+        "7": false,
+        "8": false
+      }
+    },
+    {
+      "metric": "Rank ICIR",
+      "a100": "0.3335932839909357",
+      "GSPEC-16": "0.3335912579766475",
+      "candidate": "UNKNOWN",
+      "absolute_error": "0.0000020260142882",
+      "digits": 5,
+      "truncation": {
+        "4": true,
+        "5": true,
+        "6": false,
+        "7": false,
+        "8": false
+      }
+    },
+    {
+      "metric": "1day.excess_return_with_cost.mean",
+      "a100": "0.00016320613088451243",
+      "GSPEC-16": "0.0001624821562324096",
+      "candidate": "UNKNOWN",
+      "absolute_error": "7.2397465210283E-7",
+      "digits": 5,
+      "truncation": {
+        "4": true,
+        "5": true,
+        "6": false,
+        "7": false,
+        "8": false
+      }
+    },
+    {
+      "metric": "1day.excess_return_with_cost.std",
+      "a100": "0.004718138344300478",
+      "GSPEC-16": "0.004713632229518322",
+      "candidate": "UNKNOWN",
+      "absolute_error": "0.000004506114782156",
+      "digits": 5,
+      "truncation": {
+        "4": true,
+        "5": true,
+        "6": false,
+        "7": false,
+        "8": false
+      }
+    },
+    {
+      "metric": "1day.excess_return_with_cost.annualized_return",
+      "a100": "0.038843059150513955",
+      "GSPEC-16": "0.038670753183313485",
+      "candidate": "UNKNOWN",
+      "absolute_error": "0.000172305967200470",
+      "digits": 3,
+      "truncation": {
+        "4": false,
+        "5": false,
+        "6": false,
+        "7": false,
+        "8": false
+      }
+    },
+    {
+      "metric": "1day.excess_return_with_cost.information_ratio",
+      "a100": "0.533647251059",
+      "GSPEC-16": "0.5317879076143373",
+      "candidate": "UNKNOWN",
+      "absolute_error": "0.0018593434446627",
+      "digits": 2,
+      "truncation": {
+        "4": false,
+        "5": false,
+        "6": false,
+        "7": false,
+        "8": false
+      }
+    },
+    {
+      "metric": "1day.excess_return_with_cost.max_drawdown",
+      "a100": "-0.12958890361158812",
+      "GSPEC-16": "-0.12958890361158812",
+      "candidate": "UNKNOWN",
+      "absolute_error": "0E-17",
+      "digits": "exact",
+      "truncation": {
+        "4": true,
+        "5": true,
+        "6": true,
+        "7": true,
+        "8": true
+      }
+    },
+    {
+      "metric": "1day.excess_return_without_cost.mean",
+      "a100": "0.00034662210290025195",
+      "GSPEC-16": "0.0003458818897989315",
+      "candidate": "UNKNOWN",
+      "absolute_error": "7.4021310132045E-7",
+      "digits": 5,
+      "truncation": {
+        "4": true,
+        "5": true,
+        "6": false,
+        "7": false,
+        "8": false
+      }
+    },
+    {
+      "metric": "1day.excess_return_without_cost.std",
+      "a100": "0.004718581724902069",
+      "GSPEC-16": "0.004714060298027642",
+      "candidate": "UNKNOWN",
+      "absolute_error": "0.000004521426874427",
+      "digits": 5,
+      "truncation": {
+        "4": true,
+        "5": true,
+        "6": false,
+        "7": false,
+        "8": false
+      }
+    },
+    {
+      "metric": "1day.excess_return_without_cost.annualized_return",
+      "a100": "0.08249606049025997",
+      "GSPEC-16": "0.0823198897721457",
+      "candidate": "UNKNOWN",
+      "absolute_error": "0.00017617071811427",
+      "digits": 3,
+      "truncation": {
+        "4": false,
+        "5": false,
+        "6": false,
+        "7": false,
+        "8": false
+      }
+    },
+    {
+      "metric": "1day.excess_return_without_cost.information_ratio",
+      "a100": "1.133269628582748",
+      "GSPEC-16": "1.1319341650134251",
+      "candidate": "UNKNOWN",
+      "absolute_error": "0.0013354635693229",
+      "digits": 2,
+      "truncation": {
+        "4": false,
+        "5": false,
+        "6": false,
+        "7": false,
+        "8": false
+      }
+    },
+    {
+      "metric": "1day.excess_return_without_cost.max_drawdown",
+      "a100": "-0.10634137317468367",
+      "GSPEC-16": "-0.10634137317468367",
+      "candidate": "UNKNOWN",
+      "absolute_error": "0E-17",
+      "digits": "exact",
+      "truncation": {
+        "4": true,
+        "5": true,
+        "6": true,
+        "7": true,
+        "8": true
+      }
+    }
+  ]
+}

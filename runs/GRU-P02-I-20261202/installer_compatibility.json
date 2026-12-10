@@ -1,0 +1,10 @@
+{
+  "upstream_sha256": "9ef8093581d3f5c44cb74f96b842eb934fee2f5b1790772570e70209092405ce",
+  "consumer_sha256": "ca6d8b30960c7bf65692dad139bedc21089d6f59f66f76ab26e3964a661a51de",
+  "only_change": "Disable native user/global plugin registration; preserve official project asset/skill/agent/workflow installer",
+  "initial_failures": [
+    "macOS bash3.2 set-u empty array expansion",
+    "upstream Codex installer attempts user-level plugins directory despite project target"
+  ],
+  "upstream_modified": false
+}

@@ -1,0 +1,64 @@
+Warning: Permanently added '[113.47.8.48]:2222' (ED25519) to the list of known hosts.
+Warning: Permanently added '179.67.57.132' (ED25519) to the list of known hosts.
+[188909:MainThread](2026-11-25 06:55:54,645) INFO - qlib.Initialization - [config.py:478] - default_conf: client.
+[188909:MainThread](2026-11-25 06:55:55,398) INFO - qlib.Initialization - [__init__.py:82] - qlib successfully initialized based on client settings.
+[188909:MainThread](2026-11-25 06:55:55,399) INFO - qlib.Initialization - [__init__.py:84] - data_path={'__DEFAULT_FREQ': PosixPath('/root/.qlib/qlib_data/cn_data')}
+ModuleNotFoundError. CatBoostModel are skipped. (optional: maybe installing CatBoostModel can fix it.)
+[188909:MainThread](2026-11-25 06:55:55,570) INFO - qlib.GRU_NPU - [GRU_NPU.py:75] - GRU_NPU pytorch version...
+[188909:MainThread](2026-11-25 06:55:55,571) INFO - qlib.GRU_NPU - [GRU_NPU.py:103] - GRU_NPU parameters setting:
+d_feat : 20
+hidden_size : 64
+num_layers : 2
+dropout : 0.0
+n_epochs : 200
+lr : 0.0002
+metric : loss
+batch_size : 800
+early_stop : 10
+optimizer : adam
+loss_type : mse
+device : npu:0
+n_jobs : 20
+use_GPU : True
+seed : 20261123
+[188909:MainThread](2026-11-25 06:55:55,573) INFO - qlib.GRU_NPU - [GRU_NPU.py:148] - model:
+GRUNPUModel(
+  (rnn): GRU(20, 64, num_layers=2, batch_first=True)
+  (fc_out): Linear(in_features=64, out_features=1, bias=True)
+)
+[188909:MainThread](2026-11-25 06:55:55,574) INFO - qlib.GRU_NPU - [GRU_NPU.py:149] - model size: 0.0396 MB
+[188909:MainThread](2026-11-25 06:56:09,172) INFO - qlib.timer - [log.py:127] - Time cost: 11.522s | Loading data Done
+[188909:MainThread](2026-11-25 06:56:09,320) INFO - qlib.timer - [log.py:127] - Time cost: 0.009s | FilterCol Done
+/workspace/gru_publish_20261124/qlib/data/dataset/processor.py:296: SettingWithCopyWarning: 
+A value is trying to be set on a copy of a slice from a DataFrame.
+Try using .loc[row_indexer,col_indexer] = value instead
+
+See the caveats in the documentation: https://pandas.pydata.org/pandas-docs/stable/user_guide/indexing.html#returning-a-view-versus-a-copy
+  df[self.cols] = X
+[188909:MainThread](2026-11-25 06:56:09,591) INFO - qlib.timer - [log.py:127] - Time cost: 0.270s | RobustZScoreNorm Done
+/workspace/gru_publish_20261124/qlib/data/dataset/processor.py:192: SettingWithCopyWarning: 
+A value is trying to be set on a copy of a slice from a DataFrame.
+Try using .loc[row_indexer,col_indexer] = value instead
+
+See the caveats in the documentation: https://pandas.pydata.org/pandas-docs/stable/user_guide/indexing.html#returning-a-view-versus-a-copy
+  df[self.fields_group] = df[self.fields_group].fillna(self.fill_value)
+[188909:MainThread](2026-11-25 06:56:09,654) INFO - qlib.timer - [log.py:127] - Time cost: 0.063s | Fillna Done
+[188909:MainThread](2026-11-25 06:56:09,701) INFO - qlib.timer - [log.py:127] - Time cost: 0.015s | DropnaLabel Done
+/workspace/gru_publish_20261124/qlib/data/dataset/processor.py:358: SettingWithCopyWarning: 
+A value is trying to be set on a copy of a slice from a DataFrame.
+Try using .loc[row_indexer,col_indexer] = value instead
+
+See the caveats in the documentation: https://pandas.pydata.org/pandas-docs/stable/user_guide/indexing.html#returning-a-view-versus-a-copy
+  df[cols] = t
+[188909:MainThread](2026-11-25 06:56:09,838) INFO - qlib.timer - [log.py:127] - Time cost: 0.137s | CSRankNorm Done
+[188909:MainThread](2026-11-25 06:56:09,839) INFO - qlib.timer - [log.py:127] - Time cost: 0.666s | fit & process data Done
+[188909:MainThread](2026-11-25 06:56:09,839) INFO - qlib.timer - [log.py:127] - Time cost: 12.190s | Init data Done
+[188909:MainThread](2026-11-25 06:56:14,575) INFO - qlib.GRU_NPU - [GRU_NPU.py:282] - training...
+[188909:MainThread](2026-11-25 06:56:14,575) INFO - qlib.GRU_NPU - [GRU_NPU.py:286] - Epoch0:
+[188909:MainThread](2026-11-25 06:56:14,576) INFO - qlib.GRU_NPU - [GRU_NPU.py:287] - training...
+head 0 0 {"x": "598add0a9585efc275e1d91849d03e230901233908277e61c0550b09897809a5", "g": "076f642efadc88f709034a97ab84d5a1bd485f33b8f1c67faceec72cf41aaa45", "hidden": 6.0724999093267975e-09, "reduce": 6.625547048499936e-08, "total": 6.30459393649585e-08, "reference": 0.08165193403494969, "index": 27, "signed": [-3.209531224594571e-09, 6.625547048499936e-08, 6.30459393649585e-08], "closure": 1.4240864841060317e-16}
+head 0 2456 {"x": "598add0a9585efc275e1d91849d03e230901233908277e61c0550b09897809a5", "g": "60da5afa09ee607d8e802bee80cac7946f6317de3f230f8d5ca9ad68f580627a", "hidden": 4.428964200354038e-09, "reduce": 2.0472476880417645e-08, "total": 1.991895917999309e-08, "reference": 0.03666057434435907, "index": 33, "signed": [3.81672552089126e-09, 1.6102233636738905e-08, 1.991895917999309e-08], "closure": 1.2171844261454085e-16}
+head 307 0 {"x": "e5481b622cdfe8a84bd1098ed760fe803fef3ada0646e0c2a1a9f4814d56df27", "g": "bcb54d61e0095629116327fa8e721727767eb366cc54d70dcbeeb53f7715a3fe", "hidden": 6.871532650535335e-09, "reduce": 7.059212749072064e-08, "total": 7.151611584876871e-08, "reference": 0.11434871594919381, "index": 3, "signed": [9.239882742973853e-10, 7.059212749072064e-08, 7.151611584876871e-08], "closure": 1.7510266433674107e-16}
+head 307 2456 {"x": "e5481b622cdfe8a84bd1098ed760fe803fef3ada0646e0c2a1a9f4814d56df27", "g": "97534b10f99eee3961299076648f0aacf72316c8df85d35266acf899b37b2459", "hidden": 5.200737281904172e-09, "reduce": 3.974988854044126e-08, "total": 4.155325174226565e-08, "reference": 0.050575782137870076, "index": 3, "signed": [1.8033632107343466e-09, 3.974988854044126e-08, 4.155325174226565e-08], "closure": 5.214395042046067e-17}
+head 613 0 {"x": "55d10554130c3b01844cb2490347a03ab1d76175ba77600ebd19cdcfefe81929", "g": "20bafeaceb370ee8cce670b53cd1181cbc150349d484b486e92d596ee992154d", "hidden": 5.892224503095516e-09, "reduce": 6.774765762274093e-08, "total": 6.1855433150515e-08, "reference": 0.08554600699174626, "index": 57, "signed": [-5.892224503095516e-09, 6.774765762274093e-08, 6.1855433150515e-08], "closure": 1.5525479806513742e-16}
+head 613 2456 {"x": "55d10554130c3b01844cb2490347a03ab1d76175ba77600ebd19cdcfefe81929", "g": "e096caad872d0e6fb77b78250b104db9fe824888276aa9ce333319a4e1c5d5d0", "hidden": 6.6074093330321564e-09, "reduce": 2.5687787060663103e-08, "total": 2.5272394617997795e-08, "reference": 0.03576969149353113, "index": 12, "signed": [4.1539244147255454e-10, -2.5687787060663103e-08, -2.5272394617997795e-08], "closure": 2.841788755157155e-17}

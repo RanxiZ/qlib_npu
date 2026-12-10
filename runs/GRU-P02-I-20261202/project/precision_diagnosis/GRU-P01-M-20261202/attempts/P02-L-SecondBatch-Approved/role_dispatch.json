@@ -1,0 +1,42 @@
+{
+  "attempt": "P02-L-SecondBatch-Approved",
+  "technical_owner": "official Primary model-train-precision-diagnose1.0.0",
+  "root_role": "deployment,identity,authorization,business scoring only",
+  "tasks": [
+    {
+      "role": "Scope Reducer",
+      "task": "/root/p02_official_diagnosis/official_scope",
+      "status": "complete"
+    },
+    {
+      "role": "Reviewer prestart",
+      "task": "/root/p02_official_diagnosis/official_reviewer",
+      "status": "prestart technical PASS; deploymentCPU+Scope met"
+    },
+    {
+      "role": "Numerical Symptom",
+      "task": "/root/p02_official_diagnosis/approved_secondbatch_symptom",
+      "status": "one direct FIFO147 executed; initial parse complete"
+    },
+    {
+      "role": "Scope Reducer post-device",
+      "task": "/root/p02_official_diagnosis/official_scope",
+      "status": "post-device complete"
+    },
+    {
+      "role": "Numerical post-Scope",
+      "task": "/root/p02_official_diagnosis/approved_secondbatch_symptom",
+      "status": "technical diagnosis complete; CPU archive summary pending"
+    },
+    {
+      "role": "Reviewer final",
+      "task": "/root/p02_official_diagnosis/official_reviewer",
+      "status": "final including source contract and next-entry code review complete"
+    },
+    {
+      "role": "Numerical local frontier and next-entry",
+      "task": "/root/p02_official_diagnosis/approved_secondbatch_symptom",
+      "status": "completed actual source/Golden map/math ref/entry, no further device"
+    }
+  ]
+}

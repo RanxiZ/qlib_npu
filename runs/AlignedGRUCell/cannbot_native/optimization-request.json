@@ -1,0 +1,64 @@
+{
+  "backend": "ascendc",
+  "code_dir": "/workspace/gru_alignment/aligned_gru_cannbot_rxDT4c/inputs/source",
+  "confirmation": {
+    "confirmed_at": "2026-11-30T11:52:37.256467Z",
+    "confirmed_by": "user AlignedGRUCell CANNBot stage; existing B800 retained as performance baseline",
+    "status": "confirmed"
+  },
+  "created_at": "2026-11-30T11:52:37.254055Z",
+  "dsl": null,
+  "environments": {
+    "cann": {
+      "setup_command": "source /usr/local/Ascend/cann-9.1.0/set_env.sh",
+      "snapshot_at_confirmation": {
+        "ASCEND_AICPU_PATH": "/usr/local/Ascend/cann-9.1.0",
+        "ASCEND_HOME_PATH": "/usr/local/Ascend/cann-9.1.0",
+        "ASCEND_OPP_PATH": "/usr/local/Ascend/cann-9.1.0/opp"
+      }
+    },
+    "python": {
+      "activation_command": null,
+      "executable": "/usr/local/python3.12.13/bin/python3.12",
+      "version": "Python 3.12.13"
+    }
+  },
+  "functional": {
+    "cases": null,
+    "mode": "reuse_performance"
+  },
+  "generalization": null,
+  "operator": "AlignedGRUCell",
+  "optimization_intent": "safe_incremental",
+  "optimization_objective": {
+    "comparison": "le",
+    "max_rounds": 1,
+    "metric": "train800_forward_backward",
+    "mode": "target",
+    "unit": "us",
+    "value": 191.1938
+  },
+  "performance_cases": "/workspace/gru_alignment/aligned_gru_cannbot_rxDT4c/inputs/cases.csv",
+  "performance_effect_policy": {
+    "id": "confidence_effect_v1",
+    "version": 1
+  },
+  "performance_reference": {
+    "kind": "baseline",
+    "target_ratio": 1.0
+  },
+  "reference_perf": null,
+  "schedule_policy": {
+    "id": "schedule_contract_v1",
+    "version": 1
+  },
+  "schema_version": 2,
+  "search_policy": {
+    "id": "architecture_search_v1",
+    "version": 1
+  },
+  "target_socs": [
+    "Ascend950"
+  ],
+  "tuning_mode": "standard"
+}

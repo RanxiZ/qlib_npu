@@ -1,0 +1,11 @@
+{
+  "official_files_verified": 11,
+  "regression_payload_unchanged": 13,
+  "agents_updated": true,
+  "a100_reference_unchanged": true,
+  "new_device_runs": 0,
+  "new_a100_runs": 0,
+  "new_qruns": 0,
+  "new_precision_gain": "NONE",
+  "new_performance_gain": "NONE"
+}

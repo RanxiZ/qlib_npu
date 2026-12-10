@@ -1,0 +1,12 @@
+{
+  "producer": "official Primary /root/p02_official_diagnosis",
+  "upstream_role": "installed model-train-precision-diagnose1.0.0",
+  "change": "emit both route sameoperand RMS/error/storage/hash before unified mismatch assert; failure forbids next update",
+  "prior_draft_sha256": "160d25c9eef8b11c034f25d38d38787fffc8359c9c23ff8032118032e0ef7112",
+  "final_sha256": "5e1af9619f74216b47f47edc38668a119a8b18ae427fb9ffc12b89d23ed21f33",
+  "local_ast": "PASS",
+  "target_import": "NOT_RUN",
+  "upload": "NOT_RUN",
+  "device": "NOT_RUN",
+  "kernel_changes": false
+}

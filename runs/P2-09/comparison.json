@@ -1,0 +1,486 @@
+{
+  "counts": [
+    12,
+    11,
+    11
+  ],
+  "ratio": 1.271192721068898,
+  "metrics": {
+    "IC": {
+      "candidate": "0.029288103906469982",
+      "a100": "0.029288097285734255",
+      "baseline": "0.029288103739234385",
+      "delta": "6.620735727E-9",
+      "candidate_checks": [
+        [
+          true,
+          "0"
+        ],
+        [
+          true,
+          "0"
+        ],
+        [
+          true,
+          "0"
+        ]
+      ],
+      "baseline_checks": [
+        [
+          true,
+          "0"
+        ],
+        [
+          true,
+          "0"
+        ],
+        [
+          true,
+          "0"
+        ]
+      ]
+    },
+    "ICIR": {
+      "candidate": "0.23321690614716145",
+      "a100": "0.23321684453790978",
+      "baseline": "0.2332169055085696",
+      "delta": "6.160925167E-8",
+      "candidate_checks": [
+        [
+          true,
+          "0"
+        ],
+        [
+          false,
+          "5.614716145E-8"
+        ],
+        [
+          false,
+          "6.114716145E-8"
+        ]
+      ],
+      "baseline_checks": [
+        [
+          true,
+          "0"
+        ],
+        [
+          false,
+          "5.55085696E-8"
+        ],
+        [
+          false,
+          "6.05085696E-8"
+        ]
+      ]
+    },
+    "Rank IC": {
+      "candidate": "0.04089110012669058",
+      "a100": "0.04089020166625647",
+      "baseline": "0.040891080589377064",
+      "delta": "8.9846043411E-7",
+      "candidate_checks": [
+        [
+          false,
+          "6.0012669058E-7"
+        ],
+        [
+          false,
+          "8.5012669058E-7"
+        ],
+        [
+          false,
+          "8.9512669058E-7"
+        ]
+      ],
+      "baseline_checks": [
+        [
+          false,
+          "5.80589377064E-7"
+        ],
+        [
+          false,
+          "8.30589377064E-7"
+        ],
+        [
+          false,
+          "8.75589377064E-7"
+        ]
+      ]
+    },
+    "Rank ICIR": {
+      "candidate": "0.33367268816717216",
+      "a100": "0.333664207264423",
+      "baseline": "0.3336727750050702",
+      "delta": "0.00000848090274916",
+      "candidate_checks": [
+        [
+          false,
+          "0.00000818816717216"
+        ],
+        [
+          false,
+          "0.00000843816717216"
+        ],
+        [
+          false,
+          "0.00000847316717216"
+        ]
+      ],
+      "baseline_checks": [
+        [
+          false,
+          "0.0000082750050702"
+        ],
+        [
+          false,
+          "0.0000085250050702"
+        ],
+        [
+          false,
+          "0.0000085600050702"
+        ]
+      ]
+    },
+    "1day.excess_return_with_cost.mean": {
+      "candidate": "0.00015288737128863665",
+      "a100": "0.00015288737128863665",
+      "baseline": "0.00015288737128863665",
+      "delta": "0E-20",
+      "candidate_checks": [
+        [
+          true,
+          "0"
+        ],
+        [
+          true,
+          "0"
+        ],
+        [
+          true,
+          "0"
+        ]
+      ],
+      "baseline_checks": [
+        [
+          true,
+          "0"
+        ],
+        [
+          true,
+          "0"
+        ],
+        [
+          true,
+          "0"
+        ]
+      ]
+    },
+    "1day.excess_return_with_cost.std": {
+      "candidate": "0.004710199515981037",
+      "a100": "0.004710199515981037",
+      "baseline": "0.004710199515981037",
+      "delta": "0E-18",
+      "candidate_checks": [
+        [
+          true,
+          "0"
+        ],
+        [
+          true,
+          "0"
+        ],
+        [
+          true,
+          "0"
+        ]
+      ],
+      "baseline_checks": [
+        [
+          true,
+          "0"
+        ],
+        [
+          true,
+          "0"
+        ],
+        [
+          true,
+          "0"
+        ]
+      ]
+    },
+    "1day.excess_return_with_cost.annualized_return": {
+      "candidate": "0.036387194366695526",
+      "a100": "0.036387194366695526",
+      "baseline": "0.036387194366695526",
+      "delta": "0E-18",
+      "candidate_checks": [
+        [
+          true,
+          "0"
+        ],
+        [
+          true,
+          "0"
+        ],
+        [
+          true,
+          "0"
+        ]
+      ],
+      "baseline_checks": [
+        [
+          true,
+          "0"
+        ],
+        [
+          true,
+          "0"
+        ],
+        [
+          true,
+          "0"
+        ]
+      ]
+    },
+    "1day.excess_return_with_cost.information_ratio": {
+      "candidate": "0.5007498047181094",
+      "a100": "0.5007498047181094",
+      "baseline": "0.5007498047181094",
+      "delta": "0E-16",
+      "candidate_checks": [
+        [
+          true,
+          "0"
+        ],
+        [
+          true,
+          "0"
+        ],
+        [
+          true,
+          "0"
+        ]
+      ],
+      "baseline_checks": [
+        [
+          true,
+          "0"
+        ],
+        [
+          true,
+          "0"
+        ],
+        [
+          true,
+          "0"
+        ]
+      ]
+    },
+    "1day.excess_return_with_cost.max_drawdown": {
+      "candidate": "-0.12958890361158812",
+      "a100": "-0.12958890361158812",
+      "baseline": "-0.12958890361158812",
+      "delta": "0E-17",
+      "candidate_checks": [
+        [
+          true,
+          "0"
+        ],
+        [
+          true,
+          "0"
+        ],
+        [
+          true,
+          "0"
+        ]
+      ],
+      "baseline_checks": [
+        [
+          true,
+          "0"
+        ],
+        [
+          true,
+          "0"
+        ],
+        [
+          true,
+          "0"
+        ]
+      ]
+    },
+    "1day.excess_return_without_cost.mean": {
+      "candidate": "0.00033630251683854935",
+      "a100": "0.00033630251683854935",
+      "baseline": "0.00033630251683854935",
+      "delta": "0E-20",
+      "candidate_checks": [
+        [
+          true,
+          "0"
+        ],
+        [
+          true,
+          "0"
+        ],
+        [
+          true,
+          "0"
+        ]
+      ],
+      "baseline_checks": [
+        [
+          true,
+          "0"
+        ],
+        [
+          true,
+          "0"
+        ],
+        [
+          true,
+          "0"
+        ]
+      ]
+    },
+    "1day.excess_return_without_cost.std": {
+      "candidate": "0.004710498589577238",
+      "a100": "0.004710498589577238",
+      "baseline": "0.004710498589577238",
+      "delta": "0E-18",
+      "candidate_checks": [
+        [
+          true,
+          "0"
+        ],
+        [
+          true,
+          "0"
+        ],
+        [
+          true,
+          "0"
+        ]
+      ],
+      "baseline_checks": [
+        [
+          true,
+          "0"
+        ],
+        [
+          true,
+          "0"
+        ],
+        [
+          true,
+          "0"
+        ]
+      ]
+    },
+    "1day.excess_return_without_cost.annualized_return": {
+      "candidate": "0.08003999900757475",
+      "a100": "0.08003999900757475",
+      "baseline": "0.08003999900757475",
+      "delta": "0E-17",
+      "candidate_checks": [
+        [
+          true,
+          "0"
+        ],
+        [
+          true,
+          "0"
+        ],
+        [
+          true,
+          "0"
+        ]
+      ],
+      "baseline_checks": [
+        [
+          true,
+          "0"
+        ],
+        [
+          true,
+          "0"
+        ],
+        [
+          true,
+          "0"
+        ]
+      ]
+    },
+    "1day.excess_return_without_cost.information_ratio": {
+      "candidate": "1.1014168543563423",
+      "a100": "1.1014168543563423",
+      "baseline": "1.1014168543563423",
+      "delta": "0E-16",
+      "candidate_checks": [
+        [
+          true,
+          "0"
+        ],
+        [
+          true,
+          "0"
+        ],
+        [
+          true,
+          "0"
+        ]
+      ],
+      "baseline_checks": [
+        [
+          true,
+          "0"
+        ],
+        [
+          true,
+          "0"
+        ],
+        [
+          true,
+          "0"
+        ]
+      ]
+    },
+    "1day.excess_return_without_cost.max_drawdown": {
+      "candidate": "-0.10634137317468367",
+      "a100": "-0.10634137317468367",
+      "baseline": "-0.10634137317468367",
+      "delta": "0E-17",
+      "candidate_checks": [
+        [
+          true,
+          "0"
+        ],
+        [
+          true,
+          "0"
+        ],
+        [
+          true,
+          "0"
+        ]
+      ],
+      "baseline_checks": [
+        [
+          true,
+          "0"
+        ],
+        [
+          true,
+          "0"
+        ],
+        [
+          true,
+          "0"
+        ]
+      ]
+    }
+  }
+}

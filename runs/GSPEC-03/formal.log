@@ -1,0 +1,56 @@
+/workspace/gru_alignment/mixed_formal_cebSDd
+PROJECTION ('train', (800, 20, 20), False)
+PROJECTION ('train', (800, 64), True)
+PROJECTION ('train', (800, 20, 64), True)
+FIRST_UPDATE_IDENTITY_PASS
+PROJECTION ('train_eval', (800, 20, 20), False)
+PROJECTION ('train_eval', (800, 64), True)
+PROJECTION ('train_eval', (800, 20, 64), True)
+PROJECTION ('valid', (800, 20, 20), False)
+PROJECTION ('valid', (800, 64), True)
+PROJECTION ('valid', (800, 20, 64), True)
+[3659954:MainThread](2026-11-27 03:07:55,382) INFO - qlib.GRU_NPU - [GRU_NPU.py:292] - train -0.994003, valid -0.994511
+[3659954:MainThread](2026-11-27 03:08:18,945) INFO - qlib.GRU_NPU - [GRU_NPU.py:292] - train -0.992901, valid -0.993189
+[3659954:MainThread](2026-11-27 03:08:46,898) INFO - qlib.GRU_NPU - [GRU_NPU.py:292] - train -0.991399, valid -0.993523
+[3659954:MainThread](2026-11-27 03:09:09,151) INFO - qlib.GRU_NPU - [GRU_NPU.py:292] - train -0.990445, valid -0.993620
+[3659954:MainThread](2026-11-27 03:09:31,079) INFO - qlib.GRU_NPU - [GRU_NPU.py:292] - train -0.988903, valid -0.993045
+[3659954:MainThread](2026-11-27 03:09:52,479) INFO - qlib.GRU_NPU - [GRU_NPU.py:292] - train -0.988272, valid -0.993483
+[3659954:MainThread](2026-11-27 03:10:14,733) INFO - qlib.GRU_NPU - [GRU_NPU.py:292] - train -0.987037, valid -0.993818
+[3659954:MainThread](2026-11-27 03:10:36,884) INFO - qlib.GRU_NPU - [GRU_NPU.py:292] - train -0.986004, valid -0.993870
+[3659954:MainThread](2026-11-27 03:10:58,864) INFO - qlib.GRU_NPU - [GRU_NPU.py:292] - train -0.985452, valid -0.994533
+[3659954:MainThread](2026-11-27 03:11:34,319) INFO - qlib.GRU_NPU - [GRU_NPU.py:292] - train -0.984699, valid -0.994994
+[3659954:MainThread](2026-11-27 03:11:58,970) INFO - qlib.GRU_NPU - [GRU_NPU.py:292] - train -0.983929, valid -0.994434
+[3659954:MainThread](2026-11-27 03:12:21,392) INFO - qlib.GRU_NPU - [GRU_NPU.py:292] - train -0.983667, valid -0.995010
+[3659954:MainThread](2026-11-27 03:12:51,974) INFO - qlib.GRU_NPU - [GRU_NPU.py:292] - train -0.982569, valid -0.994237
+[3659954:MainThread](2026-11-27 03:13:12,993) INFO - qlib.GRU_NPU - [GRU_NPU.py:292] - train -0.982083, valid -0.995217
+[3659954:MainThread](2026-11-27 03:13:34,488) INFO - qlib.GRU_NPU - [GRU_NPU.py:292] - train -0.981039, valid -0.994657
+[3659954:MainThread](2026-11-27 03:13:34,489) INFO - qlib.GRU_NPU - [GRU_NPU.py:307] - best score: -0.993045 @ 4
+[3659954:MainThread](2026-11-27 03:13:34,504) INFO - qlib.GRU_NPU - [GRU_NPU.py:313] - NPU TRAINING COMPLETE: device=npu:0 epochs=15 best_epoch=4
+PROJECTION ('predict', (16000, 20, 20), False)
+PROJECTION ('predict', (16000, 64), True)
+PROJECTION ('predict', (16000, 20, 64), True)
+PROJECTION ('predict', (5207, 20, 20), False)
+PROJECTION ('predict', (5207, 64), True)
+PROJECTION ('predict', (5207, 20, 64), True)
+COMPLETE 447.0305984513834 952436736
+| 0                         | 3637928       | python                   | 296                     |
+| 0                         | 3637928       | python                   | 356                     |
+| 0                         | 3637928       | python                   | 4114                    |
+| 0                         | 3637928       | python                   | 638                     |
+| 0                         | 3637928       | python                   | 6676                    |
+| 0                         | 3637928       | python                   | 7956                    |
+| 0                         | 3637928       | python                   | 7960                    |
+| 0                         | 3659954       | python3.12               | 1323                    |
+| 0                         | 3659954       | python3.12               | 294                     |
+| 0                         | 3659954       | python3.12               | 424                     |
+| 0                         | 3659954       | python3.12               | 499                     |
+| 0                         | 3666213       | python3.12               | 294                     |
+| 0                         | 3676005       | python                   | 294                     |
+| 0                         | 3676005       | python                   | 394                     |
+| 0                         | 3676005       | python                   | 438                     |
+| 0                         | 3676543       | python3.12               | 1326                    |
+| 0                         | 3676543       | python3.12               | 294                     |
+| 0                         | 3676543       | python3.12               | 748                     |
+| 0                         | 3682696       | python                   | 294                     |
+| 0                         | 3682696       | python                   | 394                     |
+| 0                         | 3682696       | python                   | 438                     |

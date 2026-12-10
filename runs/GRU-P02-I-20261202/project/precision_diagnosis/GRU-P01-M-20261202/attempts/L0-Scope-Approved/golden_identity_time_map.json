@@ -1,0 +1,265 @@
+{
+  "actual_role": "official Numerical Symptom",
+  "direction_rules": "Forward samefullSHA bridge mayreuse oldforward coords despite U; backwardfixedU\u2260trueLoss; unequalSHA lacks magnitude",
+  "A_native_forward_bridge": {
+    "actual_A_sequence_L1_sha": "81a46184337795ff517ddb610c51c8419d1bf363f9a6db15cdce244384fa493d",
+    "FIFO143_fixedU_forward_sha": "81a46184337795ff517ddb610c51c8419d1bf363f9a6db15cdce244384fa493d",
+    "wholeSHA_equal": true,
+    "A100_four_point_rms_reusable_for_A_forward_only": 1.260004054319717e-05,
+    "B_error_UNKNOWN": "BwholeSHA differs but no current Bselectedpointvalues/fullnativevector; cannot reconstructBnativeRMS"
+  },
+  "Golden_identity": {
+    "batch": "598add0a9585efc275e1d91849d03e230901233908277e61c0550b09897809a5",
+    "dY": "6d578f2f715e2093350f0813132b6b433ce44b186dcaadd72056b26675b7dcb6"
+  },
+  "coordinate_mapping": {
+    "sequence": {
+      "shape": [
+        800,
+        20,
+        64
+      ],
+      "coords": [
+        {
+          "flat_index": 0,
+          "coord": [
+            0,
+            0,
+            0
+          ],
+          "value": 0.04257328435778618
+        },
+        {
+          "flat_index": 341333,
+          "coord": [
+            266,
+            13,
+            21
+          ],
+          "value": 0.10502011328935623
+        },
+        {
+          "flat_index": 682666,
+          "coord": [
+            533,
+            6,
+            42
+          ],
+          "value": -0.11330891400575638
+        },
+        {
+          "flat_index": 1023999,
+          "coord": [
+            799,
+            19,
+            63
+          ],
+          "value": -0.20141206681728363
+        }
+      ],
+      "direction": "forward",
+      "scope_note": "final/dH0 firstdimensionlayer; sequence topLayer only. final first2sampleindicesareL0laststate,not fullL0trajectory"
+    },
+    "final": {
+      "shape": [
+        2,
+        800,
+        64
+      ],
+      "coords": [
+        {
+          "flat_index": 0,
+          "coord": [
+            0,
+            0,
+            0
+          ],
+          "value": -0.09362909197807312
+        },
+        {
+          "flat_index": 34133,
+          "coord": [
+            0,
+            533,
+            21
+          ],
+          "value": 0.04342601075768471
+        },
+        {
+          "flat_index": 68266,
+          "coord": [
+            1,
+            266,
+            42
+          ],
+          "value": 0.031829651445150375
+        },
+        {
+          "flat_index": 102399,
+          "coord": [
+            1,
+            799,
+            63
+          ],
+          "value": -0.20141206681728363
+        }
+      ],
+      "direction": "forward",
+      "scope_note": "final/dH0 firstdimensionlayer; sequence topLayer only. final first2sampleindicesareL0laststate,not fullL0trajectory"
+    },
+    "dX": {
+      "shape": [
+        800,
+        20,
+        20
+      ],
+      "coords": [
+        {
+          "flat_index": 0,
+          "coord": [
+            0,
+            0,
+            0
+          ],
+          "value": 0.0001241429999936372
+        },
+        {
+          "flat_index": 106666,
+          "coord": [
+            266,
+            13,
+            6
+          ],
+          "value": -0.0024911887012422085
+        },
+        {
+          "flat_index": 213333,
+          "coord": [
+            533,
+            6,
+            13
+          ],
+          "value": -0.001389999408274889
+        },
+        {
+          "flat_index": 319999,
+          "coord": [
+            799,
+            19,
+            19
+          ],
+          "value": 0.0005243358318693936
+        }
+      ],
+      "direction": "fixedU backward",
+      "scope_note": "final/dH0 firstdimensionlayer; sequence topLayer only. final first2sampleindicesareL0laststate,not fullL0trajectory"
+    },
+    "dH0": {
+      "shape": [
+        2,
+        800,
+        64
+      ],
+      "coords": [
+        {
+          "flat_index": 0,
+          "coord": [
+            0,
+            0,
+            0
+          ],
+          "value": 0.0028599267825484276
+        },
+        {
+          "flat_index": 34133,
+          "coord": [
+            0,
+            533,
+            21
+          ],
+          "value": -0.0004511266015470028
+        },
+        {
+          "flat_index": 68266,
+          "coord": [
+            1,
+            266,
+            42
+          ],
+          "value": -0.007941827178001404
+        },
+        {
+          "flat_index": 102399,
+          "coord": [
+            1,
+            799,
+            63
+          ],
+          "value": 0.0006891547818668187
+        }
+      ],
+      "direction": "fixedU backward",
+      "scope_note": "final/dH0 firstdimensionlayer; sequence topLayer only. final first2sampleindicesareL0laststate,not fullL0trajectory"
+    }
+  },
+  "P2_06_trueLoss_history": {
+    "file": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/P2-06/a100_summary.json",
+    "sha256": "63e89a7305fd46c7989c53b1e5bb3fa6d668868784fcef0716d2c72990d49e44",
+    "actual_rows": [
+      {
+        "batch": 0,
+        "x": "598add0a9585efc275e1d91849d03e230901233908277e61c0550b09897809a5",
+        "y": "1e1f5344a982b6e649461bebed11967b53be8f6017c3855c2da6ad82c0da90c1",
+        "g": "076f642efadc88f709034a97ab84d5a1bd485f33b8f1c67faceec72cf41aaa45",
+        "forward": 1.153705706746777e-06,
+        "upstream": 2.7939677238464355e-09,
+        "fc_out_weight": 1.0389882214995039e-07
+      },
+      {
+        "batch": 307,
+        "x": "e5481b622cdfe8a84bd1098ed760fe803fef3ada0646e0c2a1a9f4814d56df27",
+        "y": "b617fc4c152c591745173fc5c383c8503eaf8eba43452764ca8eab9f5d028fb9",
+        "g": "bcb54d61e0095629116327fa8e721727767eb366cc54d70dcbeeb53f7715a3fe",
+        "forward": 1.2827945513604888e-06,
+        "upstream": 3.259629011154175e-09,
+        "fc_out_weight": 9.712185790322625e-08
+      },
+      {
+        "batch": 613,
+        "x": "55d10554130c3b01844cb2490347a03ab1d76175ba77600ebd19cdcfefe81929",
+        "y": "dd86cb2a4b1ae5a04f2479246889f0e4f12506e0b090dfc2dc4fd25f6dfb4f45",
+        "g": "20bafeaceb370ee8cce670b53cd1181cbc150349d484b486e92d596ee992154d",
+        "forward": 9.747633476497874e-07,
+        "upstream": 2.444721758365631e-09,
+        "fc_out_weight": 9.19094172293169e-08
+      }
+    ],
+    "usable": "firstbatch xmatches; legacyg fingerprint andscalarcomparison summaries exist",
+    "not_usable": "no A/BtrueLossvalues/fullgradient vectors/complete initialstate fromsummaryalone; gproducer notindependentlyboundtocurrenthook,not a directtensorGolden"
+  },
+  "native_split_l0_scope": {
+    "sha": "47f88999ebf584a4e16d60eac55f0174164a86840df2aa2967542943934f86fe",
+    "shape": [
+      800,
+      20,
+      64
+    ],
+    "native_l0_directly_observed": false
+  },
+  "actual_forward_hash_nonmatch": [
+    {
+      "arm": "A_fullcompat",
+      "L0sha": "51bbe2e4a5d88162fccfc7e9028e5a20e118821df3d9d8c4c5b445fe20374de6",
+      "L0differs_split_l0_SHA": true,
+      "L1differs_native_SHA": true,
+      "not_inferred": "no error magnitude/direction fromhashnonmatch"
+    },
+    {
+      "arm": "B_only_L0_mature_gate",
+      "L0sha": "2b664ba454959f41beb8e73fa7c5d1fd7da6105bc6d357f48db3edc4818d10d2",
+      "L0differs_split_l0_SHA": true,
+      "L1differs_native_SHA": true,
+      "not_inferred": "no error magnitude/direction fromhashnonmatch"
+    }
+  ]
+}

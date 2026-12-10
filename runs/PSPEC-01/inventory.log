@@ -1,0 +1,57 @@
+/usr/local/Ascend/cann-9.1.0
+/usr/local/Ascend/cann-9.1.0/bin/bisheng
+/usr/local/Ascend/cann-9.1.0/bin/ccec
++-------------------------------------------------------------------------------------------------+
+| npu-smi 25.7.rc1.10                              Version: 25.7.rc1.10                           |
++--------+------------------+---------------+-----------------------------------------------------+
+| NPU ID | Name             | Health        | Power(W)    Temp(C)           Hugepages-Usage(page) |
+|        |                  | Bus-Id        | NPU Util(%) Memory-Usage(MB)  HBM-Usage(MB)         |
++========+==================+===============+=====================================================+
+| 0      | Ascend950PR      | OK            | 219.5       65                0     / 0             |
+|        |                  | 0000:91:00.0  | 0           0    / 0          5291  / 131072        |
++========+==================+===============+=====================================================+
++---------------------------+---------------+-----------------------------------------------------+
+| NPU ID                    | Process id    | Process name             | Process memory(MB)       |
++===========================+===============+=====================================================+
+asc
+bin
+cann_uninstall.sh
+combo_script
+compat
+compiler
+conf
+devlib
+fwkacllib
+include
+lib64
+opp
+ops_uninstall.sh
+pkg_inc
+python
+query_pkg_version.sh
+runtime
+set_env.sh
+share
+test-ops
+toolkit
+toolkit_uninstall.sh
+tools
+var
+x86_64-linux
+TCN_native_restart_20261125
+TCN_npu
+/usr/local/Ascend/cann-9.1.0/asc/impl/basic_api/dav_3510/kernel_operator_mm_impl.h
+/usr/local/Ascend/cann-9.1.0/asc/impl/basic_api/dav_c100/kernel_operator_mm_impl.h
+/usr/local/Ascend/cann-9.1.0/asc/impl/basic_api/dav_c220/kernel_operator_mm_impl.h
+/usr/local/Ascend/cann-9.1.0/asc/impl/basic_api/dav_l300/kernel_operator_mm_impl.h
+/usr/local/Ascend/cann-9.1.0/asc/impl/basic_api/dav_l311/kernel_operator_mm_impl.h
+/usr/local/Ascend/cann-9.1.0/asc/impl/basic_api/dav_m200/kernel_operator_mm_impl.h
+/usr/local/Ascend/cann-9.1.0/asc/impl/basic_api/dav_m300/kernel_operator_mm_impl.h
+/usr/local/Ascend/cann-9.1.0/asc/impl/basic_api/dav_m310/kernel_operator_mm_impl.h
+/usr/local/Ascend/cann-9.1.0/compiler/asc/impl/basic_api/dav_3510/kernel_operator_mm_impl.h
+/usr/local/Ascend/cann-9.1.0/compiler/asc/impl/basic_api/dav_c100/kernel_operator_mm_impl.h
+/usr/local/Ascend/cann-9.1.0/compiler/asc/impl/basic_api/dav_c220/kernel_operator_mm_impl.h
+/usr/local/Ascend/cann-9.1.0/compiler/asc/impl/basic_api/dav_l300/kernel_operator_mm_impl.h
+/usr/local/Ascend/cann-9.1.0/compiler/asc/impl/basic_api/dav_l311/kernel_operator_mm_impl.h
+/usr/local/Ascend/cann-9.1.0/compiler/asc/impl/basic_api/dav_m200/kernel_operator_mm_impl.h
+/usr/local/Ascend/cann-9.1.0/compiler/asc/impl/basic_api/dav_m300/kernel_operator_mm_impl.h

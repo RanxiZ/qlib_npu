@@ -1,0 +1,114 @@
+{
+  "ticket": 135,
+  "events": [
+    {
+      "event": "enqueued",
+      "utc": "2026-12-02T02:22:48.538361+00:00",
+      "ticket": 135,
+      "root": "/workspace/.model_device_queue/v1/npu-0000_91_00.0",
+      "pid": 13594,
+      "started_proc": "509705001",
+      "model": "GRU",
+      "task": "gru-queue-fix-concentrated-regression"
+    },
+    {
+      "event": "queue_check",
+      "utc": "2026-12-02T02:22:49.309229+00:00",
+      "head": {
+        "ticket": 135,
+        "pid": 13594,
+        "started_proc": "509705001",
+        "model": "GRU",
+        "task": "gru-queue-fix-concentrated-regression"
+      },
+      "active": null,
+      "inventory": {
+        "physical": "0000:91:00.0",
+        "health": "OK",
+        "util_percent": 0,
+        "used_mib": 5242,
+        "total_mib": 131072,
+        "pids": []
+      }
+    },
+    {
+      "event": "lease_acquired",
+      "utc": "2026-12-02T02:22:49.995175+00:00",
+      "ticket": 135,
+      "queue_wait_seconds": 1.45715013705194,
+      "pid": 13594,
+      "started_proc": "509705001",
+      "model": "GRU",
+      "task": "gru-queue-fix-concentrated-regression"
+    },
+    {
+      "event": "device_start",
+      "utc": "2026-12-02T02:22:50.682075+00:00",
+      "inventory": {
+        "physical": "0000:91:00.0",
+        "health": "OK",
+        "util_percent": 0,
+        "used_mib": 5242,
+        "total_mib": 131072,
+        "pids": []
+      },
+      "command_name": "bash"
+    },
+    {
+      "event": "device_in_run",
+      "utc": "2026-12-02T02:23:52.133134+00:00",
+      "task_pid": 13673,
+      "inventory": {
+        "physical": "0000:91:00.0",
+        "health": "OK",
+        "util_percent": 0,
+        "used_mib": 5242,
+        "total_mib": 131072,
+        "pids": []
+      },
+      "external_pids": [],
+      "unknown_pids": []
+    },
+    {
+      "event": "task_exit",
+      "utc": "2026-12-02T02:24:18.615759+00:00",
+      "code": 1,
+      "task_seconds": 87.93356981873512,
+      "tainted": false,
+      "timed_out": false
+    },
+    {
+      "event": "release_check",
+      "utc": "2026-12-02T02:24:19.303110+00:00",
+      "inventory": {
+        "physical": "0000:91:00.0",
+        "health": "OK",
+        "util_percent": 0,
+        "used_mib": 5242,
+        "total_mib": 131072,
+        "pids": []
+      }
+    },
+    {
+      "event": "lease_released",
+      "utc": "2026-12-02T02:24:19.303430+00:00",
+      "ticket": 135
+    }
+  ],
+  "cpu_preflight": "PASS",
+  "compile_seconds": 37,
+  "compile_exit_code": 0,
+  "binary_sha256": "ce8a8861e41a1fb31496b2e285aa11b087ef33cceb7d2a57cc585b2ca6e5d18e",
+  "binary_load_cpu": "PASS",
+  "pytest_cpu_passed": 2,
+  "device_cases_failed_before_operator": 20,
+  "device_case_error": "TypeError: value should be one of Enum CubeMathType when setting cube_math_type, but got <class 'NoneType'>",
+  "rna_kernel_invocations_in_test_workers": 0,
+  "fixed_u": "NOT_RUN",
+  "real_loss": "NOT_RUN",
+  "parameter_updates": 0,
+  "full_qruns": 0,
+  "host_fix_acceptance": "OPEN: harness API mismatch prevents assessment",
+  "device_runs_used": 1,
+  "no_retry": true
+}

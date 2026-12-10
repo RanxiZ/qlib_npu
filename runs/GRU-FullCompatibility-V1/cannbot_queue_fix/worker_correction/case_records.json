@@ -1,0 +1,4338 @@
+[
+  {
+    "case": "A",
+    "custom_stream": false,
+    "library": "/workspace/gru_alignment/fullcompat_queue_fix_20261201/build/libop_l1_dw_rna_reg.so",
+    "library_sha256": "ce8a8861e41a1fb31496b2e285aa11b087ef33cceb7d2a57cc585b2ca6e5d18e",
+    "read_each": false,
+    "records": [
+      {
+        "cpu_exact": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": 2.0,
+            "64": 1.0
+          },
+          "sha256": "d9e5af8769a374e0e6e80ed70b327a8d2d5c29fb988bd02a05e2c479a6df3433",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "device_mature": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": 2.0,
+            "64": 1.0
+          },
+          "sha256": "d9e5af8769a374e0e6e80ed70b327a8d2d5c29fb988bd02a05e2c479a6df3433",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "output": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": 2.0,
+            "64": 1.0
+          },
+          "sha256": "d9e5af8769a374e0e6e80ed70b327a8d2d5c29fb988bd02a05e2c479a6df3433",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "pointer": 19792520019968,
+        "role": "input"
+      }
+    ],
+    "source_sha256": "c246571ade451f1b7b38d734aa9e0941a0acd6a719c44d210ba9ebbbbe59f2f0"
+  },
+  {
+    "case": "B",
+    "custom_stream": false,
+    "library": "/workspace/gru_alignment/fullcompat_queue_fix_20261201/build/libop_l1_dw_rna_reg.so",
+    "library_sha256": "ce8a8861e41a1fb31496b2e285aa11b087ef33cceb7d2a57cc585b2ca6e5d18e",
+    "read_each": false,
+    "records": [
+      {
+        "cpu_exact": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": -4.0,
+            "64": -2.0
+          },
+          "sha256": "a83ce4050b7c64064646f80b1c5fb6975df3bd25a7336f7d640ef78fe279520a",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "device_mature": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": -4.0,
+            "64": -2.0
+          },
+          "sha256": "a83ce4050b7c64064646f80b1c5fb6975df3bd25a7336f7d640ef78fe279520a",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "output": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": -4.0,
+            "64": -2.0
+          },
+          "sha256": "a83ce4050b7c64064646f80b1c5fb6975df3bd25a7336f7d640ef78fe279520a",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "pointer": 19792520019968,
+        "role": "recurrent"
+      }
+    ],
+    "source_sha256": "c246571ade451f1b7b38d734aa9e0941a0acd6a719c44d210ba9ebbbbe59f2f0"
+  },
+  {
+    "case": "C",
+    "custom_stream": false,
+    "library": "/workspace/gru_alignment/fullcompat_queue_fix_20261201/build/libop_l1_dw_rna_reg.so",
+    "library_sha256": "ce8a8861e41a1fb31496b2e285aa11b087ef33cceb7d2a57cc585b2ca6e5d18e",
+    "read_each": false,
+    "records": [
+      {
+        "cpu_exact": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": 2.0,
+            "64": 1.0
+          },
+          "sha256": "d9e5af8769a374e0e6e80ed70b327a8d2d5c29fb988bd02a05e2c479a6df3433",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "device_mature": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": 2.0,
+            "64": 1.0
+          },
+          "sha256": "d9e5af8769a374e0e6e80ed70b327a8d2d5c29fb988bd02a05e2c479a6df3433",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "output": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": 2.0,
+            "64": 1.0
+          },
+          "sha256": "d9e5af8769a374e0e6e80ed70b327a8d2d5c29fb988bd02a05e2c479a6df3433",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "pointer": 19792520019968,
+        "role": "input"
+      },
+      {
+        "cpu_exact": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": -4.0,
+            "64": -2.0
+          },
+          "sha256": "a83ce4050b7c64064646f80b1c5fb6975df3bd25a7336f7d640ef78fe279520a",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "device_mature": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": -4.0,
+            "64": -2.0
+          },
+          "sha256": "a83ce4050b7c64064646f80b1c5fb6975df3bd25a7336f7d640ef78fe279520a",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "output": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": -4.0,
+            "64": -2.0
+          },
+          "sha256": "a83ce4050b7c64064646f80b1c5fb6975df3bd25a7336f7d640ef78fe279520a",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "pointer": 19792520069120,
+        "role": "recurrent"
+      }
+    ],
+    "source_sha256": "c246571ade451f1b7b38d734aa9e0941a0acd6a719c44d210ba9ebbbbe59f2f0"
+  },
+  {
+    "case": "D",
+    "custom_stream": false,
+    "library": "/workspace/gru_alignment/fullcompat_queue_fix_20261201/build/libop_l1_dw_rna_reg.so",
+    "library_sha256": "ce8a8861e41a1fb31496b2e285aa11b087ef33cceb7d2a57cc585b2ca6e5d18e",
+    "read_each": false,
+    "records": [
+      {
+        "cpu_exact": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": -4.0,
+            "64": -2.0
+          },
+          "sha256": "a83ce4050b7c64064646f80b1c5fb6975df3bd25a7336f7d640ef78fe279520a",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "device_mature": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": -4.0,
+            "64": -2.0
+          },
+          "sha256": "a83ce4050b7c64064646f80b1c5fb6975df3bd25a7336f7d640ef78fe279520a",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "output": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": -4.0,
+            "64": -2.0
+          },
+          "sha256": "a83ce4050b7c64064646f80b1c5fb6975df3bd25a7336f7d640ef78fe279520a",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "pointer": 19792520019968,
+        "role": "recurrent"
+      },
+      {
+        "cpu_exact": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": 2.0,
+            "64": 1.0
+          },
+          "sha256": "d9e5af8769a374e0e6e80ed70b327a8d2d5c29fb988bd02a05e2c479a6df3433",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "device_mature": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": 2.0,
+            "64": 1.0
+          },
+          "sha256": "d9e5af8769a374e0e6e80ed70b327a8d2d5c29fb988bd02a05e2c479a6df3433",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "output": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": 2.0,
+            "64": 1.0
+          },
+          "sha256": "d9e5af8769a374e0e6e80ed70b327a8d2d5c29fb988bd02a05e2c479a6df3433",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "pointer": 19792520069120,
+        "role": "input"
+      }
+    ],
+    "source_sha256": "c246571ade451f1b7b38d734aa9e0941a0acd6a719c44d210ba9ebbbbe59f2f0"
+  },
+  {
+    "case": "E",
+    "custom_stream": false,
+    "library": "/workspace/gru_alignment/fullcompat_queue_fix_20261201/build/libop_l1_dw_rna_reg.so",
+    "library_sha256": "ce8a8861e41a1fb31496b2e285aa11b087ef33cceb7d2a57cc585b2ca6e5d18e",
+    "read_each": false,
+    "records": [
+      {
+        "cpu_exact": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": 2.0,
+            "64": 1.0
+          },
+          "sha256": "d9e5af8769a374e0e6e80ed70b327a8d2d5c29fb988bd02a05e2c479a6df3433",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "device_mature": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": 2.0,
+            "64": 1.0
+          },
+          "sha256": "d9e5af8769a374e0e6e80ed70b327a8d2d5c29fb988bd02a05e2c479a6df3433",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "output": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": 2.0,
+            "64": 1.0
+          },
+          "sha256": "d9e5af8769a374e0e6e80ed70b327a8d2d5c29fb988bd02a05e2c479a6df3433",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "pointer": 19792520019968,
+        "role": "input"
+      },
+      {
+        "cpu_exact": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": -4.0,
+            "64": -2.0
+          },
+          "sha256": "a83ce4050b7c64064646f80b1c5fb6975df3bd25a7336f7d640ef78fe279520a",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "device_mature": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": -4.0,
+            "64": -2.0
+          },
+          "sha256": "a83ce4050b7c64064646f80b1c5fb6975df3bd25a7336f7d640ef78fe279520a",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "output": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": -4.0,
+            "64": -2.0
+          },
+          "sha256": "a83ce4050b7c64064646f80b1c5fb6975df3bd25a7336f7d640ef78fe279520a",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "pointer": 19792520069120,
+        "role": "recurrent"
+      },
+      {
+        "cpu_exact": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": 2.0,
+            "64": 1.0
+          },
+          "sha256": "d9e5af8769a374e0e6e80ed70b327a8d2d5c29fb988bd02a05e2c479a6df3433",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "device_mature": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": 2.0,
+            "64": 1.0
+          },
+          "sha256": "d9e5af8769a374e0e6e80ed70b327a8d2d5c29fb988bd02a05e2c479a6df3433",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "output": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": 2.0,
+            "64": 1.0
+          },
+          "sha256": "d9e5af8769a374e0e6e80ed70b327a8d2d5c29fb988bd02a05e2c479a6df3433",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "pointer": 19792520118272,
+        "role": "input"
+      },
+      {
+        "cpu_exact": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": -4.0,
+            "64": -2.0
+          },
+          "sha256": "a83ce4050b7c64064646f80b1c5fb6975df3bd25a7336f7d640ef78fe279520a",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "device_mature": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": -4.0,
+            "64": -2.0
+          },
+          "sha256": "a83ce4050b7c64064646f80b1c5fb6975df3bd25a7336f7d640ef78fe279520a",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "output": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": -4.0,
+            "64": -2.0
+          },
+          "sha256": "a83ce4050b7c64064646f80b1c5fb6975df3bd25a7336f7d640ef78fe279520a",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "pointer": 19792520167424,
+        "role": "recurrent"
+      },
+      {
+        "cpu_exact": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": 2.0,
+            "64": 1.0
+          },
+          "sha256": "d9e5af8769a374e0e6e80ed70b327a8d2d5c29fb988bd02a05e2c479a6df3433",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "device_mature": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": 2.0,
+            "64": 1.0
+          },
+          "sha256": "d9e5af8769a374e0e6e80ed70b327a8d2d5c29fb988bd02a05e2c479a6df3433",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "output": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": 2.0,
+            "64": 1.0
+          },
+          "sha256": "d9e5af8769a374e0e6e80ed70b327a8d2d5c29fb988bd02a05e2c479a6df3433",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "pointer": 19792520216576,
+        "role": "input"
+      },
+      {
+        "cpu_exact": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": -4.0,
+            "64": -2.0
+          },
+          "sha256": "a83ce4050b7c64064646f80b1c5fb6975df3bd25a7336f7d640ef78fe279520a",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "device_mature": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": -4.0,
+            "64": -2.0
+          },
+          "sha256": "a83ce4050b7c64064646f80b1c5fb6975df3bd25a7336f7d640ef78fe279520a",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "output": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": -4.0,
+            "64": -2.0
+          },
+          "sha256": "a83ce4050b7c64064646f80b1c5fb6975df3bd25a7336f7d640ef78fe279520a",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "pointer": 19792520265728,
+        "role": "recurrent"
+      },
+      {
+        "cpu_exact": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": 2.0,
+            "64": 1.0
+          },
+          "sha256": "d9e5af8769a374e0e6e80ed70b327a8d2d5c29fb988bd02a05e2c479a6df3433",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "device_mature": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": 2.0,
+            "64": 1.0
+          },
+          "sha256": "d9e5af8769a374e0e6e80ed70b327a8d2d5c29fb988bd02a05e2c479a6df3433",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "output": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": 2.0,
+            "64": 1.0
+          },
+          "sha256": "d9e5af8769a374e0e6e80ed70b327a8d2d5c29fb988bd02a05e2c479a6df3433",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "pointer": 19792520314880,
+        "role": "input"
+      },
+      {
+        "cpu_exact": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": -4.0,
+            "64": -2.0
+          },
+          "sha256": "a83ce4050b7c64064646f80b1c5fb6975df3bd25a7336f7d640ef78fe279520a",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "device_mature": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": -4.0,
+            "64": -2.0
+          },
+          "sha256": "a83ce4050b7c64064646f80b1c5fb6975df3bd25a7336f7d640ef78fe279520a",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "output": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": -4.0,
+            "64": -2.0
+          },
+          "sha256": "a83ce4050b7c64064646f80b1c5fb6975df3bd25a7336f7d640ef78fe279520a",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "pointer": 19792520364032,
+        "role": "recurrent"
+      },
+      {
+        "cpu_exact": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": 2.0,
+            "64": 1.0
+          },
+          "sha256": "d9e5af8769a374e0e6e80ed70b327a8d2d5c29fb988bd02a05e2c479a6df3433",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "device_mature": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": 2.0,
+            "64": 1.0
+          },
+          "sha256": "d9e5af8769a374e0e6e80ed70b327a8d2d5c29fb988bd02a05e2c479a6df3433",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "output": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": 2.0,
+            "64": 1.0
+          },
+          "sha256": "d9e5af8769a374e0e6e80ed70b327a8d2d5c29fb988bd02a05e2c479a6df3433",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "pointer": 19792520413184,
+        "role": "input"
+      },
+      {
+        "cpu_exact": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": -4.0,
+            "64": -2.0
+          },
+          "sha256": "a83ce4050b7c64064646f80b1c5fb6975df3bd25a7336f7d640ef78fe279520a",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "device_mature": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": -4.0,
+            "64": -2.0
+          },
+          "sha256": "a83ce4050b7c64064646f80b1c5fb6975df3bd25a7336f7d640ef78fe279520a",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "output": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": -4.0,
+            "64": -2.0
+          },
+          "sha256": "a83ce4050b7c64064646f80b1c5fb6975df3bd25a7336f7d640ef78fe279520a",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "pointer": 19792520462336,
+        "role": "recurrent"
+      },
+      {
+        "cpu_exact": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": 2.0,
+            "64": 1.0
+          },
+          "sha256": "d9e5af8769a374e0e6e80ed70b327a8d2d5c29fb988bd02a05e2c479a6df3433",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "device_mature": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": 2.0,
+            "64": 1.0
+          },
+          "sha256": "d9e5af8769a374e0e6e80ed70b327a8d2d5c29fb988bd02a05e2c479a6df3433",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "output": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": 2.0,
+            "64": 1.0
+          },
+          "sha256": "d9e5af8769a374e0e6e80ed70b327a8d2d5c29fb988bd02a05e2c479a6df3433",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "pointer": 19792520511488,
+        "role": "input"
+      },
+      {
+        "cpu_exact": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": -4.0,
+            "64": -2.0
+          },
+          "sha256": "a83ce4050b7c64064646f80b1c5fb6975df3bd25a7336f7d640ef78fe279520a",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "device_mature": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": -4.0,
+            "64": -2.0
+          },
+          "sha256": "a83ce4050b7c64064646f80b1c5fb6975df3bd25a7336f7d640ef78fe279520a",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "output": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": -4.0,
+            "64": -2.0
+          },
+          "sha256": "a83ce4050b7c64064646f80b1c5fb6975df3bd25a7336f7d640ef78fe279520a",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "pointer": 19792520560640,
+        "role": "recurrent"
+      },
+      {
+        "cpu_exact": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": 2.0,
+            "64": 1.0
+          },
+          "sha256": "d9e5af8769a374e0e6e80ed70b327a8d2d5c29fb988bd02a05e2c479a6df3433",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "device_mature": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": 2.0,
+            "64": 1.0
+          },
+          "sha256": "d9e5af8769a374e0e6e80ed70b327a8d2d5c29fb988bd02a05e2c479a6df3433",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "output": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": 2.0,
+            "64": 1.0
+          },
+          "sha256": "d9e5af8769a374e0e6e80ed70b327a8d2d5c29fb988bd02a05e2c479a6df3433",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "pointer": 19792520609792,
+        "role": "input"
+      },
+      {
+        "cpu_exact": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": -4.0,
+            "64": -2.0
+          },
+          "sha256": "a83ce4050b7c64064646f80b1c5fb6975df3bd25a7336f7d640ef78fe279520a",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "device_mature": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": -4.0,
+            "64": -2.0
+          },
+          "sha256": "a83ce4050b7c64064646f80b1c5fb6975df3bd25a7336f7d640ef78fe279520a",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "output": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": -4.0,
+            "64": -2.0
+          },
+          "sha256": "a83ce4050b7c64064646f80b1c5fb6975df3bd25a7336f7d640ef78fe279520a",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "pointer": 19792520658944,
+        "role": "recurrent"
+      },
+      {
+        "cpu_exact": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": 2.0,
+            "64": 1.0
+          },
+          "sha256": "d9e5af8769a374e0e6e80ed70b327a8d2d5c29fb988bd02a05e2c479a6df3433",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "device_mature": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": 2.0,
+            "64": 1.0
+          },
+          "sha256": "d9e5af8769a374e0e6e80ed70b327a8d2d5c29fb988bd02a05e2c479a6df3433",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "output": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": 2.0,
+            "64": 1.0
+          },
+          "sha256": "d9e5af8769a374e0e6e80ed70b327a8d2d5c29fb988bd02a05e2c479a6df3433",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "pointer": 19792520708096,
+        "role": "input"
+      },
+      {
+        "cpu_exact": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": -4.0,
+            "64": -2.0
+          },
+          "sha256": "a83ce4050b7c64064646f80b1c5fb6975df3bd25a7336f7d640ef78fe279520a",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "device_mature": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": -4.0,
+            "64": -2.0
+          },
+          "sha256": "a83ce4050b7c64064646f80b1c5fb6975df3bd25a7336f7d640ef78fe279520a",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "output": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": -4.0,
+            "64": -2.0
+          },
+          "sha256": "a83ce4050b7c64064646f80b1c5fb6975df3bd25a7336f7d640ef78fe279520a",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "pointer": 19792520757248,
+        "role": "recurrent"
+      }
+    ],
+    "source_sha256": "c246571ade451f1b7b38d734aa9e0941a0acd6a719c44d210ba9ebbbbe59f2f0"
+  },
+  {
+    "case": "A",
+    "custom_stream": true,
+    "library": "/workspace/gru_alignment/fullcompat_queue_fix_20261201/build/libop_l1_dw_rna_reg.so",
+    "library_sha256": "ce8a8861e41a1fb31496b2e285aa11b087ef33cceb7d2a57cc585b2ca6e5d18e",
+    "read_each": false,
+    "records": [
+      {
+        "cpu_exact": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": 2.0,
+            "64": 1.0
+          },
+          "sha256": "d9e5af8769a374e0e6e80ed70b327a8d2d5c29fb988bd02a05e2c479a6df3433",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "device_mature": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": 2.0,
+            "64": 1.0
+          },
+          "sha256": "d9e5af8769a374e0e6e80ed70b327a8d2d5c29fb988bd02a05e2c479a6df3433",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "output": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": 2.0,
+            "64": 1.0
+          },
+          "sha256": "d9e5af8769a374e0e6e80ed70b327a8d2d5c29fb988bd02a05e2c479a6df3433",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "pointer": 19792540991488,
+        "role": "input"
+      }
+    ],
+    "source_sha256": "c246571ade451f1b7b38d734aa9e0941a0acd6a719c44d210ba9ebbbbe59f2f0"
+  },
+  {
+    "case": "B",
+    "custom_stream": true,
+    "library": "/workspace/gru_alignment/fullcompat_queue_fix_20261201/build/libop_l1_dw_rna_reg.so",
+    "library_sha256": "ce8a8861e41a1fb31496b2e285aa11b087ef33cceb7d2a57cc585b2ca6e5d18e",
+    "read_each": false,
+    "records": [
+      {
+        "cpu_exact": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": -4.0,
+            "64": -2.0
+          },
+          "sha256": "a83ce4050b7c64064646f80b1c5fb6975df3bd25a7336f7d640ef78fe279520a",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "device_mature": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": -4.0,
+            "64": -2.0
+          },
+          "sha256": "a83ce4050b7c64064646f80b1c5fb6975df3bd25a7336f7d640ef78fe279520a",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "output": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": -4.0,
+            "64": -2.0
+          },
+          "sha256": "a83ce4050b7c64064646f80b1c5fb6975df3bd25a7336f7d640ef78fe279520a",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "pointer": 19792540991488,
+        "role": "recurrent"
+      }
+    ],
+    "source_sha256": "c246571ade451f1b7b38d734aa9e0941a0acd6a719c44d210ba9ebbbbe59f2f0"
+  },
+  {
+    "case": "C",
+    "custom_stream": true,
+    "library": "/workspace/gru_alignment/fullcompat_queue_fix_20261201/build/libop_l1_dw_rna_reg.so",
+    "library_sha256": "ce8a8861e41a1fb31496b2e285aa11b087ef33cceb7d2a57cc585b2ca6e5d18e",
+    "read_each": false,
+    "records": [
+      {
+        "cpu_exact": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": 2.0,
+            "64": 1.0
+          },
+          "sha256": "d9e5af8769a374e0e6e80ed70b327a8d2d5c29fb988bd02a05e2c479a6df3433",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "device_mature": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": 2.0,
+            "64": 1.0
+          },
+          "sha256": "d9e5af8769a374e0e6e80ed70b327a8d2d5c29fb988bd02a05e2c479a6df3433",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "output": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": 2.0,
+            "64": 1.0
+          },
+          "sha256": "d9e5af8769a374e0e6e80ed70b327a8d2d5c29fb988bd02a05e2c479a6df3433",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "pointer": 19792540991488,
+        "role": "input"
+      },
+      {
+        "cpu_exact": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": -4.0,
+            "64": -2.0
+          },
+          "sha256": "a83ce4050b7c64064646f80b1c5fb6975df3bd25a7336f7d640ef78fe279520a",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "device_mature": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": -4.0,
+            "64": -2.0
+          },
+          "sha256": "a83ce4050b7c64064646f80b1c5fb6975df3bd25a7336f7d640ef78fe279520a",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "output": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": -4.0,
+            "64": -2.0
+          },
+          "sha256": "a83ce4050b7c64064646f80b1c5fb6975df3bd25a7336f7d640ef78fe279520a",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "pointer": 19792541040640,
+        "role": "recurrent"
+      }
+    ],
+    "source_sha256": "c246571ade451f1b7b38d734aa9e0941a0acd6a719c44d210ba9ebbbbe59f2f0"
+  },
+  {
+    "case": "D",
+    "custom_stream": true,
+    "library": "/workspace/gru_alignment/fullcompat_queue_fix_20261201/build/libop_l1_dw_rna_reg.so",
+    "library_sha256": "ce8a8861e41a1fb31496b2e285aa11b087ef33cceb7d2a57cc585b2ca6e5d18e",
+    "read_each": false,
+    "records": [
+      {
+        "cpu_exact": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": -4.0,
+            "64": -2.0
+          },
+          "sha256": "a83ce4050b7c64064646f80b1c5fb6975df3bd25a7336f7d640ef78fe279520a",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "device_mature": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": -4.0,
+            "64": -2.0
+          },
+          "sha256": "a83ce4050b7c64064646f80b1c5fb6975df3bd25a7336f7d640ef78fe279520a",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "output": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": -4.0,
+            "64": -2.0
+          },
+          "sha256": "a83ce4050b7c64064646f80b1c5fb6975df3bd25a7336f7d640ef78fe279520a",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "pointer": 19792540991488,
+        "role": "recurrent"
+      },
+      {
+        "cpu_exact": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": 2.0,
+            "64": 1.0
+          },
+          "sha256": "d9e5af8769a374e0e6e80ed70b327a8d2d5c29fb988bd02a05e2c479a6df3433",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "device_mature": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": 2.0,
+            "64": 1.0
+          },
+          "sha256": "d9e5af8769a374e0e6e80ed70b327a8d2d5c29fb988bd02a05e2c479a6df3433",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "output": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": 2.0,
+            "64": 1.0
+          },
+          "sha256": "d9e5af8769a374e0e6e80ed70b327a8d2d5c29fb988bd02a05e2c479a6df3433",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "pointer": 19792541040640,
+        "role": "input"
+      }
+    ],
+    "source_sha256": "c246571ade451f1b7b38d734aa9e0941a0acd6a719c44d210ba9ebbbbe59f2f0"
+  },
+  {
+    "case": "E",
+    "custom_stream": true,
+    "library": "/workspace/gru_alignment/fullcompat_queue_fix_20261201/build/libop_l1_dw_rna_reg.so",
+    "library_sha256": "ce8a8861e41a1fb31496b2e285aa11b087ef33cceb7d2a57cc585b2ca6e5d18e",
+    "read_each": false,
+    "records": [
+      {
+        "cpu_exact": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": 2.0,
+            "64": 1.0
+          },
+          "sha256": "d9e5af8769a374e0e6e80ed70b327a8d2d5c29fb988bd02a05e2c479a6df3433",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "device_mature": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": 2.0,
+            "64": 1.0
+          },
+          "sha256": "d9e5af8769a374e0e6e80ed70b327a8d2d5c29fb988bd02a05e2c479a6df3433",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "output": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": 2.0,
+            "64": 1.0
+          },
+          "sha256": "d9e5af8769a374e0e6e80ed70b327a8d2d5c29fb988bd02a05e2c479a6df3433",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "pointer": 19792540991488,
+        "role": "input"
+      },
+      {
+        "cpu_exact": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": -4.0,
+            "64": -2.0
+          },
+          "sha256": "a83ce4050b7c64064646f80b1c5fb6975df3bd25a7336f7d640ef78fe279520a",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "device_mature": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": -4.0,
+            "64": -2.0
+          },
+          "sha256": "a83ce4050b7c64064646f80b1c5fb6975df3bd25a7336f7d640ef78fe279520a",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "output": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": -4.0,
+            "64": -2.0
+          },
+          "sha256": "a83ce4050b7c64064646f80b1c5fb6975df3bd25a7336f7d640ef78fe279520a",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "pointer": 19792541040640,
+        "role": "recurrent"
+      },
+      {
+        "cpu_exact": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": 2.0,
+            "64": 1.0
+          },
+          "sha256": "d9e5af8769a374e0e6e80ed70b327a8d2d5c29fb988bd02a05e2c479a6df3433",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "device_mature": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": 2.0,
+            "64": 1.0
+          },
+          "sha256": "d9e5af8769a374e0e6e80ed70b327a8d2d5c29fb988bd02a05e2c479a6df3433",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "output": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": 2.0,
+            "64": 1.0
+          },
+          "sha256": "d9e5af8769a374e0e6e80ed70b327a8d2d5c29fb988bd02a05e2c479a6df3433",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "pointer": 19792541089792,
+        "role": "input"
+      },
+      {
+        "cpu_exact": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": -4.0,
+            "64": -2.0
+          },
+          "sha256": "a83ce4050b7c64064646f80b1c5fb6975df3bd25a7336f7d640ef78fe279520a",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "device_mature": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": -4.0,
+            "64": -2.0
+          },
+          "sha256": "a83ce4050b7c64064646f80b1c5fb6975df3bd25a7336f7d640ef78fe279520a",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "output": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": -4.0,
+            "64": -2.0
+          },
+          "sha256": "a83ce4050b7c64064646f80b1c5fb6975df3bd25a7336f7d640ef78fe279520a",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "pointer": 19792541138944,
+        "role": "recurrent"
+      },
+      {
+        "cpu_exact": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": 2.0,
+            "64": 1.0
+          },
+          "sha256": "d9e5af8769a374e0e6e80ed70b327a8d2d5c29fb988bd02a05e2c479a6df3433",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "device_mature": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": 2.0,
+            "64": 1.0
+          },
+          "sha256": "d9e5af8769a374e0e6e80ed70b327a8d2d5c29fb988bd02a05e2c479a6df3433",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "output": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": 2.0,
+            "64": 1.0
+          },
+          "sha256": "d9e5af8769a374e0e6e80ed70b327a8d2d5c29fb988bd02a05e2c479a6df3433",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "pointer": 19792541188096,
+        "role": "input"
+      },
+      {
+        "cpu_exact": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": -4.0,
+            "64": -2.0
+          },
+          "sha256": "a83ce4050b7c64064646f80b1c5fb6975df3bd25a7336f7d640ef78fe279520a",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "device_mature": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": -4.0,
+            "64": -2.0
+          },
+          "sha256": "a83ce4050b7c64064646f80b1c5fb6975df3bd25a7336f7d640ef78fe279520a",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "output": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": -4.0,
+            "64": -2.0
+          },
+          "sha256": "a83ce4050b7c64064646f80b1c5fb6975df3bd25a7336f7d640ef78fe279520a",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "pointer": 19792541237248,
+        "role": "recurrent"
+      },
+      {
+        "cpu_exact": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": 2.0,
+            "64": 1.0
+          },
+          "sha256": "d9e5af8769a374e0e6e80ed70b327a8d2d5c29fb988bd02a05e2c479a6df3433",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "device_mature": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": 2.0,
+            "64": 1.0
+          },
+          "sha256": "d9e5af8769a374e0e6e80ed70b327a8d2d5c29fb988bd02a05e2c479a6df3433",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "output": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": 2.0,
+            "64": 1.0
+          },
+          "sha256": "d9e5af8769a374e0e6e80ed70b327a8d2d5c29fb988bd02a05e2c479a6df3433",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "pointer": 19792541286400,
+        "role": "input"
+      },
+      {
+        "cpu_exact": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": -4.0,
+            "64": -2.0
+          },
+          "sha256": "a83ce4050b7c64064646f80b1c5fb6975df3bd25a7336f7d640ef78fe279520a",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "device_mature": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": -4.0,
+            "64": -2.0
+          },
+          "sha256": "a83ce4050b7c64064646f80b1c5fb6975df3bd25a7336f7d640ef78fe279520a",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "output": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": -4.0,
+            "64": -2.0
+          },
+          "sha256": "a83ce4050b7c64064646f80b1c5fb6975df3bd25a7336f7d640ef78fe279520a",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "pointer": 19792541335552,
+        "role": "recurrent"
+      },
+      {
+        "cpu_exact": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": 2.0,
+            "64": 1.0
+          },
+          "sha256": "d9e5af8769a374e0e6e80ed70b327a8d2d5c29fb988bd02a05e2c479a6df3433",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "device_mature": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": 2.0,
+            "64": 1.0
+          },
+          "sha256": "d9e5af8769a374e0e6e80ed70b327a8d2d5c29fb988bd02a05e2c479a6df3433",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "output": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": 2.0,
+            "64": 1.0
+          },
+          "sha256": "d9e5af8769a374e0e6e80ed70b327a8d2d5c29fb988bd02a05e2c479a6df3433",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "pointer": 19792541384704,
+        "role": "input"
+      },
+      {
+        "cpu_exact": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": -4.0,
+            "64": -2.0
+          },
+          "sha256": "a83ce4050b7c64064646f80b1c5fb6975df3bd25a7336f7d640ef78fe279520a",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "device_mature": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": -4.0,
+            "64": -2.0
+          },
+          "sha256": "a83ce4050b7c64064646f80b1c5fb6975df3bd25a7336f7d640ef78fe279520a",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "output": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": -4.0,
+            "64": -2.0
+          },
+          "sha256": "a83ce4050b7c64064646f80b1c5fb6975df3bd25a7336f7d640ef78fe279520a",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "pointer": 19792541433856,
+        "role": "recurrent"
+      },
+      {
+        "cpu_exact": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": 2.0,
+            "64": 1.0
+          },
+          "sha256": "d9e5af8769a374e0e6e80ed70b327a8d2d5c29fb988bd02a05e2c479a6df3433",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "device_mature": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": 2.0,
+            "64": 1.0
+          },
+          "sha256": "d9e5af8769a374e0e6e80ed70b327a8d2d5c29fb988bd02a05e2c479a6df3433",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "output": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": 2.0,
+            "64": 1.0
+          },
+          "sha256": "d9e5af8769a374e0e6e80ed70b327a8d2d5c29fb988bd02a05e2c479a6df3433",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "pointer": 19792541483008,
+        "role": "input"
+      },
+      {
+        "cpu_exact": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": -4.0,
+            "64": -2.0
+          },
+          "sha256": "a83ce4050b7c64064646f80b1c5fb6975df3bd25a7336f7d640ef78fe279520a",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "device_mature": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": -4.0,
+            "64": -2.0
+          },
+          "sha256": "a83ce4050b7c64064646f80b1c5fb6975df3bd25a7336f7d640ef78fe279520a",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "output": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": -4.0,
+            "64": -2.0
+          },
+          "sha256": "a83ce4050b7c64064646f80b1c5fb6975df3bd25a7336f7d640ef78fe279520a",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "pointer": 19792541532160,
+        "role": "recurrent"
+      },
+      {
+        "cpu_exact": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": 2.0,
+            "64": 1.0
+          },
+          "sha256": "d9e5af8769a374e0e6e80ed70b327a8d2d5c29fb988bd02a05e2c479a6df3433",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "device_mature": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": 2.0,
+            "64": 1.0
+          },
+          "sha256": "d9e5af8769a374e0e6e80ed70b327a8d2d5c29fb988bd02a05e2c479a6df3433",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "output": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": 2.0,
+            "64": 1.0
+          },
+          "sha256": "d9e5af8769a374e0e6e80ed70b327a8d2d5c29fb988bd02a05e2c479a6df3433",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "pointer": 19792541581312,
+        "role": "input"
+      },
+      {
+        "cpu_exact": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": -4.0,
+            "64": -2.0
+          },
+          "sha256": "a83ce4050b7c64064646f80b1c5fb6975df3bd25a7336f7d640ef78fe279520a",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "device_mature": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": -4.0,
+            "64": -2.0
+          },
+          "sha256": "a83ce4050b7c64064646f80b1c5fb6975df3bd25a7336f7d640ef78fe279520a",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "output": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": -4.0,
+            "64": -2.0
+          },
+          "sha256": "a83ce4050b7c64064646f80b1c5fb6975df3bd25a7336f7d640ef78fe279520a",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "pointer": 19792541630464,
+        "role": "recurrent"
+      },
+      {
+        "cpu_exact": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": 2.0,
+            "64": 1.0
+          },
+          "sha256": "d9e5af8769a374e0e6e80ed70b327a8d2d5c29fb988bd02a05e2c479a6df3433",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "device_mature": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": 2.0,
+            "64": 1.0
+          },
+          "sha256": "d9e5af8769a374e0e6e80ed70b327a8d2d5c29fb988bd02a05e2c479a6df3433",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "output": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": 2.0,
+            "64": 1.0
+          },
+          "sha256": "d9e5af8769a374e0e6e80ed70b327a8d2d5c29fb988bd02a05e2c479a6df3433",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "pointer": 19792541679616,
+        "role": "input"
+      },
+      {
+        "cpu_exact": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": -4.0,
+            "64": -2.0
+          },
+          "sha256": "a83ce4050b7c64064646f80b1c5fb6975df3bd25a7336f7d640ef78fe279520a",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "device_mature": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": -4.0,
+            "64": -2.0
+          },
+          "sha256": "a83ce4050b7c64064646f80b1c5fb6975df3bd25a7336f7d640ef78fe279520a",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "output": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": -4.0,
+            "64": -2.0
+          },
+          "sha256": "a83ce4050b7c64064646f80b1c5fb6975df3bd25a7336f7d640ef78fe279520a",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "pointer": 19792541728768,
+        "role": "recurrent"
+      }
+    ],
+    "source_sha256": "c246571ade451f1b7b38d734aa9e0941a0acd6a719c44d210ba9ebbbbe59f2f0"
+  },
+  {
+    "case": "A",
+    "custom_stream": false,
+    "library": "/workspace/gru_alignment/fullcompat_queue_fix_20261201/build/libop_l1_dw_rna_reg.so",
+    "library_sha256": "ce8a8861e41a1fb31496b2e285aa11b087ef33cceb7d2a57cc585b2ca6e5d18e",
+    "read_each": true,
+    "records": [
+      {
+        "controlled_immediate": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": 2.0,
+            "64": 1.0
+          },
+          "sha256": "d9e5af8769a374e0e6e80ed70b327a8d2d5c29fb988bd02a05e2c479a6df3433",
+          "shape": [
+            192,
+            64
+          ]
+        }
+      },
+      {
+        "cpu_exact": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": 2.0,
+            "64": 1.0
+          },
+          "sha256": "d9e5af8769a374e0e6e80ed70b327a8d2d5c29fb988bd02a05e2c479a6df3433",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "device_mature": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": 2.0,
+            "64": 1.0
+          },
+          "sha256": "d9e5af8769a374e0e6e80ed70b327a8d2d5c29fb988bd02a05e2c479a6df3433",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "output": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": 2.0,
+            "64": 1.0
+          },
+          "sha256": "d9e5af8769a374e0e6e80ed70b327a8d2d5c29fb988bd02a05e2c479a6df3433",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "pointer": 19792520019968,
+        "role": "input"
+      }
+    ],
+    "source_sha256": "c246571ade451f1b7b38d734aa9e0941a0acd6a719c44d210ba9ebbbbe59f2f0"
+  },
+  {
+    "case": "B",
+    "custom_stream": false,
+    "library": "/workspace/gru_alignment/fullcompat_queue_fix_20261201/build/libop_l1_dw_rna_reg.so",
+    "library_sha256": "ce8a8861e41a1fb31496b2e285aa11b087ef33cceb7d2a57cc585b2ca6e5d18e",
+    "read_each": true,
+    "records": [
+      {
+        "controlled_immediate": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": -4.0,
+            "64": -2.0
+          },
+          "sha256": "a83ce4050b7c64064646f80b1c5fb6975df3bd25a7336f7d640ef78fe279520a",
+          "shape": [
+            192,
+            64
+          ]
+        }
+      },
+      {
+        "cpu_exact": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": -4.0,
+            "64": -2.0
+          },
+          "sha256": "a83ce4050b7c64064646f80b1c5fb6975df3bd25a7336f7d640ef78fe279520a",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "device_mature": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": -4.0,
+            "64": -2.0
+          },
+          "sha256": "a83ce4050b7c64064646f80b1c5fb6975df3bd25a7336f7d640ef78fe279520a",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "output": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": -4.0,
+            "64": -2.0
+          },
+          "sha256": "a83ce4050b7c64064646f80b1c5fb6975df3bd25a7336f7d640ef78fe279520a",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "pointer": 19792520019968,
+        "role": "recurrent"
+      }
+    ],
+    "source_sha256": "c246571ade451f1b7b38d734aa9e0941a0acd6a719c44d210ba9ebbbbe59f2f0"
+  },
+  {
+    "case": "C",
+    "custom_stream": false,
+    "library": "/workspace/gru_alignment/fullcompat_queue_fix_20261201/build/libop_l1_dw_rna_reg.so",
+    "library_sha256": "ce8a8861e41a1fb31496b2e285aa11b087ef33cceb7d2a57cc585b2ca6e5d18e",
+    "read_each": true,
+    "records": [
+      {
+        "controlled_immediate": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": 2.0,
+            "64": 1.0
+          },
+          "sha256": "d9e5af8769a374e0e6e80ed70b327a8d2d5c29fb988bd02a05e2c479a6df3433",
+          "shape": [
+            192,
+            64
+          ]
+        }
+      },
+      {
+        "controlled_immediate": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": -4.0,
+            "64": -2.0
+          },
+          "sha256": "a83ce4050b7c64064646f80b1c5fb6975df3bd25a7336f7d640ef78fe279520a",
+          "shape": [
+            192,
+            64
+          ]
+        }
+      },
+      {
+        "cpu_exact": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": 2.0,
+            "64": 1.0
+          },
+          "sha256": "d9e5af8769a374e0e6e80ed70b327a8d2d5c29fb988bd02a05e2c479a6df3433",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "device_mature": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": 2.0,
+            "64": 1.0
+          },
+          "sha256": "d9e5af8769a374e0e6e80ed70b327a8d2d5c29fb988bd02a05e2c479a6df3433",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "output": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": 2.0,
+            "64": 1.0
+          },
+          "sha256": "d9e5af8769a374e0e6e80ed70b327a8d2d5c29fb988bd02a05e2c479a6df3433",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "pointer": 19792520019968,
+        "role": "input"
+      },
+      {
+        "cpu_exact": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": -4.0,
+            "64": -2.0
+          },
+          "sha256": "a83ce4050b7c64064646f80b1c5fb6975df3bd25a7336f7d640ef78fe279520a",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "device_mature": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": -4.0,
+            "64": -2.0
+          },
+          "sha256": "a83ce4050b7c64064646f80b1c5fb6975df3bd25a7336f7d640ef78fe279520a",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "output": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": -4.0,
+            "64": -2.0
+          },
+          "sha256": "a83ce4050b7c64064646f80b1c5fb6975df3bd25a7336f7d640ef78fe279520a",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "pointer": 19792520069120,
+        "role": "recurrent"
+      }
+    ],
+    "source_sha256": "c246571ade451f1b7b38d734aa9e0941a0acd6a719c44d210ba9ebbbbe59f2f0"
+  },
+  {
+    "case": "D",
+    "custom_stream": false,
+    "library": "/workspace/gru_alignment/fullcompat_queue_fix_20261201/build/libop_l1_dw_rna_reg.so",
+    "library_sha256": "ce8a8861e41a1fb31496b2e285aa11b087ef33cceb7d2a57cc585b2ca6e5d18e",
+    "read_each": true,
+    "records": [
+      {
+        "controlled_immediate": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": -4.0,
+            "64": -2.0
+          },
+          "sha256": "a83ce4050b7c64064646f80b1c5fb6975df3bd25a7336f7d640ef78fe279520a",
+          "shape": [
+            192,
+            64
+          ]
+        }
+      },
+      {
+        "controlled_immediate": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": 2.0,
+            "64": 1.0
+          },
+          "sha256": "d9e5af8769a374e0e6e80ed70b327a8d2d5c29fb988bd02a05e2c479a6df3433",
+          "shape": [
+            192,
+            64
+          ]
+        }
+      },
+      {
+        "cpu_exact": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": -4.0,
+            "64": -2.0
+          },
+          "sha256": "a83ce4050b7c64064646f80b1c5fb6975df3bd25a7336f7d640ef78fe279520a",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "device_mature": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": -4.0,
+            "64": -2.0
+          },
+          "sha256": "a83ce4050b7c64064646f80b1c5fb6975df3bd25a7336f7d640ef78fe279520a",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "output": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": -4.0,
+            "64": -2.0
+          },
+          "sha256": "a83ce4050b7c64064646f80b1c5fb6975df3bd25a7336f7d640ef78fe279520a",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "pointer": 19792520019968,
+        "role": "recurrent"
+      },
+      {
+        "cpu_exact": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": 2.0,
+            "64": 1.0
+          },
+          "sha256": "d9e5af8769a374e0e6e80ed70b327a8d2d5c29fb988bd02a05e2c479a6df3433",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "device_mature": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": 2.0,
+            "64": 1.0
+          },
+          "sha256": "d9e5af8769a374e0e6e80ed70b327a8d2d5c29fb988bd02a05e2c479a6df3433",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "output": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": 2.0,
+            "64": 1.0
+          },
+          "sha256": "d9e5af8769a374e0e6e80ed70b327a8d2d5c29fb988bd02a05e2c479a6df3433",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "pointer": 19792520069120,
+        "role": "input"
+      }
+    ],
+    "source_sha256": "c246571ade451f1b7b38d734aa9e0941a0acd6a719c44d210ba9ebbbbe59f2f0"
+  },
+  {
+    "case": "E",
+    "custom_stream": false,
+    "library": "/workspace/gru_alignment/fullcompat_queue_fix_20261201/build/libop_l1_dw_rna_reg.so",
+    "library_sha256": "ce8a8861e41a1fb31496b2e285aa11b087ef33cceb7d2a57cc585b2ca6e5d18e",
+    "read_each": true,
+    "records": [
+      {
+        "controlled_immediate": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": 2.0,
+            "64": 1.0
+          },
+          "sha256": "d9e5af8769a374e0e6e80ed70b327a8d2d5c29fb988bd02a05e2c479a6df3433",
+          "shape": [
+            192,
+            64
+          ]
+        }
+      },
+      {
+        "controlled_immediate": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": -4.0,
+            "64": -2.0
+          },
+          "sha256": "a83ce4050b7c64064646f80b1c5fb6975df3bd25a7336f7d640ef78fe279520a",
+          "shape": [
+            192,
+            64
+          ]
+        }
+      },
+      {
+        "controlled_immediate": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": 2.0,
+            "64": 1.0
+          },
+          "sha256": "d9e5af8769a374e0e6e80ed70b327a8d2d5c29fb988bd02a05e2c479a6df3433",
+          "shape": [
+            192,
+            64
+          ]
+        }
+      },
+      {
+        "controlled_immediate": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": -4.0,
+            "64": -2.0
+          },
+          "sha256": "a83ce4050b7c64064646f80b1c5fb6975df3bd25a7336f7d640ef78fe279520a",
+          "shape": [
+            192,
+            64
+          ]
+        }
+      },
+      {
+        "controlled_immediate": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": 2.0,
+            "64": 1.0
+          },
+          "sha256": "d9e5af8769a374e0e6e80ed70b327a8d2d5c29fb988bd02a05e2c479a6df3433",
+          "shape": [
+            192,
+            64
+          ]
+        }
+      },
+      {
+        "controlled_immediate": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": -4.0,
+            "64": -2.0
+          },
+          "sha256": "a83ce4050b7c64064646f80b1c5fb6975df3bd25a7336f7d640ef78fe279520a",
+          "shape": [
+            192,
+            64
+          ]
+        }
+      },
+      {
+        "controlled_immediate": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": 2.0,
+            "64": 1.0
+          },
+          "sha256": "d9e5af8769a374e0e6e80ed70b327a8d2d5c29fb988bd02a05e2c479a6df3433",
+          "shape": [
+            192,
+            64
+          ]
+        }
+      },
+      {
+        "controlled_immediate": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": -4.0,
+            "64": -2.0
+          },
+          "sha256": "a83ce4050b7c64064646f80b1c5fb6975df3bd25a7336f7d640ef78fe279520a",
+          "shape": [
+            192,
+            64
+          ]
+        }
+      },
+      {
+        "controlled_immediate": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": 2.0,
+            "64": 1.0
+          },
+          "sha256": "d9e5af8769a374e0e6e80ed70b327a8d2d5c29fb988bd02a05e2c479a6df3433",
+          "shape": [
+            192,
+            64
+          ]
+        }
+      },
+      {
+        "controlled_immediate": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": -4.0,
+            "64": -2.0
+          },
+          "sha256": "a83ce4050b7c64064646f80b1c5fb6975df3bd25a7336f7d640ef78fe279520a",
+          "shape": [
+            192,
+            64
+          ]
+        }
+      },
+      {
+        "controlled_immediate": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": 2.0,
+            "64": 1.0
+          },
+          "sha256": "d9e5af8769a374e0e6e80ed70b327a8d2d5c29fb988bd02a05e2c479a6df3433",
+          "shape": [
+            192,
+            64
+          ]
+        }
+      },
+      {
+        "controlled_immediate": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": -4.0,
+            "64": -2.0
+          },
+          "sha256": "a83ce4050b7c64064646f80b1c5fb6975df3bd25a7336f7d640ef78fe279520a",
+          "shape": [
+            192,
+            64
+          ]
+        }
+      },
+      {
+        "controlled_immediate": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": 2.0,
+            "64": 1.0
+          },
+          "sha256": "d9e5af8769a374e0e6e80ed70b327a8d2d5c29fb988bd02a05e2c479a6df3433",
+          "shape": [
+            192,
+            64
+          ]
+        }
+      },
+      {
+        "controlled_immediate": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": -4.0,
+            "64": -2.0
+          },
+          "sha256": "a83ce4050b7c64064646f80b1c5fb6975df3bd25a7336f7d640ef78fe279520a",
+          "shape": [
+            192,
+            64
+          ]
+        }
+      },
+      {
+        "controlled_immediate": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": 2.0,
+            "64": 1.0
+          },
+          "sha256": "d9e5af8769a374e0e6e80ed70b327a8d2d5c29fb988bd02a05e2c479a6df3433",
+          "shape": [
+            192,
+            64
+          ]
+        }
+      },
+      {
+        "controlled_immediate": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": -4.0,
+            "64": -2.0
+          },
+          "sha256": "a83ce4050b7c64064646f80b1c5fb6975df3bd25a7336f7d640ef78fe279520a",
+          "shape": [
+            192,
+            64
+          ]
+        }
+      },
+      {
+        "cpu_exact": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": 2.0,
+            "64": 1.0
+          },
+          "sha256": "d9e5af8769a374e0e6e80ed70b327a8d2d5c29fb988bd02a05e2c479a6df3433",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "device_mature": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": 2.0,
+            "64": 1.0
+          },
+          "sha256": "d9e5af8769a374e0e6e80ed70b327a8d2d5c29fb988bd02a05e2c479a6df3433",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "output": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": 2.0,
+            "64": 1.0
+          },
+          "sha256": "d9e5af8769a374e0e6e80ed70b327a8d2d5c29fb988bd02a05e2c479a6df3433",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "pointer": 19792520019968,
+        "role": "input"
+      },
+      {
+        "cpu_exact": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": -4.0,
+            "64": -2.0
+          },
+          "sha256": "a83ce4050b7c64064646f80b1c5fb6975df3bd25a7336f7d640ef78fe279520a",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "device_mature": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": -4.0,
+            "64": -2.0
+          },
+          "sha256": "a83ce4050b7c64064646f80b1c5fb6975df3bd25a7336f7d640ef78fe279520a",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "output": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": -4.0,
+            "64": -2.0
+          },
+          "sha256": "a83ce4050b7c64064646f80b1c5fb6975df3bd25a7336f7d640ef78fe279520a",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "pointer": 19792520069120,
+        "role": "recurrent"
+      },
+      {
+        "cpu_exact": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": 2.0,
+            "64": 1.0
+          },
+          "sha256": "d9e5af8769a374e0e6e80ed70b327a8d2d5c29fb988bd02a05e2c479a6df3433",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "device_mature": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": 2.0,
+            "64": 1.0
+          },
+          "sha256": "d9e5af8769a374e0e6e80ed70b327a8d2d5c29fb988bd02a05e2c479a6df3433",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "output": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": 2.0,
+            "64": 1.0
+          },
+          "sha256": "d9e5af8769a374e0e6e80ed70b327a8d2d5c29fb988bd02a05e2c479a6df3433",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "pointer": 19792520118272,
+        "role": "input"
+      },
+      {
+        "cpu_exact": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": -4.0,
+            "64": -2.0
+          },
+          "sha256": "a83ce4050b7c64064646f80b1c5fb6975df3bd25a7336f7d640ef78fe279520a",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "device_mature": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": -4.0,
+            "64": -2.0
+          },
+          "sha256": "a83ce4050b7c64064646f80b1c5fb6975df3bd25a7336f7d640ef78fe279520a",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "output": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": -4.0,
+            "64": -2.0
+          },
+          "sha256": "a83ce4050b7c64064646f80b1c5fb6975df3bd25a7336f7d640ef78fe279520a",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "pointer": 19792520167424,
+        "role": "recurrent"
+      },
+      {
+        "cpu_exact": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": 2.0,
+            "64": 1.0
+          },
+          "sha256": "d9e5af8769a374e0e6e80ed70b327a8d2d5c29fb988bd02a05e2c479a6df3433",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "device_mature": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": 2.0,
+            "64": 1.0
+          },
+          "sha256": "d9e5af8769a374e0e6e80ed70b327a8d2d5c29fb988bd02a05e2c479a6df3433",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "output": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": 2.0,
+            "64": 1.0
+          },
+          "sha256": "d9e5af8769a374e0e6e80ed70b327a8d2d5c29fb988bd02a05e2c479a6df3433",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "pointer": 19792520216576,
+        "role": "input"
+      },
+      {
+        "cpu_exact": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": -4.0,
+            "64": -2.0
+          },
+          "sha256": "a83ce4050b7c64064646f80b1c5fb6975df3bd25a7336f7d640ef78fe279520a",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "device_mature": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": -4.0,
+            "64": -2.0
+          },
+          "sha256": "a83ce4050b7c64064646f80b1c5fb6975df3bd25a7336f7d640ef78fe279520a",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "output": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": -4.0,
+            "64": -2.0
+          },
+          "sha256": "a83ce4050b7c64064646f80b1c5fb6975df3bd25a7336f7d640ef78fe279520a",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "pointer": 19792520265728,
+        "role": "recurrent"
+      },
+      {
+        "cpu_exact": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": 2.0,
+            "64": 1.0
+          },
+          "sha256": "d9e5af8769a374e0e6e80ed70b327a8d2d5c29fb988bd02a05e2c479a6df3433",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "device_mature": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": 2.0,
+            "64": 1.0
+          },
+          "sha256": "d9e5af8769a374e0e6e80ed70b327a8d2d5c29fb988bd02a05e2c479a6df3433",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "output": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": 2.0,
+            "64": 1.0
+          },
+          "sha256": "d9e5af8769a374e0e6e80ed70b327a8d2d5c29fb988bd02a05e2c479a6df3433",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "pointer": 19792520314880,
+        "role": "input"
+      },
+      {
+        "cpu_exact": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": -4.0,
+            "64": -2.0
+          },
+          "sha256": "a83ce4050b7c64064646f80b1c5fb6975df3bd25a7336f7d640ef78fe279520a",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "device_mature": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": -4.0,
+            "64": -2.0
+          },
+          "sha256": "a83ce4050b7c64064646f80b1c5fb6975df3bd25a7336f7d640ef78fe279520a",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "output": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": -4.0,
+            "64": -2.0
+          },
+          "sha256": "a83ce4050b7c64064646f80b1c5fb6975df3bd25a7336f7d640ef78fe279520a",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "pointer": 19792520364032,
+        "role": "recurrent"
+      },
+      {
+        "cpu_exact": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": 2.0,
+            "64": 1.0
+          },
+          "sha256": "d9e5af8769a374e0e6e80ed70b327a8d2d5c29fb988bd02a05e2c479a6df3433",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "device_mature": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": 2.0,
+            "64": 1.0
+          },
+          "sha256": "d9e5af8769a374e0e6e80ed70b327a8d2d5c29fb988bd02a05e2c479a6df3433",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "output": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": 2.0,
+            "64": 1.0
+          },
+          "sha256": "d9e5af8769a374e0e6e80ed70b327a8d2d5c29fb988bd02a05e2c479a6df3433",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "pointer": 19792520413184,
+        "role": "input"
+      },
+      {
+        "cpu_exact": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": -4.0,
+            "64": -2.0
+          },
+          "sha256": "a83ce4050b7c64064646f80b1c5fb6975df3bd25a7336f7d640ef78fe279520a",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "device_mature": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": -4.0,
+            "64": -2.0
+          },
+          "sha256": "a83ce4050b7c64064646f80b1c5fb6975df3bd25a7336f7d640ef78fe279520a",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "output": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": -4.0,
+            "64": -2.0
+          },
+          "sha256": "a83ce4050b7c64064646f80b1c5fb6975df3bd25a7336f7d640ef78fe279520a",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "pointer": 19792520462336,
+        "role": "recurrent"
+      },
+      {
+        "cpu_exact": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": 2.0,
+            "64": 1.0
+          },
+          "sha256": "d9e5af8769a374e0e6e80ed70b327a8d2d5c29fb988bd02a05e2c479a6df3433",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "device_mature": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": 2.0,
+            "64": 1.0
+          },
+          "sha256": "d9e5af8769a374e0e6e80ed70b327a8d2d5c29fb988bd02a05e2c479a6df3433",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "output": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": 2.0,
+            "64": 1.0
+          },
+          "sha256": "d9e5af8769a374e0e6e80ed70b327a8d2d5c29fb988bd02a05e2c479a6df3433",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "pointer": 19792520511488,
+        "role": "input"
+      },
+      {
+        "cpu_exact": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": -4.0,
+            "64": -2.0
+          },
+          "sha256": "a83ce4050b7c64064646f80b1c5fb6975df3bd25a7336f7d640ef78fe279520a",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "device_mature": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": -4.0,
+            "64": -2.0
+          },
+          "sha256": "a83ce4050b7c64064646f80b1c5fb6975df3bd25a7336f7d640ef78fe279520a",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "output": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": -4.0,
+            "64": -2.0
+          },
+          "sha256": "a83ce4050b7c64064646f80b1c5fb6975df3bd25a7336f7d640ef78fe279520a",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "pointer": 19792520560640,
+        "role": "recurrent"
+      },
+      {
+        "cpu_exact": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": 2.0,
+            "64": 1.0
+          },
+          "sha256": "d9e5af8769a374e0e6e80ed70b327a8d2d5c29fb988bd02a05e2c479a6df3433",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "device_mature": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": 2.0,
+            "64": 1.0
+          },
+          "sha256": "d9e5af8769a374e0e6e80ed70b327a8d2d5c29fb988bd02a05e2c479a6df3433",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "output": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": 2.0,
+            "64": 1.0
+          },
+          "sha256": "d9e5af8769a374e0e6e80ed70b327a8d2d5c29fb988bd02a05e2c479a6df3433",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "pointer": 19792520609792,
+        "role": "input"
+      },
+      {
+        "cpu_exact": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": -4.0,
+            "64": -2.0
+          },
+          "sha256": "a83ce4050b7c64064646f80b1c5fb6975df3bd25a7336f7d640ef78fe279520a",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "device_mature": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": -4.0,
+            "64": -2.0
+          },
+          "sha256": "a83ce4050b7c64064646f80b1c5fb6975df3bd25a7336f7d640ef78fe279520a",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "output": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": -4.0,
+            "64": -2.0
+          },
+          "sha256": "a83ce4050b7c64064646f80b1c5fb6975df3bd25a7336f7d640ef78fe279520a",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "pointer": 19792520658944,
+        "role": "recurrent"
+      },
+      {
+        "cpu_exact": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": 2.0,
+            "64": 1.0
+          },
+          "sha256": "d9e5af8769a374e0e6e80ed70b327a8d2d5c29fb988bd02a05e2c479a6df3433",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "device_mature": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": 2.0,
+            "64": 1.0
+          },
+          "sha256": "d9e5af8769a374e0e6e80ed70b327a8d2d5c29fb988bd02a05e2c479a6df3433",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "output": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": 2.0,
+            "64": 1.0
+          },
+          "sha256": "d9e5af8769a374e0e6e80ed70b327a8d2d5c29fb988bd02a05e2c479a6df3433",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "pointer": 19792520708096,
+        "role": "input"
+      },
+      {
+        "cpu_exact": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": -4.0,
+            "64": -2.0
+          },
+          "sha256": "a83ce4050b7c64064646f80b1c5fb6975df3bd25a7336f7d640ef78fe279520a",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "device_mature": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": -4.0,
+            "64": -2.0
+          },
+          "sha256": "a83ce4050b7c64064646f80b1c5fb6975df3bd25a7336f7d640ef78fe279520a",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "output": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": -4.0,
+            "64": -2.0
+          },
+          "sha256": "a83ce4050b7c64064646f80b1c5fb6975df3bd25a7336f7d640ef78fe279520a",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "pointer": 19792520757248,
+        "role": "recurrent"
+      }
+    ],
+    "source_sha256": "c246571ade451f1b7b38d734aa9e0941a0acd6a719c44d210ba9ebbbbe59f2f0"
+  },
+  {
+    "case": "A",
+    "custom_stream": true,
+    "library": "/workspace/gru_alignment/fullcompat_queue_fix_20261201/build/libop_l1_dw_rna_reg.so",
+    "library_sha256": "ce8a8861e41a1fb31496b2e285aa11b087ef33cceb7d2a57cc585b2ca6e5d18e",
+    "read_each": true,
+    "records": [
+      {
+        "controlled_immediate": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": 2.0,
+            "64": 1.0
+          },
+          "sha256": "d9e5af8769a374e0e6e80ed70b327a8d2d5c29fb988bd02a05e2c479a6df3433",
+          "shape": [
+            192,
+            64
+          ]
+        }
+      },
+      {
+        "cpu_exact": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": 2.0,
+            "64": 1.0
+          },
+          "sha256": "d9e5af8769a374e0e6e80ed70b327a8d2d5c29fb988bd02a05e2c479a6df3433",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "device_mature": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": 2.0,
+            "64": 1.0
+          },
+          "sha256": "d9e5af8769a374e0e6e80ed70b327a8d2d5c29fb988bd02a05e2c479a6df3433",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "output": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": 2.0,
+            "64": 1.0
+          },
+          "sha256": "d9e5af8769a374e0e6e80ed70b327a8d2d5c29fb988bd02a05e2c479a6df3433",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "pointer": 19792540991488,
+        "role": "input"
+      }
+    ],
+    "source_sha256": "c246571ade451f1b7b38d734aa9e0941a0acd6a719c44d210ba9ebbbbe59f2f0"
+  },
+  {
+    "case": "B",
+    "custom_stream": true,
+    "library": "/workspace/gru_alignment/fullcompat_queue_fix_20261201/build/libop_l1_dw_rna_reg.so",
+    "library_sha256": "ce8a8861e41a1fb31496b2e285aa11b087ef33cceb7d2a57cc585b2ca6e5d18e",
+    "read_each": true,
+    "records": [
+      {
+        "controlled_immediate": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": -4.0,
+            "64": -2.0
+          },
+          "sha256": "a83ce4050b7c64064646f80b1c5fb6975df3bd25a7336f7d640ef78fe279520a",
+          "shape": [
+            192,
+            64
+          ]
+        }
+      },
+      {
+        "cpu_exact": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": -4.0,
+            "64": -2.0
+          },
+          "sha256": "a83ce4050b7c64064646f80b1c5fb6975df3bd25a7336f7d640ef78fe279520a",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "device_mature": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": -4.0,
+            "64": -2.0
+          },
+          "sha256": "a83ce4050b7c64064646f80b1c5fb6975df3bd25a7336f7d640ef78fe279520a",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "output": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": -4.0,
+            "64": -2.0
+          },
+          "sha256": "a83ce4050b7c64064646f80b1c5fb6975df3bd25a7336f7d640ef78fe279520a",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "pointer": 19792540991488,
+        "role": "recurrent"
+      }
+    ],
+    "source_sha256": "c246571ade451f1b7b38d734aa9e0941a0acd6a719c44d210ba9ebbbbe59f2f0"
+  },
+  {
+    "case": "C",
+    "custom_stream": true,
+    "library": "/workspace/gru_alignment/fullcompat_queue_fix_20261201/build/libop_l1_dw_rna_reg.so",
+    "library_sha256": "ce8a8861e41a1fb31496b2e285aa11b087ef33cceb7d2a57cc585b2ca6e5d18e",
+    "read_each": true,
+    "records": [
+      {
+        "controlled_immediate": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": 2.0,
+            "64": 1.0
+          },
+          "sha256": "d9e5af8769a374e0e6e80ed70b327a8d2d5c29fb988bd02a05e2c479a6df3433",
+          "shape": [
+            192,
+            64
+          ]
+        }
+      },
+      {
+        "controlled_immediate": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": -4.0,
+            "64": -2.0
+          },
+          "sha256": "a83ce4050b7c64064646f80b1c5fb6975df3bd25a7336f7d640ef78fe279520a",
+          "shape": [
+            192,
+            64
+          ]
+        }
+      },
+      {
+        "cpu_exact": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": 2.0,
+            "64": 1.0
+          },
+          "sha256": "d9e5af8769a374e0e6e80ed70b327a8d2d5c29fb988bd02a05e2c479a6df3433",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "device_mature": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": 2.0,
+            "64": 1.0
+          },
+          "sha256": "d9e5af8769a374e0e6e80ed70b327a8d2d5c29fb988bd02a05e2c479a6df3433",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "output": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": 2.0,
+            "64": 1.0
+          },
+          "sha256": "d9e5af8769a374e0e6e80ed70b327a8d2d5c29fb988bd02a05e2c479a6df3433",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "pointer": 19792540991488,
+        "role": "input"
+      },
+      {
+        "cpu_exact": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": -4.0,
+            "64": -2.0
+          },
+          "sha256": "a83ce4050b7c64064646f80b1c5fb6975df3bd25a7336f7d640ef78fe279520a",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "device_mature": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": -4.0,
+            "64": -2.0
+          },
+          "sha256": "a83ce4050b7c64064646f80b1c5fb6975df3bd25a7336f7d640ef78fe279520a",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "output": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": -4.0,
+            "64": -2.0
+          },
+          "sha256": "a83ce4050b7c64064646f80b1c5fb6975df3bd25a7336f7d640ef78fe279520a",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "pointer": 19792541040640,
+        "role": "recurrent"
+      }
+    ],
+    "source_sha256": "c246571ade451f1b7b38d734aa9e0941a0acd6a719c44d210ba9ebbbbe59f2f0"
+  },
+  {
+    "case": "D",
+    "custom_stream": true,
+    "library": "/workspace/gru_alignment/fullcompat_queue_fix_20261201/build/libop_l1_dw_rna_reg.so",
+    "library_sha256": "ce8a8861e41a1fb31496b2e285aa11b087ef33cceb7d2a57cc585b2ca6e5d18e",
+    "read_each": true,
+    "records": [
+      {
+        "controlled_immediate": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": -4.0,
+            "64": -2.0
+          },
+          "sha256": "a83ce4050b7c64064646f80b1c5fb6975df3bd25a7336f7d640ef78fe279520a",
+          "shape": [
+            192,
+            64
+          ]
+        }
+      },
+      {
+        "controlled_immediate": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": 2.0,
+            "64": 1.0
+          },
+          "sha256": "d9e5af8769a374e0e6e80ed70b327a8d2d5c29fb988bd02a05e2c479a6df3433",
+          "shape": [
+            192,
+            64
+          ]
+        }
+      },
+      {
+        "cpu_exact": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": -4.0,
+            "64": -2.0
+          },
+          "sha256": "a83ce4050b7c64064646f80b1c5fb6975df3bd25a7336f7d640ef78fe279520a",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "device_mature": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": -4.0,
+            "64": -2.0
+          },
+          "sha256": "a83ce4050b7c64064646f80b1c5fb6975df3bd25a7336f7d640ef78fe279520a",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "output": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": -4.0,
+            "64": -2.0
+          },
+          "sha256": "a83ce4050b7c64064646f80b1c5fb6975df3bd25a7336f7d640ef78fe279520a",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "pointer": 19792540991488,
+        "role": "recurrent"
+      },
+      {
+        "cpu_exact": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": 2.0,
+            "64": 1.0
+          },
+          "sha256": "d9e5af8769a374e0e6e80ed70b327a8d2d5c29fb988bd02a05e2c479a6df3433",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "device_mature": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": 2.0,
+            "64": 1.0
+          },
+          "sha256": "d9e5af8769a374e0e6e80ed70b327a8d2d5c29fb988bd02a05e2c479a6df3433",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "output": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": 2.0,
+            "64": 1.0
+          },
+          "sha256": "d9e5af8769a374e0e6e80ed70b327a8d2d5c29fb988bd02a05e2c479a6df3433",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "pointer": 19792541040640,
+        "role": "input"
+      }
+    ],
+    "source_sha256": "c246571ade451f1b7b38d734aa9e0941a0acd6a719c44d210ba9ebbbbe59f2f0"
+  },
+  {
+    "case": "E",
+    "custom_stream": true,
+    "library": "/workspace/gru_alignment/fullcompat_queue_fix_20261201/build/libop_l1_dw_rna_reg.so",
+    "library_sha256": "ce8a8861e41a1fb31496b2e285aa11b087ef33cceb7d2a57cc585b2ca6e5d18e",
+    "read_each": true,
+    "records": [
+      {
+        "controlled_immediate": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": 2.0,
+            "64": 1.0
+          },
+          "sha256": "d9e5af8769a374e0e6e80ed70b327a8d2d5c29fb988bd02a05e2c479a6df3433",
+          "shape": [
+            192,
+            64
+          ]
+        }
+      },
+      {
+        "controlled_immediate": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": -4.0,
+            "64": -2.0
+          },
+          "sha256": "a83ce4050b7c64064646f80b1c5fb6975df3bd25a7336f7d640ef78fe279520a",
+          "shape": [
+            192,
+            64
+          ]
+        }
+      },
+      {
+        "controlled_immediate": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": 2.0,
+            "64": 1.0
+          },
+          "sha256": "d9e5af8769a374e0e6e80ed70b327a8d2d5c29fb988bd02a05e2c479a6df3433",
+          "shape": [
+            192,
+            64
+          ]
+        }
+      },
+      {
+        "controlled_immediate": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": -4.0,
+            "64": -2.0
+          },
+          "sha256": "a83ce4050b7c64064646f80b1c5fb6975df3bd25a7336f7d640ef78fe279520a",
+          "shape": [
+            192,
+            64
+          ]
+        }
+      },
+      {
+        "controlled_immediate": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": 2.0,
+            "64": 1.0
+          },
+          "sha256": "d9e5af8769a374e0e6e80ed70b327a8d2d5c29fb988bd02a05e2c479a6df3433",
+          "shape": [
+            192,
+            64
+          ]
+        }
+      },
+      {
+        "controlled_immediate": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": -4.0,
+            "64": -2.0
+          },
+          "sha256": "a83ce4050b7c64064646f80b1c5fb6975df3bd25a7336f7d640ef78fe279520a",
+          "shape": [
+            192,
+            64
+          ]
+        }
+      },
+      {
+        "controlled_immediate": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": 2.0,
+            "64": 1.0
+          },
+          "sha256": "d9e5af8769a374e0e6e80ed70b327a8d2d5c29fb988bd02a05e2c479a6df3433",
+          "shape": [
+            192,
+            64
+          ]
+        }
+      },
+      {
+        "controlled_immediate": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": -4.0,
+            "64": -2.0
+          },
+          "sha256": "a83ce4050b7c64064646f80b1c5fb6975df3bd25a7336f7d640ef78fe279520a",
+          "shape": [
+            192,
+            64
+          ]
+        }
+      },
+      {
+        "controlled_immediate": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": 2.0,
+            "64": 1.0
+          },
+          "sha256": "d9e5af8769a374e0e6e80ed70b327a8d2d5c29fb988bd02a05e2c479a6df3433",
+          "shape": [
+            192,
+            64
+          ]
+        }
+      },
+      {
+        "controlled_immediate": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": -4.0,
+            "64": -2.0
+          },
+          "sha256": "a83ce4050b7c64064646f80b1c5fb6975df3bd25a7336f7d640ef78fe279520a",
+          "shape": [
+            192,
+            64
+          ]
+        }
+      },
+      {
+        "controlled_immediate": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": 2.0,
+            "64": 1.0
+          },
+          "sha256": "d9e5af8769a374e0e6e80ed70b327a8d2d5c29fb988bd02a05e2c479a6df3433",
+          "shape": [
+            192,
+            64
+          ]
+        }
+      },
+      {
+        "controlled_immediate": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": -4.0,
+            "64": -2.0
+          },
+          "sha256": "a83ce4050b7c64064646f80b1c5fb6975df3bd25a7336f7d640ef78fe279520a",
+          "shape": [
+            192,
+            64
+          ]
+        }
+      },
+      {
+        "controlled_immediate": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": 2.0,
+            "64": 1.0
+          },
+          "sha256": "d9e5af8769a374e0e6e80ed70b327a8d2d5c29fb988bd02a05e2c479a6df3433",
+          "shape": [
+            192,
+            64
+          ]
+        }
+      },
+      {
+        "controlled_immediate": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": -4.0,
+            "64": -2.0
+          },
+          "sha256": "a83ce4050b7c64064646f80b1c5fb6975df3bd25a7336f7d640ef78fe279520a",
+          "shape": [
+            192,
+            64
+          ]
+        }
+      },
+      {
+        "controlled_immediate": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": 2.0,
+            "64": 1.0
+          },
+          "sha256": "d9e5af8769a374e0e6e80ed70b327a8d2d5c29fb988bd02a05e2c479a6df3433",
+          "shape": [
+            192,
+            64
+          ]
+        }
+      },
+      {
+        "controlled_immediate": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": -4.0,
+            "64": -2.0
+          },
+          "sha256": "a83ce4050b7c64064646f80b1c5fb6975df3bd25a7336f7d640ef78fe279520a",
+          "shape": [
+            192,
+            64
+          ]
+        }
+      },
+      {
+        "cpu_exact": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": 2.0,
+            "64": 1.0
+          },
+          "sha256": "d9e5af8769a374e0e6e80ed70b327a8d2d5c29fb988bd02a05e2c479a6df3433",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "device_mature": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": 2.0,
+            "64": 1.0
+          },
+          "sha256": "d9e5af8769a374e0e6e80ed70b327a8d2d5c29fb988bd02a05e2c479a6df3433",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "output": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": 2.0,
+            "64": 1.0
+          },
+          "sha256": "d9e5af8769a374e0e6e80ed70b327a8d2d5c29fb988bd02a05e2c479a6df3433",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "pointer": 19792540991488,
+        "role": "input"
+      },
+      {
+        "cpu_exact": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": -4.0,
+            "64": -2.0
+          },
+          "sha256": "a83ce4050b7c64064646f80b1c5fb6975df3bd25a7336f7d640ef78fe279520a",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "device_mature": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": -4.0,
+            "64": -2.0
+          },
+          "sha256": "a83ce4050b7c64064646f80b1c5fb6975df3bd25a7336f7d640ef78fe279520a",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "output": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": -4.0,
+            "64": -2.0
+          },
+          "sha256": "a83ce4050b7c64064646f80b1c5fb6975df3bd25a7336f7d640ef78fe279520a",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "pointer": 19792541040640,
+        "role": "recurrent"
+      },
+      {
+        "cpu_exact": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": 2.0,
+            "64": 1.0
+          },
+          "sha256": "d9e5af8769a374e0e6e80ed70b327a8d2d5c29fb988bd02a05e2c479a6df3433",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "device_mature": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": 2.0,
+            "64": 1.0
+          },
+          "sha256": "d9e5af8769a374e0e6e80ed70b327a8d2d5c29fb988bd02a05e2c479a6df3433",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "output": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": 2.0,
+            "64": 1.0
+          },
+          "sha256": "d9e5af8769a374e0e6e80ed70b327a8d2d5c29fb988bd02a05e2c479a6df3433",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "pointer": 19792541089792,
+        "role": "input"
+      },
+      {
+        "cpu_exact": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": -4.0,
+            "64": -2.0
+          },
+          "sha256": "a83ce4050b7c64064646f80b1c5fb6975df3bd25a7336f7d640ef78fe279520a",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "device_mature": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": -4.0,
+            "64": -2.0
+          },
+          "sha256": "a83ce4050b7c64064646f80b1c5fb6975df3bd25a7336f7d640ef78fe279520a",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "output": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": -4.0,
+            "64": -2.0
+          },
+          "sha256": "a83ce4050b7c64064646f80b1c5fb6975df3bd25a7336f7d640ef78fe279520a",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "pointer": 19792541138944,
+        "role": "recurrent"
+      },
+      {
+        "cpu_exact": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": 2.0,
+            "64": 1.0
+          },
+          "sha256": "d9e5af8769a374e0e6e80ed70b327a8d2d5c29fb988bd02a05e2c479a6df3433",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "device_mature": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": 2.0,
+            "64": 1.0
+          },
+          "sha256": "d9e5af8769a374e0e6e80ed70b327a8d2d5c29fb988bd02a05e2c479a6df3433",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "output": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": 2.0,
+            "64": 1.0
+          },
+          "sha256": "d9e5af8769a374e0e6e80ed70b327a8d2d5c29fb988bd02a05e2c479a6df3433",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "pointer": 19792541188096,
+        "role": "input"
+      },
+      {
+        "cpu_exact": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": -4.0,
+            "64": -2.0
+          },
+          "sha256": "a83ce4050b7c64064646f80b1c5fb6975df3bd25a7336f7d640ef78fe279520a",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "device_mature": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": -4.0,
+            "64": -2.0
+          },
+          "sha256": "a83ce4050b7c64064646f80b1c5fb6975df3bd25a7336f7d640ef78fe279520a",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "output": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": -4.0,
+            "64": -2.0
+          },
+          "sha256": "a83ce4050b7c64064646f80b1c5fb6975df3bd25a7336f7d640ef78fe279520a",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "pointer": 19792541237248,
+        "role": "recurrent"
+      },
+      {
+        "cpu_exact": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": 2.0,
+            "64": 1.0
+          },
+          "sha256": "d9e5af8769a374e0e6e80ed70b327a8d2d5c29fb988bd02a05e2c479a6df3433",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "device_mature": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": 2.0,
+            "64": 1.0
+          },
+          "sha256": "d9e5af8769a374e0e6e80ed70b327a8d2d5c29fb988bd02a05e2c479a6df3433",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "output": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": 2.0,
+            "64": 1.0
+          },
+          "sha256": "d9e5af8769a374e0e6e80ed70b327a8d2d5c29fb988bd02a05e2c479a6df3433",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "pointer": 19792541286400,
+        "role": "input"
+      },
+      {
+        "cpu_exact": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": -4.0,
+            "64": -2.0
+          },
+          "sha256": "a83ce4050b7c64064646f80b1c5fb6975df3bd25a7336f7d640ef78fe279520a",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "device_mature": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": -4.0,
+            "64": -2.0
+          },
+          "sha256": "a83ce4050b7c64064646f80b1c5fb6975df3bd25a7336f7d640ef78fe279520a",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "output": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": -4.0,
+            "64": -2.0
+          },
+          "sha256": "a83ce4050b7c64064646f80b1c5fb6975df3bd25a7336f7d640ef78fe279520a",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "pointer": 19792541335552,
+        "role": "recurrent"
+      },
+      {
+        "cpu_exact": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": 2.0,
+            "64": 1.0
+          },
+          "sha256": "d9e5af8769a374e0e6e80ed70b327a8d2d5c29fb988bd02a05e2c479a6df3433",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "device_mature": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": 2.0,
+            "64": 1.0
+          },
+          "sha256": "d9e5af8769a374e0e6e80ed70b327a8d2d5c29fb988bd02a05e2c479a6df3433",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "output": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": 2.0,
+            "64": 1.0
+          },
+          "sha256": "d9e5af8769a374e0e6e80ed70b327a8d2d5c29fb988bd02a05e2c479a6df3433",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "pointer": 19792541384704,
+        "role": "input"
+      },
+      {
+        "cpu_exact": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": -4.0,
+            "64": -2.0
+          },
+          "sha256": "a83ce4050b7c64064646f80b1c5fb6975df3bd25a7336f7d640ef78fe279520a",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "device_mature": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": -4.0,
+            "64": -2.0
+          },
+          "sha256": "a83ce4050b7c64064646f80b1c5fb6975df3bd25a7336f7d640ef78fe279520a",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "output": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": -4.0,
+            "64": -2.0
+          },
+          "sha256": "a83ce4050b7c64064646f80b1c5fb6975df3bd25a7336f7d640ef78fe279520a",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "pointer": 19792541433856,
+        "role": "recurrent"
+      },
+      {
+        "cpu_exact": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": 2.0,
+            "64": 1.0
+          },
+          "sha256": "d9e5af8769a374e0e6e80ed70b327a8d2d5c29fb988bd02a05e2c479a6df3433",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "device_mature": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": 2.0,
+            "64": 1.0
+          },
+          "sha256": "d9e5af8769a374e0e6e80ed70b327a8d2d5c29fb988bd02a05e2c479a6df3433",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "output": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": 2.0,
+            "64": 1.0
+          },
+          "sha256": "d9e5af8769a374e0e6e80ed70b327a8d2d5c29fb988bd02a05e2c479a6df3433",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "pointer": 19792541483008,
+        "role": "input"
+      },
+      {
+        "cpu_exact": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": -4.0,
+            "64": -2.0
+          },
+          "sha256": "a83ce4050b7c64064646f80b1c5fb6975df3bd25a7336f7d640ef78fe279520a",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "device_mature": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": -4.0,
+            "64": -2.0
+          },
+          "sha256": "a83ce4050b7c64064646f80b1c5fb6975df3bd25a7336f7d640ef78fe279520a",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "output": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": -4.0,
+            "64": -2.0
+          },
+          "sha256": "a83ce4050b7c64064646f80b1c5fb6975df3bd25a7336f7d640ef78fe279520a",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "pointer": 19792541532160,
+        "role": "recurrent"
+      },
+      {
+        "cpu_exact": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": 2.0,
+            "64": 1.0
+          },
+          "sha256": "d9e5af8769a374e0e6e80ed70b327a8d2d5c29fb988bd02a05e2c479a6df3433",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "device_mature": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": 2.0,
+            "64": 1.0
+          },
+          "sha256": "d9e5af8769a374e0e6e80ed70b327a8d2d5c29fb988bd02a05e2c479a6df3433",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "output": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": 2.0,
+            "64": 1.0
+          },
+          "sha256": "d9e5af8769a374e0e6e80ed70b327a8d2d5c29fb988bd02a05e2c479a6df3433",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "pointer": 19792541581312,
+        "role": "input"
+      },
+      {
+        "cpu_exact": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": -4.0,
+            "64": -2.0
+          },
+          "sha256": "a83ce4050b7c64064646f80b1c5fb6975df3bd25a7336f7d640ef78fe279520a",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "device_mature": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": -4.0,
+            "64": -2.0
+          },
+          "sha256": "a83ce4050b7c64064646f80b1c5fb6975df3bd25a7336f7d640ef78fe279520a",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "output": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": -4.0,
+            "64": -2.0
+          },
+          "sha256": "a83ce4050b7c64064646f80b1c5fb6975df3bd25a7336f7d640ef78fe279520a",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "pointer": 19792541630464,
+        "role": "recurrent"
+      },
+      {
+        "cpu_exact": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": 2.0,
+            "64": 1.0
+          },
+          "sha256": "d9e5af8769a374e0e6e80ed70b327a8d2d5c29fb988bd02a05e2c479a6df3433",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "device_mature": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": 2.0,
+            "64": 1.0
+          },
+          "sha256": "d9e5af8769a374e0e6e80ed70b327a8d2d5c29fb988bd02a05e2c479a6df3433",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "output": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": 2.0,
+            "64": 1.0
+          },
+          "sha256": "d9e5af8769a374e0e6e80ed70b327a8d2d5c29fb988bd02a05e2c479a6df3433",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "pointer": 19792541679616,
+        "role": "input"
+      },
+      {
+        "cpu_exact": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": -4.0,
+            "64": -2.0
+          },
+          "sha256": "a83ce4050b7c64064646f80b1c5fb6975df3bd25a7336f7d640ef78fe279520a",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "device_mature": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": -4.0,
+            "64": -2.0
+          },
+          "sha256": "a83ce4050b7c64064646f80b1c5fb6975df3bd25a7336f7d640ef78fe279520a",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "output": {
+          "nonzero_count": 2,
+          "nonzero_flat": {
+            "0": -4.0,
+            "64": -2.0
+          },
+          "sha256": "a83ce4050b7c64064646f80b1c5fb6975df3bd25a7336f7d640ef78fe279520a",
+          "shape": [
+            192,
+            64
+          ]
+        },
+        "pointer": 19792541728768,
+        "role": "recurrent"
+      }
+    ],
+    "source_sha256": "c246571ade451f1b7b38d734aa9e0941a0acd6a719c44d210ba9ebbbbe59f2f0"
+  }
+]

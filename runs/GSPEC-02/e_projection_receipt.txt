@@ -1,0 +1,10 @@
+# User receipt, compact transcription. batch offset, projection, kernel, RMS, maximum absolute difference.
+0 L0.input ampere_sgemm_32x128_tn 2.8512263273634492e-08 3.638524841420576e-07
+0 L0.recurrent cutlass_80_tensorop_s1688gemm_64x64_16x6_tn_align4 3.0180570974721733e-05 0.00018074006852636382
+0 L1.input cutlass_80_tensorop_s1688gemm_64x256_16x4_tn_align4 5.4551147794704175e-05 0.00044999956667113317
+0 L1.recurrent cutlass_80_tensorop_s1688gemm_64x64_16x6_tn_align4 1.258362701533357e-05 7.422241754515002e-05
+260800 L0.input ampere_sgemm_32x128_tn 3.573861056642888e-08 4.124477519518166e-07
+260800 L0.recurrent cutlass_80_tensorop_s1688gemm_64x64_16x6_tn_align4 3.342578373734511e-05 0.00018898962945822217
+260800 L1.input cutlass_80_tensorop_s1688gemm_256x128_16x3_tn_align4 5.6018243634156494e-05 0.0004529811357407709
+260800 L1.recurrent cutlass_80_tensorop_s1688gemm_64x64_16x6_tn_align4 1.3269094955608297e-05 8.57536304532669e-05
+GRU_GSPEC02A_END status=0

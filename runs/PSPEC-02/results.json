@@ -1,0 +1,206 @@
+{
+  "counts": {
+    "all": [
+      9,
+      6,
+      3,
+      2,
+      2
+    ],
+    "signal": [
+      3,
+      3,
+      1,
+      0,
+      0
+    ],
+    "backtest": [
+      6,
+      3,
+      2,
+      2,
+      2
+    ]
+  },
+  "pred": {
+    "seconds": 8.438416269607842,
+    "B_A": {
+      "rms": 3.989189304335771e-05,
+      "mae": 3.112756009363842e-05,
+      "max": 0.00021941959857940674
+    },
+    "A_REF": {
+      "rms": 3.0314697280512473e-08,
+      "mae": 2.3755125248281404e-08,
+      "max": 2.264005228569399e-07
+    },
+    "B_REF": {
+      "rms": 3.9891311381065234e-05,
+      "mae": 3.112690558843086e-05,
+      "max": 0.00021939945038795816
+    }
+  },
+  "days": {
+    "rank_days": 870,
+    "rank_rows": 13878,
+    "top50": 22,
+    "ic_days": 871,
+    "ric_days": 869,
+    "ic_delta": {
+      "rms": 5.52970917744858e-05,
+      "mae": 4.3474169834163975e-05,
+      "max": 0.00020562100909510272
+    },
+    "ric_delta": {
+      "rms": 0.00017488627045606078,
+      "mae": 0.00013732176562180528,
+      "max": 0.0008851167213540026
+    }
+  },
+  "business": {
+    "backtest_s": 26.359329304657876,
+    "holdings": [
+      233,
+      "2019-02-14 00:00:00"
+    ],
+    "orders": [
+      358,
+      "2019-02-14 00:00:00"
+    ],
+    "fills": [
+      358,
+      "2019-02-14 00:00:00"
+    ],
+    "return_delta": {
+      "rms": 0.0002865650452693043,
+      "mae": 0.0001066473112371129,
+      "max": 0.0020028864750493425
+    },
+    "cost_delta": {
+      "rms": 3.755202054218016e-06,
+      "mae": 1.1047699949532585e-06,
+      "max": 4.243926374659427e-05
+    }
+  },
+  "metrics": {
+    "IC": "0.029292109781674833",
+    "ICIR": "0.23323639342913302",
+    "Rank IC": "0.04089277949970048",
+    "Rank ICIR": "0.33365030263291673",
+    "1day.excess_return_without_cost.mean": "0.00034349509561724945",
+    "1day.excess_return_without_cost.std": "0.004705461342530374",
+    "1day.excess_return_without_cost.annualized_return": "0.08175183275690537",
+    "1day.excess_return_without_cost.information_ratio": "1.1261774041425523",
+    "1day.excess_return_without_cost.max_drawdown": "-0.10634137317468367",
+    "1day.excess_return_with_cost.mean": "0.0001599629744490564",
+    "1day.excess_return_with_cost.std": "0.004705254887596788",
+    "1day.excess_return_with_cost.annualized_return": "0.03807118791887542",
+    "1day.excess_return_with_cost.information_ratio": "0.5244750041941612",
+    "1day.excess_return_with_cost.max_drawdown": "-0.12958890361158812"
+  },
+  "trace": {
+    "total": 1456,
+    "kernels": [
+      [
+        "aclnnAdd_AddAiCore_Add",
+        206
+      ],
+      [
+        "aclnnBitwiseAndScalar_BitwiseAndAiCore_BitwiseAnd",
+        184
+      ],
+      [
+        "aclnnMul_MulAiCore_Mul",
+        120
+      ],
+      [
+        "aclnnLeftShifts_CastAiCore_Cast",
+        92
+      ],
+      [
+        "aclnnSigmoid_SigmoidAiCore_Sigmoid",
+        80
+      ],
+      [
+        "DAVID_EVENT_RECORD",
+        46
+      ],
+      [
+        "aclnnRightShift_RightShiftAiCore_RightShift",
+        46
+      ],
+      [
+        "aclnnGtScalar_GreaterAiCore_Greater",
+        46
+      ],
+      [
+        "aclnnEqScalar_EqualAiCore_Equal",
+        46
+      ],
+      [
+        "aclnnNeScalar_NotEqualAiCore_NotEqual",
+        46
+      ],
+      [
+        "aclnnBitwiseAndTensor_LogicalAndAiCore_LogicalAnd",
+        46
+      ],
+      [
+        "aclnnBitwiseOrTensor_LogicalOrAiCore_LogicalOr",
+        46
+      ],
+      [
+        "aclnnInplaceCopy_CastAiCore_Cast",
+        46
+      ],
+      [
+        "aclnnLeftShifts_BroadcastToAiCore_BroadcastTo",
+        46
+      ],
+      [
+        "aclnnLeftShifts_LeftShift_LeftShift",
+        46
+      ],
+      [
+        "aclnnBitwiseOrTensor_BitwiseOrAiCore_BitwiseOr",
+        46
+      ],
+      [
+        "aclnnGeScalar_GreaterEqual_GreaterEqual",
+        46
+      ],
+      [
+        "aclnnSWhere_SelectV2AiCore_SelectV2",
+        46
+      ],
+      [
+        "MEMCPY_ASYNC",
+        46
+      ],
+      [
+        "aclnnAddmm_MatMulV3Common_MatMulV3",
+        43
+      ],
+      [
+        "aclnnRsubs_SubAiCore_Sub",
+        40
+      ],
+      [
+        "aclnnTanh_Tanh_Tanh",
+        40
+      ],
+      [
+        "PLACE_HOLDER_SQE",
+        2
+      ],
+      [
+        "aclnnInplaceZero_ZerosLikeAiCore_ZerosLike",
+        2
+      ],
+      [
+        "aclnnStack_PackAiCore_Pack",
+        2
+      ]
+    ]
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "source_sha256": "9cda2a19983bba69a4d23b2cc487498c351fee0db4a758f642c5e7ee5f2e3f3e",
+  "AST": "PASS",
+  "target_import": "NOT_RUN",
+  "target_config_interface": "NOT_RUN",
+  "upload": "NOT_RUN",
+  "device": "NOT_RUN",
+  "core_kernel_changes": false,
+  "old_5e1a_unchanged": true
+}

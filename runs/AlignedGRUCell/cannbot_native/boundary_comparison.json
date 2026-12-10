@@ -1,0 +1,538 @@
+{
+  "cuda_matches_native": {
+    "r": 51200,
+    "z": 51200,
+    "hn_bias": 51200,
+    "n_fma": 51200,
+    "n_split": 41679,
+    "y": 51200
+  },
+  "summary": {
+    "all": {
+      "coordinates": 32,
+      "native_mismatches": {
+        "z": 5,
+        "n": 18,
+        "y": 15,
+        "r": 7
+      },
+      "same_reset_argument": 32,
+      "unequal_reset_exp_on_same_argument": 13,
+      "comparable_tanh_coordinates": 25,
+      "unequal_tanh_on_same_argument": 14,
+      "npu_fixed_tanh_matches_saved_n": 32
+    },
+    "fit": {
+      "coordinates": 16,
+      "native_mismatches": {
+        "r": 3,
+        "z": 2,
+        "n": 8,
+        "y": 7
+      },
+      "same_reset_argument": 16,
+      "unequal_reset_exp_on_same_argument": 8,
+      "comparable_tanh_coordinates": 13,
+      "unequal_tanh_on_same_argument": 6,
+      "npu_fixed_tanh_matches_saved_n": 16
+    },
+    "holdout": {
+      "coordinates": 16,
+      "native_mismatches": {
+        "z": 3,
+        "n": 10,
+        "y": 8,
+        "r": 4
+      },
+      "same_reset_argument": 16,
+      "unequal_reset_exp_on_same_argument": 5,
+      "comparable_tanh_coordinates": 12,
+      "unequal_tanh_on_same_argument": 8,
+      "npu_fixed_tanh_matches_saved_n": 16
+    }
+  },
+  "coordinate_results": {
+    "0": {
+      "split": "fit",
+      "native_mismatches": [],
+      "reset_argument_match": true,
+      "reset_exp_match": false,
+      "same_saved_reset_and_fma_tanh_input": true,
+      "cuda_fma_tanh_reproduces_native": true,
+      "npu_fixed_tanh_reproduces_native": true,
+      "matched_tanh_input_fp32_bits": -1087328490,
+      "cuda_n_fp32_bits": -1088873326,
+      "npu_n_fp32_bits": -1088873326,
+      "fixed_argument_tanh_matches_across_devices": true
+    },
+    "1651": {
+      "split": "holdout",
+      "native_mismatches": [],
+      "reset_argument_match": true,
+      "reset_exp_match": true,
+      "same_saved_reset_and_fma_tanh_input": true,
+      "cuda_fma_tanh_reproduces_native": true,
+      "npu_fixed_tanh_reproduces_native": true,
+      "matched_tanh_input_fp32_bits": -1082943545,
+      "cuda_n_fp32_bits": -1086484504,
+      "npu_n_fp32_bits": -1086484504,
+      "fixed_argument_tanh_matches_across_devices": true
+    },
+    "3303": {
+      "split": "fit",
+      "native_mismatches": [],
+      "reset_argument_match": true,
+      "reset_exp_match": true,
+      "same_saved_reset_and_fma_tanh_input": true,
+      "cuda_fma_tanh_reproduces_native": true,
+      "npu_fixed_tanh_reproduces_native": true,
+      "matched_tanh_input_fp32_bits": -1082006608,
+      "cuda_n_fp32_bits": -1086027376,
+      "npu_n_fp32_bits": -1086027376,
+      "fixed_argument_tanh_matches_across_devices": true
+    },
+    "4954": {
+      "split": "holdout",
+      "native_mismatches": [
+        "z",
+        "n",
+        "y"
+      ],
+      "reset_argument_match": true,
+      "reset_exp_match": true,
+      "same_saved_reset_and_fma_tanh_input": true,
+      "cuda_fma_tanh_reproduces_native": true,
+      "npu_fixed_tanh_reproduces_native": true,
+      "matched_tanh_input_fp32_bits": -1090459414,
+      "cuda_n_fp32_bits": -1091696545,
+      "npu_n_fp32_bits": -1091696544,
+      "fixed_argument_tanh_matches_across_devices": false
+    },
+    "6606": {
+      "split": "fit",
+      "native_mismatches": [
+        "r"
+      ],
+      "reset_argument_match": true,
+      "reset_exp_match": false,
+      "same_saved_reset_and_fma_tanh_input": false,
+      "cuda_fma_tanh_reproduces_native": true,
+      "npu_fixed_tanh_reproduces_native": true,
+      "matched_tanh_input_fp32_bits": null,
+      "cuda_n_fp32_bits": -1098216760,
+      "npu_n_fp32_bits": -1098216760,
+      "fixed_argument_tanh_matches_across_devices": null
+    },
+    "8257": {
+      "split": "holdout",
+      "native_mismatches": [],
+      "reset_argument_match": true,
+      "reset_exp_match": false,
+      "same_saved_reset_and_fma_tanh_input": true,
+      "cuda_fma_tanh_reproduces_native": true,
+      "npu_fixed_tanh_reproduces_native": true,
+      "matched_tanh_input_fp32_bits": 1052748844,
+      "cuda_n_fp32_bits": 1052193162,
+      "npu_n_fp32_bits": 1052193162,
+      "fixed_argument_tanh_matches_across_devices": true
+    },
+    "9909": {
+      "split": "fit",
+      "native_mismatches": [
+        "z",
+        "n",
+        "y"
+      ],
+      "reset_argument_match": true,
+      "reset_exp_match": false,
+      "same_saved_reset_and_fma_tanh_input": true,
+      "cuda_fma_tanh_reproduces_native": true,
+      "npu_fixed_tanh_reproduces_native": true,
+      "matched_tanh_input_fp32_bits": -1095302539,
+      "cuda_n_fp32_bits": -1095788507,
+      "npu_n_fp32_bits": -1095788504,
+      "fixed_argument_tanh_matches_across_devices": false
+    },
+    "11561": {
+      "split": "holdout",
+      "native_mismatches": [
+        "r"
+      ],
+      "reset_argument_match": true,
+      "reset_exp_match": false,
+      "same_saved_reset_and_fma_tanh_input": false,
+      "cuda_fma_tanh_reproduces_native": true,
+      "npu_fixed_tanh_reproduces_native": true,
+      "matched_tanh_input_fp32_bits": null,
+      "cuda_n_fp32_bits": 1057113306,
+      "npu_n_fp32_bits": 1057113306,
+      "fixed_argument_tanh_matches_across_devices": null
+    },
+    "13212": {
+      "split": "fit",
+      "native_mismatches": [
+        "n"
+      ],
+      "reset_argument_match": true,
+      "reset_exp_match": true,
+      "same_saved_reset_and_fma_tanh_input": true,
+      "cuda_fma_tanh_reproduces_native": true,
+      "npu_fixed_tanh_reproduces_native": true,
+      "matched_tanh_input_fp32_bits": -1120066078,
+      "cuda_n_fp32_bits": -1120074882,
+      "npu_n_fp32_bits": -1120074880,
+      "fixed_argument_tanh_matches_across_devices": false
+    },
+    "14864": {
+      "split": "holdout",
+      "native_mismatches": [],
+      "reset_argument_match": true,
+      "reset_exp_match": true,
+      "same_saved_reset_and_fma_tanh_input": true,
+      "cuda_fma_tanh_reproduces_native": true,
+      "npu_fixed_tanh_reproduces_native": true,
+      "matched_tanh_input_fp32_bits": 1059375713,
+      "cuda_n_fp32_bits": 1058095769,
+      "npu_n_fp32_bits": 1058095769,
+      "fixed_argument_tanh_matches_across_devices": true
+    },
+    "16515": {
+      "split": "fit",
+      "native_mismatches": [],
+      "reset_argument_match": true,
+      "reset_exp_match": false,
+      "same_saved_reset_and_fma_tanh_input": true,
+      "cuda_fma_tanh_reproduces_native": true,
+      "npu_fixed_tanh_reproduces_native": true,
+      "matched_tanh_input_fp32_bits": 1064032293,
+      "cuda_n_fp32_bits": 1060764583,
+      "npu_n_fp32_bits": 1060764583,
+      "fixed_argument_tanh_matches_across_devices": true
+    },
+    "18167": {
+      "split": "holdout",
+      "native_mismatches": [
+        "n"
+      ],
+      "reset_argument_match": true,
+      "reset_exp_match": true,
+      "same_saved_reset_and_fma_tanh_input": true,
+      "cuda_fma_tanh_reproduces_native": true,
+      "npu_fixed_tanh_reproduces_native": true,
+      "matched_tanh_input_fp32_bits": 1021788813,
+      "cuda_n_fp32_bits": 1021784788,
+      "npu_n_fp32_bits": 1021784800,
+      "fixed_argument_tanh_matches_across_devices": false
+    },
+    "19818": {
+      "split": "fit",
+      "native_mismatches": [],
+      "reset_argument_match": true,
+      "reset_exp_match": false,
+      "same_saved_reset_and_fma_tanh_input": true,
+      "cuda_fma_tanh_reproduces_native": true,
+      "npu_fixed_tanh_reproduces_native": true,
+      "matched_tanh_input_fp32_bits": 1064711621,
+      "cuda_n_fp32_bits": 1061076032,
+      "npu_n_fp32_bits": 1061076032,
+      "fixed_argument_tanh_matches_across_devices": true
+    },
+    "21470": {
+      "split": "holdout",
+      "native_mismatches": [
+        "n"
+      ],
+      "reset_argument_match": true,
+      "reset_exp_match": true,
+      "same_saved_reset_and_fma_tanh_input": true,
+      "cuda_fma_tanh_reproduces_native": true,
+      "npu_fixed_tanh_reproduces_native": true,
+      "matched_tanh_input_fp32_bits": 1055709998,
+      "cuda_n_fp32_bits": 1054689914,
+      "npu_n_fp32_bits": 1054689912,
+      "fixed_argument_tanh_matches_across_devices": false
+    },
+    "23122": {
+      "split": "fit",
+      "native_mismatches": [
+        "n",
+        "y"
+      ],
+      "reset_argument_match": true,
+      "reset_exp_match": true,
+      "same_saved_reset_and_fma_tanh_input": true,
+      "cuda_fma_tanh_reproduces_native": true,
+      "npu_fixed_tanh_reproduces_native": true,
+      "matched_tanh_input_fp32_bits": -1091753861,
+      "cuda_n_fp32_bits": -1092777646,
+      "npu_n_fp32_bits": -1092777644,
+      "fixed_argument_tanh_matches_across_devices": false
+    },
+    "24773": {
+      "split": "holdout",
+      "native_mismatches": [],
+      "reset_argument_match": true,
+      "reset_exp_match": false,
+      "same_saved_reset_and_fma_tanh_input": true,
+      "cuda_fma_tanh_reproduces_native": true,
+      "npu_fixed_tanh_reproduces_native": true,
+      "matched_tanh_input_fp32_bits": -1088989787,
+      "cuda_n_fp32_bits": -1090003600,
+      "npu_n_fp32_bits": -1090003600,
+      "fixed_argument_tanh_matches_across_devices": true
+    },
+    "26425": {
+      "split": "fit",
+      "native_mismatches": [],
+      "reset_argument_match": true,
+      "reset_exp_match": true,
+      "same_saved_reset_and_fma_tanh_input": true,
+      "cuda_fma_tanh_reproduces_native": true,
+      "npu_fixed_tanh_reproduces_native": true,
+      "matched_tanh_input_fp32_bits": 1070114886,
+      "cuda_n_fp32_bits": 1063954815,
+      "npu_n_fp32_bits": 1063954815,
+      "fixed_argument_tanh_matches_across_devices": true
+    },
+    "28076": {
+      "split": "holdout",
+      "native_mismatches": [
+        "n",
+        "y"
+      ],
+      "reset_argument_match": true,
+      "reset_exp_match": true,
+      "same_saved_reset_and_fma_tanh_input": true,
+      "cuda_fma_tanh_reproduces_native": true,
+      "npu_fixed_tanh_reproduces_native": true,
+      "matched_tanh_input_fp32_bits": -1084889024,
+      "cuda_n_fp32_bits": -1087441122,
+      "npu_n_fp32_bits": -1087441124,
+      "fixed_argument_tanh_matches_across_devices": false
+    },
+    "29728": {
+      "split": "fit",
+      "native_mismatches": [
+        "r",
+        "n",
+        "y"
+      ],
+      "reset_argument_match": true,
+      "reset_exp_match": false,
+      "same_saved_reset_and_fma_tanh_input": false,
+      "cuda_fma_tanh_reproduces_native": true,
+      "npu_fixed_tanh_reproduces_native": true,
+      "matched_tanh_input_fp32_bits": null,
+      "cuda_n_fp32_bits": -1089179803,
+      "npu_n_fp32_bits": -1089179804,
+      "fixed_argument_tanh_matches_across_devices": null
+    },
+    "31380": {
+      "split": "holdout",
+      "native_mismatches": [
+        "n",
+        "y"
+      ],
+      "reset_argument_match": true,
+      "reset_exp_match": true,
+      "same_saved_reset_and_fma_tanh_input": true,
+      "cuda_fma_tanh_reproduces_native": true,
+      "npu_fixed_tanh_reproduces_native": true,
+      "matched_tanh_input_fp32_bits": -1108056858,
+      "cuda_n_fp32_bits": -1108132454,
+      "npu_n_fp32_bits": -1108132448,
+      "fixed_argument_tanh_matches_across_devices": false
+    },
+    "33031": {
+      "split": "fit",
+      "native_mismatches": [
+        "r",
+        "n",
+        "y"
+      ],
+      "reset_argument_match": true,
+      "reset_exp_match": false,
+      "same_saved_reset_and_fma_tanh_input": false,
+      "cuda_fma_tanh_reproduces_native": true,
+      "npu_fixed_tanh_reproduces_native": true,
+      "matched_tanh_input_fp32_bits": null,
+      "cuda_n_fp32_bits": -1096007329,
+      "npu_n_fp32_bits": -1096007328,
+      "fixed_argument_tanh_matches_across_devices": null
+    },
+    "34683": {
+      "split": "holdout",
+      "native_mismatches": [
+        "r",
+        "n",
+        "y"
+      ],
+      "reset_argument_match": true,
+      "reset_exp_match": true,
+      "same_saved_reset_and_fma_tanh_input": false,
+      "cuda_fma_tanh_reproduces_native": true,
+      "npu_fixed_tanh_reproduces_native": true,
+      "matched_tanh_input_fp32_bits": null,
+      "cuda_n_fp32_bits": -1104522902,
+      "npu_n_fp32_bits": -1104522904,
+      "fixed_argument_tanh_matches_across_devices": null
+    },
+    "36334": {
+      "split": "fit",
+      "native_mismatches": [
+        "n",
+        "y"
+      ],
+      "reset_argument_match": true,
+      "reset_exp_match": true,
+      "same_saved_reset_and_fma_tanh_input": true,
+      "cuda_fma_tanh_reproduces_native": true,
+      "npu_fixed_tanh_reproduces_native": true,
+      "matched_tanh_input_fp32_bits": -1090644444,
+      "cuda_n_fp32_bits": -1091888970,
+      "npu_n_fp32_bits": -1091888972,
+      "fixed_argument_tanh_matches_across_devices": false
+    },
+    "37986": {
+      "split": "holdout",
+      "native_mismatches": [
+        "z",
+        "n",
+        "y"
+      ],
+      "reset_argument_match": true,
+      "reset_exp_match": true,
+      "same_saved_reset_and_fma_tanh_input": true,
+      "cuda_fma_tanh_reproduces_native": true,
+      "npu_fixed_tanh_reproduces_native": true,
+      "matched_tanh_input_fp32_bits": 1049202725,
+      "cuda_n_fp32_bits": 1048991878,
+      "npu_n_fp32_bits": 1048991880,
+      "fixed_argument_tanh_matches_across_devices": false
+    },
+    "39637": {
+      "split": "fit",
+      "native_mismatches": [
+        "n",
+        "y"
+      ],
+      "reset_argument_match": true,
+      "reset_exp_match": true,
+      "same_saved_reset_and_fma_tanh_input": true,
+      "cuda_fma_tanh_reproduces_native": true,
+      "npu_fixed_tanh_reproduces_native": true,
+      "matched_tanh_input_fp32_bits": 1051852964,
+      "cuda_n_fp32_bits": 1051404627,
+      "npu_n_fp32_bits": 1051404628,
+      "fixed_argument_tanh_matches_across_devices": false
+    },
+    "41289": {
+      "split": "holdout",
+      "native_mismatches": [
+        "r"
+      ],
+      "reset_argument_match": true,
+      "reset_exp_match": false,
+      "same_saved_reset_and_fma_tanh_input": false,
+      "cuda_fma_tanh_reproduces_native": true,
+      "npu_fixed_tanh_reproduces_native": true,
+      "matched_tanh_input_fp32_bits": null,
+      "cuda_n_fp32_bits": 1061885280,
+      "npu_n_fp32_bits": 1061885280,
+      "fixed_argument_tanh_matches_across_devices": null
+    },
+    "42941": {
+      "split": "fit",
+      "native_mismatches": [
+        "z",
+        "n",
+        "y"
+      ],
+      "reset_argument_match": true,
+      "reset_exp_match": true,
+      "same_saved_reset_and_fma_tanh_input": true,
+      "cuda_fma_tanh_reproduces_native": true,
+      "npu_fixed_tanh_reproduces_native": true,
+      "matched_tanh_input_fp32_bits": 1042865548,
+      "cuda_n_fp32_bits": 1042766309,
+      "npu_n_fp32_bits": 1042766312,
+      "fixed_argument_tanh_matches_across_devices": false
+    },
+    "44592": {
+      "split": "holdout",
+      "native_mismatches": [
+        "n",
+        "y"
+      ],
+      "reset_argument_match": true,
+      "reset_exp_match": true,
+      "same_saved_reset_and_fma_tanh_input": true,
+      "cuda_fma_tanh_reproduces_native": true,
+      "npu_fixed_tanh_reproduces_native": true,
+      "matched_tanh_input_fp32_bits": 1029602722,
+      "cuda_n_fp32_bits": 1029588398,
+      "npu_n_fp32_bits": 1029588384,
+      "fixed_argument_tanh_matches_across_devices": false
+    },
+    "46244": {
+      "split": "fit",
+      "native_mismatches": [],
+      "reset_argument_match": true,
+      "reset_exp_match": true,
+      "same_saved_reset_and_fma_tanh_input": true,
+      "cuda_fma_tanh_reproduces_native": true,
+      "npu_fixed_tanh_reproduces_native": true,
+      "matched_tanh_input_fp32_bits": 1062096102,
+      "cuda_n_fp32_bits": 1059771446,
+      "npu_n_fp32_bits": 1059771446,
+      "fixed_argument_tanh_matches_across_devices": true
+    },
+    "47895": {
+      "split": "holdout",
+      "native_mismatches": [
+        "r",
+        "z",
+        "n",
+        "y"
+      ],
+      "reset_argument_match": true,
+      "reset_exp_match": false,
+      "same_saved_reset_and_fma_tanh_input": false,
+      "cuda_fma_tanh_reproduces_native": true,
+      "npu_fixed_tanh_reproduces_native": true,
+      "matched_tanh_input_fp32_bits": null,
+      "cuda_n_fp32_bits": 1058346678,
+      "npu_n_fp32_bits": 1058346677,
+      "fixed_argument_tanh_matches_across_devices": null
+    },
+    "49547": {
+      "split": "fit",
+      "native_mismatches": [],
+      "reset_argument_match": true,
+      "reset_exp_match": false,
+      "same_saved_reset_and_fma_tanh_input": true,
+      "cuda_fma_tanh_reproduces_native": true,
+      "npu_fixed_tanh_reproduces_native": true,
+      "matched_tanh_input_fp32_bits": -1092201095,
+      "cuda_n_fp32_bits": -1093143236,
+      "npu_n_fp32_bits": -1093143236,
+      "fixed_argument_tanh_matches_across_devices": true
+    },
+    "51199": {
+      "split": "holdout",
+      "native_mismatches": [
+        "n",
+        "y"
+      ],
+      "reset_argument_match": true,
+      "reset_exp_match": true,
+      "same_saved_reset_and_fma_tanh_input": true,
+      "cuda_fma_tanh_reproduces_native": true,
+      "npu_fixed_tanh_reproduces_native": true,
+      "matched_tanh_input_fp32_bits": 1058515988,
+      "cuda_n_fp32_bits": 1057495932,
+      "npu_n_fp32_bits": 1057495931,
+      "fixed_argument_tanh_matches_across_devices": false
+    }
+  }
+}

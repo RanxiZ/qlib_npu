@@ -1,0 +1,851 @@
+{
+  "JointProjection": {
+    "recorder": "11c5b697a0654e8e8d0dd86b8faada27",
+    "phase1_confirmed": true,
+    "seconds": "400.7948892293498",
+    "counts": [
+      [
+        10,
+        5,
+        2,
+        2,
+        2
+      ],
+      [
+        4,
+        2,
+        0,
+        0,
+        0
+      ],
+      [
+        6,
+        3,
+        2,
+        2,
+        2
+      ]
+    ],
+    "metrics": {
+      "IC": {
+        "reference": "0.029291602022519465",
+        "value": "0.029288818596631298",
+        "signed_error": "-0.000002783425888167",
+        "absolute_error": "0.000002783425888167",
+        "relative_error": "0.00009502470660454468982214380137",
+        "target4_low": "0.02925",
+        "target4_high": "0.02935",
+        "distance4": "0",
+        "passes": [
+          true,
+          true,
+          false,
+          false,
+          false
+        ]
+      },
+      "ICIR": {
+        "reference": "0.2332399205313488",
+        "value": "0.2332171821395563",
+        "signed_error": "-0.0000227383917925",
+        "absolute_error": "0.0000227383917925",
+        "relative_error": "0.00009748927945395963242173078290",
+        "target4_low": "0.23315",
+        "target4_high": "0.23325",
+        "distance4": "0",
+        "passes": [
+          true,
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "Rank IC": {
+        "reference": "0.04088750658368071",
+        "value": "0.04088953643939797",
+        "signed_error": "0.00000202985571726",
+        "absolute_error": "0.00000202985571726",
+        "relative_error": "0.00004964488879031252390398536232",
+        "target4_low": "0.04085",
+        "target4_high": "0.04095",
+        "distance4": "0",
+        "passes": [
+          true,
+          true,
+          false,
+          false,
+          false
+        ]
+      },
+      "Rank ICIR": {
+        "reference": "0.3335932839909357",
+        "value": "0.3336198066184686",
+        "signed_error": "0.0000265226275329",
+        "absolute_error": "0.0000265226275329",
+        "relative_error": "0.00007950587978150263104848200211",
+        "target4_low": "0.33355",
+        "target4_high": "0.33365",
+        "distance4": "0",
+        "passes": [
+          true,
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "1day.excess_return_with_cost.mean": {
+        "reference": "0.00016320613088451243",
+        "value": "0.00015553887489647722",
+        "signed_error": "-0.00000766725598803521",
+        "absolute_error": "0.00000766725598803521",
+        "relative_error": "0.04697897037618456337187198620",
+        "target4_low": "0.00015",
+        "target4_high": "0.00025",
+        "distance4": "0",
+        "passes": [
+          true,
+          true,
+          false,
+          false,
+          false
+        ]
+      },
+      "1day.excess_return_with_cost.std": {
+        "reference": "0.004718138344300478",
+        "value": "0.004702509615892654",
+        "signed_error": "-0.000015628728407824",
+        "absolute_error": "0.000015628728407824",
+        "relative_error": "0.003312477775625960598779649224",
+        "target4_low": "0.00465",
+        "target4_high": "0.00475",
+        "distance4": "0",
+        "passes": [
+          true,
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "1day.excess_return_with_cost.annualized_return": {
+        "reference": "0.038843059150513955",
+        "value": "0.03701825222536158",
+        "signed_error": "-0.001824806925152375",
+        "absolute_error": "0.001824806925152375",
+        "relative_error": "0.04697897037618443920322141070",
+        "target4_low": "0.03875",
+        "target4_high": "0.03885",
+        "distance4": "0.00173174777463842",
+        "passes": [
+          false,
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "1day.excess_return_with_cost.information_ratio": {
+        "reference": "0.533647251059",
+        "value": "0.5102673017568652",
+        "signed_error": "-0.0233799493021348",
+        "absolute_error": "0.0233799493021348",
+        "relative_error": "0.04381161761020654927162327609",
+        "target4_low": "0.53355",
+        "target4_high": "0.53365",
+        "distance4": "0.0232826982431348",
+        "passes": [
+          false,
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "1day.excess_return_with_cost.max_drawdown": {
+        "reference": "-0.12958890361158812",
+        "value": "-0.12958890361158812",
+        "signed_error": "0E-17",
+        "absolute_error": "0E-17",
+        "relative_error": "0",
+        "target4_low": "-0.12965",
+        "target4_high": "-0.12955",
+        "distance4": "0",
+        "passes": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      "1day.excess_return_without_cost.mean": {
+        "reference": "0.00034662210290025195",
+        "value": "0.0003390650297344916",
+        "signed_error": "-0.00000755707316576035",
+        "absolute_error": "0.00000755707316576035",
+        "relative_error": "0.02180205215573070996148342751",
+        "target4_low": "0.00025",
+        "target4_high": "0.00035",
+        "distance4": "0",
+        "passes": [
+          true,
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "1day.excess_return_without_cost.std": {
+        "reference": "0.004718581724902069",
+        "value": "0.004702696700099482",
+        "signed_error": "-0.000015885024802587",
+        "absolute_error": "0.000015885024802587",
+        "relative_error": "0.003366482924043597663709960128",
+        "target4_low": "0.00465",
+        "target4_high": "0.00475",
+        "distance4": "0",
+        "passes": [
+          true,
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "1day.excess_return_without_cost.annualized_return": {
+        "reference": "0.08249606049025997",
+        "value": "0.08069747707680901",
+        "signed_error": "-0.00179858341345096",
+        "absolute_error": "0.00179858341345096",
+        "relative_error": "0.02180205215573066840032175091",
+        "target4_low": "0.08245",
+        "target4_high": "0.08255",
+        "distance4": "0.00175252292319099",
+        "passes": [
+          false,
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "1day.excess_return_without_cost.information_ratio": {
+        "reference": "1.133269628582748",
+        "value": "1.1123065861624986",
+        "signed_error": "-0.0209630424202494",
+        "absolute_error": "0.0209630424202494",
+        "relative_error": "0.01849784190057709693436035322",
+        "target4_low": "1.13325",
+        "target4_high": "1.13335",
+        "distance4": "0.0209434138375014",
+        "passes": [
+          false,
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "1day.excess_return_without_cost.max_drawdown": {
+        "reference": "-0.10634137317468367",
+        "value": "-0.10634137317468367",
+        "signed_error": "0E-17",
+        "absolute_error": "0E-17",
+        "relative_error": "0",
+        "target4_low": "-0.10635",
+        "target4_high": "-0.10625",
+        "distance4": "0",
+        "passes": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      }
+    },
+    "daily_return_summary": {
+      "without": {
+        "mean": "0.0003390650297344916",
+        "std": "0.004702696700099482",
+        "mean_signed_error": "-0.00000755707316576035",
+        "std_signed_error": "-0.000015885024802587"
+      },
+      "with": {
+        "mean": "0.00015553887489647722",
+        "std": "0.004702509615892654",
+        "mean_signed_error": "-0.00000766725598803521",
+        "std_signed_error": "-0.000015628728407824"
+      },
+      "mean_cost": "0.00018352615483801438"
+    }
+  },
+  "GSPEC-03": {
+    "recorder": "6d50014fe0b54733ba199def1126b8f5",
+    "phase1_confirmed": true,
+    "seconds": "447.0305984513834",
+    "counts": [
+      [
+        10,
+        7,
+        3,
+        2,
+        2
+      ],
+      [
+        4,
+        3,
+        1,
+        0,
+        0
+      ],
+      [
+        6,
+        4,
+        2,
+        2,
+        2
+      ]
+    ],
+    "metrics": {
+      "IC": {
+        "reference": "0.029291602022519465",
+        "value": "0.029292363176356005",
+        "signed_error": "7.61153836540E-7",
+        "absolute_error": "7.61153836540E-7",
+        "relative_error": "0.00002598539458356776854212876650",
+        "target4_low": "0.02925",
+        "target4_high": "0.02935",
+        "distance4": "0",
+        "passes": [
+          true,
+          true,
+          true,
+          false,
+          false
+        ]
+      },
+      "ICIR": {
+        "reference": "0.2332399205313488",
+        "value": "0.2332422384274085",
+        "signed_error": "0.0000023178960597",
+        "absolute_error": "0.0000023178960597",
+        "relative_error": "0.000009937818767985994520205475096",
+        "target4_low": "0.23315",
+        "target4_high": "0.23325",
+        "distance4": "0",
+        "passes": [
+          true,
+          true,
+          false,
+          false,
+          false
+        ]
+      },
+      "Rank IC": {
+        "reference": "0.04088750658368071",
+        "value": "0.040890616058891036",
+        "signed_error": "0.000003109475210326",
+        "absolute_error": "0.000003109475210326",
+        "relative_error": "0.00007604951903736468380126840776",
+        "target4_low": "0.04085",
+        "target4_high": "0.04095",
+        "distance4": "0",
+        "passes": [
+          true,
+          true,
+          false,
+          false,
+          false
+        ]
+      },
+      "Rank ICIR": {
+        "reference": "0.3335932839909357",
+        "value": "0.3336483705036935",
+        "signed_error": "0.0000550865127578",
+        "absolute_error": "0.0000550865127578",
+        "relative_error": "0.0001651307607238783462871796019",
+        "target4_low": "0.33355",
+        "target4_high": "0.33365",
+        "distance4": "0",
+        "passes": [
+          true,
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "1day.excess_return_with_cost.mean": {
+        "reference": "0.00016320613088451243",
+        "value": "0.00016466501249632384",
+        "signed_error": "0.00000145888161181141",
+        "absolute_error": "0.00000145888161181141",
+        "relative_error": "0.008938889758030846627035539872",
+        "target4_low": "0.00015",
+        "target4_high": "0.00025",
+        "distance4": "0",
+        "passes": [
+          true,
+          true,
+          false,
+          false,
+          false
+        ]
+      },
+      "1day.excess_return_with_cost.std": {
+        "reference": "0.004718138344300478",
+        "value": "0.0047125098261247885",
+        "signed_error": "-0.0000056285181756895",
+        "absolute_error": "0.0000056285181756895",
+        "relative_error": "0.001192953187243600632369125243",
+        "target4_low": "0.00465",
+        "target4_high": "0.00475",
+        "distance4": "0",
+        "passes": [
+          true,
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "1day.excess_return_with_cost.annualized_return": {
+        "reference": "0.038843059150513955",
+        "value": "0.03919027297412507",
+        "signed_error": "0.000347213823611115",
+        "absolute_error": "0.000347213823611115",
+        "relative_error": "0.008938889758030832463781660294",
+        "target4_low": "0.03875",
+        "target4_high": "0.03885",
+        "distance4": "0.00034027297412507",
+        "passes": [
+          false,
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "1day.excess_return_with_cost.information_ratio": {
+        "reference": "0.533647251059",
+        "value": "0.5390605389940027",
+        "signed_error": "0.0054132879350027",
+        "absolute_error": "0.0054132879350027",
+        "relative_error": "0.01014394419583397665145246926",
+        "target4_low": "0.53355",
+        "target4_high": "0.53365",
+        "distance4": "0.0054105389940027",
+        "passes": [
+          false,
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "1day.excess_return_with_cost.max_drawdown": {
+        "reference": "-0.12958890361158812",
+        "value": "-0.12958890361158812",
+        "signed_error": "0E-17",
+        "absolute_error": "0E-17",
+        "relative_error": "0",
+        "target4_low": "-0.12965",
+        "target4_high": "-0.12955",
+        "distance4": "0",
+        "passes": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      "1day.excess_return_without_cost.mean": {
+        "reference": "0.00034662210290025195",
+        "value": "0.00034806979259606913",
+        "signed_error": "0.00000144768969581718",
+        "absolute_error": "0.00000144768969581718",
+        "relative_error": "0.004176564863302396503009303511",
+        "target4_low": "0.00025",
+        "target4_high": "0.00035",
+        "distance4": "0",
+        "passes": [
+          true,
+          true,
+          false,
+          false,
+          false
+        ]
+      },
+      "1day.excess_return_without_cost.std": {
+        "reference": "0.004718581724902069",
+        "value": "0.004712985303123906",
+        "signed_error": "-0.000005596421778163",
+        "absolute_error": "0.000005596421778163",
+        "relative_error": "0.001186038963493665033794428581",
+        "target4_low": "0.00465",
+        "target4_high": "0.00475",
+        "distance4": "0",
+        "passes": [
+          true,
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "1day.excess_return_without_cost.annualized_return": {
+        "reference": "0.08249606049025997",
+        "value": "0.08284061063786445",
+        "signed_error": "0.00034455014760448",
+        "absolute_error": "0.00034455014760448",
+        "relative_error": "0.004176564863302289047675315288",
+        "target4_low": "0.08245",
+        "target4_high": "0.08255",
+        "distance4": "0.00029061063786445",
+        "passes": [
+          false,
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "1day.excess_return_without_cost.information_ratio": {
+        "reference": "1.133269628582748",
+        "value": "1.1393541210749465",
+        "signed_error": "0.0060844924921985",
+        "absolute_error": "0.0060844924921985",
+        "relative_error": "0.005368971636350729516647634958",
+        "target4_low": "1.13325",
+        "target4_high": "1.13335",
+        "distance4": "0.0060041210749465",
+        "passes": [
+          false,
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "1day.excess_return_without_cost.max_drawdown": {
+        "reference": "-0.10634137317468367",
+        "value": "-0.10634137317468367",
+        "signed_error": "0E-17",
+        "absolute_error": "0E-17",
+        "relative_error": "0",
+        "target4_low": "-0.10635",
+        "target4_high": "-0.10625",
+        "distance4": "0",
+        "passes": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      }
+    },
+    "daily_return_summary": {
+      "without": {
+        "mean": "0.00034806979259606913",
+        "std": "0.004712985303123906",
+        "mean_signed_error": "0.00000144768969581718",
+        "std_signed_error": "-0.000005596421778163"
+      },
+      "with": {
+        "mean": "0.00016466501249632384",
+        "std": "0.0047125098261247885",
+        "mean_signed_error": "0.00000145888161181141",
+        "std_signed_error": "-0.0000056285181756895"
+      },
+      "mean_cost": "0.00018340478009974529"
+    }
+  },
+  "GSPEC-16": {
+    "recorder": "de447b0b0e1f415989dd434e26eaaba1",
+    "phase1_confirmed": true,
+    "seconds": "368.52604887261987",
+    "counts": [
+      [
+        10,
+        7,
+        2,
+        2,
+        2
+      ],
+      [
+        4,
+        3,
+        0,
+        0,
+        0
+      ],
+      [
+        6,
+        4,
+        2,
+        2,
+        2
+      ]
+    ],
+    "metrics": {
+      "IC": {
+        "reference": "0.029291602022519465",
+        "value": "0.02929148302590223",
+        "signed_error": "-1.18996617235E-7",
+        "absolute_error": "1.18996617235E-7",
+        "relative_error": "0.000004062482384661483182978493037",
+        "target4_low": "0.02925",
+        "target4_high": "0.02935",
+        "distance4": "0",
+        "passes": [
+          true,
+          true,
+          false,
+          false,
+          false
+        ]
+      },
+      "ICIR": {
+        "reference": "0.2332399205313488",
+        "value": "0.2332348526235332",
+        "signed_error": "-0.0000050679078156",
+        "absolute_error": "0.0000050679078156",
+        "relative_error": "0.00002172830364568248836576082099",
+        "target4_low": "0.23315",
+        "target4_high": "0.23325",
+        "distance4": "0",
+        "passes": [
+          true,
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "Rank IC": {
+        "reference": "0.04088750658368071",
+        "value": "0.04088633958499939",
+        "signed_error": "-0.00000116699868132",
+        "absolute_error": "0.00000116699868132",
+        "relative_error": "0.00002854169351050083776663899620",
+        "target4_low": "0.04085",
+        "target4_high": "0.04095",
+        "distance4": "0",
+        "passes": [
+          true,
+          true,
+          false,
+          false,
+          false
+        ]
+      },
+      "Rank ICIR": {
+        "reference": "0.3335932839909357",
+        "value": "0.3335912579766475",
+        "signed_error": "-0.0000020260142882",
+        "absolute_error": "0.0000020260142882",
+        "relative_error": "0.000006073306584478631988507567388",
+        "target4_low": "0.33355",
+        "target4_high": "0.33365",
+        "distance4": "0",
+        "passes": [
+          true,
+          true,
+          false,
+          false,
+          false
+        ]
+      },
+      "1day.excess_return_with_cost.mean": {
+        "reference": "0.00016320613088451243",
+        "value": "0.0001624821562324096",
+        "signed_error": "-7.2397465210283E-7",
+        "absolute_error": "7.2397465210283E-7",
+        "relative_error": "0.004435952547733193800011199091",
+        "target4_low": "0.00015",
+        "target4_high": "0.00025",
+        "distance4": "0",
+        "passes": [
+          true,
+          true,
+          false,
+          false,
+          false
+        ]
+      },
+      "1day.excess_return_with_cost.std": {
+        "reference": "0.004718138344300478",
+        "value": "0.004713632229518322",
+        "signed_error": "-0.000004506114782156",
+        "absolute_error": "0.000004506114782156",
+        "relative_error": "0.0009550620294123840281200168369",
+        "target4_low": "0.00465",
+        "target4_high": "0.00475",
+        "distance4": "0",
+        "passes": [
+          true,
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "1day.excess_return_with_cost.annualized_return": {
+        "reference": "0.038843059150513955",
+        "value": "0.038670753183313485",
+        "signed_error": "-0.000172305967200470",
+        "absolute_error": "0.000172305967200470",
+        "relative_error": "0.004435952547733103045472406697",
+        "target4_low": "0.03875",
+        "target4_high": "0.03885",
+        "distance4": "0.000079246816686515",
+        "passes": [
+          false,
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "1day.excess_return_with_cost.information_ratio": {
+        "reference": "0.533647251059",
+        "value": "0.5317879076143373",
+        "signed_error": "-0.0018593434446627",
+        "absolute_error": "0.0018593434446627",
+        "relative_error": "0.003484218162789957159163539901",
+        "target4_low": "0.53355",
+        "target4_high": "0.53365",
+        "distance4": "0.0017620923856627",
+        "passes": [
+          false,
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "1day.excess_return_with_cost.max_drawdown": {
+        "reference": "-0.12958890361158812",
+        "value": "-0.12958890361158812",
+        "signed_error": "0E-17",
+        "absolute_error": "0E-17",
+        "relative_error": "0",
+        "target4_low": "-0.12965",
+        "target4_high": "-0.12955",
+        "distance4": "0",
+        "passes": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      "1day.excess_return_without_cost.mean": {
+        "reference": "0.00034662210290025195",
+        "value": "0.0003458818897989315",
+        "signed_error": "-7.4021310132045E-7",
+        "absolute_error": "7.4021310132045E-7",
+        "relative_error": "0.002135504617642523568024850749",
+        "target4_low": "0.00025",
+        "target4_high": "0.00035",
+        "distance4": "0",
+        "passes": [
+          true,
+          true,
+          false,
+          false,
+          false
+        ]
+      },
+      "1day.excess_return_without_cost.std": {
+        "reference": "0.004718581724902069",
+        "value": "0.004714060298027642",
+        "signed_error": "-0.000004521426874427",
+        "absolute_error": "0.000004521426874427",
+        "relative_error": "0.0009582173496255040879399360707",
+        "target4_low": "0.00465",
+        "target4_high": "0.00475",
+        "distance4": "0",
+        "passes": [
+          true,
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "1day.excess_return_without_cost.annualized_return": {
+        "reference": "0.08249606049025997",
+        "value": "0.0823198897721457",
+        "signed_error": "-0.00017617071811427",
+        "absolute_error": "0.00017617071811427",
+        "relative_error": "0.002135504617642558568490395365",
+        "target4_low": "0.08245",
+        "target4_high": "0.08255",
+        "distance4": "0.0001301102278543",
+        "passes": [
+          false,
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "1day.excess_return_without_cost.information_ratio": {
+        "reference": "1.133269628582748",
+        "value": "1.1319341650134251",
+        "signed_error": "-0.0013354635693229",
+        "absolute_error": "0.0013354635693229",
+        "relative_error": "0.001178416447101836715140749239",
+        "target4_low": "1.13325",
+        "target4_high": "1.13335",
+        "distance4": "0.0013158349865749",
+        "passes": [
+          false,
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "1day.excess_return_without_cost.max_drawdown": {
+        "reference": "-0.10634137317468367",
+        "value": "-0.10634137317468367",
+        "signed_error": "0E-17",
+        "absolute_error": "0E-17",
+        "relative_error": "0",
+        "target4_low": "-0.10635",
+        "target4_high": "-0.10625",
+        "distance4": "0",
+        "passes": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      }
+    },
+    "daily_return_summary": {
+      "without": {
+        "mean": "0.0003458818897989315",
+        "std": "0.004714060298027642",
+        "mean_signed_error": "-7.4021310132045E-7",
+        "std_signed_error": "-0.000004521426874427"
+      },
+      "with": {
+        "mean": "0.0001624821562324096",
+        "std": "0.004713632229518322",
+        "mean_signed_error": "-7.2397465210283E-7",
+        "std_signed_error": "-0.000004506114782156"
+      },
+      "mean_cost": "0.0001833997335665219"
+    }
+  }
+}

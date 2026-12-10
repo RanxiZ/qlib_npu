@@ -1,0 +1,80 @@
+{
+  "recorder": "b4d9ae54eb4143b99a5f6449f3f05260",
+  "run_index": 1,
+  "seed": 20261123,
+  "seconds": 502.40855559008196,
+  "epochs": 15,
+  "best_epoch": 4,
+  "metrics": {
+    "IC": "0.029291602022519465",
+    "ICIR": "0.2332399205313488",
+    "Rank IC": "0.04088750658368071",
+    "Rank ICIR": "0.3335932839909357",
+    "1day.excess_return_with_cost.mean": "0.00016320613088451243",
+    "1day.excess_return_with_cost.std": "0.004718138344300478",
+    "1day.excess_return_with_cost.annualized_return": "0.038843059150513955",
+    "1day.excess_return_with_cost.information_ratio": "0.533647251059",
+    "1day.excess_return_with_cost.max_drawdown": "-0.12958890361158812",
+    "1day.excess_return_without_cost.mean": "0.00034662210290025195",
+    "1day.excess_return_without_cost.std": "0.004718581724902069",
+    "1day.excess_return_without_cost.annualized_return": "0.08249606049025997",
+    "1day.excess_return_without_cost.information_ratio": "1.133269628582748",
+    "1day.excess_return_without_cost.max_drawdown": "-0.10634137317468367"
+  },
+  "command": "/usr/local/bin/qrun /tmp/gru_a100_five_135o7yej/seeded.yaml",
+  "cwd": "/tmp/gru_a100_five_135o7yej/run_1",
+  "model": "qlib.contrib.model.pytorch_gru_ts.GRU",
+  "model_import": "/usr/local/lib/python3.12/dist-packages/qlib/contrib/model/pytorch_gru_ts.py",
+  "device": "GPU-8aebbf0e-cf20-5c7d-646f-20dc0d22d8e6",
+  "identity_probe": {
+    "python": "/usr/bin/python3 3.12.3",
+    "torch": "2.10.0a0+b4e4ee81d3.nv25.12",
+    "cuda": "13.1",
+    "cudnn": 91700,
+    "model_sha": "d92bdbaceb46d8e7311b3a50abd122ee931b84f8a9f457ffd99afbacd6d57d2c",
+    "qrun_sha": "4cde86bc0a1955c5e4c2bc1dae38c5b6ceae5e7f231fcd2480ebc040ecba003b",
+    "cli_sha": "101e1c11b518b943b8d7cab1b7bf6d5fb7d62e060581ce76601204a9b5d8a569",
+    "effective_sha": "f77e7886bfdec1f7bc9497988db99da10d7fc8870a7bf088aef280e334165375",
+    "phase_order": [
+      "train shuffled",
+      "train_eval shuffled",
+      "valid sequential"
+    ],
+    "historical_epoch_metrics_visible": false
+  },
+  "original_yaml_sha256": "fd17b63a058bb7dfcd4775a393dfe36a054008ea66d0a61d626df2bf2b32f0ca",
+  "precision_replay": {
+    "original_max_abs": 0,
+    "original_flags": [
+      true,
+      true
+    ],
+    "cudnn_tf32_off": {
+      "IC": "0.02928815646849922",
+      "ICIR": "0.233218185698367",
+      "Rank IC": "0.0408869295274488",
+      "Rank ICIR": "0.3336340458791513"
+    },
+    "max_abs": 0.00015240907669067383,
+    "mean_abs": 2.0307485101511702e-05
+  },
+  "checkpoint_path": "/tmp/gru_a100_five_135o7yej/run_1/mlruns/*/b4d9ae54eb4143b99a5f6449f3f05260/artifacts/params.pkl",
+  "checkpoint_tensor_sha256": {
+    "rnn.weight_ih_l0": "a8e53e799a837a4d400b1c480839a7c2c648e3a6d2e9b68e1febcfaf81edc27f",
+    "rnn.weight_hh_l0": "a986332a85f45dac3d9c5af7291975c0471283f200dc77774c08c4690a20a78f",
+    "rnn.bias_ih_l0": "801516901b0423fa5eb7fc187517401037b956b63ac23cd6fa26107decd22659",
+    "rnn.bias_hh_l0": "931946dd45e37ee3604be2181bd5ab58c1a21df9f3070d4bd8e167bc3eb60586",
+    "rnn.weight_ih_l1": "88082547e63ed624dd85a24371989d9cc25c85a911aaae6dd0666663e29d5d97",
+    "rnn.weight_hh_l1": "d56f5e82ae26f06195e4e564b0abb5c1007cdf1b8db3508775be8f415cb71518",
+    "rnn.bias_ih_l1": "1a2697ac2fc2029c800e7d5ea277a6bf9b473469bfd41922097ea9e9b87242a2",
+    "rnn.bias_hh_l1": "926190f6c93f4d78d50abd402eab1b0c5376d3631ee4f120f9e858ccaf4a3347",
+    "fc_out.weight": "0433d38ee95f7fb151c30f90cadf60aa84d95fee3521f3a403ef9f3fb20aabd9",
+    "fc_out.bias": "8577621926cfcf88d2827a603884d7f2cf068f87baeb15b9144e2ce857cb9502"
+  },
+  "data_fingerprints": [
+    "train 491884 cd75b150e094129247bc6f21ccf6dc3ddfc563b6fd249e5d28d1d9661ecbda0b 656f739199dcc3b5a15cdeb0321b98ce11cccdb9a4152f7824e3b3bc87024634",
+    "valid 137788 78771b6e99f27bac8a3560e98c7fe59ab73e24a23694e57f0ebd0312d9c2a0d1 cb5941d83665234f88ece728d47e415fc0114f93ae668ff5fb24e6ab6988af64",
+    "test 261207 41dbd1fcffd7df5229ace1afc73669d1243e89941b50fe98545eb28ecc2536fb 6df9e09f9480278ee0844442b7502a6667690d29f088f5859b3962ab2fcbd8ec"
+  ],
+  "launcher_sha256": "40035be98b0bd5ef3e95db4ea573a30beade4c9ac49840d7ee32b7b0442f07bf"
+}

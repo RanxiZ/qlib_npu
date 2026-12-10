@@ -1,0 +1,81 @@
+[268810:MainThread](2026-11-25 07:39:01,848) INFO - qlib.Initialization - [config.py:478] - default_conf: client.
+[268810:MainThread](2026-11-25 07:39:02,598) INFO - qlib.Initialization - [__init__.py:82] - qlib successfully initialized based on client settings.
+[268810:MainThread](2026-11-25 07:39:02,598) INFO - qlib.Initialization - [__init__.py:84] - data_path={'__DEFAULT_FREQ': PosixPath('/root/.qlib/qlib_data/cn_data')}
+ModuleNotFoundError. CatBoostModel are skipped. (optional: maybe installing CatBoostModel can fix it.)
+[268810:MainThread](2026-11-25 07:39:02,769) INFO - qlib.GRU_NPU - [GRU_NPU.py:75] - GRU_NPU pytorch version...
+[268810:MainThread](2026-11-25 07:39:02,769) INFO - qlib.GRU_NPU - [GRU_NPU.py:103] - GRU_NPU parameters setting:
+d_feat : 20
+hidden_size : 64
+num_layers : 2
+dropout : 0.0
+n_epochs : 200
+lr : 0.0002
+metric : loss
+batch_size : 800
+early_stop : 10
+optimizer : adam
+loss_type : mse
+device : npu:0
+n_jobs : 20
+use_GPU : True
+seed : 20261123
+[268810:MainThread](2026-11-25 07:39:02,772) INFO - qlib.GRU_NPU - [GRU_NPU.py:148] - model:
+GRUNPUModel(
+  (rnn): GRU(20, 64, num_layers=2, batch_first=True)
+  (fc_out): Linear(in_features=64, out_features=1, bias=True)
+)
+[268810:MainThread](2026-11-25 07:39:02,773) INFO - qlib.GRU_NPU - [GRU_NPU.py:149] - model size: 0.0396 MB
+[268810:MainThread](2026-11-25 07:39:16,922) INFO - qlib.timer - [log.py:127] - Time cost: 12.180s | Loading data Done
+[268810:MainThread](2026-11-25 07:39:17,068) INFO - qlib.timer - [log.py:127] - Time cost: 0.009s | FilterCol Done
+/workspace/gru_publish_20261124/qlib/data/dataset/processor.py:296: SettingWithCopyWarning: 
+A value is trying to be set on a copy of a slice from a DataFrame.
+Try using .loc[row_indexer,col_indexer] = value instead
+
+See the caveats in the documentation: https://pandas.pydata.org/pandas-docs/stable/user_guide/indexing.html#returning-a-view-versus-a-copy
+  df[self.cols] = X
+[268810:MainThread](2026-11-25 07:39:17,341) INFO - qlib.timer - [log.py:127] - Time cost: 0.272s | RobustZScoreNorm Done
+/workspace/gru_publish_20261124/qlib/data/dataset/processor.py:192: SettingWithCopyWarning: 
+A value is trying to be set on a copy of a slice from a DataFrame.
+Try using .loc[row_indexer,col_indexer] = value instead
+
+See the caveats in the documentation: https://pandas.pydata.org/pandas-docs/stable/user_guide/indexing.html#returning-a-view-versus-a-copy
+  df[self.fields_group] = df[self.fields_group].fillna(self.fill_value)
+[268810:MainThread](2026-11-25 07:39:17,408) INFO - qlib.timer - [log.py:127] - Time cost: 0.066s | Fillna Done
+[268810:MainThread](2026-11-25 07:39:17,455) INFO - qlib.timer - [log.py:127] - Time cost: 0.014s | DropnaLabel Done
+/workspace/gru_publish_20261124/qlib/data/dataset/processor.py:358: SettingWithCopyWarning: 
+A value is trying to be set on a copy of a slice from a DataFrame.
+Try using .loc[row_indexer,col_indexer] = value instead
+
+See the caveats in the documentation: https://pandas.pydata.org/pandas-docs/stable/user_guide/indexing.html#returning-a-view-versus-a-copy
+  df[cols] = t
+[268810:MainThread](2026-11-25 07:39:17,592) INFO - qlib.timer - [log.py:127] - Time cost: 0.136s | CSRankNorm Done
+[268810:MainThread](2026-11-25 07:39:17,592) INFO - qlib.timer - [log.py:127] - Time cost: 0.669s | fit & process data Done
+[268810:MainThread](2026-11-25 07:39:17,592) INFO - qlib.timer - [log.py:127] - Time cost: 12.850s | Init data Done
+[268810:MainThread](2026-11-25 07:39:18,908) INFO - qlib.GRU_NPU - [GRU_NPU.py:282] - training...
+[268810:MainThread](2026-11-25 07:39:18,908) INFO - qlib.GRU_NPU - [GRU_NPU.py:286] - Epoch0:
+[268810:MainThread](2026-11-25 07:39:18,909) INFO - qlib.GRU_NPU - [GRU_NPU.py:287] - training...
+times {False: [9.252448566257954e-05, 8.821460418403149e-05, 8.712176233530044e-05], True: [0.00011788595467805863, 0.00011529507115483284, 0.000112001933157444]} projected 382.20141110080107
+[2026-11-25 07:39:19] [WARNING] [268810] profiler.py: Please use level1 or level2 if you want to collect aic metrics, reset aic metrics to None!
+[2026-11-25 07:39:19] [WARNING] [268810] profiler.py: Please use level1 or level2 if you want to collect aic metrics, reset aic metrics to None!
+[2026-11-25 07:39:19] [WARNING] [268810] profiler.py: Incorrect schedule: Stop profiler while current state is RECORD which may result in incomplete parsed data.
+[2026-11-25 07:39:20] [INFO] [269787] profiler.py: Start parsing profiling data in sync mode at: /workspace/gru_alignment/p2_head_sum_lJn567/export_only_prof_dir/9af35600db3a_268810_20261125073919697_ascend_pt
+|/-[2026-11-25 07:39:22] [INFO] [269796] profiler.py: CANN profiling data parsed in a total time of 0:00:02.035282
+[2026-11-25 07:39:22] [INFO] [269787] profiler.py: All profiling data parsed in a total time of 0:00:02.682458
+[W1125 07:39:23.766205027 ToKernelNpu.cpp:40] Warning: Device do not support double dtype now, dtype cast replace with float. (function operator())
+closed_loop 1 [6.705522537231445e-08, 6.752088665962219e-09, 1.000444171950221e-11, 2.9103830456733704e-11, 0.0]
+closed_loop 2 [5.960464477539063e-08, 7.916241884231567e-09, 5.9117155615240335e-12, 2.764863893389702e-10, 7.450580596923828e-09]
+closed_loop 3 [4.842877388000488e-08, 6.984919309616089e-09, 6.366462912410498e-12, 1.0186340659856796e-10, 7.450580596923828e-09]
+closed_loop 4 [5.21540641784668e-08, 7.450580596923828e-09, 9.094947017729282e-12, 9.458744898438454e-11, 7.450580596923828e-09]
+closed_loop 5 [8.195638656616211e-08, 9.313225746154785e-09, 1.6370904631912708e-11, 8.731149137020111e-11, 7.450580596923828e-09]
+closed_loop 6 [3.3527612686157227e-08, 7.450580596923828e-09, 1.6370904631912708e-11, 8.731149137020111e-11, 7.450580596923828e-09]
+closed_loop 7 [4.470348358154297e-08, 7.450580596923828e-09, 1.0913936421275139e-11, 7.275957614183426e-11, 7.450580596923828e-09]
+closed_loop 8 [2.9802322387695312e-08, 7.450580596923828e-09, 1.0913936421275139e-11, 1.0913936421275139e-10, 7.450580596923828e-09]
+closed_loop 9 [3.166496753692627e-08, 7.450580596923828e-09, 1.0913936421275139e-11, 9.595169103704393e-11, 7.450580596923828e-09]
+closed_loop 10 [1.862645149230957e-08, 7.450580596923828e-09, 1.2732925824820995e-11, 1.0368239600211382e-10, 7.450580596923828e-09]
+closed_loop 11 [3.725290298461914e-08, 7.450580596923828e-09, 1.2732925824820995e-11, 9.640643838793039e-11, 7.450580596923828e-09]
+closed_loop 12 [1.043081283569336e-07, 1.1175870895385742e-08, 2.1827872842550278e-11, 7.275957614183426e-11, 7.450580596923828e-09]
+closed_loop 13 [2.0489096641540527e-08, 1.1175870895385742e-08, 2.1827872842550278e-11, 5.820766091346741e-11, 7.450580596923828e-09]
+closed_loop 14 [2.60770320892334e-08, 1.1175870895385742e-08, 2.1827872842550278e-11, 7.275957614183426e-11, 7.450580596923828e-09]
+closed_loop 15 [1.955777406692505e-08, 7.450580596923828e-09, 2.546585164964199e-11, 5.093170329928398e-11, 7.450580596923828e-09]
+closed_loop 16 [2.9802322387695312e-08, 7.450580596923828e-09, 2.546585164964199e-11, 6.639311322942376e-11, 7.450580596923828e-09]
+PRECHECK_FINISHED

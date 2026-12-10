@@ -1,0 +1,92 @@
+[
+  {
+    "start": 0,
+    "steps": 1,
+    "scope": "local",
+    "theta": 7.0475476010578575e-09,
+    "writeback": 7.0475476010578575e-09,
+    "vs_rounded": 7.450580596923828e-09,
+    "next_saved": 0.0
+  },
+  {
+    "start": 0,
+    "steps": 16,
+    "scope": "local",
+    "theta": 4.365548475493419e-08,
+    "writeback": 7.4313214193377775e-09,
+    "vs_rounded": 4.470348358154297e-08,
+    "next_saved": null
+  },
+  {
+    "start": 2456,
+    "steps": 1,
+    "scope": "local",
+    "theta": 1.1634447849573348e-08,
+    "writeback": 1.1634447849573348e-08,
+    "vs_rounded": 1.4901161193847656e-08,
+    "next_saved": 0.0
+  },
+  {
+    "start": 2456,
+    "steps": 16,
+    "scope": "local",
+    "theta": 6.511150013599476e-08,
+    "writeback": 1.116513925758511e-08,
+    "vs_rounded": 5.960464477539063e-08,
+    "next_saved": null
+  },
+  {
+    "start": 307,
+    "steps": 1,
+    "scope": "local",
+    "theta": 7.446308375458344e-09,
+    "writeback": 7.446308375458344e-09,
+    "vs_rounded": 7.450580596923828e-09,
+    "next_saved": null
+  },
+  {
+    "start": 613,
+    "steps": 1,
+    "scope": "local",
+    "theta": 7.442462979234676e-09,
+    "writeback": 7.442462979234676e-09,
+    "vs_rounded": 7.450580596923828e-09,
+    "next_saved": null
+  },
+  {
+    "start": 0,
+    "steps": 1,
+    "scope": "shared",
+    "theta": 3.3952948091942048e-09,
+    "writeback": 3.3952948091942048e-09,
+    "vs_rounded": 0.0,
+    "next_saved": null
+  },
+  {
+    "start": 0,
+    "steps": 16,
+    "scope": "shared",
+    "theta": 4.177506479630111e-09,
+    "writeback": 3.2730741172937172e-09,
+    "vs_rounded": 7.450580596923828e-09,
+    "next_saved": null
+  },
+  {
+    "start": 2456,
+    "steps": 1,
+    "scope": "shared",
+    "theta": 1.7258802859076994e-09,
+    "writeback": 1.7258802859076994e-09,
+    "vs_rounded": 0.0,
+    "next_saved": null
+  },
+  {
+    "start": 2456,
+    "steps": 16,
+    "scope": "shared",
+    "theta": 1.0110234038851473e-09,
+    "writeback": 1.0110234038851473e-09,
+    "vs_rounded": 0.0,
+    "next_saved": null
+  }
+]

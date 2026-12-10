@@ -1,0 +1,18 @@
+{
+  "candidate": "GSPEC-16-L1RecurrentFP32-TrainOnly",
+  "status": "requested_pending_user_approval",
+  "independent_full_runs": 1,
+  "proposed_safety_limit_seconds": 900,
+  "seed": 20261123,
+  "native_reference": "b4d9ae54eb4143b99a5f6449f3f05260",
+  "formal_baseline": "de447b0b0e1f415989dd434e26eaaba1",
+  "train_forward": "GSPEC-16 with only L1 recurrent Linear HF32 disabled",
+  "train_eval_validation_inference": "original GSPEC-16 phase rules",
+  "component": "l1_recurrent_fp32.py",
+  "component_sha256": "9f7f352a94207c7ecbd309ac388ff61a463b55f6351164fdf98ac998df075b33",
+  "evidence": ["a100_controlled_result.json", "npu_preflight.log", "real_sequence_result.json", "ttk_l1.log"],
+  "device": "950PR shared FIFO exclusive",
+  "comparison": "All available original values, actual errors and consecutive matching fractional digits versus A100 and GSPEC-16; raw MSE, natural epochs, best epoch, wall time and actual contention. The minimum business precision is six decimal places; intermediates have no bitwise acceptance requirement.",
+  "scope_limit": "Four preregistered A100 samples per real tensor. No full cross-device tensor errors. Mixed gradient effects. No automatic promotion.",
+  "final_speedup_goal": 1.3
+}

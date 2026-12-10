@@ -1,0 +1,12 @@
+2.10.0+cpu (self, closure=None)
+_single_tensor_adam
+# (can't fold it into addcdiv_ below because addcdiv_ requires value is a Number, not a Tensor)
+param.addcdiv_(exp_avg.clone(), denom)
+param.addcdiv_(exp_avg, denom)
+param.addcdiv_(exp_avg, denom, value=-step_size)  # type: ignore[arg-type]
+_multi_tensor_adam
+torch._foreach_addcdiv_(device_params, device_exp_avgs, exp_avg_sq_sqrt)
+torch._foreach_addcdiv_(
+_fused_adam
+func = torch._fused_adam_ if not decoupled_weight_decay else torch._fused_adamw_
+aten::_fused_adam_(Tensor(a!)[] self, Tensor(b!)[] grads, Tensor(c!)[] exp_avgs, Tensor(d!)[] exp_avg_sqs, Tensor(e!)[] max_exp_avg_sqs, Tensor[] state_steps, *, float lr, float beta1, float beta2, float weight_decay, float eps, bool amsgrad, bool maximize, Tensor? grad_scale=None, Tensor? found_inf=None) -> ()

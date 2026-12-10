@@ -1,0 +1,12 @@
+  note: workflow-agent-permissions hooks template not found; permissions not generated
+  note: codex does not support project-level permission-guard hooks; role isolation is prompt-constrained
+Installed model-train-precision-diagnose@1.0.0 for codex
+  skills: 4
+  agents: 5
+  target: /Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/GRU-P02-I-20261202/project
+  codex skills: .agents/skills
+
+Next steps:
+  1. Start the client: codex
+
+  Full guide: /Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/GRU-P02-I-20261202/project/.cannbot/plugins/model-train-precision-diagnose/quickstart.md

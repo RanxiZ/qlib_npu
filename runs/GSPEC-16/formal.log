@@ -1,0 +1,31 @@
+FIRST_UPDATE_IDENTITY_PASS
+FIRST_ADAM_PASS
+PROJECTION ('train_eval', (800, 20, 20), False)
+PROJECTION ('train_eval', (800, 64), True)
+PROJECTION ('train_eval', (800, 20, 64), True)
+PROJECTION ('valid', (800, 20, 20), False)
+PROJECTION ('valid', (800, 64), True)
+PROJECTION ('valid', (800, 20, 64), True)
+[206581:MainThread](2026-11-27 07:54:46,916) INFO - qlib.GRU_NPU - [GRU_NPU.py:292] - train -0.994003, valid -0.994511
+[206581:MainThread](2026-11-27 07:55:09,217) INFO - qlib.GRU_NPU - [GRU_NPU.py:292] - train -0.992901, valid -0.993189
+[206581:MainThread](2026-11-27 07:55:30,669) INFO - qlib.GRU_NPU - [GRU_NPU.py:292] - train -0.991399, valid -0.993523
+[206581:MainThread](2026-11-27 07:55:51,746) INFO - qlib.GRU_NPU - [GRU_NPU.py:292] - train -0.990446, valid -0.993620
+[206581:MainThread](2026-11-27 07:56:12,717) INFO - qlib.GRU_NPU - [GRU_NPU.py:292] - train -0.988903, valid -0.993045
+[206581:MainThread](2026-11-27 07:56:33,560) INFO - qlib.GRU_NPU - [GRU_NPU.py:292] - train -0.988272, valid -0.993483
+[206581:MainThread](2026-11-27 07:56:55,238) INFO - qlib.GRU_NPU - [GRU_NPU.py:292] - train -0.987037, valid -0.993818
+[206581:MainThread](2026-11-27 07:57:14,966) INFO - qlib.GRU_NPU - [GRU_NPU.py:292] - train -0.986004, valid -0.993870
+[206581:MainThread](2026-11-27 07:57:36,688) INFO - qlib.GRU_NPU - [GRU_NPU.py:292] - train -0.985452, valid -0.994533
+[206581:MainThread](2026-11-27 07:57:57,781) INFO - qlib.GRU_NPU - [GRU_NPU.py:292] - train -0.984699, valid -0.994994
+[206581:MainThread](2026-11-27 07:58:18,397) INFO - qlib.GRU_NPU - [GRU_NPU.py:292] - train -0.983929, valid -0.994433
+[206581:MainThread](2026-11-27 07:58:39,319) INFO - qlib.GRU_NPU - [GRU_NPU.py:292] - train -0.983667, valid -0.995010
+[206581:MainThread](2026-11-27 07:59:00,370) INFO - qlib.GRU_NPU - [GRU_NPU.py:292] - train -0.982568, valid -0.994237
+[206581:MainThread](2026-11-27 07:59:19,933) INFO - qlib.GRU_NPU - [GRU_NPU.py:292] - train -0.982083, valid -0.995217
+[206581:MainThread](2026-11-27 07:59:38,793) INFO - qlib.GRU_NPU - [GRU_NPU.py:292] - train -0.981039, valid -0.994657
+[206581:MainThread](2026-11-27 07:59:38,794) INFO - qlib.GRU_NPU - [GRU_NPU.py:307] - best score: -0.993045 @ 4
+PROJECTION ('predict', (16000, 20, 20), False)
+PROJECTION ('predict', (16000, 64), True)
+PROJECTION ('predict', (16000, 20, 64), True)
+PROJECTION ('predict', (5207, 20, 20), False)
+PROJECTION ('predict', (5207, 64), True)
+PROJECTION ('predict', (5207, 20, 64), True)
+COMPLETE 368.52604887261987 952436736

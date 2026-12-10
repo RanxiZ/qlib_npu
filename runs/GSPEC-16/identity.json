@@ -1,0 +1,8 @@
+{
+  "checkpoint_named_sha256": "63c408608847bdbc07ce826af628ba2b101d28e462d40b417e2bcfa5e0682fb2",
+  "checkpoint_file_sha256": "ef1129cde5865133bb86ba205e1179a96a6288fd3fc26276a4ea45d1088c67c0",
+  "prediction_rows": 261207,
+  "days": 871,
+  "exit_status": 0,
+  "remote": "/workspace/gru_alignment/gspec16_trainonly"
+}

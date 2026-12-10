@@ -1,0 +1,37 @@
+{
+  "published": [
+    "GRU-R1-LimitedSharedComponents-Release-20261202",
+    "GRU-P04-Q1-FIFO144-FullPrecisionRegression-20261202",
+    "GRU-P04-Q1-CANNBot-Reviewed-SecondStepRequest-20261202"
+  ],
+  "received_new_events": [
+    "ALSTM-GRUReuse-P01-P02I-Audit-20261202",
+    "TF-P01-FIFO145-CLI-Error-CleanExact-20261202"
+  ],
+  "peer_receipts": {
+    "GRU-R1-LimitedSharedComponents-Release-20261202": {
+      "ALSTM": false,
+      "Transformer": false,
+      "TCN": false
+    },
+    "GRU-P04-Q1-FIFO144-FullPrecisionRegression-20261202": {
+      "ALSTM": false,
+      "Transformer": false,
+      "TCN": false
+    },
+    "GRU-P04-Q1-CANNBot-Reviewed-SecondStepRequest-20261202": {
+      "ALSTM": false,
+      "Transformer": false,
+      "TCN": false
+    }
+  },
+  "reused": [
+    "frozenGSPEC/A100scalars and6decimal trajectories",
+    "CANNBot newlibrary/NativeAct/candidate",
+    "actualofficialdiagnosisproject and roles"
+  ],
+  "avoided": [
+    "No20tests/CPUmechanism/RNAconversion repeats",
+    "No recompile,newA100,secondqrun,performanceevolution"
+  ]
+}

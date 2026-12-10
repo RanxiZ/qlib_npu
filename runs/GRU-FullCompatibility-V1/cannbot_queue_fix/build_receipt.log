@@ -1,0 +1,26 @@
+Warning: Permanently added '[113.47.8.48]:2222' (ED25519) to the list of known hosts.
+Warning: Permanently added '179.67.57.132' (ED25519) to the list of known hosts.
+{"cpu": "PASS", "rna_words": 104600, "exact_sha": "PASS", "negative_checks": 4, "python_syntax": "PASS", "host_source": "PASS", "torch": "2.10.0+cpu", "pytest": "NOT RUN: unavailable locally", "npu": "NOT RUN", "target_compile": "NOT RUN"}
+2.10.0+cpu 2.10.0.post4
+CPU_NO_NPU_INIT_PASS
+BUILD_RESULT code=0 seconds=37
+/usr/local/Ascend/cann-9.1.0/asc/include/basic_api/core_mng/roc/../../../../impl/basic_api/utils/kernel_utils_macros.h:23:17: note: expanded from macro 'GM_ADDR'
+#define GM_ADDR __gm__ uint8_t*
+                ^~~~~~
+/usr/local/Ascend/cann-9.1.0/tools/bisheng_compiler/lib/clang/15.0.5/include/__clang_cce_defines.h:62:31: note: expanded from macro '__gm__'
+#define __gm__ __attribute__((cce_global))
+                              ^~~~~~~~~~
+/workspace/gru_alignment/fullcompat_queue_fix_20261201/l1_dw_rna_reg.asc:94:69: warning: 'cce_global' attribute ignored when parsing type [-Wignored-attributes]
+                                            (GM_ADDR)os.data_ptr(),(GM_ADDR)og.data_ptr(),cores);
+                                                                    ^~~~~~~
+/usr/local/Ascend/cann-9.1.0/asc/include/basic_api/core_mng/roc/../../../../impl/basic_api/utils/kernel_utils_macros.h:23:17: note: expanded from macro 'GM_ADDR'
+#define GM_ADDR __gm__ uint8_t*
+                ^~~~~~
+/usr/local/Ascend/cann-9.1.0/tools/bisheng_compiler/lib/clang/15.0.5/include/__clang_cce_defines.h:62:31: note: expanded from macro '__gm__'
+#define __gm__ __attribute__((cce_global))
+                              ^~~~~~~~~~
+6 warnings generated.
+[100%] Linking ASC shared library libop_l1_dw_rna_reg.so
+[100%] Built target op_l1_dw_rna_reg
+ce8a8861e41a1fb31496b2e285aa11b087ef33cceb7d2a57cc585b2ca6e5d18e  build/libop_l1_dw_rna_reg.so
+NEW_BINARY_LOAD_CPU_PASS

@@ -1,0 +1,8 @@
+{
+  "device_body_byte_identical": true,
+  "device_body_sha256": "ccffecb1d95f1e4051929c8c960597716d2e35dbc8acaef669385845348ad4d6",
+  "production_global_sync_scan": "PASS",
+  "python_AST": "PASS",
+  "target_build": "NOT_RUN",
+  "board": "NOT_RUN"
+}

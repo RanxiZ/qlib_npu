@@ -1,0 +1,11 @@
+{
+  "ticket": 177,
+  "ssh_session_id": 33724,
+  "exit_code": 0,
+  "source_sha256": "43d7f65ff7a124adf742659121af9a7e62a105a28e64158d8363063a41af8618",
+  "log_sha256": "bed8f7824b6a26bb18b31719659233aaa753892489c49e6a419fbaf323d86227",
+  "device_submissions": 1,
+  "retries": 0,
+  "role_bridge": "generic Codex official Numerical role/Skill; not native Claude or msProbe",
+  "status": "awaiting_post_device_scope"
+}

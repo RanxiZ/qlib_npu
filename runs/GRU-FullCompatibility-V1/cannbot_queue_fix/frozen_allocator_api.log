@@ -1,0 +1,47 @@
+Warning: Permanently added '[113.47.8.48]:2222' (ED25519) to the list of known hosts.
+Warning: Permanently added '179.67.57.132' (ED25519) to the list of known hosts.
+239-    virtual void emptyCache(bool check_error) = 0;
+240-    virtual void emptyVirtAddrCache(bool check_error) = 0;
+241-    virtual void cacheInfo(int dev_id, size_t* cachedAndFree, size_t* largestBlock) = 0;
+242-    virtual void* getBaseAllocation(void* ptr, size_t* size) = 0;
+243:    virtual void recordStream(const c10::DataPtr& ptr, c10_npu::NPUStream stream) = 0;
+244:    virtual void eraseStream(const c10::DataPtr& ptr, c10_npu::NPUStream stream) = 0;
+245:    virtual void eraseStreamWithBlockPtr(void* block_ptr, c10_npu::NPUStream stream, void* work_ptr) = 0;
+246-    virtual void* getBlockPtr(const c10::DataPtr& ptr) = 0;
+247-    virtual void recordHcclWorkForBlock(void* block_ptr, void* work_ptr) = 0;
+248-    virtual DeviceStats getDeviceStats(int device) = 0;
+249-    virtual void resetAccumulatedStats(int device) = 0;
+250-    virtual void resetPeakStats(int device) = 0;
+251-    virtual SnapshotInfo snapshot() = 0;
+252-
+253-    // CUDAGraph interactions
+254-    virtual void beginAllocateToPool(
+255-        c10::DeviceIndex device,
+--
+373-{
+374-    return get()->getBaseAllocation(ptr, size);
+375-}
+376-
+377:inline void recordStream(const c10::DataPtr& ptr, c10_npu::NPUStream stream)
+378-{
+379:    return get()->recordStream(ptr, stream);
+380-}
+381-
+382:inline void eraseStream(const c10::DataPtr& ptr, c10_npu::NPUStream stream)
+383-{
+384:    return get()->eraseStream(ptr, stream);
+385-}
+386-
+387:inline void eraseStreamWithBlockPtr(void* block_ptr, c10_npu::NPUStream stream, void* work_ptr)
+388-{
+389:    return get()->eraseStreamWithBlockPtr(block_ptr, stream, work_ptr);
+390-}
+391-
+392-inline void* getBlockPtr(const c10::DataPtr& ptr)
+393-{
+394-    return get()->getBlockPtr(ptr);
+395-}
+396-
+397-inline void recordHcclWorkForBlock(void* block_ptr, void* work_ptr)
+398-{
+399-    return get()->recordHcclWorkForBlock(block_ptr, work_ptr);

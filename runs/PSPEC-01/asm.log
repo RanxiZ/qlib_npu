@@ -1,0 +1,38 @@
+bisheng: error: cannot specify -o when generating multiple output files
+impl/basic_api/kernel_reg.h:172:        set_ctrl(sbitset1(get_ctrl(), HF32_MODE_BIT));
+impl/basic_api/kernel_reg.h:174:        set_ctrl(sbitset0(get_ctrl(), HF32_MODE_BIT));
+impl/basic_api/kernel_reg.h:181:        set_ctrl(sbitset1(get_ctrl(), HF32_TRANS_MODE_BIT));
+impl/basic_api/kernel_reg.h:183:        set_ctrl(sbitset0(get_ctrl(), HF32_TRANS_MODE_BIT));
+475:            mad(c, a, b, mmadParams.m, mmadParams.k, mmadParams.n, mmadParams.unitFlag, mmadParams.disableGemv,
+501:            mad(c, a, b, bias, mmadParams.m, mmadParams.k, mmadParams.n, mmadParams.unitFlag, mmadParams.disableGemv,
+514:            mad((__cc__ DstT*)xd, a, b, mmadParams.m, mmadParams.k, mmadParams.n, mmadParams.unitFlag,
+540:            mad(c, a, b, mmadParams.GetM(), mmadParams.GetK(), mmadParams.GetN(), mmadParams.GetUnitFlag(),
+549:            mad(c, a, b, mmadParams.GetConfig0());
+576:            mad(c, a, b, bias, mmadParams.GetM(), mmadParams.GetK(), mmadParams.GetN(), mmadParams.GetUnitFlag(),
+587:            mad((__cc__ DstT*)xd, a, b, mmadParams.GetConfig0());
+error: unsupported option '-S' on device side
+error: unsupported option '-S' on device side
+            Tuple<float, fp4x2_e2m1_t, fp4x2_e2m1_t>, Tuple<float, mx_fp8_e4m3_t, mx_fp8_e4m3_t>,
+            Tuple<float, mx_fp8_e4m3_t, mx_fp8_e5m2_t>, Tuple<float, mx_fp8_e5m2_t, mx_fp8_e4m3_t>,
+            Tuple<float, mx_fp8_e5m2_t, mx_fp8_e5m2_t>>();
+        if constexpr (isMx) {
+            using AType = typename GetDstType<Src0T>::Type;
+            using BType = typename GetDstType<Src1T>::Type;
+            mad_mx(
+                c, (__ca__ AType*)a, (__cb__ BType*)b, mmadParams.m, mmadParams.k, mmadParams.n, mmadParams.unitFlag,
+                mmadParams.disableGemv, mmadParams.cmatrixSource, cmatrixInitVal);
+        } else {
+            mad(c, a, b, mmadParams.m, mmadParams.k, mmadParams.n, mmadParams.unitFlag, mmadParams.disableGemv,
+                mmadParams.cmatrixSource, cmatrixInitVal);
+        }
+    }
+}
+
+template <typename DstT, typename Src0T, typename Src1T>
+__aicore__ inline void MmadCal(
+    __cc__ DstT* c, __ca__ Src0T* a, __cb__ Src1T* b, uint64_t bias, const MmadParams& mmadParams, bool cmatrixSource)
+{
+    if ASCEND_IS_AIC {
+        bool cmatrixInitVal = mmadParams.cmatrixInitVal && (!mmadParams.isBias);
+        constexpr bool isMx = SupportType<
+            Tuple<DstT, Src0T, Src1T>, Tuple<float, fp4x2_e1m2_t, fp4x2_e1m2_t>,

@@ -1,0 +1,303 @@
+{
+  "recorder_a0": "b4d9ae54eb4143b99a5f6449f3f05260",
+  "recorder_gspec16": "de447b0b0e1f415989dd434e26eaaba1",
+  "calendar_match": true,
+  "benchmark_match": true,
+  "totals": {
+    "gross": "-0.0006447256112501357",
+    "net": "-0.0006305819219815635",
+    "cost": "-0.000014143689268580"
+  },
+  "moments": {
+    "gross": [
+      {
+        "mean": "0.0003466221029002519245694603904",
+        "std": "0.004718581724902069900201159509"
+      },
+      {
+        "mean": "0.0003458818897989314473019517796",
+        "std": "0.004714060298027641547408612021"
+      }
+    ],
+    "net": [
+      {
+        "mean": "0.0001632061308845124011481056257",
+        "std": "0.004718138344300478430451933654"
+      },
+      {
+        "mean": "0.0001624821562324095727898966705",
+        "std": "0.004713632229518321771431479449"
+      }
+    ]
+  },
+  "witness": {
+    "day": "2019-02-14",
+    "signal_day": "2019-02-13",
+    "prev_members_match": true,
+    "members_match": false,
+    "a0_scores": {
+      "SZ000876": [
+        22,
+        "0.03712041676044464"
+      ],
+      "SZ300142": [
+        23,
+        "0.037096068263053894"
+      ]
+    },
+    "gspec16_scores": {
+      "SZ000876": [
+        23,
+        "0.037092700600624084"
+      ],
+      "SZ300142": [
+        22,
+        "0.03711351007223129"
+      ]
+    },
+    "a0_only": [
+      [
+        "SZ000876",
+        1,
+        true
+      ]
+    ],
+    "gspec16_only": [
+      [
+        "SZ300142",
+        1,
+        true
+      ]
+    ],
+    "score_margin": {
+      "A0": "-0.000024348497390746",
+      "GSPEC-16": "0.000020809471607206"
+    }
+  },
+  "blocks": [
+    {
+      "first": "2017-01-03",
+      "last": "2017-04-11",
+      "n": 64,
+      "members_match": true,
+      "order_keys_match": true,
+      "sum_delta": {
+        "gross": "0E-17",
+        "net": "0E-18",
+        "cost": "0E-17"
+      },
+      "square_delta": {
+        "gross": "0E-18",
+        "net": "0E-19"
+      }
+    },
+    {
+      "first": "2017-04-12",
+      "last": "2017-07-13",
+      "n": 64,
+      "members_match": true,
+      "order_keys_match": true,
+      "sum_delta": {
+        "gross": "0E-18",
+        "net": "0E-18",
+        "cost": "0E-18"
+      },
+      "square_delta": {
+        "gross": "0E-19",
+        "net": "0E-18"
+      }
+    },
+    {
+      "first": "2017-07-14",
+      "last": "2017-10-18",
+      "n": 64,
+      "members_match": true,
+      "order_keys_match": true,
+      "sum_delta": {
+        "gross": "0E-19",
+        "net": "0E-19",
+        "cost": "0E-18"
+      },
+      "square_delta": {
+        "gross": "0E-19",
+        "net": "0E-18"
+      }
+    },
+    {
+      "first": "2017-10-19",
+      "last": "2018-01-17",
+      "n": 64,
+      "members_match": true,
+      "order_keys_match": true,
+      "sum_delta": {
+        "gross": "0E-18",
+        "net": "0E-18",
+        "cost": "0E-18"
+      },
+      "square_delta": {
+        "gross": "0E-17",
+        "net": "0E-19"
+      }
+    },
+    {
+      "first": "2018-01-18",
+      "last": "2018-04-26",
+      "n": 64,
+      "members_match": true,
+      "order_keys_match": true,
+      "sum_delta": {
+        "gross": "0E-17",
+        "net": "0E-17",
+        "cost": "0E-18"
+      },
+      "square_delta": {
+        "gross": "0E-19",
+        "net": "0E-18"
+      }
+    },
+    {
+      "first": "2018-04-27",
+      "last": "2018-07-30",
+      "n": 64,
+      "members_match": true,
+      "order_keys_match": true,
+      "sum_delta": {
+        "gross": "0E-17",
+        "net": "0E-17",
+        "cost": "0E-18"
+      },
+      "square_delta": {
+        "gross": "0E-18",
+        "net": "0E-19"
+      }
+    },
+    {
+      "first": "2018-07-31",
+      "last": "2018-11-05",
+      "n": 64,
+      "members_match": true,
+      "order_keys_match": true,
+      "sum_delta": {
+        "gross": "0E-18",
+        "net": "0E-17",
+        "cost": "0E-18"
+      },
+      "square_delta": {
+        "gross": "0E-19",
+        "net": "0E-19"
+      }
+    },
+    {
+      "first": "2018-11-06",
+      "last": "2019-02-12",
+      "n": 64,
+      "members_match": true,
+      "order_keys_match": true,
+      "sum_delta": {
+        "gross": "0E-17",
+        "net": "0E-17",
+        "cost": "0E-18"
+      },
+      "square_delta": {
+        "gross": "0E-19",
+        "net": "0E-19"
+      }
+    },
+    {
+      "first": "2019-02-13",
+      "last": "2019-05-17",
+      "n": 64,
+      "members_match": false,
+      "order_keys_match": false,
+      "sum_delta": {
+        "gross": "-0.00074288919212092",
+        "net": "-0.00073117986326071",
+        "cost": "-0.000011709328860221"
+      },
+      "square_delta": {
+        "gross": "-0.0000382060971495321",
+        "net": "-0.0000377911696555359"
+      }
+    },
+    {
+      "first": "2019-05-20",
+      "last": "2019-08-16",
+      "n": 64,
+      "members_match": true,
+      "order_keys_match": true,
+      "sum_delta": {
+        "gross": "-0.0000020098994267317",
+        "net": "-0.000001568881620979",
+        "cost": "-4.41017805755E-7"
+      },
+      "square_delta": {
+        "gross": "2.089037413874E-7",
+        "net": "2.056426067587E-7"
+      }
+    },
+    {
+      "first": "2019-08-19",
+      "last": "2019-11-22",
+      "n": 64,
+      "members_match": true,
+      "order_keys_match": true,
+      "sum_delta": {
+        "gross": "0.000012387325598064",
+        "net": "0.0000137461109360765",
+        "cost": "-0.000001358785338012"
+      },
+      "square_delta": {
+        "gross": "6.9207487212E-9",
+        "net": "3.5218825596E-9"
+      }
+    },
+    {
+      "first": "2019-11-25",
+      "last": "2020-03-02",
+      "n": 64,
+      "members_match": true,
+      "order_keys_match": true,
+      "sum_delta": {
+        "gross": "0.000013385259770257",
+        "net": "0.000013655731837056",
+        "cost": "-2.70472066796E-7"
+      },
+      "square_delta": {
+        "gross": "2.780151785192E-7",
+        "net": "2.686674169505E-7"
+      }
+    },
+    {
+      "first": "2020-03-03",
+      "last": "2020-06-04",
+      "n": 64,
+      "members_match": true,
+      "order_keys_match": true,
+      "sum_delta": {
+        "gross": "0.00005803071965723",
+        "net": "0.0000585164738490",
+        "cost": "-4.85754191772E-7"
+      },
+      "square_delta": {
+        "gross": "4.487206640646E-7",
+        "net": "4.286193707689E-7"
+      }
+    },
+    {
+      "first": "2020-06-05",
+      "last": "2020-07-31",
+      "n": 39,
+      "members_match": true,
+      "order_keys_match": true,
+      "sum_delta": {
+        "gross": "0.000016370175271965",
+        "net": "0.000016248506277993",
+        "cost": "1.21668993976E-7"
+      },
+      "square_delta": {
+        "gross": "-2.875692343693E-7",
+        "net": "-2.962122675566E-7"
+      }
+    }
+  ]
+}

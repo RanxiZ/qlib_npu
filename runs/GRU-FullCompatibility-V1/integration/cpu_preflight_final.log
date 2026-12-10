@@ -1,0 +1,5 @@
+Warning: Permanently added '[113.47.8.48]:2222' (ED25519) to the list of known hosts.
+Warning: Permanently added '179.67.57.132' (ED25519) to the list of known hosts.
+4e207852305ddc818d364f3f2d67f3d485e8204dad83049be45465565d3f6605  cpu_effective_check.py
+ModuleNotFoundError. CatBoostModel are skipped. (optional: maybe installing CatBoostModel can fix it.)
+{"scope": "CPU synthetic B800 T20 L1 wiring only", "imports_passed": true, "forward_dx_db_exact": true, "time_rows_per_edge": 16000, "steps": [{"step": 1, "weight_edges": 2, "exclusive_dw": true, "adam_independent_match": true}, {"step": 2, "weight_edges": 2, "exclusive_dw": true, "adam_independent_match": true}]}

@@ -1,0 +1,4 @@
+# P02-I实际执行结果
+官方model-train-precision-diagnose1.0.0已隔离项目安装，4Skills/5Agent配置；实际Codex发现4/4无错误。安装器consumer仅关闭用户级原生插件注册；上游源码及训练栈未改。官方Primary、Scope Reducer、Numerical Mismatch、Reviewer由Codex通用角色工具实际执行并落盘，非原生Claude hooks；不宣称原生custom-agent沙箱隔离。数值Skill已实际读取及应用于既有证据源码分析，未运行msProbe/dump/compare或新数值实验。
+工作流REVIEWED；E02仅限_WeightVJP同操作数反向边界，整网A100前向对齐门禁未建立，不强套E02。E01/E08无新增合格实验，未伪造执行。
+Reviewer：具体Host源码契约缺陷修复及已验operator/fixedU/initialLoss接入可限定关闭；全部历史异常唯一根因最多strong candidate。第二批历史差异仍有独立参考缺口。可提交一次探索性P04-Q1申请，不等于正式正确性资格或已授权；需实际目标预检及说明每batch清理快照生命周期变化。完整结果见project/precision_diagnosis/GRU-P01-M-20261202/final_report.md。

@@ -1,0 +1,25 @@
+{
+  "role": "official Reviewer",
+  "task": "/root/p02_official_diagnosis/official_reviewer",
+  "decision": "STATIC_REVIEW_PASS_READY_FOR_SPECIFIC_USER_AUTHORIZATION",
+  "final_unique_sha256": "43d7f65ff7a124adf742659121af9a7e62a105a28e64158d8363063a41af8618",
+  "old_drafts_not_application": true,
+  "native8literalpoints_independently_verified": true,
+  "historicalA4values_independently_verified": true,
+  "twoB_layerSHA_hard_gate_before_scoring": true,
+  "zero_backward_and_Adam_guard_reviewed": true,
+  "target_import": "NOT_RUN",
+  "upload": "NOT_RUN",
+  "device": "NOT_RUN",
+  "new_runtime_authorization": false,
+  "source_changes_by_reviewer": 0,
+  "AST_only": true,
+  "files_sha256": {
+    "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/GRU-FullCompatibility-V1/l0_forward_native_points/l0_forward_native_points.py": "43d7f65ff7a124adf742659121af9a7e62a105a28e64158d8363063a41af8618",
+    "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/GRU-FullCompatibility-V1/l0_forward_native_points/request.json": "987202b30d4477a01def0dd4952f216f3ed2b84cd1eaeb6f9478e178b49bd283",
+    "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/GRU-FullCompatibility-V1/l0_forward_native_points/local_preflight.json": "8582463bf0b54cc827222dd1574e6d3a7279541cb06fa9fd55a27c9022dff006",
+    "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/AlignedGRUCell/cannbot_native/native_act_v2/controlled_sequence/a100_points.json": "7c3777d5dd46434dfd718bafdfa07063c39a6c6ea379174fad636aadc42190a9",
+    "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/GRU-FullCompatibility-V1/cannbot_queue_fix/model_only_followup/result.json": "da2855b7f2efcfd5e200b694904590ae739b4282df755a44c22b5fb4f8826b3f",
+    "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/GRU-FullCompatibility-V1/l0_scope_evidence/result.json": "d246978274a4c8f908010a42d962efecc200e584aace3a553864b737aa4e8d2e"
+  }
+}

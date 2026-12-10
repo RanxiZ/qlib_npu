@@ -1,0 +1,17 @@
+{
+  "task": "/root/p02_official_diagnosis/p04_numerical",
+  "attempt": "P04-Q1-FIFO144",
+  "actual_skill_used": "model-train-precision-numerical-mismatch",
+  "role_sha256": "2813e0eeeb23f8ff1c54eaa0f2048f15e392d6a07b40b4f24fccc6de293e6d60",
+  "skill_sha256": "51cfa60d8e5c7462f628793e2caf746bc803f3dbe4aa63d9be19dd09532679e9",
+  "operations": [
+    "Read official role/Skill/scope",
+    "Read existing run.py and VJP/source artifacts",
+    "Write real standalone proposed evidence entry and request",
+    "Local AST parse passed; no target execution",
+    "Add poststep CPU-double returned/raw/reference original-value RMS; AST rechecked; no target execution"
+  ],
+  "new_device_runs": 0,
+  "new_numeric_experiments": 0,
+  "driver_sha256": "5e1af9619f74216b47f47edc38668a119a8b18ae427fb9ffc12b89d23ed21f33"
+}

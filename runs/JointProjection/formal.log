@@ -1,0 +1,41 @@
+[1212798:MainThread](2026-11-26 09:11:17,221) INFO - qlib.GRU_NPU - [GRU_NPU.py:286] - Epoch0:
+FIRST_UPDATE_IDENTITY_PASS
+[1212798:MainThread](2026-11-26 09:11:18,180) INFO - qlib.GRU_NPU - [GRU_NPU.py:209] - NPU TRAINING CONFIRMED: device=npu:0 backend=unrolled_gru first_optimizer_step_complete=true
+[1212798:MainThread](2026-11-26 09:11:39,838) INFO - qlib.GRU_NPU - [GRU_NPU.py:292] - train -0.994003, valid -0.994511
+[1212798:MainThread](2026-11-26 09:11:39,840) INFO - qlib.GRU_NPU - [GRU_NPU.py:286] - Epoch1:
+[1212798:MainThread](2026-11-26 09:12:02,488) INFO - qlib.GRU_NPU - [GRU_NPU.py:292] - train -0.992901, valid -0.993189
+[1212798:MainThread](2026-11-26 09:12:02,490) INFO - qlib.GRU_NPU - [GRU_NPU.py:286] - Epoch2:
+[1212798:MainThread](2026-11-26 09:12:24,963) INFO - qlib.GRU_NPU - [GRU_NPU.py:292] - train -0.991399, valid -0.993523
+[1212798:MainThread](2026-11-26 09:12:24,964) INFO - qlib.GRU_NPU - [GRU_NPU.py:286] - Epoch3:
+[1212798:MainThread](2026-11-26 09:12:47,452) INFO - qlib.GRU_NPU - [GRU_NPU.py:292] - train -0.990446, valid -0.993621
+[1212798:MainThread](2026-11-26 09:12:47,453) INFO - qlib.GRU_NPU - [GRU_NPU.py:286] - Epoch4:
+[1212798:MainThread](2026-11-26 09:13:10,236) INFO - qlib.GRU_NPU - [GRU_NPU.py:292] - train -0.988903, valid -0.993045
+[1212798:MainThread](2026-11-26 09:13:10,238) INFO - qlib.GRU_NPU - [GRU_NPU.py:286] - Epoch5:
+[1212798:MainThread](2026-11-26 09:13:32,616) INFO - qlib.GRU_NPU - [GRU_NPU.py:292] - train -0.988272, valid -0.993482
+[1212798:MainThread](2026-11-26 09:13:32,616) INFO - qlib.GRU_NPU - [GRU_NPU.py:286] - Epoch6:
+[1212798:MainThread](2026-11-26 09:13:55,349) INFO - qlib.GRU_NPU - [GRU_NPU.py:292] - train -0.987037, valid -0.993819
+[1212798:MainThread](2026-11-26 09:13:55,349) INFO - qlib.GRU_NPU - [GRU_NPU.py:286] - Epoch7:
+[1212798:MainThread](2026-11-26 09:14:24,397) INFO - qlib.GRU_NPU - [GRU_NPU.py:292] - train -0.986004, valid -0.993870
+[1212798:MainThread](2026-11-26 09:14:24,398) INFO - qlib.GRU_NPU - [GRU_NPU.py:286] - Epoch8:
+[1212798:MainThread](2026-11-26 09:14:47,658) INFO - qlib.GRU_NPU - [GRU_NPU.py:292] - train -0.985452, valid -0.994533
+[1212798:MainThread](2026-11-26 09:14:47,658) INFO - qlib.GRU_NPU - [GRU_NPU.py:286] - Epoch9:
+[1212798:MainThread](2026-11-26 09:15:11,223) INFO - qlib.GRU_NPU - [GRU_NPU.py:292] - train -0.984698, valid -0.994995
+[1212798:MainThread](2026-11-26 09:15:11,223) INFO - qlib.GRU_NPU - [GRU_NPU.py:286] - Epoch10:
+[1212798:MainThread](2026-11-26 09:15:33,367) INFO - qlib.GRU_NPU - [GRU_NPU.py:292] - train -0.983928, valid -0.994434
+[1212798:MainThread](2026-11-26 09:15:33,367) INFO - qlib.GRU_NPU - [GRU_NPU.py:286] - Epoch11:
+[1212798:MainThread](2026-11-26 09:15:57,487) INFO - qlib.GRU_NPU - [GRU_NPU.py:292] - train -0.983667, valid -0.995012
+[1212798:MainThread](2026-11-26 09:15:57,487) INFO - qlib.GRU_NPU - [GRU_NPU.py:286] - Epoch12:
+[1212798:MainThread](2026-11-26 09:16:20,644) INFO - qlib.GRU_NPU - [GRU_NPU.py:292] - train -0.982568, valid -0.994237
+[1212798:MainThread](2026-11-26 09:16:20,644) INFO - qlib.GRU_NPU - [GRU_NPU.py:286] - Epoch13:
+[1212798:MainThread](2026-11-26 09:16:42,927) INFO - qlib.GRU_NPU - [GRU_NPU.py:292] - train -0.982083, valid -0.995217
+[1212798:MainThread](2026-11-26 09:16:42,927) INFO - qlib.GRU_NPU - [GRU_NPU.py:286] - Epoch14:
+[1212798:MainThread](2026-11-26 09:17:05,420) INFO - qlib.GRU_NPU - [GRU_NPU.py:292] - train -0.981040, valid -0.994657
+[1212798:MainThread](2026-11-26 09:17:05,420) INFO - qlib.GRU_NPU - [GRU_NPU.py:307] - best score: -0.993045 @ 4
+[1212798:MainThread](2026-11-26 09:17:05,429) INFO - qlib.GRU_NPU - [GRU_NPU.py:313] - NPU TRAINING COMPLETE: device=npu:0 epochs=15 best_epoch=4
+COMPLETE 400.7948892293498 952436736
++---------------------------+---------------+-----------------------------------------------------+
++===========================+===============+=====================================================+
+| 0                         | 1212798       | python3.12               | 1323                    |
+| 0                         | 1212798       | python3.12               | 499                     |
+| 0                         | 1222387       | python3.12               | 294                     |
+| NPU ID                    | Process id    | Process name             | Process memory(MB)       |

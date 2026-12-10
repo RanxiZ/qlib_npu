@@ -1,0 +1,49 @@
+{
+  "status": 1,
+  "phase": "split_parameter_copy",
+  "error": "NameError: uppercase I instead of lowercase i",
+  "native_archive_matches": 12,
+  "native_profiled_seconds": 0.1133564948104322,
+  "split": "UNKNOWN",
+  "controlled_dw": "UNKNOWN",
+  "updates": 0,
+  "receipt_sha256": "5306edfecbad65a55f98b4725581bf6e3e9b75fbe579210f4f4cfd309fb7404b",
+  "identity": {
+    "reference": "b4d9ae54eb4143b99a5f6449f3f05260",
+    "seed": 20261123,
+    "batch": "598add0a9585efc275e1d91849d03e230901233908277e61c0550b09897809a5",
+    "state": "b8f18913bffb07db3c11c5ec6d68f5b9ba1b731d05e96fe93cd70d1133777b8a",
+    "h0": "d58201a30b35a60612306667b083ca4dfaf9efa107386fff36188e42c34c3c19",
+    "dY": "6d578f2f715e2093350f0813132b6b433ce44b186dcaadd72056b26675b7dcb6"
+  },
+  "native_dispatch": {
+    "arm": "native",
+    "ops": [
+      "aten::_cudnn_rnn",
+      "aten::_cudnn_rnn_backward"
+    ],
+    "kernels": [
+      "ampere_sgemm_32x128_tn",
+      "void GRU_elementWise_bp1<float, float, float>(int, int, float*, float*, float*, float*, float*, float*, float*, int, int)",
+      "void GRU_elementWise_bp2<float, float, float, 3, (cudnnRNNBiasMode_t)2>(int, int, float*, float*, cudnn::reduced_divisor, float*)",
+      "void RNN_blockPersist_bp_GRU_FMA<float, float, float, 64>(block_bp_args_gru<float, float>)",
+      "void RNN_blockPersist_fp_GRU<float, float, float, 64>(float const*, float*, float const*, float*, float const*, float const*, float*, int, int, int, int, int, int)",
+      "void cutlass::Kernel2<cutlass_80_tensorop_s1688gemm_64x256_16x4_tn_align4>(cutlass_80_tensorop_s1688gemm_64x256_16x4_tn_align4::Params)",
+      "void cutlass::Kernel2<cutlass_80_tensorop_s1688gemm_64x64_16x6_nn_align4>(cutlass_80_tensorop_s1688gemm_64x64_16x6_nn_align4::Params)",
+      "void cutlass::Kernel2<cutlass_80_tensorop_s1688gemm_64x64_32x6_nt_align4>(cutlass_80_tensorop_s1688gemm_64x64_32x6_nt_align4::Params)",
+      "void persistRNN_addBias<float, float>(cudnnRNNMode_t, int, int, float*, float*)"
+    ],
+    "persistent_anchors": true,
+    "profiled_seconds": 0.1133564948104322,
+    "y_stride": [
+      64,
+      51200,
+      1
+    ],
+    "x_stride": [
+      400,
+      20,
+      1
+    ]
+  }
+}

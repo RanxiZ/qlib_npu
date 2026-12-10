@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+*.so
+*.o
+*.a
+*.pkl
+*.pt
+*.pth
+*.npy
+*.npz
+*.bin
+*.tar*
+mlruns/
+data/
+.env*
+.ssh/
+.aws/

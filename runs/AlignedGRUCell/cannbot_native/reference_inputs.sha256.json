@@ -1,0 +1,23 @@
+{
+  "inputs/a100_probe.sh": "b8f86da95dfb512eb9f795e68f97a1d5cf5468526d7d2401be7e9faea0393c1b",
+  "inputs/cases.csv": "9c620419a38efb08bd127e9de44c6a1e47085e51f02e29d1d7f3002104320c0a",
+  "inputs/reference/PROVENANCE.md": "eec4d4d641218b30ceeb2b7ed3962eb1b645ff489a1d992db1724c197f9135f4",
+  "inputs/reference/a100_comparison.jsonl": "bbefa7b5fe1e83628292299e154a0666382e4c086d479bd9cbdfbb1731bd3379",
+  "inputs/reference/a100_native_receipt.log": "8828fe19778eb415b96be8e0f17b0f893b6842d96e37d234d919a858d0c80357",
+  "inputs/reference/a100_pair_decision.md": "da661433e9bf3ec7c60348432be29d3718b2bbcbc23a506076568b40f0eab639",
+  "inputs/reference/a100_workspace_coordinates.json": "1488a2b1f76c68c1f06eb3c4f1d487bdd80562393389b721fea7fc67cde41046",
+  "inputs/reference/compare_a100.py": "9c28ec66452f3da826112d540b4854b3889bd811e271ec686c84aab2e1b4f754",
+  "inputs/reference/compatibility_sources.json": "7734a52d3d89fb7417b276af046d1e540fd58bc46446346ba84bbfbb5b78ebe3",
+  "inputs/reference/decision.md": "6ec0a37070de0dadd2d3974153b1f8a0e82fafa93f4c2fc1b51773dad362a448",
+  "inputs/reference/n_boundary.py": "bae442362a5a7521431803fb9c5f254dfe719fa5fe921e52c3c3c3368a1cf361",
+  "inputs/reference/native_pair_status.md": "3f392ef5c27d8498d3bc20c26c4fcf884ff7c15609b49f511d746b1dbf567a5d",
+  "inputs/reference/npu_boundary.log": "b33f146d34206dea03a7ac695a440c2028ae0a19cba882a39fa767e5460056b6",
+  "inputs/reference/strict_fma_cuda_receipt.txt": "48caede2f9ce959a68a671595573333e5d625c3e1e73d6d31b48c1c94f5d4830",
+  "inputs/reference/summary.json": "7f23f09eceaad09eb58c305947029e6e61e62cd5bbdcd942ca5bddf8cca3222c",
+  "inputs/source/aligned_gru.asc": "2357189a7a4538b277fa8fa47edd1ef0ed195bfa5d1ae7e788c25318a7e007df",
+  "inputs/source/build.sh": "0e9b7eb96db411ca99002a90d008b2524fca3330d1776b300a64600a5843aaf4",
+  "inputs/source/cell.py": "f8ec6b79f6b6a4a505f2f7a4e7ea006bd64638726b071b863e280f9edd0bd72e",
+  "inputs/source/probe.py": "856ea55edd8d59ef08de4f2b63b96e1e371ad2a312b271ffa85cf9183dff9dd7",
+  "inputs/source/witness.py": "626f26adef1f1a43b796797b3f7c38f76e4afc8604e8d9d26ac0a2ce16afcfa4",
+  "A100_GRU_CELL_ARITHMETIC_SPEC.md": "1428b38c3b69337a165453b656163b18ff7ad6b237e357735869a62d4202d656"
+}

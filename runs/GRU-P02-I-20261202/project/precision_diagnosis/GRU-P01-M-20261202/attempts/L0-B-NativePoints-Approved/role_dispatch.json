@@ -1,0 +1,10 @@
+{
+  "actual_role_adapter": "installed official model-train-precision-diagnose1.0.0 role/Skill via genericCodex; no nativeClaude/msProbe claim",
+  "Scope": "/root/p02_official_diagnosis/official_scope READY",
+  "Symptom": "/root/p02_official_diagnosis/native_points_symptom COMPLETE actual FIFO177 + finite finalnumeric + localcontract",
+  "technical_owner": "official Primary/Scope/Symptom/Reviewer",
+  "root": "deployment/identity/authorization/business scoring only",
+  "Scope_post": "/root/p02_official_diagnosis/native_points_post_scope COMPLETE",
+  "Reviewer": "/root/p02_official_diagnosis/native_points_reviewer REVIEWED",
+  "state": "REVIEWED"
+}

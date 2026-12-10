@@ -1,0 +1,9 @@
+{
+  "state": "REVIEWED",
+  "route": "E01 finite forward/model output mismatch, E02 boundary secondary audit not assumed wholemodel",
+  "mode": "OFFLINE_ONLY",
+  "prior_attempt_preserved": true,
+  "running": null,
+  "scope": "assessment complete; no new experiment executed",
+  "conclusion": "FullCompatibility combination not promoted; no specific mechanism causality; proposed120s observed two-step sameoperand RNA evidence can be submitted"
+}

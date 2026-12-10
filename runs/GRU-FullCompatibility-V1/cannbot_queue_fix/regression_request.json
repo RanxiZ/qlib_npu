@@ -1,0 +1,96 @@
+{
+  "status": "completed_failed_harness_api_gate",
+  "files": {
+    "l1_dw_rna_reg.asc": {
+      "source": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/GRU-FullCompatibility-V1/cannbot_queue_fix/implementation/l1_dw_rna_reg.asc",
+      "sha256": "c246571ade451f1b7b38d734aa9e0941a0acd6a719c44d210ba9ebbbbe59f2f0"
+    },
+    "CMakeLists.txt": {
+      "source": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/GRU-FullCompatibility-V1/cannbot_queue_fix/implementation/CMakeLists.txt",
+      "sha256": "d96b40510b07ad58649ffac2bf9e3b6842fd922f6edeea7df18a544a0ad724f4"
+    },
+    "build.sh": {
+      "source": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/GRU-FullCompatibility-V1/cannbot_queue_fix/implementation/build.sh",
+      "sha256": "6846061c5f1bca5efbc27e2ba574902f02f060696780342d450d1e37559e16ed"
+    },
+    "wrapper.py": {
+      "source": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/GRU-FullCompatibility-V1/cannbot_queue_fix/implementation/wrapper.py",
+      "sha256": "141fd46ff0f717a6e4008bfc96d41f1016b7c564ceb119953695e2cccbaaba8d"
+    },
+    "queue_worker.py": {
+      "source": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/GRU-FullCompatibility-V1/cannbot_queue_fix/implementation/queue_worker.py",
+      "sha256": "2e3fcb52c9363c70af9b82e928bba671ab93cc2d8892d62f3797406544b30ea4"
+    },
+    "test_queue.py": {
+      "source": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/GRU-FullCompatibility-V1/cannbot_queue_fix/implementation/test_queue.py",
+      "sha256": "37737e4c6719b063984d8f64adca858b14831c0d5b60f65c2d74a9102620d302"
+    },
+    "cpu_exact_golden.json": {
+      "source": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/GRU-FullCompatibility-V1/cannbot_queue_fix/implementation/cpu_exact_golden.json",
+      "sha256": "8e047a6ca37a6a492b0d3391942d90731f008cab0361e2568b65544fe4d125d0"
+    },
+    "host_check.py": {
+      "source": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/GRU-FullCompatibility-V1/cannbot_queue_fix/implementation/host_check.py",
+      "sha256": "3f52604b2b435ea86a4116a7804a1c7c2dc2d88803c9d724f5c357364022736b"
+    },
+    "queue_checks.py": {
+      "source": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/GRU-FullCompatibility-V1/cannbot_queue_fix/implementation/queue_checks.py",
+      "sha256": "1632c43756e4221a5b6ac52a08f6c9b85fdec71eb8d8a5f5ad13243800c1351c"
+    },
+    "source_proof.json": {
+      "source": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/GRU-FullCompatibility-V1/cannbot_queue_fix/implementation/source_proof.json",
+      "sha256": "0fe6c198a79de80ffa8fa7c57c05c3c802025230962d68055cb2b2c2f4d06fb3"
+    },
+    "offline_preflight.py": {
+      "source": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/GRU-FullCompatibility-V1/cannbot_queue_fix/implementation/offline_preflight.py",
+      "sha256": "afbb5aec4747b9468734328bdc16902349b3a1316cc130b19cc4111e1207af22"
+    },
+    "model_regression.py": {
+      "source": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/GRU-FullCompatibility-V1/cannbot_queue_fix/model_regression.py",
+      "sha256": "21d831956851fd2661fd1e44a120f81f06a40ba6810cfcdef18e5c7ea2e3e8e0"
+    },
+    "evidence_regression.py": {
+      "source": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/GRU-FullCompatibility-V1/cannbot_queue_fix/evidence_regression.py",
+      "sha256": "f6c831a1c5bd07304d2102d9f6ef1888e198d76b718b7215dfabc7a467f5f1d0"
+    }
+  },
+  "destination": "/workspace/gru_alignment/fullcompat_queue_fix_20261201",
+  "host": "openlibing-DevEnv-446572",
+  "cpu_build_hard_stop_seconds": 80,
+  "device_runs": 1,
+  "device_hard_stop_seconds": 180,
+  "queue_time": "separate",
+  "maximum_parameter_updates": 2,
+  "a100_runs": 0,
+  "full_qruns": 0,
+  "scope": [
+    "source SHA/stack and CPU preflight",
+    "isolated target compile without replacing old library",
+    "A-E fresh-process 20 cases, CPU independent Golden and mature device reference",
+    "original and observed fixedU, realLoss paired reference and Adam input zero-update stop",
+    "normal two real updates, ten gradients clip Adam RNG identity"
+  ],
+  "preconditions": [
+    "target frozen API/header signature review",
+    "CPU preflight",
+    "target compile+load new binary identity",
+    "FIFO lease and secondary idle check"
+  ],
+  "stop_on_failure": true,
+  "no_new_kernel_math": true,
+  "upload_verified": true,
+  "cpu_preflight": "PASS",
+  "compile_exit": 0,
+  "compile_seconds": 37,
+  "new_binary_sha256": "ce8a8861e41a1fb31496b2e285aa11b087ef33cceb7d2a57cc585b2ca6e5d18e",
+  "cpu_binary_load": "PASS",
+  "device_runs_submitted": 1,
+  "ticket": 135,
+  "device_runs_completed": 1,
+  "device_seconds": 87.93356981873512,
+  "queue_seconds": 1.45715013705194,
+  "device_exit_code": 1,
+  "tainted": false,
+  "parameter_updates_completed": 0,
+  "retry_authorized": false
+}

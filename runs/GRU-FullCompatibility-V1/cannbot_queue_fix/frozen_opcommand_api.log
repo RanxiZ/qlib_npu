@@ -1,0 +1,32 @@
+Warning: Permanently added '[113.47.8.48]:2222' (ED25519) to the list of known hosts.
+Warning: Permanently added '179.67.57.132' (ED25519) to the list of known hosts.
+125-
+126-    OpCommand& Sync();
+127-
+128-    static void RunOpApi(const string &op_name, PROC_FUNC func, bool sync = false);
+129:    static void RunOpApiV2(const string &op_name, const PROC_FUNC &func, bool sync = false);
+130-    static void RunOpApiV3(const string &op_name, const PROC_FUNC &func, bool sync = false, c10_npu::NPUStream *task_stream = nullptr);
+131-
+132-private:
+133-    OpCommand& AddTensorInput(at::Tensor &tensor,
+134-                            at::ScalarType forceScaleType = at::ScalarType::Undefined,
+135-                            const string &descName = "", const string &realData = "");
+136-
+137-    OpCommand& AddTensorInput(const string &str);
+138-
+139-    OpCommand& AddHostTensorInput(
+140-        const at::Tensor &tensor,
+141-        CompileType compileType = CompileType::MEMORY_HOST_COMPILE_DEPENDENT,
+142-        const string& realDtype = "",
+143-        const string& descName = "");
+144-
+145-    OpCommand& AddScalarInput(const c10::Scalar& input, at::ScalarType type);
+146-
+147-    OpCommand& AddNoneTensor();
+148-
+149-    OpCommand& AddOutput(at::Tensor &output, const string &realType = "");
+150-
+151-    // 由于format_contiguous会生成新Tensor，为了保证其在生命周期内有效，故而放到对象中存储
+152-    // 同下，CopyScalarToDevice也有同样问题
+153-    at::Tensor& Contiguous(const at::Tensor &input);
+154-

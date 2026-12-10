@@ -1,0 +1,77 @@
+impl/basic_api/kernel_operator_mm_intf_impl.h:657:__aicore__ inline void SetHF32Mode(HF32Mode mode) { SetHF32ModeImpl(mode == AscendC::HF32Mode::ENABLE); }
+impl/basic_api/kernel_operator_mm_intf_impl.h-658-
+impl/basic_api/kernel_operator_mm_intf_impl.h-659-/*
+impl/basic_api/kernel_operator_mm_intf_impl.h-660- * @brief Sets whether to enable HF32 mode for Mmad computation
+impl/basic_api/kernel_operator_mm_intf_impl.h-661- * @param [in] hf32Mode Control parameter for Mmad HF32 mode
+impl/basic_api/kernel_operator_mm_intf_impl.h-662- * @note When hf32Mode is true, FP32 data in L0A/L0B will be rounded to HF32 before matrix multiplication; when false,
+impl/basic_api/kernel_operator_mm_intf_impl.h-663- * regular FP32 matrix multiplication will be executed
+impl/basic_api/kernel_operator_mm_intf_impl.h-664- */
+--
+impl/basic_api/kernel_operator_mm_intf_impl.h:666:__aicore__ inline void SetHF32Mode(bool hf32Mode) { SetHF32ModeImpl(hf32Mode); }
+impl/basic_api/kernel_operator_mm_intf_impl.h-667-
+impl/basic_api/kernel_operator_mm_intf_impl.h-668-/*
+impl/basic_api/kernel_operator_mm_intf_impl.h-669- * @brief Sets the rounding method for HF32 rounding mode
+impl/basic_api/kernel_operator_mm_intf_impl.h-670- * @param [in] mode HF32 trans mode enumeration
+impl/basic_api/kernel_operator_mm_intf_impl.h-671- * @note Must call SetHF32Mode to enable HF32 rounding mode first.
+impl/basic_api/kernel_operator_mm_intf_impl.h-672- */
+impl/basic_api/kernel_operator_mm_intf_impl.h:673:__aicore__ inline void SetHF32TransMode(HF32TransMode mode)
+impl/basic_api/kernel_operator_mm_intf_impl.h-674-{
+impl/basic_api/kernel_operator_mm_intf_impl.h-675-    SetHF32TransModeImpl(mode == AscendC::HF32TransMode::NEAREST_ZERO);
+impl/basic_api/kernel_operator_mm_intf_impl.h-676-}
+impl/basic_api/kernel_operator_mm_intf_impl.h-677-
+impl/basic_api/kernel_operator_mm_intf_impl.h-678-/*
+impl/basic_api/kernel_operator_mm_intf_impl.h-679- * @brief Sets the rounding method for HF32 rounding mode
+impl/basic_api/kernel_operator_mm_intf_impl.h-680- * @param [in] hf32TransMode Control parameter for Mmad HF32 mode
+--
+impl/basic_api/kernel_operator_mm_intf_impl.h:685:__aicore__ inline void SetHF32TransMode(bool hf32TransMode) { SetHF32TransModeImpl(hf32TransMode); }
+impl/basic_api/kernel_operator_mm_intf_impl.h-686-
+impl/basic_api/kernel_operator_mm_intf_impl.h-687-/*
+impl/basic_api/kernel_operator_mm_intf_impl.h-688- * @ingroup MMLayout
+impl/basic_api/kernel_operator_mm_intf_impl.h-689- * @brief Sets matrix multiplication result layout to row major
+impl/basic_api/kernel_operator_mm_intf_impl.h-690- * @note This function sets the CUBE output to row major format (M direction first, then N direction)
+impl/basic_api/kernel_operator_mm_intf_impl.h-691- */
+impl/basic_api/kernel_operator_mm_intf_impl.h-692-__aicore__ inline void SetMMRowMajor() { SetMMLayoutTransformImpl(true); }
+--
+include/basic_api/kernel_operator_mm_intf.h:453:__aicore__ inline void SetHF32Mode(HF32Mode mode);
+include/basic_api/kernel_operator_mm_intf.h-454-
+include/basic_api/kernel_operator_mm_intf.h-455-/*
+include/basic_api/kernel_operator_mm_intf.h-456- * @brief Sets the rounding method for HF32 rounding mode
+include/basic_api/kernel_operator_mm_intf.h-457- * @param [in] hf32TransMode Control parameter for Mmad HF32 mode
+include/basic_api/kernel_operator_mm_intf.h-458- * @note Must Call SetHF32Mode to enable HF32 rounding mode first.When hf32TransMode is true, FP32 is rounded to HF32
+include/basic_api/kernel_operator_mm_intf.h-459- * with rounding towards zero; when false, rounded to nearest even
+include/basic_api/kernel_operator_mm_intf.h-460- */
+--
+include/basic_api/kernel_operator_mm_intf.h:462:__aicore__ inline void SetHF32Mode(bool hf32Mode);
+include/basic_api/kernel_operator_mm_intf.h-463-
+include/basic_api/kernel_operator_mm_intf.h-464-/*
+include/basic_api/kernel_operator_mm_intf.h-465- * @brief Sets the rounding method for HF32 rounding mode
+include/basic_api/kernel_operator_mm_intf.h-466- * @param [in] mode HF32 trans mode enumeration
+include/basic_api/kernel_operator_mm_intf.h-467- * @note Must call SetHF32Mode to enable HF32 rounding mode first.
+include/basic_api/kernel_operator_mm_intf.h-468- */
+include/basic_api/kernel_operator_mm_intf.h:469:__aicore__ inline void SetHF32TransMode(HF32TransMode mode);
+include/basic_api/kernel_operator_mm_intf.h-470-
+include/basic_api/kernel_operator_mm_intf.h-471-/*
+include/basic_api/kernel_operator_mm_intf.h-472- * @brief Sets the rounding method for HF32 rounding mode
+include/basic_api/kernel_operator_mm_intf.h-473- * @param [in] hf32TransMode Control parameter for Mmad HF32 mode
+include/basic_api/kernel_operator_mm_intf.h-474- * @note Must Call SetHF32Mode to enable HF32 rounding mode first.When hf32TransMode is true, FP32 is rounded to HF32
+include/basic_api/kernel_operator_mm_intf.h-475- * with rounding towards zero; when false, rounded to nearest even
+include/basic_api/kernel_operator_mm_intf.h-476- */
+--
+include/basic_api/kernel_operator_mm_intf.h:478:__aicore__ inline void SetHF32TransMode(bool hf32TransMode);
+include/basic_api/kernel_operator_mm_intf.h-479-
+include/basic_api/kernel_operator_mm_intf.h-480-/*
+include/basic_api/kernel_operator_mm_intf.h-481- * @ingroup MMLayout
+include/basic_api/kernel_operator_mm_intf.h-482- * @brief Sets matrix multiplication result layout to row major
+include/basic_api/kernel_operator_mm_intf.h-483- * @note This function sets the CUBE output to row major format (M direction first, then N direction)
+include/basic_api/kernel_operator_mm_intf.h-484- */
+include/basic_api/kernel_operator_mm_intf.h-485-__aicore__ inline void SetMMRowMajor();
+total 548
+-rw-r--r--. 1 root root     249 Nov 26 08:21 build.log
+-rw-r--r--. 1  501 staff    232 Nov 26 08:18 build.sh
+-rwxr-xr-x. 1 root root  538920 Nov 26 08:21 libtile.so
+-rw-r--r--. 1 root root    1945 Nov 26 08:22 matrix.py
+drwxr-xr-x. 4 root root    4096 Nov 26 08:24 real
+-rw-r--r--. 1  501 staff   2173 Nov 26 08:18 tile.asc
+/usr/local/Ascend/cann-9.1.0/set_env.sh: line 48: LD_LIBRARY_PATH: unbound variable
+/usr/local/Ascend/cann-9.1.0/set_env.sh: line 48: PYTHONPATH: unbound variable
+/usr/local/Ascend/cann-9.1.0/set_env.sh: line 31: CMAKE_PREFIX_PATH: unbound variable

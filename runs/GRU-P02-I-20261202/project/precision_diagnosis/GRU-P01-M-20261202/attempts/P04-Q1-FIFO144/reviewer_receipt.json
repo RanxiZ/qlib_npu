@@ -1,0 +1,34 @@
+{
+  "task": "/root/p02_official_diagnosis/official_reviewer",
+  "attempt": "P04-Q1-FIFO144",
+  "review_section": "有限值偏差",
+  "official_role_execution": "actual generic Codex role adapter; unchanged installed role",
+  "symptom_skill_loaded": false,
+  "actual_operations": [
+    "read applicable official role and reviewer contracts",
+    "read current five records,Scope,Numerical output",
+    "review raw qrun outcome and14metric comparison",
+    "audit proposed final singlefile andrequest",
+    "AST parse only",
+    "verify CPU-double magnitude computation andSHA"
+  ],
+  "new_device_runs": 0,
+  "new_numeric_tests": 0,
+  "qrun_business": "FAIL,all14absolute errors worsen",
+  "specific_root_cause": "insufficient evidence",
+  "requested_entry_review": "SUITABLE_TO_SUBMIT_WITH_DISCLOSED_OBSERVER_AND_POST_ADAM_BOUNDARIES",
+  "driver_sha256": "5e1af9619f74216b47f47edc38668a119a8b18ae427fb9ffc12b89d23ed21f33",
+  "driver_executed": false,
+  "target_import_preflight": "UNKNOWN/PENDING",
+  "approved_by_reviewer_for_execution": false,
+  "hashes": {
+    "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/GRU-P02-I-20261202/project/.cannbot/plugins/model-train-precision-diagnose/agents/model-train-precision-reviewer-agent.md": "56e6e579d1a64f0657a04057a1a74d4e9308838cbd6c8a99d5b07573b311f15c",
+    "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/GRU-FullCompatibility-V1/second_batch_evidence/second_batch_evidence.py": "5e1af9619f74216b47f47edc38668a119a8b18ae427fb9ffc12b89d23ed21f33",
+    "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/GRU-FullCompatibility-V1/second_batch_evidence/request.json": "3c2621e5e3d8eead17e4e13562cadc65e7dcc547b44afec134ef36c1780732df",
+    "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/GRU-FullCompatibility-V1/qrun_request/result.json": "0eb2fa6336718a113d299d6156436f2634559c2ab55f3d7d2107488dd34e5b81",
+    "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/GRU-FullCompatibility-V1/qrun_request/receipt.log": "68ae1dcdb3cb8386e7193e9884ed9bb599c922cc71b7ff41ffbf157c225fe921",
+    "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/GRU-FullCompatibility-V1/qrun_request/comparison.md": "cffd36e2eab4c80c09c4f4c46c82f202b15ee0a6e5290a7dc3506a1ff99f0f88",
+    "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/GRU-FullCompatibility-V1/qrun_request/run.py": "66a5b3486a5ea8a2e6d262ea8e3b96893fcdb595ced06a29c1245a145605b2df"
+  },
+  "failure_evidence_order": "RESOLVED: both role emits precede unified assertion"
+}

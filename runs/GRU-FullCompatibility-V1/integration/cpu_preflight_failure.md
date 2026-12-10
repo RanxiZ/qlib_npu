@@ -1,0 +1,11 @@
+# 实际CPU预检结果与阻塞
+
+六文件上传完成，原始SHA在upload_cpu.log中与清单一致。目标/workspace/gru_alignment/fullcompat_effective_20261201_v1，沿用既有SSH入口。没有A100、完整qrun或新设备任务。设备预算仍0/1、真实候选更新0/2。
+
+首次启动缺少CANN libhccl.so；按冻结set_env.sh补齐启动环境后，所有生产依赖实际导入成功（CatBoost可选依赖缺失不影响GRU）。CPU实际执行通过forward相等、dX/db精确相等、两路全16000行权重VJP与普通autograd比较，以及sentinel4/-5对应参数/独占梯度边检查；这些断言位于第一次CPU Adam前，已执行到opt.step。不能称为完整CPU预检通过。
+
+CPU Adam默认foreach选择被torch-npu补丁转为NPU current_device查询。隐藏设备使aclInit失败107001，CPU Adam未完成，因此不满足设备执行前提。未解除隐藏或绕过FIFO。
+
+本机修正仅CPU测试：两个Adam显式foreach=False，并增加not torch.npu.is_initialized断言。SHA更新为4e207852305ddc818d364f3f2d67f3d485e8204dad83049be45465565d3f6605。生产Adam与候选源码不变。修正上传被自动审批拒绝：内容和SHA不等于已批准payload，要求新增批准。已向用户请求单文件修正上传批准；未通过命令注入或间接执行绕过。
+
+下一步批准后重跑CPU预检，通过即沿用原一次240秒FIFO、两次候选真实更新验证，无新增独立RNA测试。当前候选预测/Loss、十组真实有效梯度改善退化、Adam写回与业务精度均UNKNOWN，不具备完整qrun申请实测依据。

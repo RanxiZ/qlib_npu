@@ -1,0 +1,31 @@
+{
+  "bridge": "Codex generic collaboration executes installed unchanged official role; prompt-constrained isolation, not native hooks",
+  "primary_task": "/root/p02_official_diagnosis",
+  "role_sha256": {
+    "model-train-precision-reviewer-agent.md": "56e6e579d1a64f0657a04057a1a74d4e9308838cbd6c8a99d5b07573b311f15c",
+    "model-train-precision-numerical-mismatch-agent.md": "2813e0eeeb23f8ff1c54eaa0f2048f15e392d6a07b40b4f24fccc6de293e6d60",
+    "model-train-precision-scope-reducer-agent.md": "78f75d368980c12f5275a7d7a14e4a78daa039971c059d50b806df38b59da45c",
+    "model-train-precision-nonfinite-agent.md": "2fd30a0d2ad909b6bba8fd80289745a2ceeec88d7a3c9c05d96ca2986a67a2b0",
+    "model-train-precision-determinism-agent.md": "9d0a692d80bf70af34ae1d85fc42e0c95ce0115d849038ee0273e342b7fd7a86"
+  },
+  "stages": [
+    {
+      "stage": "Scope Reducer",
+      "task": "/root/p02_official_diagnosis/official_scope",
+      "status": "complete",
+      "result": "SCOPE_SKIPPED experiment only; scope assessment done"
+    },
+    {
+      "stage": "Numerical Mismatch",
+      "task": "/root/p02_official_diagnosis/official_numerical",
+      "status": "complete",
+      "route": "E02 boundary audit; full A100 E02 unqualified"
+    },
+    {
+      "stage": "Reviewer",
+      "task": "/root/p02_official_diagnosis/official_reviewer",
+      "status": "complete",
+      "Review section": "有限值偏差"
+    }
+  ]
+}

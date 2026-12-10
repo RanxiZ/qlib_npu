@@ -1,0 +1,15 @@
+# 双路dW设备最小取证入口
+
+已完成实际依赖预检：沿用既有SSH及FIFO126目录，在冻结CANN环境CPU导入real_candidate_steps/effective_vjp/real_steps/npu_l1_dw_check，NPU未初始化，RNA库SHA为9b2ff6a0d5116553f6f84e2a3c153566b5a4e6238a884aa45e508f4c0721a39f。新入口在Mac通过AST及替身导入冒烟；storage offset/范围和两个Trace角色检查通过，保持返回对象identity不变。完整新入口尚未上传，目标机实际--preflight应作为上传后入队前硬门，不能把本机替身导入称为目标机完整入口通过。
+
+新增且仅需上传evidence_entry.py、pair_probe.py，两文件SHA和目标见request.json。原RNA核/候选/NativeAct/GSPEC-16完全保留。未导出新增源码、未设备执行、未A100、未qrun。本轮没有重复CPU A-E机制研究。
+
+设备请求一次共享FIFO，120秒硬停，排队另计，零参数更新。直接双路测试仍为生产形状16000×64、16000×192；dyadic独立输入Golden清晰不同。检查单路、连续、反向顺序、保留首结果；原始顺序不在调用之间读取结果，另有受控逐次CPU读回对照，明确改变时序。
+
+先保留FIFO126原始固定U收集器与候选执行路径，不增加新返回观察。再在_WeightVJP反向边界以ctx.whole_sequence明确绑定input/recurrent角色，记录两侧操作数地址/底层storage/offset/有效byte区间、output地址及流；保存源、上游及原输出引用，到图完成后才与成熟RNA、autograd.grad返回槽位分别比较。保持原计算返回对象，无返回clone、无全局同步。保留引用本身延长生命周期，属于有观测影响的独立结果，不得替代原始路径。
+
+真实Loss通过原train_epoch、原clip语义运行一次，在Adam pre-hook记录全部十组raw与实际Adam梯度输入，核查L1两路各自成熟RNA参考，然后抛出有意停止异常，optimizer.step不执行；最终断言初始参数摘要、空Adam保持。raw hook的clone仅为裁剪前归档快照，不返回计算链；原梯度槽位地址另记，明确与snapshot区分。
+
+本次不试图用探针修复任何内核。若原始异常消失而观测路径通过，仍不能宣称根因已解决；要结合storage范围、实际返回/收集/参考误差定位。确认Codex接线/记录问题后由Codex修复；确认官方算子输出/时序问题再交CANNBot定向修复，不重写RNA主体。
+
+当前取证结果表全部UNKNOWN：原设备数据没有storage身份。真实训练影响、根因、修复责任方均未定，完整qrun仍不具备依据。此入口用于补齐决定性证据，不冒充已完成设备取证。

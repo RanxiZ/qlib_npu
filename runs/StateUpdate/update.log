@@ -1,0 +1,10 @@
+[263486:MainThread](2026-11-26 03:04:18,424) ERROR - qlib.workflow - [utils.py:41] - An exception has been raised[AssertionError: ].
+  File "/dev/shm/gru_state_Wa7M1i_update.py", line 33, in <module>
+    try:m.fit(ds)
+        ^^^^^^^^^
+  File "/workspace/gru_publish_20261124/qlib/contrib/model/GRU_NPU.py", line 288, in fit
+    self.train_epoch(train_loader)
+  File "/dev/shm/gru_state_Wa7M1i_update.py", line 10, in check
+    assert hashlib.sha256(train.numpy().tobytes()).hexdigest()=='598add0a9585efc275e1d91849d03e230901233908277e61c0550b09897809a5'
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 

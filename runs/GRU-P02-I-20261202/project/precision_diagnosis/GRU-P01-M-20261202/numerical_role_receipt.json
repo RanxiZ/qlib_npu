@@ -1,0 +1,21 @@
+{
+  "task": "/root/p02_official_diagnosis/official_numerical",
+  "official_role_execution": "generic Codex collaboration adapter; unchanged role read and applied",
+  "skill_used": "model-train-precision-numerical-mismatch",
+  "files_read_sha256": {
+    "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/GRU-P02-I-20261202/project/.cannbot/plugins/model-train-precision-diagnose/agents/model-train-precision-numerical-mismatch-agent.md": "2813e0eeeb23f8ff1c54eaa0f2048f15e392d6a07b40b4f24fccc6de293e6d60",
+    "/Users/zranxi/Projects/qlib-npu/z30084427/Transformer_remigration/toolchain/upstream/cannbot/vendor/cannbot-skills/model/model-train-precision-numerical-mismatch/SKILL.md": "51cfa60d8e5c7462f628793e2caf746bc803f3dbe4aa63d9be19dd09532679e9",
+    "/Users/zranxi/Projects/qlib-npu/z30084427/Transformer_remigration/toolchain/upstream/cannbot/vendor/cannbot-skills/model/model-train-precision-numerical-mismatch/references/experiment-and-analysis.md": "fb37ded669c6c56197accc3e7e4015940e54dc53be880af0d201677576d8f6ce",
+    "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/GRU-P02-I-20261202/project/.cannbot/plugins/model-train-precision-diagnose/workflows/references/tool-semantics-and-version-probe.md": "15e9c4559485b7438d98fbf623f51df0cbe238baadf333ed96e78cc7bb4449d3"
+  },
+  "actual_operations": [
+    "read official role/Skill/references",
+    "read case5records",
+    "parse existing FIFO143result and archive",
+    "audit VJP source",
+    "write numerical diagnosis and evidence records"
+  ],
+  "new_device_runs": 0,
+  "new_numeric_experiments": 0,
+  "msprobe_compare_executed": false
+}

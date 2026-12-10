@@ -1,0 +1,58 @@
+Warning: Permanently added '[113.47.8.48]:2222' (ED25519) to the list of known hosts.
+Warning: Permanently added '179.67.57.132' (ED25519) to the list of known hosts.
+334-        params.paras.input_desc = aclTensorInputDescArr;
+335-        params.paras.input_data_buf = aclDataInputBuffArr;
+336-        params.paras.output_desc = aclTensorOutputDescArr;
+337-        params.paras.output_data_buf = aclDataOutputBuffArr;
+338-        params.hostMemory = execParam.hostMem;
+339:        params.customHandler = execParam.customHandler;
+340-        params.pta_correlation_id = ExecuteParas::g_pta_correlation_id++;
+341-
+342-        if (!ForceJitCompileList::GetInstance().Inlist(opName) && env::CheckJitDisable()) {
+343-            params.isJitDisable = true;
+344-        }
+345-    }
+346-
+347-    // Set engine priority for op on data preprocessing stream
+348-    void SetEnginePriority();
+349-
+350-    void Run(bool sync, c10::SmallVector<int64_t, N> &sync_index, c10::SmallVector<at::Tensor, N> &outputTensor);
+351-
+352-    static void RunOpApi(const string &op_name, PROC_FUNC func);
+353-
+354-    void releaseSource(bool no_blocking = true)
+355-    {
+356-        if (no_blocking) {
+357-            std::for_each(
+358-                execParam.inDesc.begin(),
+359-                execParam.inDesc.end(),
+360-                aclDestroyTensorDesc);
+361-            std::for_each(
+362-                execParam.outDesc.begin(),
+363-                execParam.outDesc.end(),
+364-                aclDestroyTensorDesc);
+365-            std::for_each(
+366-                execParam.inBuffer.begin(),
+367-                execParam.inBuffer.end(),
+368-                aclDestroyDataBuffer);
+369-            std::for_each(
+370-                execParam.outBuffer.begin(),
+371-                execParam.outBuffer.end(),
+372-                aclDestroyDataBuffer);
+373-            if (execParam.attr != nullptr) {
+374-                aclopDestroyAttr(execParam.attr);
+375-                execParam.attr = nullptr;
+376-            }
+377-        }
+378-
+379-        execParam.inDesc.clear();
+380-        execParam.inBuffer.clear();
+381-
+382-        execParam.outDesc.clear();
+383-        execParam.outBuffer.clear();
+384-
+385-        execParam.hostMem.clear();
+386-
+387-        // recover
+388-        execParam.attr = nullptr;
+389-        execParam.customHandler = nullptr;

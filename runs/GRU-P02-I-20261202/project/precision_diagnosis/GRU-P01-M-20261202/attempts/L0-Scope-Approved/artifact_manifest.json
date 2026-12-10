@@ -1,0 +1,19 @@
+{
+  "final_report.md": "8d9c9ffdb94db87f9116bc819d00bfd7291600a1b6de9a360266dec8de44d2c4",
+  "numerical_role_receipt.json": "f32da6c3112e68236ddc4cd58db686e73950a90253f1b83325afb940e539d9f3",
+  "symptom_execution_receipt.json": "258dd35937452cfab96f2895010c026f32f6d3f01b18d3fc22fc817b1097c44e",
+  "role_dispatch.json": "a85381aa832844a382a194e1cac3142f9d040b2a5bae9d88e671f2f1daee6705",
+  "reviewer_receipt.json": "b7d183119cc14d9e10c2f2132479efcfdf8f01d0cc81225eb96f329b785afbce",
+  "post_device_scope_receipt.json": "e8d2b260614edc7a2bc32422921e3a1f12bb6fc4e0a72db4084e45485a65c1c9",
+  "preflight_record.md": "ef1644af716ed71a0f07fec3ab90cd8d0b06f5b33a07ca9d36731d1e3442c0d1",
+  "scope_record.md": "051b9c6fc548070129812d608386b4afac5fe4d6382c42879f4369369afb371c",
+  "experiment_matrix.md": "196dd5af526fee77a3fa885174f8f2874b4982273960dee9a88e91101bd71efd",
+  "golden_identity_time_map.md": "2966a8fff07e8d2c5a2aa23664f88e0ef512ee1b53b9edd9c2fdb4e8e26b84d7",
+  "clip_identity_check.json": "dd1ad40daba952851a54ae4626828d0b77721e431780f63a9fe2af3b4a9371ea",
+  "evidence_index.md": "516d529e18c27d4190b7573991604b5e26db4ff84904a3789662176490ffc9d5",
+  "workflow_state.json": "fd9cde15fad321d4760fa0228ab7f94dc1f04e1c01cc052b2c9e41c9937c1e69",
+  "numerical_diagnosis.md": "8f02a7ae8f92ea7203539368348cc3388ad8a36c38c005ca0d26212bfd667da6",
+  "golden_identity_time_map.json": "1d4b10ccae6fc2c37d10c98ed46e461fb95059a87cfe71ad3470f1985af451f8",
+  "next_resource_spec.md": "920c44f03ff24dd2ce7f6e8278973a2aa0239527370f5a91420c4e65efaf49b7",
+  "intake_record.md": "00743a38d54809353273ac68a5f0edb16e3fa1afadb85042ff64f109f2b3c7d3"
+}

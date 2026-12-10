@@ -1,0 +1,41 @@
+{
+  "status": "completed",
+  "source_files": {
+    "evidence_entry.py": "ef091d8e1b562befb9c85a1b0fcd551afbb6c161c06f41e67b5f5dd526ef9329",
+    "pair_probe.py": "93f9c566fa6b8e1d22f1a98ecb686f52ccba04161ba4217960638ca02e883cdd"
+  },
+  "destination": "/workspace/gru_alignment/fullcompat_vjp_evidence_20261201",
+  "host": "openlibing-DevEnv-446572",
+  "entry": "evidence_entry.py",
+  "post_upload_cpu_gate": "source frozen CANN set_env; ASCEND_RT_VISIBLE_DEVICES empty; python evidence_entry.py --preflight",
+  "device": "950PR existing shared FIFO exclusive",
+  "runs": 1,
+  "hard_stop_seconds": 120,
+  "queue_time": "separate",
+  "parameter_updates": 0,
+  "a100_runs": 0,
+  "full_qruns": 0,
+  "scope": [
+    "direct two-path A-E including reordered and retained output calls",
+    "original FIFO126 fixed-U collector without new observers",
+    "retained-reference fixed-U tracing with role storage range and return/collected/reference comparison",
+    "single real Loss backward and value clipping; intercept at Adam pre-hook and do not execute optimizer step"
+  ],
+  "observation_limits": [
+    "retaining operands/output references can alter lifetime",
+    "immediate CPU reads can alter scheduling and are tagged controlled comparison",
+    "no clone/replacement of compute return or global synchronize"
+  ],
+  "dependencies_preflight": "target frozen dependencies actually imported; NPU not initialized; binary SHA matched",
+  "entry_preflight": "local import smoke uses qlib stubs, trace return identity and ranges passed; full new-entry target import gated after approved upload",
+  "upload_verified": true,
+  "cpu_preflight_passed": true,
+  "working_directory": "/workspace/gru_alignment/fullcompat_effective_20261201_v1",
+  "device_runs_submitted": 1,
+  "ticket": 131,
+  "device_runs_completed": 1,
+  "task_seconds": 24.56945945415646,
+  "queue_seconds": 1.3779298029839993,
+  "exit_code": 0,
+  "tainted": false
+}

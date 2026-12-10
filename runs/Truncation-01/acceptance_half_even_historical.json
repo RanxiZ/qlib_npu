@@ -1,0 +1,29 @@
+{
+  "core_count": 14,
+  "cross_platform_decimals": 6,
+  "stability_decimals": 7,
+  "target_decimals": 8,
+  "rounding": "ROUND_HALF_EVEN",
+  "all_valid_runs": true,
+  "npu_target_ratio": 1.1,
+  "npu_max_ratio": 1.2,
+  "baseline_repeats": {
+    "npu": 5,
+    "a100": 5
+  },
+  "seed": 20261123,
+  "reference": "b4d9ae54eb4143b99a5f6449f3f05260",
+  "reference_file": "runs/NativeQualification/reference.json",
+  "reference_sha256": "db4745c082d16ada2e0fb79d85742f92994506c00afb522a3c50299083dae2e3",
+  "platform_to_optimize": "NPU",
+  "npu_baseline_seconds": 377.617,
+  "target_seconds": 415.379,
+  "hard_seconds": 453.141,
+  "final_independent_npu_runs": 5,
+  "require_all_pairs_for_stability": true,
+  "research_references_ineligible": [
+    "precision-modified A100",
+    "modified A100 compute graph or optimizer",
+    "CPU FP64"
+  ]
+}

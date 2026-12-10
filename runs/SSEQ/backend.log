@@ -1,0 +1,20 @@
+2.10.0+cpu 2.10.0.post4 Ascend950PR_9579
+aten::_thnn_differentiable_gru_cell_backward PrivateUse1 False
+aten::_thnn_fused_gru_cell PrivateUse1 True
+aten::_thnn_fused_gru_cell.out PrivateUse1 False
+aten::_thnn_fused_gru_cell_backward PrivateUse1 False
+aten::_thnn_fused_gru_cell_backward.out PrivateUse1 False
+aten::gru.data PrivateUse1 False
+aten::gru.input PrivateUse1 True
+aten::gru_cell PrivateUse1 False
+aten::npu_gru PrivateUse1 True
+aten::npu_gru_backward PrivateUse1 True
+aten::quantized_gru.data PrivateUse1 False
+aten::quantized_gru.data_legacy PrivateUse1 False
+aten::quantized_gru.input PrivateUse1 False
+aten::quantized_gru.input_legacy PrivateUse1 False
+aten::quantized_gru_cell PrivateUse1 False
+npu::npu_gru PrivateUse1 True
+npu::npu_gru_backward PrivateUse1 True
+quantized::quantized_gru_cell_dynamic PrivateUse1 False
+backends ['cudagraphs', 'inductor', 'npu', 'npugraph_ex', 'npugraphs', 'openxla', 'tvm']

@@ -1,0 +1,19 @@
+/workspace/gru_alignment/joint_rz_AZPYAJ
+performance {"arm": "N01", "results": {"train_forward_backward_clip_adam": {"seconds": 0.015073990759750208, "blocks": [0.014954758187135061, 0.014970965993901094, 0.015119705659647783, 0.015073990759750208, 0.01514084730297327], "peak_bytes": 117335552, "extra_bytes": 111894016}, "forward_train_shape": {"seconds": 0.002605771335462729, "blocks": [0.0026140442738930383, 0.0026063484450181327, 0.002587016671895981, 0.00260309719791015, 0.002605771335462729], "peak_bytes": 48531968, "extra_bytes": 43090432}, "synchronized_phase_seconds": {"forward_and_loss": 0.004583581350743771, "backward": 0.009965948760509491, "clip_adam": 0.0005359333008527756}, "infer_5207": {"seconds": 0.0025884353866179786, "blocks": [0.002643131030102571, 0.002635716460645199, 0.0025830905263622603, 0.002582940272986889, 0.0025884353866179786], "peak_bytes": 198619136, "extra_bytes": 186125824}, "infer_16000": {"seconds": 0.004052646458148956, "blocks": [0.004049077940483888, 0.004048190079629421, 0.004054605960845947, 0.004052646458148956, 0.004054859901467959], "peak_bytes": 563323904, "extra_bytes": 533561856}}}
+performance {"arm": "joint", "results": {"train_forward_backward_clip_adam": {"seconds": 0.013331117108464241, "blocks": [0.013439623638987541, 0.013331117108464241, 0.013309124857187271, 0.013301062397658825, 0.013400107622146606], "peak_bytes": 98618368, "extra_bytes": 92457472}, "forward_train_shape": {"seconds": 0.002208815577129523, "blocks": [0.002218016112844149, 0.0022167805582284927, 0.0022066657741864524, 0.002208815577129523, 0.0022005929301182428], "peak_bytes": 40715776, "extra_bytes": 34554880}, "synchronized_phase_seconds": {"forward_and_loss": 0.004189097322523594, "backward": 0.008746980689466, "clip_adam": 0.00042344629764556885}, "infer_5207": {"seconds": 0.002232891507446766, "blocks": [0.0022537962843974433, 0.002232891507446766, 0.002188080921769142, 0.003900861988464991, 0.0021760364373524985], "peak_bytes": 140925440, "extra_bytes": 128432128}, "infer_16000": {"seconds": 0.00391848540554444, "blocks": [0.00391848540554444, 0.0039173100764552755, 0.0039223842322826385, 0.003916955863436063, 0.003924914635717869], "peak_bytes": 387261952, "extra_bytes": 357499904}}}
+[2026-11-26 08:00:10] [WARNING] [989405] profiler.py: Please use level1 or level2 if you want to collect aic metrics, reset aic metrics to None!
+[2026-11-26 08:00:10] [WARNING] [989405] profiler.py: Please use level1 or level2 if you want to collect aic metrics, reset aic metrics to None!
+[2026-11-26 08:00:10] [WARNING] [989405] profiler.py: Incorrect schedule: Stop profiler while current state is RECORD which may result in incomplete parsed data.
+[2026-11-26 08:00:10] [INFO] [991189] profiler.py: Start parsing profiling data in sync mode at: /workspace/gru_alignment/joint_rz_AZPYAJ/export_only_prof_dir/9af35600db3a_989405_20261126080010060_ascend_pt
+|/-[2026-11-26 08:00:12] [INFO] [991201] profiler.py: CANN profiling data parsed in a total time of 0:00:02.035643
+[2026-11-26 08:00:13] [INFO] [991189] profiler.py: All profiling data parsed in a total time of 0:00:02.682868
+[989405:MainThread](2026-11-26 08:00:13,746) ERROR - qlib.workflow - [utils.py:41] - An exception has been raised[TypeError: list indices must be integers or slices, not str].
+  File "/workspace/gru_alignment/joint_rz_AZPYAJ/probe.py", line 177, in <module>
+    try:m.fit(ds)
+        ^^^^^^^^^
+  File "/workspace/gru_publish_20261124/qlib/contrib/model/GRU_NPU.py", line 288, in fit
+    self.train_epoch(train_loader)
+  File "/workspace/gru_alignment/joint_rz_AZPYAJ/probe.py", line 168, in run
+    events=json.loads(Path('joint_trace.json').read_text())['traceEvents']
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+TypeError: list indices must be integers or slices, not str

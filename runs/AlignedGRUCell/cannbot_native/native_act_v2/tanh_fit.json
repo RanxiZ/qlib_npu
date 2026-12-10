@@ -1,0 +1,93 @@
+[
+  {
+    "coordinate": 0,
+    "split": "fit",
+    "input_bits": -1087328490,
+    "a100_bits": -1088873326,
+    "old_npu_bits": -1088873326
+  },
+  {
+    "coordinate": 3303,
+    "split": "fit",
+    "input_bits": -1082006608,
+    "a100_bits": -1086027376,
+    "old_npu_bits": -1086027376
+  },
+  {
+    "coordinate": 9909,
+    "split": "fit",
+    "input_bits": -1095302539,
+    "a100_bits": -1095788507,
+    "old_npu_bits": -1095788504
+  },
+  {
+    "coordinate": 13212,
+    "split": "fit",
+    "input_bits": -1120066078,
+    "a100_bits": -1120074882,
+    "old_npu_bits": -1120074880
+  },
+  {
+    "coordinate": 16515,
+    "split": "fit",
+    "input_bits": 1064032293,
+    "a100_bits": 1060764583,
+    "old_npu_bits": 1060764583
+  },
+  {
+    "coordinate": 19818,
+    "split": "fit",
+    "input_bits": 1064711621,
+    "a100_bits": 1061076032,
+    "old_npu_bits": 1061076032
+  },
+  {
+    "coordinate": 23122,
+    "split": "fit",
+    "input_bits": -1091753861,
+    "a100_bits": -1092777646,
+    "old_npu_bits": -1092777644
+  },
+  {
+    "coordinate": 26425,
+    "split": "fit",
+    "input_bits": 1070114886,
+    "a100_bits": 1063954815,
+    "old_npu_bits": 1063954815
+  },
+  {
+    "coordinate": 36334,
+    "split": "fit",
+    "input_bits": -1090644444,
+    "a100_bits": -1091888970,
+    "old_npu_bits": -1091888972
+  },
+  {
+    "coordinate": 39637,
+    "split": "fit",
+    "input_bits": 1051852964,
+    "a100_bits": 1051404627,
+    "old_npu_bits": 1051404628
+  },
+  {
+    "coordinate": 42941,
+    "split": "fit",
+    "input_bits": 1042865548,
+    "a100_bits": 1042766309,
+    "old_npu_bits": 1042766312
+  },
+  {
+    "coordinate": 46244,
+    "split": "fit",
+    "input_bits": 1062096102,
+    "a100_bits": 1059771446,
+    "old_npu_bits": 1059771446
+  },
+  {
+    "coordinate": 49547,
+    "split": "fit",
+    "input_bits": -1092201095,
+    "a100_bits": -1093143236,
+    "old_npu_bits": -1093143236
+  }
+]

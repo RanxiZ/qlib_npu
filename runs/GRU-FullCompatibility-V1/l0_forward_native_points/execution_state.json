@@ -1,0 +1,17 @@
+{
+  "status": "completed_exit0",
+  "time": "2026-12-02T17:26:07.554208+08:00",
+  "role": "official Numerical Mismatch via generic Codex bridge",
+  "read_sha256": {
+    "z30084427/gru_phase2/runs/GRU-P02-I-20261202/project/.cannbot/plugins/model-train-precision-diagnose/agents/model-train-precision-numerical-mismatch-agent.md": "2813e0eeeb23f8ff1c54eaa0f2048f15e392d6a07b40b4f24fccc6de293e6d60",
+    "z30084427/gru_phase2/runs/GRU-P02-I-20261202/project/.agents/skills/model-train-precision-numerical-mismatch/SKILL.md": "51cfa60d8e5c7462f628793e2caf746bc803f3dbe4aa63d9be19dd09532679e9",
+    "z30084427/gru_phase2/runs/GRU-FullCompatibility-V1/l0_forward_native_points/l0_forward_native_points.py": "43d7f65ff7a124adf742659121af9a7e62a105a28e64158d8363063a41af8618"
+  },
+  "device_submissions_max": 1,
+  "ticket": 177,
+  "ssh_session_id": 33724,
+  "device_submissions": 1,
+  "remaining_device_submissions": 0,
+  "exit_code": 0,
+  "remaining_runtime_authority": 0
+}

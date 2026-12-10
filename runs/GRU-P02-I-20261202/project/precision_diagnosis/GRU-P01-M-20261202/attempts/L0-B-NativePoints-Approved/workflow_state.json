@@ -1,0 +1,12 @@
+{
+  "state": "REVIEWED",
+  "readiness": "ready",
+  "mode": "direct soleFIFO177 completed; localreview completed",
+  "running": null,
+  "remaining_authorized_submissions": 0,
+  "source_sha256": "43d7f65ff7a124adf742659121af9a7e62a105a28e64158d8363063a41af8618",
+  "remaining_device_authority": 0,
+  "task_seconds": 24.488262622617185,
+  "mainR0": "FIFO144 full14businessregression OPEN; nativepoints scoped branch complete",
+  "next_spec": "LOCAL L0_VJP_contract_spec completed, not execution-ready; savedstate/realLoss-go binding UNKNOWN"
+}

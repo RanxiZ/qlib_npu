@@ -1,0 +1,16 @@
+{
+  "sha256": {
+    "DELIVERY.md": "b0cf2eb072e6af18ded5f96c447926f0dab516d982fffd71b2d4f63f8566d3e8",
+    "code_review.md": "8f8a3600b9900f25f52cbc669a3d28ef2912eb4051da759ed70bf1d6c3716c60",
+    "code_review_receipt.json": "e0051f1ab0d1c14695ca1816f80d955617735bb55f736ef272de1e7e85333ec2",
+    "execution_receipt.json": "7a22a09cf5eb8472298f838e4e81cc76f34246989e3c5447c91e14011a7b993f",
+    "execution_state.json": "6fa4b319a92116544baa29ca55a57a13f24d84eea34321524bbb4745eecd006f",
+    "l0_forward_native_points.py": "43d7f65ff7a124adf742659121af9a7e62a105a28e64158d8363063a41af8618",
+    "local_preflight.json": "8582463bf0b54cc827222dd1574e6d3a7279541cb06fa9fd55a27c9022dff006",
+    "receipt.log": "bed8f7824b6a26bb18b31719659233aaa753892489c49e6a419fbaf323d86227",
+    "request.json": "bf690534596118a70011d22543b52392f1bf377191ec9662f750b67665c3711a",
+    "result.json": "9854841a3be3bf51d39da65c29f552e412d4d99a5133d62ef7d285e5925bb987",
+    "target_cpu_preflight.json": "504603c20dc40435ac61c2b4890dbd9ad026c3d76b6140b698dac7b5708957bd"
+  },
+  "frozen_after_professional_review": true
+}

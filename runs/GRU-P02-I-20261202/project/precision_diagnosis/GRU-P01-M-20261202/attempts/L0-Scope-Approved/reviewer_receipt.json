@@ -1,0 +1,25 @@
+{
+  "role": "actual official Reviewer",
+  "review_section": "有限值偏差",
+  "state": "REVIEWED_CURRENT_RESULTS_AND_COMPLETED_GOLDEN_MAP",
+  "actual_role_bridge": "genericCodex;notnativeClaude",
+  "symptomSkill_read": false,
+  "raw_payload_equals_result": true,
+  "A143_bridge": "23/23",
+  "twoarms_parameterupdates": 0,
+  "specific_sensitivity": "POSITIVE underobservedcontract",
+  "A100_arm_direction": "UNKNOWN",
+  "full_business_root": "insufficient evidence",
+  "new_experiments_by_reviewer": 0,
+  "newresources_authorized": false,
+  "hashes": {
+    "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/GRU-FullCompatibility-V1/l0_scope_evidence/receipt.log": "cbfcc4f89bd7f398f6066ce048e29b25bd670dcc041ebd5f038ac75cc5058166",
+    "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/GRU-FullCompatibility-V1/l0_scope_evidence/result.json": "d246978274a4c8f908010a42d962efecc200e584aace3a553864b737aa4e8d2e",
+    "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/GRU-FullCompatibility-V1/l0_scope_evidence/l0_scope_evidence.py": "9cda2a19983bba69a4d23b2cc487498c351fee0db4a758f642c5e7ee5f2e3f3e",
+    "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/GRU-P02-I-20261202/project/precision_diagnosis/GRU-P01-M-20261202/attempts/L0-Scope-Approved/scope_record.md": "051b9c6fc548070129812d608386b4afac5fe4d6382c42879f4369369afb371c",
+    "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/GRU-P02-I-20261202/project/precision_diagnosis/GRU-P01-M-20261202/attempts/L0-Scope-Approved/golden_identity_time_map.md": "2966a8fff07e8d2c5a2aa23664f88e0ef512ee1b53b9edd9c2fdb4e8e26b84d7",
+    "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/GRU-P02-I-20261202/project/precision_diagnosis/GRU-P01-M-20261202/attempts/L0-Scope-Approved/golden_identity_time_map.json": "1d4b10ccae6fc2c37d10c98ed46e461fb95059a87cfe71ad3470f1985af451f8"
+  },
+  "future_entry_preparation_blocks_current_final": false,
+  "next_runtime_authorization": false
+}

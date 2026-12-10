@@ -1,0 +1,23 @@
+{
+  "source": "user A100 console receipt",
+  "ticket": 2,
+  "pid": 629834,
+  "started_proc": "179085086",
+  "device": "GPU-ae9c7ba9-1d46-547f-775d-7b602db4391c",
+  "utc": "2026-12-01T01:53:24.738729+00:00",
+  "work": "/tmp/gru_cudnn_sequence.DE6UgG",
+  "device_start": {
+    "command_name": "+",
+    "pids": [],
+    "util_percent": 0,
+    "used_mib": 4
+  },
+  "last_queue_event": "lease_needs_operator_review",
+  "error": "FileNotFoundError: [Errno 2] No such file or directory: '+'",
+  "outer_status": 1,
+  "model_child_started": false,
+  "completed_diagnostic_runs": 0,
+  "release": "unverified",
+  "resume_sha256": "07804cc411924d3712138e8595e3435b7dab4820add3a4c12e2d7471a1b34082",
+  "entry_sha256": "3d81a05543ccfde11b8e36d4dcb6b7f85ce97869c9af8075cc025f4ebad7f5dd"
+}

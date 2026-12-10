@@ -1,0 +1,69 @@
+{
+  "exit": 0,
+  "rows": [
+    {
+      "start": 0,
+      "n": 1,
+      "native": 1.687472132554311e-09,
+      "plain": 1.6875073824458205e-09,
+      "compensated": 1.6875073824458205e-09,
+      "state_equal": true
+    },
+    {
+      "start": 0,
+      "n": 4,
+      "native": 3.2887514034715235e-09,
+      "plain": 3.2907962244552713e-09,
+      "compensated": 1.6271664737889664e-09,
+      "state_equal": true
+    },
+    {
+      "start": 0,
+      "n": 8,
+      "native": 4.6234843769280674e-09,
+      "plain": 4.627328335444845e-09,
+      "compensated": 1.6368698435513253e-09,
+      "state_equal": true
+    },
+    {
+      "start": 0,
+      "n": 16,
+      "native": 6.5865717667742075e-09,
+      "plain": 6.592545110657082e-09,
+      "compensated": 1.660901928776476e-09,
+      "state_equal": true
+    },
+    {
+      "start": 2456,
+      "n": 1,
+      "native": 1.947394493047812e-09,
+      "plain": 1.9473975966108005e-09,
+      "compensated": 1.9473975966108005e-09,
+      "state_equal": true
+    },
+    {
+      "start": 2456,
+      "n": 4,
+      "native": 3.873164965964888e-09,
+      "plain": 3.8715828731184665e-09,
+      "compensated": 1.9425239810628952e-09,
+      "state_equal": true
+    },
+    {
+      "start": 2456,
+      "n": 8,
+      "native": 5.534503725139454e-09,
+      "plain": 5.530819316002548e-09,
+      "compensated": 1.9577376773957107e-09,
+      "state_equal": true
+    },
+    {
+      "start": 2456,
+      "n": 16,
+      "native": 7.853518354068867e-09,
+      "plain": 7.847106005617036e-09,
+      "compensated": 1.958127949978406e-09,
+      "state_equal": true
+    }
+  ]
+}

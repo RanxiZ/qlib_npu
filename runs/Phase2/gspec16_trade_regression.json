@@ -1,0 +1,162 @@
+{
+  "baseline_recorder": "de447b0b0e1f415989dd434e26eaaba1",
+  "a0_recorder": "b4d9ae54eb4143b99a5f6449f3f05260",
+  "checkpoint_named_sha256": "63c408608847bdbc07ce826af628ba2b101d28e462d40b417e2bcfa5e0682fb2",
+  "checkpoint_file_sha256": "ef1129cde5865133bb86ba205e1179a96a6288fd3fc26276a4ea45d1088c67c0",
+  "archive_sources": [
+    "gspec16_paired_evidence.json",
+    "gspec16_archive_evidence.log"
+  ],
+  "margin_definition": "first instrument score minus second instrument score",
+  "checks": [
+    {
+      "role": "control",
+      "trade_date": "2019-02-13",
+      "prediction_date": "2019-02-12",
+      "instruments": [
+        "SZ300142",
+        "SZ000876"
+      ],
+      "gspec16": {
+        "SZ300142": {
+          "rank": 72,
+          "score": "0.025856871157884598"
+        },
+        "SZ000876": {
+          "rank": 36,
+          "score": "0.05886715278029442"
+        }
+      },
+      "gspec16_margin": "-0.033010281622409822",
+      "a0": null,
+      "a0_margin": null
+    },
+    {
+      "role": "primary",
+      "trade_date": "2019-02-14",
+      "prediction_date": "2019-02-13",
+      "instruments": [
+        "SZ300142",
+        "SZ000876"
+      ],
+      "gspec16": {
+        "SZ300142": {
+          "rank": 22,
+          "score": "0.03711351007223129"
+        },
+        "SZ000876": {
+          "rank": 23,
+          "score": "0.037092700600624084"
+        }
+      },
+      "gspec16_margin": "0.000020809471607206",
+      "a0": {
+        "SZ000876": {
+          "rank": 22,
+          "score": "0.03712041676044464"
+        },
+        "SZ300142": {
+          "rank": 23,
+          "score": "0.037096068263053894"
+        }
+      },
+      "a0_margin": "-0.000024348497390746"
+    },
+    {
+      "role": "control",
+      "trade_date": "2019-02-15",
+      "prediction_date": "2019-02-14",
+      "instruments": [
+        "SZ300142",
+        "SZ000876"
+      ],
+      "gspec16": {
+        "SZ300142": {
+          "rank": 79,
+          "score": "0.009315498173236847"
+        },
+        "SZ000876": {
+          "rank": 28,
+          "score": "0.04043131321668625"
+        }
+      },
+      "gspec16_margin": "-0.031115815043449403",
+      "a0": null,
+      "a0_margin": null
+    },
+    {
+      "role": "control",
+      "trade_date": "2020-03-02",
+      "prediction_date": "2020-02-28",
+      "instruments": [
+        "SZ002001",
+        "SZ000100"
+      ],
+      "gspec16": {
+        "SZ002001": {
+          "rank": 92,
+          "score": "0.11829327791929245"
+        },
+        "SZ000100": {
+          "rank": 14,
+          "score": "0.21638892590999603"
+        }
+      },
+      "gspec16_margin": "-0.09809564799070358",
+      "a0": null,
+      "a0_margin": null
+    },
+    {
+      "role": "control",
+      "trade_date": "2020-03-03",
+      "prediction_date": "2020-03-02",
+      "instruments": [
+        "SZ002001",
+        "SZ000100"
+      ],
+      "gspec16": {
+        "SZ002001": {
+          "rank": 11,
+          "score": "0.1791640967130661"
+        },
+        "SZ000100": {
+          "rank": 3,
+          "score": "0.2151494324207306"
+        }
+      },
+      "gspec16_margin": "-0.0359853357076645",
+      "a0": null,
+      "a0_margin": null
+    },
+    {
+      "role": "control",
+      "trade_date": "2020-03-04",
+      "prediction_date": "2020-03-03",
+      "instruments": [
+        "SZ002001",
+        "SZ000100"
+      ],
+      "gspec16": {
+        "SZ002001": {
+          "rank": 1,
+          "score": "0.23653824627399445"
+        },
+        "SZ000100": {
+          "rank": 6,
+          "score": "0.20379814505577087"
+        }
+      },
+      "gspec16_margin": "0.03274010121822358",
+      "a0": null,
+      "a0_margin": null
+    }
+  ],
+  "evaluation": {
+    "primary": "Report frozen and candidate margins, signed change, sign changes and change in absolute distance to archived A0 margin, using the identical GSPEC-16 checkpoint and sample index.",
+    "controls": "Report all fixed control-date margins, ranks and any ordering change versus GSPEC-16. A0-relative regression is UNKNOWN without existing paired A0 values.",
+    "diagnostic_only": "A0 used independently trained weights. Moving the margin toward A0 does not identify an arithmetic cause and is not a promotion requirement.",
+    "signal_gate": "Score all four full-sample signals under Decimal ROUND_DOWN. Require IC, ICIR, Rank IC and Rank ICIR at five places and IC at six before backtest.",
+    "backtest_gate": "Compare all prior four-place passes and the four backtest gaps by original metric values, ROUND_DOWN pass state and target interval distances. Fixed witness direction alone never justifies promotion.",
+    "scope": "Candidate arithmetic must apply uniformly to all eligible inputs. No instrument/date branches or score compensation. No experiment solely to populate controls."
+  }
+}

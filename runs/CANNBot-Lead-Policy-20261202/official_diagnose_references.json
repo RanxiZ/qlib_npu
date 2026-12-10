@@ -1,0 +1,83 @@
+[
+  {
+    "url": "https://raw.githubusercontent.com/hicann/cannbot/master/plugins-community/model-train-precision-diagnose/AGENTS.md",
+    "checked_at": "2026-12-02T15:16:12.764522+08:00",
+    "http_status": 200,
+    "status": "retrieved",
+    "file": "diagnose__AGENTS.md",
+    "sha256": "10768b35190ded546a8a5b660ab45f7c0bd2fc5b2daa5c2330a9e5cef894398d",
+    "matches_local_frozen_document": true
+  },
+  {
+    "url": "https://raw.githubusercontent.com/hicann/cannbot/master/plugins-community/model-train-precision-diagnose/workflows/references/preflight-checklist.md",
+    "checked_at": "2026-12-02T15:16:12.764849+08:00",
+    "http_status": 200,
+    "status": "retrieved",
+    "file": "diagnose__workflows__references__preflight-checklist.md",
+    "sha256": "305d79e98c17589422b6c406b4617dc310a04552fef02a2f42f65825f207211d",
+    "matches_local_frozen_document": true
+  },
+  {
+    "url": "https://raw.githubusercontent.com/hicann/cannbot/master/plugins-community/model-train-precision-diagnose/workflows/references/scope-reduction.md",
+    "checked_at": "2026-12-02T15:16:12.764965+08:00",
+    "http_status": 200,
+    "status": "retrieved",
+    "file": "diagnose__workflows__references__scope-reduction.md",
+    "sha256": "b7e14675b34a020cbd8d29fe8862416831907c185c288f87122199617f9922cf",
+    "matches_local_frozen_document": true
+  },
+  {
+    "url": "https://raw.githubusercontent.com/hicann/cannbot/master/plugins-community/model-train-precision-diagnose/workflows/references/record-templates.md",
+    "checked_at": "2026-12-02T15:16:12.765056+08:00",
+    "http_status": 200,
+    "status": "retrieved",
+    "file": "diagnose__workflows__references__record-templates.md",
+    "sha256": "ea1386832e3db1d996788a4681875bff7a613b73e498a51e872df77de910daf9",
+    "matches_local_frozen_document": true
+  },
+  {
+    "url": "https://raw.githubusercontent.com/hicann/cannbot/master/plugins-community/model-train-precision-diagnose/workflows/references/subagent-prompt-templates.md",
+    "checked_at": "2026-12-02T15:16:12.765140+08:00",
+    "http_status": 200,
+    "status": "retrieved",
+    "file": "diagnose__workflows__references__subagent-prompt-templates.md",
+    "sha256": "7cef77ca8573c56af318e29f0453ce3143051bfad74ebbc968c7e107401c20a4",
+    "matches_local_frozen_document": true
+  },
+  {
+    "url": "https://raw.githubusercontent.com/hicann/cannbot/master/plugins-community/model-train-precision-diagnose/workflows/references/tool-semantics-and-version-probe.md",
+    "checked_at": "2026-12-02T15:16:13.284794+08:00",
+    "http_status": 200,
+    "status": "retrieved",
+    "file": "diagnose__workflows__references__tool-semantics-and-version-probe.md",
+    "sha256": "15e9c4559485b7438d98fbf623f51df0cbe238baadf333ed96e78cc7bb4449d3",
+    "matches_local_frozen_document": true
+  },
+  {
+    "url": "https://raw.githubusercontent.com/hicann/cannbot/master/plugins-community/model-train-precision-diagnose/workflows/references/evidence-and-risk-policy.md",
+    "checked_at": "2026-12-02T15:16:13.291935+08:00",
+    "http_status": 200,
+    "status": "retrieved",
+    "file": "diagnose__workflows__references__evidence-and-risk-policy.md",
+    "sha256": "888ebca6bbd35b0f937db96e94e53eb37c5f1d3390066f0826dab6998607f301",
+    "matches_local_frozen_document": true
+  },
+  {
+    "url": "https://raw.githubusercontent.com/hicann/cannbot/master/plugins-community/model-train-precision-diagnose/workflows/references/dump-integrity-and-compare-gate.md",
+    "checked_at": "2026-12-02T15:16:13.292104+08:00",
+    "http_status": 200,
+    "status": "retrieved",
+    "file": "diagnose__workflows__references__dump-integrity-and-compare-gate.md",
+    "sha256": "ab7969a6bb68b7e60fa58766c31c1849a9b801aac23febe845bcfad6e9067df1",
+    "matches_local_frozen_document": true
+  },
+  {
+    "url": "https://raw.githubusercontent.com/hicann/cannbot/master/plugins-community/model-train-precision-diagnose/workflows/references/cluster-execution-and-artifact-plane.md",
+    "checked_at": "2026-12-02T15:16:13.318757+08:00",
+    "http_status": 200,
+    "status": "retrieved",
+    "file": "diagnose__workflows__references__cluster-execution-and-artifact-plane.md",
+    "sha256": "e247c88cf4de823b3db39403ea2669b7d40078ed7bb0b0932fc401ea387891a4",
+    "matches_local_frozen_document": true
+  }
+]

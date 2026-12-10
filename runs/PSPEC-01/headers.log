@@ -1,0 +1,94 @@
+2026-07-30T20:53:21+08:00 clang version 15.0.5 (clang-5c68a1cb1231 flang-5c68a1cb1231)
+Target: x86_64-unknown-linux-gnu
+Thread model: posix
+include/basic_api/kernel_operator_mm_intf.h:39:enum class HF32Mode { ENABLE, DISABLE };
+include/basic_api/kernel_operator_mm_intf.h:41:enum class HF32TransMode { NEAREST_ZERO, NEAREST_EVEN };
+include/interface/kernel_operator_mm_intf.h:39:enum class HF32Mode { ENABLE, DISABLE };
+include/interface/kernel_operator_mm_intf.h:41:enum class HF32TransMode { NEAREST_ZERO, NEAREST_EVEN };
+impl/adv_api/detail/matmul/kfc/matmul_client_impl_aicore.h:220:    __aicore__ inline void SetHF32(bool enableHF32 = false, int32_t transMode = 0)
+impl/adv_api/detail/matmul/kfc/matmul_client_impl_aicore.h-221-    {
+impl/adv_api/detail/matmul/kfc/matmul_client_impl_aicore.h-222-        mul.SetHF32(enableHF32, transMode);
+impl/adv_api/detail/matmul/kfc/matmul_client_impl_aicore.h-223-    }
+impl/adv_api/detail/matmul/kfc/matmul_client_impl_aicore.h-224-
+impl/adv_api/detail/matmul/kfc/matmul_client_impl_aicore.h-225-    __aicore__ inline uint8_t GetSubBlockIdx()
+impl/adv_api/detail/matmul/kfc/matmul_client_impl_aicore.h-226-    {
+--
+impl/adv_api/detail/matmul/kfc/matmul_server.h:119:    __aicore__ inline void SetHF32(MSG_POS KfcMsg* msg)
+impl/adv_api/detail/matmul/kfc/matmul_server.h-120-    {
+impl/adv_api/detail/matmul/kfc/matmul_server.h-121-        mul.SetHF32(static_cast<bool>(msg->body.enHF32), static_cast<int32_t>(msg->body.hf32TransMode));
+impl/adv_api/detail/matmul/kfc/matmul_server.h-122-    }
+impl/adv_api/detail/matmul/kfc/matmul_server.h-123-
+impl/adv_api/detail/matmul/kfc/matmul_server.h-124-    __aicore__ inline void SetTensorA(MsgTmpPos MatmulConfigParams* body);
+impl/adv_api/detail/matmul/kfc/matmul_server.h-125-    __aicore__ inline void SetTensorA(MsgTmpPos MatmulConfigParams* body, const uint64_t size, const uint64_t offset);
+--
+impl/adv_api/detail/matmul/kfc/matmul_server_aux.h:261:    __aicore__ inline void SetHF32(bool enableHF32 = false, int32_t transMode = 0)
+impl/adv_api/detail/matmul/kfc/matmul_server_aux.h-262-    {
+impl/adv_api/detail/matmul/kfc/matmul_server_aux.h-263-        if constexpr (ToMatmulConfig(MM_CFG).enableMixDualMaster) {
+impl/adv_api/detail/matmul/kfc/matmul_server_aux.h-264-            cubeObj.cubeObj[0].mul.SetHF32(enableHF32, transMode);
+impl/adv_api/detail/matmul/kfc/matmul_server_aux.h-265-        }
+impl/adv_api/detail/matmul/kfc/matmul_server_aux.h-266-    }
+impl/adv_api/detail/matmul/kfc/matmul_server_aux.h-267-
+--
+impl/adv_api/detail/matmul/matmul_impl_base.h:138:    __aicore__ inline void SetHF32(bool enableHF32 = false, int32_t transMode = 0);
+impl/adv_api/detail/matmul/matmul_impl_base.h-139-    __aicore__ inline void SetSubBlockIdx(uint8_t subBlockIdx);
+impl/adv_api/detail/matmul/matmul_impl_base.h-140-    __aicore__ inline uint8_t GetSubBlockIdx();
+impl/adv_api/detail/matmul/matmul_impl_base.h-141-    template <class T>
+impl/adv_api/detail/matmul/matmul_impl_base.h-142-    __aicore__ inline void SetWorkspace(__gm__ const T* addr, int size)
+impl/adv_api/detail/matmul/matmul_impl_base.h-143-    {}
+impl/adv_api/detail/matmul/matmul_impl_base.h-144-
+--
+include/adv_api/conv/conv3d/conv3d_tiling_base.h:320:    void SetHF32(bool hf32Enable, bool hf32TransMode);
+include/adv_api/conv/conv3d/conv3d_tiling_base.h-321-};
+include/adv_api/conv/conv3d/conv3d_tiling_base.h-322-} // namespace Conv3dTilingApi
+include/adv_api/conv/conv3d/conv3d_tiling_base.h-323-
+include/adv_api/conv/conv3d/conv3d_tiling_base.h-324-#endif // ADV_API_CONV_CONV3D_CONV3D_TILING_BASE_H
+--
+include/adv_api/conv_backprop/conv3d_bp_filter_tiling_base.h:144:    void SetHF32(bool hf32Enable);
+include/adv_api/conv_backprop/conv3d_bp_filter_tiling_base.h-145-    bool hf32Enable_ = false;
+include/adv_api/conv_backprop/conv3d_bp_filter_tiling_base.h-146-};
+include/adv_api/conv_backprop/conv3d_bp_filter_tiling_base.h-147-} // ConvBackpropApi
+include/adv_api/conv_backprop/conv3d_bp_filter_tiling_base.h-148-
+include/adv_api/conv_backprop/conv3d_bp_filter_tiling_base.h-149-#endif // CONV3D_BP_FILTER_TILING_BASE_H
+--
+include/adv_api/conv_backprop/conv3d_bp_input_tiling_base.h:108:    void SetHF32(uint8_t hf32Enable);
+include/adv_api/conv_backprop/conv3d_bp_input_tiling_base.h-109-    void SetGroup(int64_t groups);
+include/adv_api/conv_backprop/conv3d_bp_input_tiling_base.h-110-    void SetBackpropPadding(int64_t backpropPadUp, int64_t backpropPadDown,
+include/adv_api/conv_backprop/conv3d_bp_input_tiling_base.h-111-        int64_t backpropPadLeft, int64_t backpropPadRight);
+include/adv_api/conv_backprop/conv3d_bp_input_tiling_base.h-112-};
+include/adv_api/conv_backprop/conv3d_bp_input_tiling_base.h-113-}  // namespace optiling
+include/adv_api/conv_backprop/conv3d_bp_input_tiling_base.h-114-#endif  // CONV3D_BP_INPUT_TILING_BASE_H
+--
+include/adv_api/matmul/matmul.h:341:    __aicore__ inline void SetHF32(bool enableHF32 = false, int32_t transMode = 0) {}
+include/adv_api/matmul/matmul.h-342-    /**
+include/adv_api/matmul/matmul.h-343-     * @brief Set sub-block index
+include/adv_api/matmul/matmul.h-344-     * @param [in] subBlockIdx: sub-block index
+include/adv_api/matmul/matmul.h-345-     */
+include/adv_api/matmul/matmul.h-346-    __aicore__ inline void SetSubBlockIdx(uint8_t subBlockIdx) {}
+include/adv_api/matmul/matmul.h-347-    /**
+--
+include/adv_api/matmul/matmul_client.h:275:    __aicore__ inline void SetHF32(bool enableHF32 = false, int32_t transMode = 0)
+include/adv_api/matmul/matmul_client.h-276-    {
+include/adv_api/matmul/matmul_client.h-277-        if constexpr (ToMatmulConfig(MM_CFG).enableMixDualMaster) {
+include/adv_api/matmul/matmul_client.h-278-#if ASCENDC_CPU_DEBUG
+include/adv_api/matmul/matmul_client.h-279-            if ASCEND_IS_AIC {
+include/adv_api/matmul/matmul_client.h-280-                cubeObj.cubeObj[0].mul.SetHF32(enableHF32, transMode);
+include/adv_api/matmul/matmul_client.h-281-            }
+--
+include/adv_api/matrix/matmul/matmul.h:341:    __aicore__ inline void SetHF32(bool enableHF32 = false, int32_t transMode = 0) {}
+include/adv_api/matrix/matmul/matmul.h-342-    /**
+include/adv_api/matrix/matmul/matmul.h-343-     * @brief Set sub-block index
+include/adv_api/matrix/matmul/matmul.h-344-     * @param [in] subBlockIdx: sub-block index
+include/adv_api/matrix/matmul/matmul.h-345-     */
+include/adv_api/matrix/matmul/matmul.h-346-    __aicore__ inline void SetSubBlockIdx(uint8_t subBlockIdx) {}
+/tmp/tcn_kspec_26egnI
++========+==================+===============+=====================================================+
++---------------------------+---------------+-----------------------------------------------------+
+| NPU ID                    | Process id    | Process name             | Process memory(MB)       |
++===========================+===============+=====================================================+
+| No running processes found in NPU 0                                                             |
++===========================+===============+=====================================================+
+82711a120f924c1f82c9d10f5dc27722f0e8aaa7367582d5d9cc42869544ceb3  pred.pkl
+20e0eb19d495adeb1998a023b06ccfba3c0c65fcb074c4df65b2c6aa39efbbce  daily.pkl
+445754228c840bafdde966ae4e026c5042818187788018866b3d9afec91e0676  business.pkl
+1cc0cffbc0bec2e444effb5df828b90a2e98d3603c2d31a9acc7cdb2eae327d7  trace.json
+291d26ddadc5899e69add412afb050e174d5e1ac9e85e454ecb94ce3c9347549  probe.py

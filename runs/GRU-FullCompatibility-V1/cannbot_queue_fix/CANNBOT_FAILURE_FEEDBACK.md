@@ -1,0 +1,11 @@
+# FIFO135失败反馈：测试worker精度配置setter契约
+
+原host修复实际编译通过37秒，CPU新库动态加载通过，源码SHA c246571a...，新库SHA ce8a8861e41a1fb31496b2e285aa11b087ef33cceb7d2a57cc585b2ca6e5d18e。
+
+唯一设备工单135退出1、87.9335698秒、无污染/超时、正常释放。pytest 2CPU通过、20设备参数化用例全在queue_worker.py的torch.npu.matmul.cube_math_type=None报TypeError，尚未执行wrapper.load_library和RNA调用。不是算子计算失败，也不是host修复成功。固定U、真实Loss和两批更新阶段被门禁阻止。没有续跑授权。
+
+冻结安装torch_npu/npu/npu_config.py::_allowHF32Matmul.__setattr__明确仅接受_CubeMathType枚举。getter允许返回None不代表setter接受None。已有冻结GRU诊断只检查getter为None，并不写None。这是官方测试入口不符合实际栈的接口契约；CPU预检没有执行worker配置段，故未提前检出。
+
+定向处理建议给官方工作流：保持默认cube策略，读取并断言为预期默认值，不向setter传None；若非默认应失败停止，不替换为未经确认的其他枚举。无需修改RNA host/device计算。将实际worker配置入口纳入不初始化NPU的预检，并为getter-None/setter拒绝None增加接口检查。未来pytest编排使用fail-fast，避免同一错误重复20次。
+
+当前不修改已上传13文件SHA，不重新上传，不自动追加设备。请在下一次获准的官方测试接线修复中只处理worker/预检，保留旧错误日志。目标编译、正常异步正确性、固定U、有效更新验收分别管理，不能用编译通过关闭host缺陷。

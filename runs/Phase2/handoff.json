@@ -1,0 +1,13 @@
+{
+  "published": "GRU-phase2-base-20261127",
+  "received": [
+    "ALSTM-TrainingSignal-review-14b8bfc6ee3a",
+    "ALSTM-MSPEC17-b64d5afe2617",
+    "TCN-FSPEC17-stage1-20261127"
+  ],
+  "phase1_receipts": [
+    "GRU-phase1-frozen-20261127__ALSTM.json",
+    "GRU-phase1-frozen-20261127__TCN.json"
+  ],
+  "new_event_receipts": []
+}

@@ -1,0 +1,6 @@
+Warning: Permanently added '[113.47.8.48]:2222' (ED25519) to the list of known hosts.
+Warning: Permanently added '179.67.57.132' (ED25519) to the list of known hosts.
+RESULT complete {"full_qruns": 0, "parameter_updates": 2}
+{"event": "task_exit", "utc": "2026-12-01T07:41:13.595183+00:00", "code": 0, "task_seconds": 25.383737358264625, "tainted": false, "timed_out": false}
+{"event": "release_check", "utc": "2026-12-01T07:41:14.200447+00:00", "inventory": {"physical": "0000:91:00.0", "health": "OK", "util_percent": 0, "used_mib": 5324, "total_mib": 131072, "pids": []}}
+{"event": "lease_released", "utc": "2026-12-01T07:41:14.200724+00:00", "ticket": 125}

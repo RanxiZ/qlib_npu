@@ -1,0 +1,54 @@
+1b48c409b8d697bfcdfe5e6221ca4f31923f24ef12cf15e2115b2b522f15390c  /workspace/qlib/examples/mlruns/829734631771056279/68b93685541d4dd6a9a1691fb161e406/artifacts/params.pkl
+cc43f26d4c5dcb96516a57f9d109b6496d522d3a7c3af45ab202c3600613556a  /workspace/qlib/examples/mlruns/829734631771056279/dee245c737474c8b8088c471cfd37fa4/artifacts/params.pkl
+30b47175da9c80dfcdd1cf5d46ca870d83a944e36b7065a6196ddbd508585da3  /workspace/qlib/examples/mlruns/829734631771056279/1e1b14778bf24c80bab523d534bf4f3d/artifacts/params.pkl
+0bb840cbc3558d4f705090b4a70df94d31ba9b10eb2e3fe2a783cfd7c62c91d7  /workspace/qlib/examples/mlruns/829734631771056279/6b4da3cd70e54c6abef3ef547c9b2b01/artifacts/params.pkl
+b3aca2203275991561a0bdd225713dab44d3502b0ad90448ab24b74bb0de43fb  /workspace/qlib/examples/mlruns/829734631771056279/8eea918676724cf4a1af16631c3f06d0/artifacts/params.pkl
+e437df8d33f35ee1e502b448d47e0a572203904be0972612911d86f57fcb1e14  /workspace/qlib/examples/mlruns/829734631771056279/9a3f9cd0992d4bb6814125fa3d30c471/artifacts/params.pkl
+c9933f95ef5710ae68389182fa5834af1a09baf163257ca4f9e76d2d4520e442  /workspace/qlib/examples/mlruns/829734631771056279/2fa5585df0d64dc1ad4dd79c4891b993/artifacts/params.pkl
+1ab945f61b90da67bc1ad24d1664be05b525ec150b46bd9e17ee20c7ce2efcbb  /workspace/qlib/examples/mlruns/829734631771056279/6ede6ba713af483389e4baa8c3bcb743/artifacts/params.pkl
+6287d100e712d0498b9be3c2c2c2f8470cbf326c166369704c1594019bef3b75  /workspace/qlib/examples/mlruns/829734631771056279/cb31f7cfa1b14743bb969ec90532e4c8/artifacts/params.pkl
+caac1f2d35d9b6aaeeb59f2fec8b0edc814c73a23e4051c565cf79d1ef48ebfd  /workspace/qlib/examples/mlruns/829734631771056279/554971b9a37048c5b1fd34225e99d69e/artifacts/params.pkl
+a923283b10c1cac7094ef4133d72df106c347221b3e632bbc1fa82880debead6  /workspace/qlib/examples/mlruns/829734631771056279/2f316416a309494ab1820b709cff8c75/artifacts/params.pkl
+f5a59ead3123a8fbdcbda9eb42ea192756d4caa021a197bf9add5539d8ffb708  /workspace/qlib/examples/mlruns/829734631771056279/80f7043c97ec462992cdb41d470e2b24/artifacts/params.pkl
+c67435ff129cc8e495f9bd908d6f07419e86cb8590dadcdc695d7513c2f1abec  /workspace/qlib/examples/mlruns/829734631771056279/6dfae99ac03a4a958b64e71edeb38b8b/artifacts/params.pkl
+e232ed9e8513bdf87cedbe32672733bcbf4bd35873756889ff35c19cbf85c226  /workspace/qlib/examples/mlruns/829734631771056279/935f58a35ce24140a3659812c449e8c1/artifacts/params.pkl
+612c16451cb68bd4e4b9a644693dcfffebc3e15679b51f0fb36d2fe5f63b87f9  /workspace/qlib/examples/mlruns/829734631771056279/ef57ab13327a4ad78f3086f8996f4b2b/artifacts/params.pkl
+66ea4e6ddd3a7fd9376dd9f0bd2e4a243113369238c867c5d7a45012e7a7c9aa  /workspace/gru_compare_20261123/mlruns/718704658254285115/b3c917f18d024216959351d8c785f053/artifacts/params.pkl
+73bbf6b2550c802e3ec1d2ab93de56d1f004cc3c73ea24585b9cc4bd4a7e44d2  /workspace/gru_compare_20261123/mlruns/718704658254285115/143d8de6846f422ebc945725a06c961e/artifacts/params.pkl
+199dd220c5497c4c70a6f8a360ff45ddbef0a2695c22ee6dc5e1754a1645a2ca  /workspace/gru_alignment/O02_train_hf32_Lo3NSi/mlruns/788215442071357827/d7065267578a46d9bddc5517fe7b19ce/artifacts/params.pkl
+946227d031cf1cb53224dc68254e45701b645857504aeefa933e1cb56ca5d2e2  /workspace/gru_alignment/p2_order_retry_N5hi2R/mlruns/676095624595692464/516d1b5545b24670b9b762985ef0fd27/artifacts/params.pkl
+e1ad4c72163fa6be55c6c7495ffe3591568e8739edafc662247a7603eb865ba8  /workspace/gru_alignment/GRU-N01_qf3bn2t1/run_01/mlruns/793009191019443525/efc23df0f2c44c52866d59c4c1f509c9/artifacts/params.pkl
+3c7554b61ad7245b99e88c50ce5329c7799937985bcc7fd29edfbfbcefe6d948  /workspace/gru_alignment/GRU-N01_qf3bn2t1/run_02/mlruns/761546381914980248/4370e2c19b844906a62b3c0afce68dbd/artifacts/params.pkl
+e0ccfe1547b9d17d0e082651e3e8e74b048bdd0dab8dfcb4d73432d9bcc4dc10  /workspace/gru_alignment/GRU-N01_qf3bn2t1/run_03/mlruns/628716327832725792/01d628e7b6bd4e3fb03922582b0012be/artifacts/params.pkl
+e598e39c899862d84df2b0ba707e5562e60c13195b7c79cfc12cda50a6e96ea7  /workspace/gru_alignment/GRU-N01_qf3bn2t1/run_04/mlruns/938696333973593677/40c0556f27d1410d940e6f62d273d85b/artifacts/params.pkl
+0d09c1d5cd661040da440e5dfd4ad90d35f256dce88027175964f7c4ceab6352  /workspace/gru_alignment/GRU-N01_qf3bn2t1/run_05/mlruns/744658290580125066/7cc6870d6de04bed9d4afdf312fc2c89/artifacts/params.pkl
+491139009ff6d5ad4bf4f420c5c40e6e574845d706b0686f771456357092de17  /workspace/gru_alignment/protocol_c_five_retry/run_1/mlruns/509573086718080284/41b3a1548d4c4fe08c878d7f7c651fb4/artifacts/params.pkl
+9ed5b4f97d206be7cc948df7e08d9338a81c66bf0563bcbde4e4e6eb217c6743  /workspace/gru_alignment/protocol_c_five_retry/run_2/mlruns/835324388374060288/c653b79806ad4b3cb8ab0125adbb3356/artifacts/params.pkl
+6f21c583ab36cc12faae6611e6382a6dbefa6e41a945e28a870ff81030a18941  /workspace/gru_alignment/protocol_c_five_retry/run_3/mlruns/555865456025901877/32431af02e3a4c3ea8ba1deea99d3782/artifacts/params.pkl
+bc3f58c618d34d1a185d479b7fbdc953562ff8bf294ddbce19d736cdac9743ce  /workspace/gru_alignment/protocol_c_five_retry/run_4/mlruns/653654339416671961/5acd5210f15143368ee1e3c2a963bd73/artifacts/params.pkl
+b0c6f9bc875396c380abfb79824c36e03600f84287cfd275f378b821131ea40d  /workspace/gru_alignment/protocol_c_five_retry/run_5/mlruns/254170704001311183/2933c0db525748aeae9018d4147aca68/artifacts/params.pkl
+884632ad9b3eb8d1df382b60bd8d52b757f17b1c170649102ae31ecf62b281b0  /workspace/gru_alignment/protocol_c_five_retry/run_6/mlruns/170465992857241845/018199ca6d714722b2c6728800b72b9a/artifacts/params.pkl
+652335fa4d9361c5de78ce3240df7ec37fdd0f4816893a9310a2a0f8fdbf672b  /workspace/gru_alignment/p2_head_sum_lJn567/candidate_01/mlruns/272939982820070076/d348c695f57f4e7181b1d0c70581942f/artifacts/params.pkl
+e31d5c4098302e5fe0124185c0172236d3a6000125a01552f7d66dc97265c096  /workspace/gru_alignment/D_Pilot_01/formal/mlruns/919601036098912526/1753ae8ac4e74dee9e1d10817a21641d/artifacts/params.pkl
+de3b27abfcd11728d8799eadbaf82458a39cf2e6d4227de8bb4960fa1008add5  /workspace/gru_alignment/O02_train_hf32_Lo3NSi/candidate.py
+"""Isolated GRU candidate: enable native matmul HF32 only for optimizer batches."""
+import torch
+from qlib.contrib.model.GRU_NPU import GRU_NPU
+from qlib.cli.run import run
+
+original = GRU_NPU.train_epoch
+def train_epoch(self, loader):
+    previous = torch.npu.matmul.allow_hf32
+    try:
+        torch.npu.matmul.allow_hf32 = True
+        return original(self, loader)
+    finally:
+        torch.npu.matmul.allow_hf32 = previous
+
+GRU_NPU.train_epoch = train_epoch
+run()
+	NPU ID                         : 0
+	Health Status                  : OK
+	Error Code                     : NA
+	Error Information              : NA
+

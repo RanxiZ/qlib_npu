@@ -1,0 +1,10 @@
+/workspace/gru_alignment/pspec_1LRWaC
+95cac225d4300b6f3ca32d8872c8e9093419ee0994000a7dcfcafc8663fcf44f  libtile.so
+b1baa9323861f87180f45d11cc1299c35086b444b5a11420acfb5e0051ac0933  tile.asc
+ties {"K": 20, "side": "left", "c": [1.00048828125, 1.00146484375, 1.00244140625, -1.00048828125, -1.00146484375, -1.00244140625], "b": [1.0009765625, 1.001953125, 1.0029296875, -1.0009765625, -1.001953125, -1.0029296875], "expected": [1, 1.001953125, 1.001953125, -1, -1.001953125, -1.001953125]}
+Traceback (most recent call last):
+  File "/workspace/gru_alignment/pspec_1LRWaC/probe.py", line 31, in <module>
+    assert resident(c[sl])==expected,'explicit RNE tie witness failed'
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: explicit RNE tie witness failed
+[ERROR] 2026-11-26-08:26:37 (PID:1079795, Device:0, RankID:-1) ERR99999 UNKNOWN applicaiton exception

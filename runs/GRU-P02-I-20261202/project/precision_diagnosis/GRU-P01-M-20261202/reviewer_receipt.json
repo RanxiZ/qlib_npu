@@ -1,0 +1,27 @@
+{
+  "task": "/root/p02_official_diagnosis/official_reviewer",
+  "review_section": "有限值偏差",
+  "official_role_execution": "Codex generic collaboration adapter, unchanged installed official role",
+  "symptom_skill_read": false,
+  "independent_checks": [
+    "parse FIFO143 result and rawreceipt",
+    "both rawfixedU SHA==heldreference SHA",
+    "all4boundary RMS/max0",
+    "2updates10slots step1/2 clip/RNG",
+    "review FIFO139/FIFO131 evidence and Host source",
+    "review secondstep archive divergence"
+  ],
+  "hashes": {
+    "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/GRU-P02-I-20261202/project/.cannbot/plugins/model-train-precision-diagnose/agents/model-train-precision-reviewer-agent.md": "56e6e579d1a64f0657a04057a1a74d4e9308838cbd6c8a99d5b07573b311f15c",
+    "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/GRU-FullCompatibility-V1/cannbot_queue_fix/model_only_followup/result.json": "6717d9cc61b8773197fadae5bf65ab946a120970cf929144f45d44b197d8a0d9",
+    "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/GRU-FullCompatibility-V1/cannbot_queue_fix/model_only_followup/receipt.log": "fd5085d553babb0f2c094a6b36b409164a649e1efeafa525cfac75f1662673a6",
+    "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/GRU-FullCompatibility-V1/cannbot_queue_fix/model_only_followup/archive_comparison.json": "9342f582496cda72b775afdf22a3f28f75f755a948ef40f9d600e6f8d5cdeac5"
+  },
+  "p01_assertions": "PASS scoped",
+  "historical_root_cause": "strong candidate",
+  "unobserved_step2_same_operand_reference": "insufficient evidence",
+  "universal_host_model_closure": false,
+  "exploratory_qrun_request_ready": true,
+  "qrun_authorized": false,
+  "new_experiments": 0
+}

@@ -1,0 +1,9 @@
+{
+  "received": [
+    "ALSTM-IndependentDiagnosis-Reviewed-20261202",
+    "ALSTM-AllModels-CANNBotMandatoryLead-PolicyApplied-20261202",
+    "TF-P02-OfflineDiagnosis-P03G-v2-PREBase-20261202"
+  ],
+  "canonical_documents_same_sha": true,
+  "scope": "Keep both historical publications, same rule; no source/state changes or cross-model numeric acceptance"
+}

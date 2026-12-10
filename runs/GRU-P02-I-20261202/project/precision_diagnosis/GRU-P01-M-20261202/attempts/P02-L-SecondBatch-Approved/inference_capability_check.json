@@ -1,0 +1,11 @@
+{
+  "date": "2026-12-02",
+  "official_feature_list": "CANNBot-Lead-Policy-20261202/hicann__cannbot-skills__master__docs__feature-list.md lines248,305 advertises model-infer-precision-debug",
+  "attempt_url": "https://raw.githubusercontent.com/hicann/cannbot-skills/master/model/model-infer-precision-debug/SKILL.md",
+  "actual_web_response": "Internal Error; URL not accessible via tool",
+  "state": "not invoked; capability/requiredrefs not fullyverified",
+  "new_device_authority": false,
+  "consequence": "do not execute inference via training plugin; preserve existingarchive CPUanalysis",
+  "interpretation": "Failure only of this web fetch transport, not proof official URL or capability unavailable",
+  "branch_decision": "not selected: current next work is training source/Golden frontier, inference plugin remains deferred and does not block case; if selected later use normal readonly HTTP official URL and requiredReferences before invocation"
+}

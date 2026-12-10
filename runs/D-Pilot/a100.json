@@ -1,0 +1,30 @@
+{
+  "metrics": {
+    "IC": "0.029288093199504043",
+    "ICIR": "0.23321681434296374",
+    "Rank IC": "0.04089040665604684",
+    "Rank ICIR": "0.33366602066265316",
+    "1day.excess_return_with_cost.mean": "0.00015288737128863665",
+    "1day.excess_return_with_cost.std": "0.004710199515981037",
+    "1day.excess_return_with_cost.annualized_return": "0.036387194366695526",
+    "1day.excess_return_with_cost.information_ratio": "0.5007498047181094",
+    "1day.excess_return_with_cost.max_drawdown": "-0.12958890361158812",
+    "1day.excess_return_without_cost.mean": "0.00033630251683854935",
+    "1day.excess_return_without_cost.std": "0.004710498589577238",
+    "1day.excess_return_without_cost.annualized_return": "0.08003999900757475",
+    "1day.excess_return_without_cost.information_ratio": "1.1014168543563423",
+    "1day.excess_return_without_cost.max_drawdown": "-0.10634137317468367"
+  },
+  "recorder": "9788da9dcfc1409fade7e3ee229ee553",
+  "seconds": 470.79680779599585,
+  "epochs": 15,
+  "best": [
+    "4"
+  ],
+  "rank_mean": 0.04089040665604684,
+  "rank_sd": 0.12254890856084003,
+  "foreign": [
+    "1103344"
+  ],
+  "resume": "8c6fb70be4450d187398a8127ba79a346f48f58d6d396dbcf87d6ca098262dd1"
+}

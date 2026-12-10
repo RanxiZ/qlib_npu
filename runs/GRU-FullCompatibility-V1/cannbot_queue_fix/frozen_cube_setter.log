@@ -1,0 +1,38 @@
+Warning: Permanently added '[113.47.8.48]:2222' (ED25519) to the list of known hosts.
+Warning: Permanently added '179.67.57.132' (ED25519) to the list of known hosts.
+
+
+def is_jit_compile_false() -> bool:
+    torch_npu.npu._lazy_init()
+    return torch_npu._C._npu_is_jit_compile_false()
+
+
+class _npuConfig:
+    @classmethod
+    def __setattr__(cls, name, value):
+        if name == "allow_internal_format":
+            option = {"ALLOW_INTERNAL_FORMAT": "enable" if value else "disable"}
+            torch_npu._C._npu_setOption(option)
+
+
+class _allowHF32Matmul:
+    @classmethod
+    def __setattr__(cls, name, value):
+        if name == "allow_hf32":
+            if not isinstance(value, bool):
+                raise TypeError(
+                    "allow_hf32 must be a bool, but got {}{}".format(
+                        type(value).__name__, pta_error(ErrCode.TYPE)
+                    )
+                )
+            option = {"ALLOW_MATMUL_HF32": "enable" if value else "disable"}
+            torch_npu._C._npu_setOption(option)
+        elif name == "cube_math_type":
+            if(not isinstance(value, _CubeMathType)):
+                raise TypeError(f"value should be one of Enum CubeMathType when setting cube_math_type, but got {type(value)}")
+            torch_npu._C._npu_setOption({"CUBE_MATH_TYPE": str(value.value)})
+
+    @classmethod
+    def __getattr__(cls, name):
+        if name == "allow_hf32":
+            hf32_value = torch_npu._C._npu_getOption("ALLOW_MATMUL_HF32")

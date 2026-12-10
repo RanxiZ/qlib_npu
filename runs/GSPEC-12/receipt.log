@@ -1,0 +1,5 @@
+/workspace/gru_alignment/gspec12_uLnWSt
+ENV 2.10.0+cpu 2.10.0.post4 3.2.0 Ascend950PR_9579
+DIST triton 3.2.0
+DIST triton-ascend 3.2.2
+FMA_EXACT False MAX 1.4901161193847656e-08

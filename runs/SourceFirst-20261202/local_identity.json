@@ -1,0 +1,11 @@
+{
+  "source_git_head": "e05922d09c25376bd9ba56450f8c7b57f641eb88",
+  "warning": "repo HEAD alone does not prove frozen imported file identity; compare per-file SHA",
+  "files": {
+    "source/qlib/contrib/model/GRU_NPU.py": "c1493c69421f8ff71c1df706969b4b050675a6dc0e824fa3a72ff74f61531594",
+    "source/qlib/contrib/model/pytorch_gru_ts.py": "b8a5973c219cee1303a1f9d7ed96d8cdf820a1a9487676f5f3a7fe76b632ab44",
+    "source/qlib/contrib/model/npu_rnn.py": "c7ea94b3293ea04b390befa15f86eac1ee13ad0f381879ba021a63c59f4610eb",
+    "runs/GSPEC-16/formal.py": "cb4a1b424e4f79cd3dcaa17855a323f7bbd21407c2c3e9ff806ea066f3fee844",
+    "runs/Acceleration/candidates.py": "37137232966e97bb386e58d8d40c87c0a9c6c87bdf70e289cced2ae768c52304"
+  }
+}

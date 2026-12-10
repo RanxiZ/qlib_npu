@@ -1,0 +1,42 @@
+{
+  "release": "GRU-R1 limited component release",
+  "files": [
+    {
+      "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/GRU-FullCompatibility-V1/cannbot_queue_fix/implementation/l1_dw_rna_reg.asc",
+      "sha256": "c246571ade451f1b7b38d734aa9e0941a0acd6a719c44d210ba9ebbbbe59f2f0"
+    },
+    {
+      "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/GRU-FullCompatibility-V1/cannbot_queue_fix/implementation/wrapper.py",
+      "sha256": "141fd46ff0f717a6e4008bfc96d41f1016b7c564ceb119953695e2cccbaaba8d"
+    },
+    {
+      "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/GRU-FullCompatibility-V1/cannbot_queue_fix/implementation/CMakeLists.txt",
+      "sha256": "d96b40510b07ad58649ffac2bf9e3b6842fd922f6edeea7df18a544a0ad724f4"
+    },
+    {
+      "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/GRU-FullCompatibility-V1/cannbot_queue_fix/implementation/build.sh",
+      "sha256": "6846061c5f1bca5efbc27e2ba574902f02f060696780342d450d1e37559e16ed"
+    },
+    {
+      "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/GRU-FullCompatibility-V1/integration/effective_vjp.py",
+      "sha256": "14e928a220c575801620619d219f145b73c0fcf19cff0f4ce10d66b8a80a284e"
+    },
+    {
+      "path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/GRU-FullCompatibility-V1/integration/candidate.py",
+      "sha256": "0d6f94f1ddc2cb3a260557f25137eb588aa7fd7c842a9eb38830a03b57123c7f"
+    }
+  ],
+  "library_sha256": "ce8a8861e41a1fb31496b2e285aa11b087ef33cceb7d2a57cc585b2ca6e5d18e",
+  "evidence": [
+    "FIFO13920/20 and88dualGolden retained outputs",
+    "FIFO143 fixedU original SHA bridge and initialLoss fullRNA RMS0/0",
+    "FIFO143 two actual updates and unique RNA slot/clip/Adam/RNG checks"
+  ],
+  "limits": [
+    "Second update lacks own same-operand matureRNA reference",
+    "All historical anomalies unique cause remains strong candidate",
+    "Complete natural training not yet validated at release",
+    "ALSTM own shape/upstream/Attention combined backward must be independently verified"
+  ],
+  "no_cross_server_tensor_transfer": true
+}

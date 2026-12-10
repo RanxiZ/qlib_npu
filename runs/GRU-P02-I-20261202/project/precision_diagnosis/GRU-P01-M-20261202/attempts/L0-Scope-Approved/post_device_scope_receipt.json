@@ -1,0 +1,15 @@
+{
+  "role": "official Scope Reducer",
+  "stage": "POST_DEVICE_SCOPE_HANDOFF",
+  "time": "2026-12-02T16:44:14.435737+08:00",
+  "input_receipt_sha256": "cbfcc4f89bd7f398f6066ce048e29b25bd670dcc041ebd5f038ac75cc5058166",
+  "result_sha256": "d246978274a4c8f908010a42d962efecc200e584aace3a553864b737aa4e8d2e",
+  "independent_raw_grouped_payloads_equal_result": true,
+  "earliest_observable_boundary": "fullL0hidden sequence, not exacttimestep/op",
+  "firstbatch_sensitivity": "confirmed under observedsingleL0cell contract",
+  "separate_forward_derivative_cause": "not established",
+  "A100_alignment_direction": "UNKNOWN",
+  "business_R0": "FIFO144all14worse remainsOPEN",
+  "next_scope": "Local existingGolden/source coverage anddecision-changingR&Drequirements, no moredeviceauthorized",
+  "experiments_by_this_role": 0
+}

@@ -1,0 +1,68 @@
+{
+  "shared_buffer_injected_archived_vjp_duplicate": true,
+  "shared_buffer_injected_backward_still_correct": true,
+  "not_actual_device_root_cause": true,
+  "cpu_only": true,
+  "torch": "2.8.0",
+  "cases_A_to_E": [
+    {
+      "order": [
+        "input"
+      ],
+      "pass": true
+    },
+    {
+      "order": [
+        "recurrent"
+      ],
+      "pass": true
+    },
+    {
+      "order": [
+        "input",
+        "recurrent"
+      ],
+      "pass": true
+    },
+    {
+      "order": [
+        "recurrent",
+        "input"
+      ],
+      "pass": true
+    }
+  ],
+  "retained_first_result_checked": true,
+  "fault_injections": [
+    {
+      "fault": "shared_buffer",
+      "detected": true,
+      "reason": "('overwrite', 'input')"
+    },
+    {
+      "fault": "wrong_binding",
+      "detected": true,
+      "reason": "('binding/return', 'recurrent')"
+    },
+    {
+      "fault": "wrong_return",
+      "detected": true,
+      "reason": "('binding/return', 'input')"
+    }
+  ],
+  "archived_collector_distinct": true,
+  "input_sha": "73ac5edba31abf1638f4e91c60504cbed47664abcd42d6d0dbece0cff3a1a835",
+  "recurrent_sha": "ef8b1c158a483e739f775b3530f9e3f5879eacd1f660d2a91dc1c1db6722c17b",
+  "input_first4": [
+    0.0032371466513723135,
+    -0.0036208927631378174,
+    0.07543967664241791,
+    0.40164437890052795
+  ],
+  "recurrent_first4": [
+    -0.003165824804455042,
+    -0.008858559653162956,
+    -0.06993908435106277,
+    0.02554028294980526
+  ]
+}

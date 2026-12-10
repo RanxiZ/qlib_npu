@@ -1,0 +1,21 @@
+{
+  "scope": "Codex authorization/identity verification only; numerical judgment owned by CANNBot",
+  "ticket": 147,
+  "single_submission": true,
+  "approved_entry_sha256": "5e1af9619f74216b47f47edc38668a119a8b18ae427fb9ffc12b89d23ed21f33",
+  "target_sha_evidence": "cpu_preflight.log UPLOADED_APPROVED_SHA",
+  "actual_target_cpu_preflight": "PASS",
+  "guard_task_seconds": 25.44734516646713,
+  "queue_seconds": 1.3963404381647706,
+  "exit": 0,
+  "tainted": false,
+  "timed_out": false,
+  "maximum_updates": 2,
+  "actual_updates_evidence": "CANNBot execution_state.json records2; raw P02_L_RESULT complete",
+  "no_retry": true,
+  "remaining_device_runs": 0,
+  "compile_runs": 0,
+  "a100_runs": 0,
+  "full_qruns": 0,
+  "no_other_payload_uploads": true
+}

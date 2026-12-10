@@ -1,0 +1,1 @@
+cell A RMS=1.0667379437436923e-08 changed=19327; B/C RMS=7.263356781346389e-09 changed=10876. fmaf versus actual = [0,0,0]. addcmul versus fmaf changed=10876. workspace [800,320] r/z/n numerically verified. status=0. local=/tmp/gru_gspec11.1ygBHe

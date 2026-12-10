@@ -1,0 +1,12 @@
+{
+  "published": "GRU-GSPEC16-phase2-freeze-20261127",
+  "received": [
+    "TF-TRUNCATION-layout-20261127",
+    "TCN-PHASE1-fullnative-preflight-20261127"
+  ],
+  "existing_truncation_receipts": [
+    "GRU-truncation-rescore-20261127__TCN.json",
+    "GRU-truncation-rescore-20261127__Transformer.json"
+  ],
+  "new_receipts": []
+}

@@ -1,0 +1,2061 @@
+{"event": "enqueued", "utc": "2026-12-02T02:22:48.538361+00:00", "ticket": 135, "root": "/workspace/.model_device_queue/v1/npu-0000_91_00.0", "pid": 13594, "started_proc": "509705001", "model": "GRU", "task": "gru-queue-fix-concentrated-regression"}
+{"event": "queue_check", "utc": "2026-12-02T02:22:49.309229+00:00", "head": {"ticket": 135, "pid": 13594, "started_proc": "509705001", "model": "GRU", "task": "gru-queue-fix-concentrated-regression"}, "active": null, "inventory": {"physical": "0000:91:00.0", "health": "OK", "util_percent": 0, "used_mib": 5242, "total_mib": 131072, "pids": []}}
+{"event": "lease_acquired", "utc": "2026-12-02T02:22:49.995175+00:00", "ticket": 135, "queue_wait_seconds": 1.45715013705194, "pid": 13594, "started_proc": "509705001", "model": "GRU", "task": "gru-queue-fix-concentrated-regression"}
+{"event": "device_start", "utc": "2026-12-02T02:22:50.682075+00:00", "inventory": {"physical": "0000:91:00.0", "health": "OK", "util_percent": 0, "used_mib": 5242, "total_mib": 131072, "pids": []}, "command_name": "bash"}
+/workspace/gru_alignment/fullcompat_queue_fix_20261201/build/libop_l1_dw_rna_reg.so: OK
+STAGE_OPERATOR_BEGIN
+..Traceback (most recent call last):
+  File "/workspace/gru_alignment/fullcompat_queue_fix_20261201/queue_worker.py", line 19, in <module>
+    torch.npu.matmul.cube_math_type = None
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/python3.12.13/lib/python3.12/site-packages/torch_npu/npu/npu_config.py", line 174, in __setattr__
+    raise TypeError(f"value should be one of Enum CubeMathType when setting cube_math_type, but got {type(value)}")
+TypeError: value should be one of Enum CubeMathType when setting cube_math_type, but got <class 'NoneType'>
+[ERROR] 2026-12-02-02:22:57 (PID:13794, Device:-1, RankID:-1) ERR99999 UNKNOWN applicaiton exception
+FTraceback (most recent call last):
+  File "/workspace/gru_alignment/fullcompat_queue_fix_20261201/queue_worker.py", line 19, in <module>
+    torch.npu.matmul.cube_math_type = None
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/python3.12.13/lib/python3.12/site-packages/torch_npu/npu/npu_config.py", line 174, in __setattr__
+    raise TypeError(f"value should be one of Enum CubeMathType when setting cube_math_type, but got {type(value)}")
+TypeError: value should be one of Enum CubeMathType when setting cube_math_type, but got <class 'NoneType'>
+[ERROR] 2026-12-02-02:23:01 (PID:13878, Device:-1, RankID:-1) ERR99999 UNKNOWN applicaiton exception
+FTraceback (most recent call last):
+  File "/workspace/gru_alignment/fullcompat_queue_fix_20261201/queue_worker.py", line 19, in <module>
+    torch.npu.matmul.cube_math_type = None
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/python3.12.13/lib/python3.12/site-packages/torch_npu/npu/npu_config.py", line 174, in __setattr__
+    raise TypeError(f"value should be one of Enum CubeMathType when setting cube_math_type, but got {type(value)}")
+TypeError: value should be one of Enum CubeMathType when setting cube_math_type, but got <class 'NoneType'>
+[ERROR] 2026-12-02-02:23:05 (PID:13962, Device:-1, RankID:-1) ERR99999 UNKNOWN applicaiton exception
+FTraceback (most recent call last):
+  File "/workspace/gru_alignment/fullcompat_queue_fix_20261201/queue_worker.py", line 19, in <module>
+    torch.npu.matmul.cube_math_type = None
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/python3.12.13/lib/python3.12/site-packages/torch_npu/npu/npu_config.py", line 174, in __setattr__
+    raise TypeError(f"value should be one of Enum CubeMathType when setting cube_math_type, but got {type(value)}")
+TypeError: value should be one of Enum CubeMathType when setting cube_math_type, but got <class 'NoneType'>
+[ERROR] 2026-12-02-02:23:09 (PID:14046, Device:-1, RankID:-1) ERR99999 UNKNOWN applicaiton exception
+FTraceback (most recent call last):
+  File "/workspace/gru_alignment/fullcompat_queue_fix_20261201/queue_worker.py", line 19, in <module>
+    torch.npu.matmul.cube_math_type = None
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/python3.12.13/lib/python3.12/site-packages/torch_npu/npu/npu_config.py", line 174, in __setattr__
+    raise TypeError(f"value should be one of Enum CubeMathType when setting cube_math_type, but got {type(value)}")
+TypeError: value should be one of Enum CubeMathType when setting cube_math_type, but got <class 'NoneType'>
+[ERROR] 2026-12-02-02:23:14 (PID:14130, Device:-1, RankID:-1) ERR99999 UNKNOWN applicaiton exception
+FTraceback (most recent call last):
+  File "/workspace/gru_alignment/fullcompat_queue_fix_20261201/queue_worker.py", line 19, in <module>
+    torch.npu.matmul.cube_math_type = None
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/python3.12.13/lib/python3.12/site-packages/torch_npu/npu/npu_config.py", line 174, in __setattr__
+    raise TypeError(f"value should be one of Enum CubeMathType when setting cube_math_type, but got {type(value)}")
+TypeError: value should be one of Enum CubeMathType when setting cube_math_type, but got <class 'NoneType'>
+[ERROR] 2026-12-02-02:23:18 (PID:14214, Device:-1, RankID:-1) ERR99999 UNKNOWN applicaiton exception
+F{"event": "device_in_run", "utc": "2026-12-02T02:23:21.450002+00:00", "task_pid": 13673, "inventory": {"physical": "0000:91:00.0", "health": "OK", "util_percent": 0, "used_mib": 5242, "total_mib": 131072, "pids": []}, "external_pids": [], "unknown_pids": []}
+Traceback (most recent call last):
+  File "/workspace/gru_alignment/fullcompat_queue_fix_20261201/queue_worker.py", line 19, in <module>
+    torch.npu.matmul.cube_math_type = None
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/python3.12.13/lib/python3.12/site-packages/torch_npu/npu/npu_config.py", line 174, in __setattr__
+    raise TypeError(f"value should be one of Enum CubeMathType when setting cube_math_type, but got {type(value)}")
+TypeError: value should be one of Enum CubeMathType when setting cube_math_type, but got <class 'NoneType'>
+[ERROR] 2026-12-02-02:23:22 (PID:14298, Device:-1, RankID:-1) ERR99999 UNKNOWN applicaiton exception
+FTraceback (most recent call last):
+  File "/workspace/gru_alignment/fullcompat_queue_fix_20261201/queue_worker.py", line 19, in <module>
+    torch.npu.matmul.cube_math_type = None
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/python3.12.13/lib/python3.12/site-packages/torch_npu/npu/npu_config.py", line 174, in __setattr__
+    raise TypeError(f"value should be one of Enum CubeMathType when setting cube_math_type, but got {type(value)}")
+TypeError: value should be one of Enum CubeMathType when setting cube_math_type, but got <class 'NoneType'>
+[ERROR] 2026-12-02-02:23:26 (PID:14399, Device:-1, RankID:-1) ERR99999 UNKNOWN applicaiton exception
+FTraceback (most recent call last):
+  File "/workspace/gru_alignment/fullcompat_queue_fix_20261201/queue_worker.py", line 19, in <module>
+    torch.npu.matmul.cube_math_type = None
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/python3.12.13/lib/python3.12/site-packages/torch_npu/npu/npu_config.py", line 174, in __setattr__
+    raise TypeError(f"value should be one of Enum CubeMathType when setting cube_math_type, but got {type(value)}")
+TypeError: value should be one of Enum CubeMathType when setting cube_math_type, but got <class 'NoneType'>
+[ERROR] 2026-12-02-02:23:30 (PID:14483, Device:-1, RankID:-1) ERR99999 UNKNOWN applicaiton exception
+FTraceback (most recent call last):
+  File "/workspace/gru_alignment/fullcompat_queue_fix_20261201/queue_worker.py", line 19, in <module>
+    torch.npu.matmul.cube_math_type = None
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/python3.12.13/lib/python3.12/site-packages/torch_npu/npu/npu_config.py", line 174, in __setattr__
+    raise TypeError(f"value should be one of Enum CubeMathType when setting cube_math_type, but got {type(value)}")
+TypeError: value should be one of Enum CubeMathType when setting cube_math_type, but got <class 'NoneType'>
+[ERROR] 2026-12-02-02:23:34 (PID:14579, Device:-1, RankID:-1) ERR99999 UNKNOWN applicaiton exception
+FTraceback (most recent call last):
+  File "/workspace/gru_alignment/fullcompat_queue_fix_20261201/queue_worker.py", line 19, in <module>
+    torch.npu.matmul.cube_math_type = None
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/python3.12.13/lib/python3.12/site-packages/torch_npu/npu/npu_config.py", line 174, in __setattr__
+    raise TypeError(f"value should be one of Enum CubeMathType when setting cube_math_type, but got {type(value)}")
+TypeError: value should be one of Enum CubeMathType when setting cube_math_type, but got <class 'NoneType'>
+[ERROR] 2026-12-02-02:23:38 (PID:14674, Device:-1, RankID:-1) ERR99999 UNKNOWN applicaiton exception
+FTraceback (most recent call last):
+  File "/workspace/gru_alignment/fullcompat_queue_fix_20261201/queue_worker.py", line 19, in <module>
+    torch.npu.matmul.cube_math_type = None
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/python3.12.13/lib/python3.12/site-packages/torch_npu/npu/npu_config.py", line 174, in __setattr__
+    raise TypeError(f"value should be one of Enum CubeMathType when setting cube_math_type, but got {type(value)}")
+TypeError: value should be one of Enum CubeMathType when setting cube_math_type, but got <class 'NoneType'>
+[ERROR] 2026-12-02-02:23:43 (PID:14802, Device:-1, RankID:-1) ERR99999 UNKNOWN applicaiton exception
+FTraceback (most recent call last):
+  File "/workspace/gru_alignment/fullcompat_queue_fix_20261201/queue_worker.py", line 19, in <module>
+    torch.npu.matmul.cube_math_type = None
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/python3.12.13/lib/python3.12/site-packages/torch_npu/npu/npu_config.py", line 174, in __setattr__
+    raise TypeError(f"value should be one of Enum CubeMathType when setting cube_math_type, but got {type(value)}")
+TypeError: value should be one of Enum CubeMathType when setting cube_math_type, but got <class 'NoneType'>
+[ERROR] 2026-12-02-02:23:47 (PID:14886, Device:-1, RankID:-1) ERR99999 UNKNOWN applicaiton exception
+FTraceback (most recent call last):
+  File "/workspace/gru_alignment/fullcompat_queue_fix_20261201/queue_worker.py", line 19, in <module>
+    torch.npu.matmul.cube_math_type = None
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/python3.12.13/lib/python3.12/site-packages/torch_npu/npu/npu_config.py", line 174, in __setattr__
+    raise TypeError(f"value should be one of Enum CubeMathType when setting cube_math_type, but got {type(value)}")
+TypeError: value should be one of Enum CubeMathType when setting cube_math_type, but got <class 'NoneType'>
+[ERROR] 2026-12-02-02:23:51 (PID:14970, Device:-1, RankID:-1) ERR99999 UNKNOWN applicaiton exception
+{"event": "device_in_run", "utc": "2026-12-02T02:23:52.133134+00:00", "task_pid": 13673, "inventory": {"physical": "0000:91:00.0", "health": "OK", "util_percent": 0, "used_mib": 5242, "total_mib": 131072, "pids": []}, "external_pids": [], "unknown_pids": []}
+FTraceback (most recent call last):
+  File "/workspace/gru_alignment/fullcompat_queue_fix_20261201/queue_worker.py", line 19, in <module>
+    torch.npu.matmul.cube_math_type = None
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/python3.12.13/lib/python3.12/site-packages/torch_npu/npu/npu_config.py", line 174, in __setattr__
+    raise TypeError(f"value should be one of Enum CubeMathType when setting cube_math_type, but got {type(value)}")
+TypeError: value should be one of Enum CubeMathType when setting cube_math_type, but got <class 'NoneType'>
+[ERROR] 2026-12-02-02:23:55 (PID:15071, Device:-1, RankID:-1) ERR99999 UNKNOWN applicaiton exception
+FTraceback (most recent call last):
+  File "/workspace/gru_alignment/fullcompat_queue_fix_20261201/queue_worker.py", line 19, in <module>
+    torch.npu.matmul.cube_math_type = None
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/python3.12.13/lib/python3.12/site-packages/torch_npu/npu/npu_config.py", line 174, in __setattr__
+    raise TypeError(f"value should be one of Enum CubeMathType when setting cube_math_type, but got {type(value)}")
+TypeError: value should be one of Enum CubeMathType when setting cube_math_type, but got <class 'NoneType'>
+[ERROR] 2026-12-02-02:23:59 (PID:15155, Device:-1, RankID:-1) ERR99999 UNKNOWN applicaiton exception
+FTraceback (most recent call last):
+  File "/workspace/gru_alignment/fullcompat_queue_fix_20261201/queue_worker.py", line 19, in <module>
+    torch.npu.matmul.cube_math_type = None
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/python3.12.13/lib/python3.12/site-packages/torch_npu/npu/npu_config.py", line 174, in __setattr__
+    raise TypeError(f"value should be one of Enum CubeMathType when setting cube_math_type, but got {type(value)}")
+TypeError: value should be one of Enum CubeMathType when setting cube_math_type, but got <class 'NoneType'>
+[ERROR] 2026-12-02-02:24:03 (PID:15241, Device:-1, RankID:-1) ERR99999 UNKNOWN applicaiton exception
+FTraceback (most recent call last):
+  File "/workspace/gru_alignment/fullcompat_queue_fix_20261201/queue_worker.py", line 19, in <module>
+    torch.npu.matmul.cube_math_type = None
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/python3.12.13/lib/python3.12/site-packages/torch_npu/npu/npu_config.py", line 174, in __setattr__
+    raise TypeError(f"value should be one of Enum CubeMathType when setting cube_math_type, but got {type(value)}")
+TypeError: value should be one of Enum CubeMathType when setting cube_math_type, but got <class 'NoneType'>
+[ERROR] 2026-12-02-02:24:08 (PID:15350, Device:-1, RankID:-1) ERR99999 UNKNOWN applicaiton exception
+FTraceback (most recent call last):
+  File "/workspace/gru_alignment/fullcompat_queue_fix_20261201/queue_worker.py", line 19, in <module>
+    torch.npu.matmul.cube_math_type = None
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/python3.12.13/lib/python3.12/site-packages/torch_npu/npu/npu_config.py", line 174, in __setattr__
+    raise TypeError(f"value should be one of Enum CubeMathType when setting cube_math_type, but got {type(value)}")
+TypeError: value should be one of Enum CubeMathType when setting cube_math_type, but got <class 'NoneType'>
+[ERROR] 2026-12-02-02:24:12 (PID:15434, Device:-1, RankID:-1) ERR99999 UNKNOWN applicaiton exception
+FTraceback (most recent call last):
+  File "/workspace/gru_alignment/fullcompat_queue_fix_20261201/queue_worker.py", line 19, in <module>
+    torch.npu.matmul.cube_math_type = None
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/python3.12.13/lib/python3.12/site-packages/torch_npu/npu/npu_config.py", line 174, in __setattr__
+    raise TypeError(f"value should be one of Enum CubeMathType when setting cube_math_type, but got {type(value)}")
+TypeError: value should be one of Enum CubeMathType when setting cube_math_type, but got <class 'NoneType'>
+[ERROR] 2026-12-02-02:24:16 (PID:15518, Device:-1, RankID:-1) ERR99999 UNKNOWN applicaiton exception
+F
+=================================== FAILURES ===================================
+_______________________ test_npu_isolated[False-False-A] _______________________
+
+case = 'A', custom_stream = False, read_each = False
+
+    @pytest.mark.parametrize('case', list(ORDERS))
+    @pytest.mark.parametrize('custom_stream', [False, True])
+    @pytest.mark.parametrize('read_each', [False, True])
+    def test_npu_isolated(case, custom_stream, read_each):
+        if os.environ.get('RNA_RUN_NPU') != '1':
+            pytest.skip('explicit target execution opt-in required')
+        # A fresh interpreter loads exactly one library: namespace stays frozen.
+>       subprocess.run([sys.executable, str(ROOT/'queue_worker.py'), case,
+                        str(int(custom_stream)), str(int(read_each))], check=True)
+
+test_queue.py:42: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+input = None, capture_output = False, timeout = None, check = True
+popenargs = (['/usr/local/python3.12.13/bin/python3.12', '/workspace/gru_alignment/fullcompat_queue_fix_20261201/queue_worker.py', 'A', '0', '0'],)
+kwargs = {}
+process = <Popen: returncode: 1 args: ['/usr/local/python3.12.13/bin/python3.12', '/wo...>
+stdout = None, stderr = None, retcode = 1
+
+    def run(*popenargs,
+            input=None, capture_output=False, timeout=None, check=False, **kwargs):
+        """Run command with arguments and return a CompletedProcess instance.
+    
+        The returned instance will have attributes args, returncode, stdout and
+        stderr. By default, stdout and stderr are not captured, and those attributes
+        will be None. Pass stdout=PIPE and/or stderr=PIPE in order to capture them,
+        or pass capture_output=True to capture both.
+    
+        If check is True and the exit code was non-zero, it raises a
+        CalledProcessError. The CalledProcessError object will have the return code
+        in the returncode attribute, and output & stderr attributes if those streams
+        were captured.
+    
+        If timeout (seconds) is given and the process takes too long,
+         a TimeoutExpired exception will be raised.
+    
+        There is an optional argument "input", allowing you to
+        pass bytes or a string to the subprocess's stdin.  If you use this argument
+        you may not also use the Popen constructor's "stdin" argument, as
+        it will be used internally.
+    
+        By default, all communication is in bytes, and therefore any "input" should
+        be bytes, and the stdout and stderr will be bytes. If in text mode, any
+        "input" should be a string, and stdout and stderr will be strings decoded
+        according to locale encoding, or by "encoding" if set. Text mode is
+        triggered by setting any of text, encoding, errors or universal_newlines.
+    
+        The other arguments are the same as for the Popen constructor.
+        """
+        if input is not None:
+            if kwargs.get('stdin') is not None:
+                raise ValueError('stdin and input arguments may not both be used.')
+            kwargs['stdin'] = PIPE
+    
+        if capture_output:
+            if kwargs.get('stdout') is not None or kwargs.get('stderr') is not None:
+                raise ValueError('stdout and stderr arguments may not be used '
+                                 'with capture_output.')
+            kwargs['stdout'] = PIPE
+            kwargs['stderr'] = PIPE
+    
+        with Popen(*popenargs, **kwargs) as process:
+            try:
+                stdout, stderr = process.communicate(input, timeout=timeout)
+            except TimeoutExpired as exc:
+                process.kill()
+                if _mswindows:
+                    # Windows accumulates the output in a single blocking
+                    # read() call run on child threads, with the timeout
+                    # being done in a join() on those threads.  communicate()
+                    # _after_ kill() is required to collect that and add it
+                    # to the exception.
+                    exc.stdout, exc.stderr = process.communicate()
+                else:
+                    # POSIX _communicate already populated the output so
+                    # far into the TimeoutExpired exception.
+                    process.wait()
+                raise
+            except:  # Including KeyboardInterrupt, communicate handled that.
+                process.kill()
+                # We don't call process.wait() as .__exit__ does that for us.
+                raise
+            retcode = process.poll()
+            if check and retcode:
+>               raise CalledProcessError(retcode, process.args,
+                                         output=stdout, stderr=stderr)
+E               subprocess.CalledProcessError: Command '['/usr/local/python3.12.13/bin/python3.12', '/workspace/gru_alignment/fullcompat_queue_fix_20261201/queue_worker.py', 'A', '0', '0']' returned non-zero exit status 1.
+
+/usr/local/python3.12.13/lib/python3.12/subprocess.py:571: CalledProcessError
+_______________________ test_npu_isolated[False-False-B] _______________________
+
+case = 'B', custom_stream = False, read_each = False
+
+    @pytest.mark.parametrize('case', list(ORDERS))
+    @pytest.mark.parametrize('custom_stream', [False, True])
+    @pytest.mark.parametrize('read_each', [False, True])
+    def test_npu_isolated(case, custom_stream, read_each):
+        if os.environ.get('RNA_RUN_NPU') != '1':
+            pytest.skip('explicit target execution opt-in required')
+        # A fresh interpreter loads exactly one library: namespace stays frozen.
+>       subprocess.run([sys.executable, str(ROOT/'queue_worker.py'), case,
+                        str(int(custom_stream)), str(int(read_each))], check=True)
+
+test_queue.py:42: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+input = None, capture_output = False, timeout = None, check = True
+popenargs = (['/usr/local/python3.12.13/bin/python3.12', '/workspace/gru_alignment/fullcompat_queue_fix_20261201/queue_worker.py', 'B', '0', '0'],)
+kwargs = {}
+process = <Popen: returncode: 1 args: ['/usr/local/python3.12.13/bin/python3.12', '/wo...>
+stdout = None, stderr = None, retcode = 1
+
+    def run(*popenargs,
+            input=None, capture_output=False, timeout=None, check=False, **kwargs):
+        """Run command with arguments and return a CompletedProcess instance.
+    
+        The returned instance will have attributes args, returncode, stdout and
+        stderr. By default, stdout and stderr are not captured, and those attributes
+        will be None. Pass stdout=PIPE and/or stderr=PIPE in order to capture them,
+        or pass capture_output=True to capture both.
+    
+        If check is True and the exit code was non-zero, it raises a
+        CalledProcessError. The CalledProcessError object will have the return code
+        in the returncode attribute, and output & stderr attributes if those streams
+        were captured.
+    
+        If timeout (seconds) is given and the process takes too long,
+         a TimeoutExpired exception will be raised.
+    
+        There is an optional argument "input", allowing you to
+        pass bytes or a string to the subprocess's stdin.  If you use this argument
+        you may not also use the Popen constructor's "stdin" argument, as
+        it will be used internally.
+    
+        By default, all communication is in bytes, and therefore any "input" should
+        be bytes, and the stdout and stderr will be bytes. If in text mode, any
+        "input" should be a string, and stdout and stderr will be strings decoded
+        according to locale encoding, or by "encoding" if set. Text mode is
+        triggered by setting any of text, encoding, errors or universal_newlines.
+    
+        The other arguments are the same as for the Popen constructor.
+        """
+        if input is not None:
+            if kwargs.get('stdin') is not None:
+                raise ValueError('stdin and input arguments may not both be used.')
+            kwargs['stdin'] = PIPE
+    
+        if capture_output:
+            if kwargs.get('stdout') is not None or kwargs.get('stderr') is not None:
+                raise ValueError('stdout and stderr arguments may not be used '
+                                 'with capture_output.')
+            kwargs['stdout'] = PIPE
+            kwargs['stderr'] = PIPE
+    
+        with Popen(*popenargs, **kwargs) as process:
+            try:
+                stdout, stderr = process.communicate(input, timeout=timeout)
+            except TimeoutExpired as exc:
+                process.kill()
+                if _mswindows:
+                    # Windows accumulates the output in a single blocking
+                    # read() call run on child threads, with the timeout
+                    # being done in a join() on those threads.  communicate()
+                    # _after_ kill() is required to collect that and add it
+                    # to the exception.
+                    exc.stdout, exc.stderr = process.communicate()
+                else:
+                    # POSIX _communicate already populated the output so
+                    # far into the TimeoutExpired exception.
+                    process.wait()
+                raise
+            except:  # Including KeyboardInterrupt, communicate handled that.
+                process.kill()
+                # We don't call process.wait() as .__exit__ does that for us.
+                raise
+            retcode = process.poll()
+            if check and retcode:
+>               raise CalledProcessError(retcode, process.args,
+                                         output=stdout, stderr=stderr)
+E               subprocess.CalledProcessError: Command '['/usr/local/python3.12.13/bin/python3.12', '/workspace/gru_alignment/fullcompat_queue_fix_20261201/queue_worker.py', 'B', '0', '0']' returned non-zero exit status 1.
+
+/usr/local/python3.12.13/lib/python3.12/subprocess.py:571: CalledProcessError
+_______________________ test_npu_isolated[False-False-C] _______________________
+
+case = 'C', custom_stream = False, read_each = False
+
+    @pytest.mark.parametrize('case', list(ORDERS))
+    @pytest.mark.parametrize('custom_stream', [False, True])
+    @pytest.mark.parametrize('read_each', [False, True])
+    def test_npu_isolated(case, custom_stream, read_each):
+        if os.environ.get('RNA_RUN_NPU') != '1':
+            pytest.skip('explicit target execution opt-in required')
+        # A fresh interpreter loads exactly one library: namespace stays frozen.
+>       subprocess.run([sys.executable, str(ROOT/'queue_worker.py'), case,
+                        str(int(custom_stream)), str(int(read_each))], check=True)
+
+test_queue.py:42: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+input = None, capture_output = False, timeout = None, check = True
+popenargs = (['/usr/local/python3.12.13/bin/python3.12', '/workspace/gru_alignment/fullcompat_queue_fix_20261201/queue_worker.py', 'C', '0', '0'],)
+kwargs = {}
+process = <Popen: returncode: 1 args: ['/usr/local/python3.12.13/bin/python3.12', '/wo...>
+stdout = None, stderr = None, retcode = 1
+
+    def run(*popenargs,
+            input=None, capture_output=False, timeout=None, check=False, **kwargs):
+        """Run command with arguments and return a CompletedProcess instance.
+    
+        The returned instance will have attributes args, returncode, stdout and
+        stderr. By default, stdout and stderr are not captured, and those attributes
+        will be None. Pass stdout=PIPE and/or stderr=PIPE in order to capture them,
+        or pass capture_output=True to capture both.
+    
+        If check is True and the exit code was non-zero, it raises a
+        CalledProcessError. The CalledProcessError object will have the return code
+        in the returncode attribute, and output & stderr attributes if those streams
+        were captured.
+    
+        If timeout (seconds) is given and the process takes too long,
+         a TimeoutExpired exception will be raised.
+    
+        There is an optional argument "input", allowing you to
+        pass bytes or a string to the subprocess's stdin.  If you use this argument
+        you may not also use the Popen constructor's "stdin" argument, as
+        it will be used internally.
+    
+        By default, all communication is in bytes, and therefore any "input" should
+        be bytes, and the stdout and stderr will be bytes. If in text mode, any
+        "input" should be a string, and stdout and stderr will be strings decoded
+        according to locale encoding, or by "encoding" if set. Text mode is
+        triggered by setting any of text, encoding, errors or universal_newlines.
+    
+        The other arguments are the same as for the Popen constructor.
+        """
+        if input is not None:
+            if kwargs.get('stdin') is not None:
+                raise ValueError('stdin and input arguments may not both be used.')
+            kwargs['stdin'] = PIPE
+    
+        if capture_output:
+            if kwargs.get('stdout') is not None or kwargs.get('stderr') is not None:
+                raise ValueError('stdout and stderr arguments may not be used '
+                                 'with capture_output.')
+            kwargs['stdout'] = PIPE
+            kwargs['stderr'] = PIPE
+    
+        with Popen(*popenargs, **kwargs) as process:
+            try:
+                stdout, stderr = process.communicate(input, timeout=timeout)
+            except TimeoutExpired as exc:
+                process.kill()
+                if _mswindows:
+                    # Windows accumulates the output in a single blocking
+                    # read() call run on child threads, with the timeout
+                    # being done in a join() on those threads.  communicate()
+                    # _after_ kill() is required to collect that and add it
+                    # to the exception.
+                    exc.stdout, exc.stderr = process.communicate()
+                else:
+                    # POSIX _communicate already populated the output so
+                    # far into the TimeoutExpired exception.
+                    process.wait()
+                raise
+            except:  # Including KeyboardInterrupt, communicate handled that.
+                process.kill()
+                # We don't call process.wait() as .__exit__ does that for us.
+                raise
+            retcode = process.poll()
+            if check and retcode:
+>               raise CalledProcessError(retcode, process.args,
+                                         output=stdout, stderr=stderr)
+E               subprocess.CalledProcessError: Command '['/usr/local/python3.12.13/bin/python3.12', '/workspace/gru_alignment/fullcompat_queue_fix_20261201/queue_worker.py', 'C', '0', '0']' returned non-zero exit status 1.
+
+/usr/local/python3.12.13/lib/python3.12/subprocess.py:571: CalledProcessError
+_______________________ test_npu_isolated[False-False-D] _______________________
+
+case = 'D', custom_stream = False, read_each = False
+
+    @pytest.mark.parametrize('case', list(ORDERS))
+    @pytest.mark.parametrize('custom_stream', [False, True])
+    @pytest.mark.parametrize('read_each', [False, True])
+    def test_npu_isolated(case, custom_stream, read_each):
+        if os.environ.get('RNA_RUN_NPU') != '1':
+            pytest.skip('explicit target execution opt-in required')
+        # A fresh interpreter loads exactly one library: namespace stays frozen.
+>       subprocess.run([sys.executable, str(ROOT/'queue_worker.py'), case,
+                        str(int(custom_stream)), str(int(read_each))], check=True)
+
+test_queue.py:42: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+input = None, capture_output = False, timeout = None, check = True
+popenargs = (['/usr/local/python3.12.13/bin/python3.12', '/workspace/gru_alignment/fullcompat_queue_fix_20261201/queue_worker.py', 'D', '0', '0'],)
+kwargs = {}
+process = <Popen: returncode: 1 args: ['/usr/local/python3.12.13/bin/python3.12', '/wo...>
+stdout = None, stderr = None, retcode = 1
+
+    def run(*popenargs,
+            input=None, capture_output=False, timeout=None, check=False, **kwargs):
+        """Run command with arguments and return a CompletedProcess instance.
+    
+        The returned instance will have attributes args, returncode, stdout and
+        stderr. By default, stdout and stderr are not captured, and those attributes
+        will be None. Pass stdout=PIPE and/or stderr=PIPE in order to capture them,
+        or pass capture_output=True to capture both.
+    
+        If check is True and the exit code was non-zero, it raises a
+        CalledProcessError. The CalledProcessError object will have the return code
+        in the returncode attribute, and output & stderr attributes if those streams
+        were captured.
+    
+        If timeout (seconds) is given and the process takes too long,
+         a TimeoutExpired exception will be raised.
+    
+        There is an optional argument "input", allowing you to
+        pass bytes or a string to the subprocess's stdin.  If you use this argument
+        you may not also use the Popen constructor's "stdin" argument, as
+        it will be used internally.
+    
+        By default, all communication is in bytes, and therefore any "input" should
+        be bytes, and the stdout and stderr will be bytes. If in text mode, any
+        "input" should be a string, and stdout and stderr will be strings decoded
+        according to locale encoding, or by "encoding" if set. Text mode is
+        triggered by setting any of text, encoding, errors or universal_newlines.
+    
+        The other arguments are the same as for the Popen constructor.
+        """
+        if input is not None:
+            if kwargs.get('stdin') is not None:
+                raise ValueError('stdin and input arguments may not both be used.')
+            kwargs['stdin'] = PIPE
+    
+        if capture_output:
+            if kwargs.get('stdout') is not None or kwargs.get('stderr') is not None:
+                raise ValueError('stdout and stderr arguments may not be used '
+                                 'with capture_output.')
+            kwargs['stdout'] = PIPE
+            kwargs['stderr'] = PIPE
+    
+        with Popen(*popenargs, **kwargs) as process:
+            try:
+                stdout, stderr = process.communicate(input, timeout=timeout)
+            except TimeoutExpired as exc:
+                process.kill()
+                if _mswindows:
+                    # Windows accumulates the output in a single blocking
+                    # read() call run on child threads, with the timeout
+                    # being done in a join() on those threads.  communicate()
+                    # _after_ kill() is required to collect that and add it
+                    # to the exception.
+                    exc.stdout, exc.stderr = process.communicate()
+                else:
+                    # POSIX _communicate already populated the output so
+                    # far into the TimeoutExpired exception.
+                    process.wait()
+                raise
+            except:  # Including KeyboardInterrupt, communicate handled that.
+                process.kill()
+                # We don't call process.wait() as .__exit__ does that for us.
+                raise
+            retcode = process.poll()
+            if check and retcode:
+>               raise CalledProcessError(retcode, process.args,
+                                         output=stdout, stderr=stderr)
+E               subprocess.CalledProcessError: Command '['/usr/local/python3.12.13/bin/python3.12', '/workspace/gru_alignment/fullcompat_queue_fix_20261201/queue_worker.py', 'D', '0', '0']' returned non-zero exit status 1.
+
+/usr/local/python3.12.13/lib/python3.12/subprocess.py:571: CalledProcessError
+_______________________ test_npu_isolated[False-False-E] _______________________
+
+case = 'E', custom_stream = False, read_each = False
+
+    @pytest.mark.parametrize('case', list(ORDERS))
+    @pytest.mark.parametrize('custom_stream', [False, True])
+    @pytest.mark.parametrize('read_each', [False, True])
+    def test_npu_isolated(case, custom_stream, read_each):
+        if os.environ.get('RNA_RUN_NPU') != '1':
+            pytest.skip('explicit target execution opt-in required')
+        # A fresh interpreter loads exactly one library: namespace stays frozen.
+>       subprocess.run([sys.executable, str(ROOT/'queue_worker.py'), case,
+                        str(int(custom_stream)), str(int(read_each))], check=True)
+
+test_queue.py:42: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+input = None, capture_output = False, timeout = None, check = True
+popenargs = (['/usr/local/python3.12.13/bin/python3.12', '/workspace/gru_alignment/fullcompat_queue_fix_20261201/queue_worker.py', 'E', '0', '0'],)
+kwargs = {}
+process = <Popen: returncode: 1 args: ['/usr/local/python3.12.13/bin/python3.12', '/wo...>
+stdout = None, stderr = None, retcode = 1
+
+    def run(*popenargs,
+            input=None, capture_output=False, timeout=None, check=False, **kwargs):
+        """Run command with arguments and return a CompletedProcess instance.
+    
+        The returned instance will have attributes args, returncode, stdout and
+        stderr. By default, stdout and stderr are not captured, and those attributes
+        will be None. Pass stdout=PIPE and/or stderr=PIPE in order to capture them,
+        or pass capture_output=True to capture both.
+    
+        If check is True and the exit code was non-zero, it raises a
+        CalledProcessError. The CalledProcessError object will have the return code
+        in the returncode attribute, and output & stderr attributes if those streams
+        were captured.
+    
+        If timeout (seconds) is given and the process takes too long,
+         a TimeoutExpired exception will be raised.
+    
+        There is an optional argument "input", allowing you to
+        pass bytes or a string to the subprocess's stdin.  If you use this argument
+        you may not also use the Popen constructor's "stdin" argument, as
+        it will be used internally.
+    
+        By default, all communication is in bytes, and therefore any "input" should
+        be bytes, and the stdout and stderr will be bytes. If in text mode, any
+        "input" should be a string, and stdout and stderr will be strings decoded
+        according to locale encoding, or by "encoding" if set. Text mode is
+        triggered by setting any of text, encoding, errors or universal_newlines.
+    
+        The other arguments are the same as for the Popen constructor.
+        """
+        if input is not None:
+            if kwargs.get('stdin') is not None:
+                raise ValueError('stdin and input arguments may not both be used.')
+            kwargs['stdin'] = PIPE
+    
+        if capture_output:
+            if kwargs.get('stdout') is not None or kwargs.get('stderr') is not None:
+                raise ValueError('stdout and stderr arguments may not be used '
+                                 'with capture_output.')
+            kwargs['stdout'] = PIPE
+            kwargs['stderr'] = PIPE
+    
+        with Popen(*popenargs, **kwargs) as process:
+            try:
+                stdout, stderr = process.communicate(input, timeout=timeout)
+            except TimeoutExpired as exc:
+                process.kill()
+                if _mswindows:
+                    # Windows accumulates the output in a single blocking
+                    # read() call run on child threads, with the timeout
+                    # being done in a join() on those threads.  communicate()
+                    # _after_ kill() is required to collect that and add it
+                    # to the exception.
+                    exc.stdout, exc.stderr = process.communicate()
+                else:
+                    # POSIX _communicate already populated the output so
+                    # far into the TimeoutExpired exception.
+                    process.wait()
+                raise
+            except:  # Including KeyboardInterrupt, communicate handled that.
+                process.kill()
+                # We don't call process.wait() as .__exit__ does that for us.
+                raise
+            retcode = process.poll()
+            if check and retcode:
+>               raise CalledProcessError(retcode, process.args,
+                                         output=stdout, stderr=stderr)
+E               subprocess.CalledProcessError: Command '['/usr/local/python3.12.13/bin/python3.12', '/workspace/gru_alignment/fullcompat_queue_fix_20261201/queue_worker.py', 'E', '0', '0']' returned non-zero exit status 1.
+
+/usr/local/python3.12.13/lib/python3.12/subprocess.py:571: CalledProcessError
+_______________________ test_npu_isolated[False-True-A] ________________________
+
+case = 'A', custom_stream = True, read_each = False
+
+    @pytest.mark.parametrize('case', list(ORDERS))
+    @pytest.mark.parametrize('custom_stream', [False, True])
+    @pytest.mark.parametrize('read_each', [False, True])
+    def test_npu_isolated(case, custom_stream, read_each):
+        if os.environ.get('RNA_RUN_NPU') != '1':
+            pytest.skip('explicit target execution opt-in required')
+        # A fresh interpreter loads exactly one library: namespace stays frozen.
+>       subprocess.run([sys.executable, str(ROOT/'queue_worker.py'), case,
+                        str(int(custom_stream)), str(int(read_each))], check=True)
+
+test_queue.py:42: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+input = None, capture_output = False, timeout = None, check = True
+popenargs = (['/usr/local/python3.12.13/bin/python3.12', '/workspace/gru_alignment/fullcompat_queue_fix_20261201/queue_worker.py', 'A', '1', '0'],)
+kwargs = {}
+process = <Popen: returncode: 1 args: ['/usr/local/python3.12.13/bin/python3.12', '/wo...>
+stdout = None, stderr = None, retcode = 1
+
+    def run(*popenargs,
+            input=None, capture_output=False, timeout=None, check=False, **kwargs):
+        """Run command with arguments and return a CompletedProcess instance.
+    
+        The returned instance will have attributes args, returncode, stdout and
+        stderr. By default, stdout and stderr are not captured, and those attributes
+        will be None. Pass stdout=PIPE and/or stderr=PIPE in order to capture them,
+        or pass capture_output=True to capture both.
+    
+        If check is True and the exit code was non-zero, it raises a
+        CalledProcessError. The CalledProcessError object will have the return code
+        in the returncode attribute, and output & stderr attributes if those streams
+        were captured.
+    
+        If timeout (seconds) is given and the process takes too long,
+         a TimeoutExpired exception will be raised.
+    
+        There is an optional argument "input", allowing you to
+        pass bytes or a string to the subprocess's stdin.  If you use this argument
+        you may not also use the Popen constructor's "stdin" argument, as
+        it will be used internally.
+    
+        By default, all communication is in bytes, and therefore any "input" should
+        be bytes, and the stdout and stderr will be bytes. If in text mode, any
+        "input" should be a string, and stdout and stderr will be strings decoded
+        according to locale encoding, or by "encoding" if set. Text mode is
+        triggered by setting any of text, encoding, errors or universal_newlines.
+    
+        The other arguments are the same as for the Popen constructor.
+        """
+        if input is not None:
+            if kwargs.get('stdin') is not None:
+                raise ValueError('stdin and input arguments may not both be used.')
+            kwargs['stdin'] = PIPE
+    
+        if capture_output:
+            if kwargs.get('stdout') is not None or kwargs.get('stderr') is not None:
+                raise ValueError('stdout and stderr arguments may not be used '
+                                 'with capture_output.')
+            kwargs['stdout'] = PIPE
+            kwargs['stderr'] = PIPE
+    
+        with Popen(*popenargs, **kwargs) as process:
+            try:
+                stdout, stderr = process.communicate(input, timeout=timeout)
+            except TimeoutExpired as exc:
+                process.kill()
+                if _mswindows:
+                    # Windows accumulates the output in a single blocking
+                    # read() call run on child threads, with the timeout
+                    # being done in a join() on those threads.  communicate()
+                    # _after_ kill() is required to collect that and add it
+                    # to the exception.
+                    exc.stdout, exc.stderr = process.communicate()
+                else:
+                    # POSIX _communicate already populated the output so
+                    # far into the TimeoutExpired exception.
+                    process.wait()
+                raise
+            except:  # Including KeyboardInterrupt, communicate handled that.
+                process.kill()
+                # We don't call process.wait() as .__exit__ does that for us.
+                raise
+            retcode = process.poll()
+            if check and retcode:
+>               raise CalledProcessError(retcode, process.args,
+                                         output=stdout, stderr=stderr)
+E               subprocess.CalledProcessError: Command '['/usr/local/python3.12.13/bin/python3.12', '/workspace/gru_alignment/fullcompat_queue_fix_20261201/queue_worker.py', 'A', '1', '0']' returned non-zero exit status 1.
+
+/usr/local/python3.12.13/lib/python3.12/subprocess.py:571: CalledProcessError
+_______________________ test_npu_isolated[False-True-B] ________________________
+
+case = 'B', custom_stream = True, read_each = False
+
+    @pytest.mark.parametrize('case', list(ORDERS))
+    @pytest.mark.parametrize('custom_stream', [False, True])
+    @pytest.mark.parametrize('read_each', [False, True])
+    def test_npu_isolated(case, custom_stream, read_each):
+        if os.environ.get('RNA_RUN_NPU') != '1':
+            pytest.skip('explicit target execution opt-in required')
+        # A fresh interpreter loads exactly one library: namespace stays frozen.
+>       subprocess.run([sys.executable, str(ROOT/'queue_worker.py'), case,
+                        str(int(custom_stream)), str(int(read_each))], check=True)
+
+test_queue.py:42: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+input = None, capture_output = False, timeout = None, check = True
+popenargs = (['/usr/local/python3.12.13/bin/python3.12', '/workspace/gru_alignment/fullcompat_queue_fix_20261201/queue_worker.py', 'B', '1', '0'],)
+kwargs = {}
+process = <Popen: returncode: 1 args: ['/usr/local/python3.12.13/bin/python3.12', '/wo...>
+stdout = None, stderr = None, retcode = 1
+
+    def run(*popenargs,
+            input=None, capture_output=False, timeout=None, check=False, **kwargs):
+        """Run command with arguments and return a CompletedProcess instance.
+    
+        The returned instance will have attributes args, returncode, stdout and
+        stderr. By default, stdout and stderr are not captured, and those attributes
+        will be None. Pass stdout=PIPE and/or stderr=PIPE in order to capture them,
+        or pass capture_output=True to capture both.
+    
+        If check is True and the exit code was non-zero, it raises a
+        CalledProcessError. The CalledProcessError object will have the return code
+        in the returncode attribute, and output & stderr attributes if those streams
+        were captured.
+    
+        If timeout (seconds) is given and the process takes too long,
+         a TimeoutExpired exception will be raised.
+    
+        There is an optional argument "input", allowing you to
+        pass bytes or a string to the subprocess's stdin.  If you use this argument
+        you may not also use the Popen constructor's "stdin" argument, as
+        it will be used internally.
+    
+        By default, all communication is in bytes, and therefore any "input" should
+        be bytes, and the stdout and stderr will be bytes. If in text mode, any
+        "input" should be a string, and stdout and stderr will be strings decoded
+        according to locale encoding, or by "encoding" if set. Text mode is
+        triggered by setting any of text, encoding, errors or universal_newlines.
+    
+        The other arguments are the same as for the Popen constructor.
+        """
+        if input is not None:
+            if kwargs.get('stdin') is not None:
+                raise ValueError('stdin and input arguments may not both be used.')
+            kwargs['stdin'] = PIPE
+    
+        if capture_output:
+            if kwargs.get('stdout') is not None or kwargs.get('stderr') is not None:
+                raise ValueError('stdout and stderr arguments may not be used '
+                                 'with capture_output.')
+            kwargs['stdout'] = PIPE
+            kwargs['stderr'] = PIPE
+    
+        with Popen(*popenargs, **kwargs) as process:
+            try:
+                stdout, stderr = process.communicate(input, timeout=timeout)
+            except TimeoutExpired as exc:
+                process.kill()
+                if _mswindows:
+                    # Windows accumulates the output in a single blocking
+                    # read() call run on child threads, with the timeout
+                    # being done in a join() on those threads.  communicate()
+                    # _after_ kill() is required to collect that and add it
+                    # to the exception.
+                    exc.stdout, exc.stderr = process.communicate()
+                else:
+                    # POSIX _communicate already populated the output so
+                    # far into the TimeoutExpired exception.
+                    process.wait()
+                raise
+            except:  # Including KeyboardInterrupt, communicate handled that.
+                process.kill()
+                # We don't call process.wait() as .__exit__ does that for us.
+                raise
+            retcode = process.poll()
+            if check and retcode:
+>               raise CalledProcessError(retcode, process.args,
+                                         output=stdout, stderr=stderr)
+E               subprocess.CalledProcessError: Command '['/usr/local/python3.12.13/bin/python3.12', '/workspace/gru_alignment/fullcompat_queue_fix_20261201/queue_worker.py', 'B', '1', '0']' returned non-zero exit status 1.
+
+/usr/local/python3.12.13/lib/python3.12/subprocess.py:571: CalledProcessError
+_______________________ test_npu_isolated[False-True-C] ________________________
+
+case = 'C', custom_stream = True, read_each = False
+
+    @pytest.mark.parametrize('case', list(ORDERS))
+    @pytest.mark.parametrize('custom_stream', [False, True])
+    @pytest.mark.parametrize('read_each', [False, True])
+    def test_npu_isolated(case, custom_stream, read_each):
+        if os.environ.get('RNA_RUN_NPU') != '1':
+            pytest.skip('explicit target execution opt-in required')
+        # A fresh interpreter loads exactly one library: namespace stays frozen.
+>       subprocess.run([sys.executable, str(ROOT/'queue_worker.py'), case,
+                        str(int(custom_stream)), str(int(read_each))], check=True)
+
+test_queue.py:42: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+input = None, capture_output = False, timeout = None, check = True
+popenargs = (['/usr/local/python3.12.13/bin/python3.12', '/workspace/gru_alignment/fullcompat_queue_fix_20261201/queue_worker.py', 'C', '1', '0'],)
+kwargs = {}
+process = <Popen: returncode: 1 args: ['/usr/local/python3.12.13/bin/python3.12', '/wo...>
+stdout = None, stderr = None, retcode = 1
+
+    def run(*popenargs,
+            input=None, capture_output=False, timeout=None, check=False, **kwargs):
+        """Run command with arguments and return a CompletedProcess instance.
+    
+        The returned instance will have attributes args, returncode, stdout and
+        stderr. By default, stdout and stderr are not captured, and those attributes
+        will be None. Pass stdout=PIPE and/or stderr=PIPE in order to capture them,
+        or pass capture_output=True to capture both.
+    
+        If check is True and the exit code was non-zero, it raises a
+        CalledProcessError. The CalledProcessError object will have the return code
+        in the returncode attribute, and output & stderr attributes if those streams
+        were captured.
+    
+        If timeout (seconds) is given and the process takes too long,
+         a TimeoutExpired exception will be raised.
+    
+        There is an optional argument "input", allowing you to
+        pass bytes or a string to the subprocess's stdin.  If you use this argument
+        you may not also use the Popen constructor's "stdin" argument, as
+        it will be used internally.
+    
+        By default, all communication is in bytes, and therefore any "input" should
+        be bytes, and the stdout and stderr will be bytes. If in text mode, any
+        "input" should be a string, and stdout and stderr will be strings decoded
+        according to locale encoding, or by "encoding" if set. Text mode is
+        triggered by setting any of text, encoding, errors or universal_newlines.
+    
+        The other arguments are the same as for the Popen constructor.
+        """
+        if input is not None:
+            if kwargs.get('stdin') is not None:
+                raise ValueError('stdin and input arguments may not both be used.')
+            kwargs['stdin'] = PIPE
+    
+        if capture_output:
+            if kwargs.get('stdout') is not None or kwargs.get('stderr') is not None:
+                raise ValueError('stdout and stderr arguments may not be used '
+                                 'with capture_output.')
+            kwargs['stdout'] = PIPE
+            kwargs['stderr'] = PIPE
+    
+        with Popen(*popenargs, **kwargs) as process:
+            try:
+                stdout, stderr = process.communicate(input, timeout=timeout)
+            except TimeoutExpired as exc:
+                process.kill()
+                if _mswindows:
+                    # Windows accumulates the output in a single blocking
+                    # read() call run on child threads, with the timeout
+                    # being done in a join() on those threads.  communicate()
+                    # _after_ kill() is required to collect that and add it
+                    # to the exception.
+                    exc.stdout, exc.stderr = process.communicate()
+                else:
+                    # POSIX _communicate already populated the output so
+                    # far into the TimeoutExpired exception.
+                    process.wait()
+                raise
+            except:  # Including KeyboardInterrupt, communicate handled that.
+                process.kill()
+                # We don't call process.wait() as .__exit__ does that for us.
+                raise
+            retcode = process.poll()
+            if check and retcode:
+>               raise CalledProcessError(retcode, process.args,
+                                         output=stdout, stderr=stderr)
+E               subprocess.CalledProcessError: Command '['/usr/local/python3.12.13/bin/python3.12', '/workspace/gru_alignment/fullcompat_queue_fix_20261201/queue_worker.py', 'C', '1', '0']' returned non-zero exit status 1.
+
+/usr/local/python3.12.13/lib/python3.12/subprocess.py:571: CalledProcessError
+_______________________ test_npu_isolated[False-True-D] ________________________
+
+case = 'D', custom_stream = True, read_each = False
+
+    @pytest.mark.parametrize('case', list(ORDERS))
+    @pytest.mark.parametrize('custom_stream', [False, True])
+    @pytest.mark.parametrize('read_each', [False, True])
+    def test_npu_isolated(case, custom_stream, read_each):
+        if os.environ.get('RNA_RUN_NPU') != '1':
+            pytest.skip('explicit target execution opt-in required')
+        # A fresh interpreter loads exactly one library: namespace stays frozen.
+>       subprocess.run([sys.executable, str(ROOT/'queue_worker.py'), case,
+                        str(int(custom_stream)), str(int(read_each))], check=True)
+
+test_queue.py:42: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+input = None, capture_output = False, timeout = None, check = True
+popenargs = (['/usr/local/python3.12.13/bin/python3.12', '/workspace/gru_alignment/fullcompat_queue_fix_20261201/queue_worker.py', 'D', '1', '0'],)
+kwargs = {}
+process = <Popen: returncode: 1 args: ['/usr/local/python3.12.13/bin/python3.12', '/wo...>
+stdout = None, stderr = None, retcode = 1
+
+    def run(*popenargs,
+            input=None, capture_output=False, timeout=None, check=False, **kwargs):
+        """Run command with arguments and return a CompletedProcess instance.
+    
+        The returned instance will have attributes args, returncode, stdout and
+        stderr. By default, stdout and stderr are not captured, and those attributes
+        will be None. Pass stdout=PIPE and/or stderr=PIPE in order to capture them,
+        or pass capture_output=True to capture both.
+    
+        If check is True and the exit code was non-zero, it raises a
+        CalledProcessError. The CalledProcessError object will have the return code
+        in the returncode attribute, and output & stderr attributes if those streams
+        were captured.
+    
+        If timeout (seconds) is given and the process takes too long,
+         a TimeoutExpired exception will be raised.
+    
+        There is an optional argument "input", allowing you to
+        pass bytes or a string to the subprocess's stdin.  If you use this argument
+        you may not also use the Popen constructor's "stdin" argument, as
+        it will be used internally.
+    
+        By default, all communication is in bytes, and therefore any "input" should
+        be bytes, and the stdout and stderr will be bytes. If in text mode, any
+        "input" should be a string, and stdout and stderr will be strings decoded
+        according to locale encoding, or by "encoding" if set. Text mode is
+        triggered by setting any of text, encoding, errors or universal_newlines.
+    
+        The other arguments are the same as for the Popen constructor.
+        """
+        if input is not None:
+            if kwargs.get('stdin') is not None:
+                raise ValueError('stdin and input arguments may not both be used.')
+            kwargs['stdin'] = PIPE
+    
+        if capture_output:
+            if kwargs.get('stdout') is not None or kwargs.get('stderr') is not None:
+                raise ValueError('stdout and stderr arguments may not be used '
+                                 'with capture_output.')
+            kwargs['stdout'] = PIPE
+            kwargs['stderr'] = PIPE
+    
+        with Popen(*popenargs, **kwargs) as process:
+            try:
+                stdout, stderr = process.communicate(input, timeout=timeout)
+            except TimeoutExpired as exc:
+                process.kill()
+                if _mswindows:
+                    # Windows accumulates the output in a single blocking
+                    # read() call run on child threads, with the timeout
+                    # being done in a join() on those threads.  communicate()
+                    # _after_ kill() is required to collect that and add it
+                    # to the exception.
+                    exc.stdout, exc.stderr = process.communicate()
+                else:
+                    # POSIX _communicate already populated the output so
+                    # far into the TimeoutExpired exception.
+                    process.wait()
+                raise
+            except:  # Including KeyboardInterrupt, communicate handled that.
+                process.kill()
+                # We don't call process.wait() as .__exit__ does that for us.
+                raise
+            retcode = process.poll()
+            if check and retcode:
+>               raise CalledProcessError(retcode, process.args,
+                                         output=stdout, stderr=stderr)
+E               subprocess.CalledProcessError: Command '['/usr/local/python3.12.13/bin/python3.12', '/workspace/gru_alignment/fullcompat_queue_fix_20261201/queue_worker.py', 'D', '1', '0']' returned non-zero exit status 1.
+
+/usr/local/python3.12.13/lib/python3.12/subprocess.py:571: CalledProcessError
+_______________________ test_npu_isolated[False-True-E] ________________________
+
+case = 'E', custom_stream = True, read_each = False
+
+    @pytest.mark.parametrize('case', list(ORDERS))
+    @pytest.mark.parametrize('custom_stream', [False, True])
+    @pytest.mark.parametrize('read_each', [False, True])
+    def test_npu_isolated(case, custom_stream, read_each):
+        if os.environ.get('RNA_RUN_NPU') != '1':
+            pytest.skip('explicit target execution opt-in required')
+        # A fresh interpreter loads exactly one library: namespace stays frozen.
+>       subprocess.run([sys.executable, str(ROOT/'queue_worker.py'), case,
+                        str(int(custom_stream)), str(int(read_each))], check=True)
+
+test_queue.py:42: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+input = None, capture_output = False, timeout = None, check = True
+popenargs = (['/usr/local/python3.12.13/bin/python3.12', '/workspace/gru_alignment/fullcompat_queue_fix_20261201/queue_worker.py', 'E', '1', '0'],)
+kwargs = {}
+process = <Popen: returncode: 1 args: ['/usr/local/python3.12.13/bin/python3.12', '/wo...>
+stdout = None, stderr = None, retcode = 1
+
+    def run(*popenargs,
+            input=None, capture_output=False, timeout=None, check=False, **kwargs):
+        """Run command with arguments and return a CompletedProcess instance.
+    
+        The returned instance will have attributes args, returncode, stdout and
+        stderr. By default, stdout and stderr are not captured, and those attributes
+        will be None. Pass stdout=PIPE and/or stderr=PIPE in order to capture them,
+        or pass capture_output=True to capture both.
+    
+        If check is True and the exit code was non-zero, it raises a
+        CalledProcessError. The CalledProcessError object will have the return code
+        in the returncode attribute, and output & stderr attributes if those streams
+        were captured.
+    
+        If timeout (seconds) is given and the process takes too long,
+         a TimeoutExpired exception will be raised.
+    
+        There is an optional argument "input", allowing you to
+        pass bytes or a string to the subprocess's stdin.  If you use this argument
+        you may not also use the Popen constructor's "stdin" argument, as
+        it will be used internally.
+    
+        By default, all communication is in bytes, and therefore any "input" should
+        be bytes, and the stdout and stderr will be bytes. If in text mode, any
+        "input" should be a string, and stdout and stderr will be strings decoded
+        according to locale encoding, or by "encoding" if set. Text mode is
+        triggered by setting any of text, encoding, errors or universal_newlines.
+    
+        The other arguments are the same as for the Popen constructor.
+        """
+        if input is not None:
+            if kwargs.get('stdin') is not None:
+                raise ValueError('stdin and input arguments may not both be used.')
+            kwargs['stdin'] = PIPE
+    
+        if capture_output:
+            if kwargs.get('stdout') is not None or kwargs.get('stderr') is not None:
+                raise ValueError('stdout and stderr arguments may not be used '
+                                 'with capture_output.')
+            kwargs['stdout'] = PIPE
+            kwargs['stderr'] = PIPE
+    
+        with Popen(*popenargs, **kwargs) as process:
+            try:
+                stdout, stderr = process.communicate(input, timeout=timeout)
+            except TimeoutExpired as exc:
+                process.kill()
+                if _mswindows:
+                    # Windows accumulates the output in a single blocking
+                    # read() call run on child threads, with the timeout
+                    # being done in a join() on those threads.  communicate()
+                    # _after_ kill() is required to collect that and add it
+                    # to the exception.
+                    exc.stdout, exc.stderr = process.communicate()
+                else:
+                    # POSIX _communicate already populated the output so
+                    # far into the TimeoutExpired exception.
+                    process.wait()
+                raise
+            except:  # Including KeyboardInterrupt, communicate handled that.
+                process.kill()
+                # We don't call process.wait() as .__exit__ does that for us.
+                raise
+            retcode = process.poll()
+            if check and retcode:
+>               raise CalledProcessError(retcode, process.args,
+                                         output=stdout, stderr=stderr)
+E               subprocess.CalledProcessError: Command '['/usr/local/python3.12.13/bin/python3.12', '/workspace/gru_alignment/fullcompat_queue_fix_20261201/queue_worker.py', 'E', '1', '0']' returned non-zero exit status 1.
+
+/usr/local/python3.12.13/lib/python3.12/subprocess.py:571: CalledProcessError
+_______________________ test_npu_isolated[True-False-A] ________________________
+
+case = 'A', custom_stream = False, read_each = True
+
+    @pytest.mark.parametrize('case', list(ORDERS))
+    @pytest.mark.parametrize('custom_stream', [False, True])
+    @pytest.mark.parametrize('read_each', [False, True])
+    def test_npu_isolated(case, custom_stream, read_each):
+        if os.environ.get('RNA_RUN_NPU') != '1':
+            pytest.skip('explicit target execution opt-in required')
+        # A fresh interpreter loads exactly one library: namespace stays frozen.
+>       subprocess.run([sys.executable, str(ROOT/'queue_worker.py'), case,
+                        str(int(custom_stream)), str(int(read_each))], check=True)
+
+test_queue.py:42: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+input = None, capture_output = False, timeout = None, check = True
+popenargs = (['/usr/local/python3.12.13/bin/python3.12', '/workspace/gru_alignment/fullcompat_queue_fix_20261201/queue_worker.py', 'A', '0', '1'],)
+kwargs = {}
+process = <Popen: returncode: 1 args: ['/usr/local/python3.12.13/bin/python3.12', '/wo...>
+stdout = None, stderr = None, retcode = 1
+
+    def run(*popenargs,
+            input=None, capture_output=False, timeout=None, check=False, **kwargs):
+        """Run command with arguments and return a CompletedProcess instance.
+    
+        The returned instance will have attributes args, returncode, stdout and
+        stderr. By default, stdout and stderr are not captured, and those attributes
+        will be None. Pass stdout=PIPE and/or stderr=PIPE in order to capture them,
+        or pass capture_output=True to capture both.
+    
+        If check is True and the exit code was non-zero, it raises a
+        CalledProcessError. The CalledProcessError object will have the return code
+        in the returncode attribute, and output & stderr attributes if those streams
+        were captured.
+    
+        If timeout (seconds) is given and the process takes too long,
+         a TimeoutExpired exception will be raised.
+    
+        There is an optional argument "input", allowing you to
+        pass bytes or a string to the subprocess's stdin.  If you use this argument
+        you may not also use the Popen constructor's "stdin" argument, as
+        it will be used internally.
+    
+        By default, all communication is in bytes, and therefore any "input" should
+        be bytes, and the stdout and stderr will be bytes. If in text mode, any
+        "input" should be a string, and stdout and stderr will be strings decoded
+        according to locale encoding, or by "encoding" if set. Text mode is
+        triggered by setting any of text, encoding, errors or universal_newlines.
+    
+        The other arguments are the same as for the Popen constructor.
+        """
+        if input is not None:
+            if kwargs.get('stdin') is not None:
+                raise ValueError('stdin and input arguments may not both be used.')
+            kwargs['stdin'] = PIPE
+    
+        if capture_output:
+            if kwargs.get('stdout') is not None or kwargs.get('stderr') is not None:
+                raise ValueError('stdout and stderr arguments may not be used '
+                                 'with capture_output.')
+            kwargs['stdout'] = PIPE
+            kwargs['stderr'] = PIPE
+    
+        with Popen(*popenargs, **kwargs) as process:
+            try:
+                stdout, stderr = process.communicate(input, timeout=timeout)
+            except TimeoutExpired as exc:
+                process.kill()
+                if _mswindows:
+                    # Windows accumulates the output in a single blocking
+                    # read() call run on child threads, with the timeout
+                    # being done in a join() on those threads.  communicate()
+                    # _after_ kill() is required to collect that and add it
+                    # to the exception.
+                    exc.stdout, exc.stderr = process.communicate()
+                else:
+                    # POSIX _communicate already populated the output so
+                    # far into the TimeoutExpired exception.
+                    process.wait()
+                raise
+            except:  # Including KeyboardInterrupt, communicate handled that.
+                process.kill()
+                # We don't call process.wait() as .__exit__ does that for us.
+                raise
+            retcode = process.poll()
+            if check and retcode:
+>               raise CalledProcessError(retcode, process.args,
+                                         output=stdout, stderr=stderr)
+E               subprocess.CalledProcessError: Command '['/usr/local/python3.12.13/bin/python3.12', '/workspace/gru_alignment/fullcompat_queue_fix_20261201/queue_worker.py', 'A', '0', '1']' returned non-zero exit status 1.
+
+/usr/local/python3.12.13/lib/python3.12/subprocess.py:571: CalledProcessError
+_______________________ test_npu_isolated[True-False-B] ________________________
+
+case = 'B', custom_stream = False, read_each = True
+
+    @pytest.mark.parametrize('case', list(ORDERS))
+    @pytest.mark.parametrize('custom_stream', [False, True])
+    @pytest.mark.parametrize('read_each', [False, True])
+    def test_npu_isolated(case, custom_stream, read_each):
+        if os.environ.get('RNA_RUN_NPU') != '1':
+            pytest.skip('explicit target execution opt-in required')
+        # A fresh interpreter loads exactly one library: namespace stays frozen.
+>       subprocess.run([sys.executable, str(ROOT/'queue_worker.py'), case,
+                        str(int(custom_stream)), str(int(read_each))], check=True)
+
+test_queue.py:42: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+input = None, capture_output = False, timeout = None, check = True
+popenargs = (['/usr/local/python3.12.13/bin/python3.12', '/workspace/gru_alignment/fullcompat_queue_fix_20261201/queue_worker.py', 'B', '0', '1'],)
+kwargs = {}
+process = <Popen: returncode: 1 args: ['/usr/local/python3.12.13/bin/python3.12', '/wo...>
+stdout = None, stderr = None, retcode = 1
+
+    def run(*popenargs,
+            input=None, capture_output=False, timeout=None, check=False, **kwargs):
+        """Run command with arguments and return a CompletedProcess instance.
+    
+        The returned instance will have attributes args, returncode, stdout and
+        stderr. By default, stdout and stderr are not captured, and those attributes
+        will be None. Pass stdout=PIPE and/or stderr=PIPE in order to capture them,
+        or pass capture_output=True to capture both.
+    
+        If check is True and the exit code was non-zero, it raises a
+        CalledProcessError. The CalledProcessError object will have the return code
+        in the returncode attribute, and output & stderr attributes if those streams
+        were captured.
+    
+        If timeout (seconds) is given and the process takes too long,
+         a TimeoutExpired exception will be raised.
+    
+        There is an optional argument "input", allowing you to
+        pass bytes or a string to the subprocess's stdin.  If you use this argument
+        you may not also use the Popen constructor's "stdin" argument, as
+        it will be used internally.
+    
+        By default, all communication is in bytes, and therefore any "input" should
+        be bytes, and the stdout and stderr will be bytes. If in text mode, any
+        "input" should be a string, and stdout and stderr will be strings decoded
+        according to locale encoding, or by "encoding" if set. Text mode is
+        triggered by setting any of text, encoding, errors or universal_newlines.
+    
+        The other arguments are the same as for the Popen constructor.
+        """
+        if input is not None:
+            if kwargs.get('stdin') is not None:
+                raise ValueError('stdin and input arguments may not both be used.')
+            kwargs['stdin'] = PIPE
+    
+        if capture_output:
+            if kwargs.get('stdout') is not None or kwargs.get('stderr') is not None:
+                raise ValueError('stdout and stderr arguments may not be used '
+                                 'with capture_output.')
+            kwargs['stdout'] = PIPE
+            kwargs['stderr'] = PIPE
+    
+        with Popen(*popenargs, **kwargs) as process:
+            try:
+                stdout, stderr = process.communicate(input, timeout=timeout)
+            except TimeoutExpired as exc:
+                process.kill()
+                if _mswindows:
+                    # Windows accumulates the output in a single blocking
+                    # read() call run on child threads, with the timeout
+                    # being done in a join() on those threads.  communicate()
+                    # _after_ kill() is required to collect that and add it
+                    # to the exception.
+                    exc.stdout, exc.stderr = process.communicate()
+                else:
+                    # POSIX _communicate already populated the output so
+                    # far into the TimeoutExpired exception.
+                    process.wait()
+                raise
+            except:  # Including KeyboardInterrupt, communicate handled that.
+                process.kill()
+                # We don't call process.wait() as .__exit__ does that for us.
+                raise
+            retcode = process.poll()
+            if check and retcode:
+>               raise CalledProcessError(retcode, process.args,
+                                         output=stdout, stderr=stderr)
+E               subprocess.CalledProcessError: Command '['/usr/local/python3.12.13/bin/python3.12', '/workspace/gru_alignment/fullcompat_queue_fix_20261201/queue_worker.py', 'B', '0', '1']' returned non-zero exit status 1.
+
+/usr/local/python3.12.13/lib/python3.12/subprocess.py:571: CalledProcessError
+_______________________ test_npu_isolated[True-False-C] ________________________
+
+case = 'C', custom_stream = False, read_each = True
+
+    @pytest.mark.parametrize('case', list(ORDERS))
+    @pytest.mark.parametrize('custom_stream', [False, True])
+    @pytest.mark.parametrize('read_each', [False, True])
+    def test_npu_isolated(case, custom_stream, read_each):
+        if os.environ.get('RNA_RUN_NPU') != '1':
+            pytest.skip('explicit target execution opt-in required')
+        # A fresh interpreter loads exactly one library: namespace stays frozen.
+>       subprocess.run([sys.executable, str(ROOT/'queue_worker.py'), case,
+                        str(int(custom_stream)), str(int(read_each))], check=True)
+
+test_queue.py:42: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+input = None, capture_output = False, timeout = None, check = True
+popenargs = (['/usr/local/python3.12.13/bin/python3.12', '/workspace/gru_alignment/fullcompat_queue_fix_20261201/queue_worker.py', 'C', '0', '1'],)
+kwargs = {}
+process = <Popen: returncode: 1 args: ['/usr/local/python3.12.13/bin/python3.12', '/wo...>
+stdout = None, stderr = None, retcode = 1
+
+    def run(*popenargs,
+            input=None, capture_output=False, timeout=None, check=False, **kwargs):
+        """Run command with arguments and return a CompletedProcess instance.
+    
+        The returned instance will have attributes args, returncode, stdout and
+        stderr. By default, stdout and stderr are not captured, and those attributes
+        will be None. Pass stdout=PIPE and/or stderr=PIPE in order to capture them,
+        or pass capture_output=True to capture both.
+    
+        If check is True and the exit code was non-zero, it raises a
+        CalledProcessError. The CalledProcessError object will have the return code
+        in the returncode attribute, and output & stderr attributes if those streams
+        were captured.
+    
+        If timeout (seconds) is given and the process takes too long,
+         a TimeoutExpired exception will be raised.
+    
+        There is an optional argument "input", allowing you to
+        pass bytes or a string to the subprocess's stdin.  If you use this argument
+        you may not also use the Popen constructor's "stdin" argument, as
+        it will be used internally.
+    
+        By default, all communication is in bytes, and therefore any "input" should
+        be bytes, and the stdout and stderr will be bytes. If in text mode, any
+        "input" should be a string, and stdout and stderr will be strings decoded
+        according to locale encoding, or by "encoding" if set. Text mode is
+        triggered by setting any of text, encoding, errors or universal_newlines.
+    
+        The other arguments are the same as for the Popen constructor.
+        """
+        if input is not None:
+            if kwargs.get('stdin') is not None:
+                raise ValueError('stdin and input arguments may not both be used.')
+            kwargs['stdin'] = PIPE
+    
+        if capture_output:
+            if kwargs.get('stdout') is not None or kwargs.get('stderr') is not None:
+                raise ValueError('stdout and stderr arguments may not be used '
+                                 'with capture_output.')
+            kwargs['stdout'] = PIPE
+            kwargs['stderr'] = PIPE
+    
+        with Popen(*popenargs, **kwargs) as process:
+            try:
+                stdout, stderr = process.communicate(input, timeout=timeout)
+            except TimeoutExpired as exc:
+                process.kill()
+                if _mswindows:
+                    # Windows accumulates the output in a single blocking
+                    # read() call run on child threads, with the timeout
+                    # being done in a join() on those threads.  communicate()
+                    # _after_ kill() is required to collect that and add it
+                    # to the exception.
+                    exc.stdout, exc.stderr = process.communicate()
+                else:
+                    # POSIX _communicate already populated the output so
+                    # far into the TimeoutExpired exception.
+                    process.wait()
+                raise
+            except:  # Including KeyboardInterrupt, communicate handled that.
+                process.kill()
+                # We don't call process.wait() as .__exit__ does that for us.
+                raise
+            retcode = process.poll()
+            if check and retcode:
+>               raise CalledProcessError(retcode, process.args,
+                                         output=stdout, stderr=stderr)
+E               subprocess.CalledProcessError: Command '['/usr/local/python3.12.13/bin/python3.12', '/workspace/gru_alignment/fullcompat_queue_fix_20261201/queue_worker.py', 'C', '0', '1']' returned non-zero exit status 1.
+
+/usr/local/python3.12.13/lib/python3.12/subprocess.py:571: CalledProcessError
+_______________________ test_npu_isolated[True-False-D] ________________________
+
+case = 'D', custom_stream = False, read_each = True
+
+    @pytest.mark.parametrize('case', list(ORDERS))
+    @pytest.mark.parametrize('custom_stream', [False, True])
+    @pytest.mark.parametrize('read_each', [False, True])
+    def test_npu_isolated(case, custom_stream, read_each):
+        if os.environ.get('RNA_RUN_NPU') != '1':
+            pytest.skip('explicit target execution opt-in required')
+        # A fresh interpreter loads exactly one library: namespace stays frozen.
+>       subprocess.run([sys.executable, str(ROOT/'queue_worker.py'), case,
+                        str(int(custom_stream)), str(int(read_each))], check=True)
+
+test_queue.py:42: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+input = None, capture_output = False, timeout = None, check = True
+popenargs = (['/usr/local/python3.12.13/bin/python3.12', '/workspace/gru_alignment/fullcompat_queue_fix_20261201/queue_worker.py', 'D', '0', '1'],)
+kwargs = {}
+process = <Popen: returncode: 1 args: ['/usr/local/python3.12.13/bin/python3.12', '/wo...>
+stdout = None, stderr = None, retcode = 1
+
+    def run(*popenargs,
+            input=None, capture_output=False, timeout=None, check=False, **kwargs):
+        """Run command with arguments and return a CompletedProcess instance.
+    
+        The returned instance will have attributes args, returncode, stdout and
+        stderr. By default, stdout and stderr are not captured, and those attributes
+        will be None. Pass stdout=PIPE and/or stderr=PIPE in order to capture them,
+        or pass capture_output=True to capture both.
+    
+        If check is True and the exit code was non-zero, it raises a
+        CalledProcessError. The CalledProcessError object will have the return code
+        in the returncode attribute, and output & stderr attributes if those streams
+        were captured.
+    
+        If timeout (seconds) is given and the process takes too long,
+         a TimeoutExpired exception will be raised.
+    
+        There is an optional argument "input", allowing you to
+        pass bytes or a string to the subprocess's stdin.  If you use this argument
+        you may not also use the Popen constructor's "stdin" argument, as
+        it will be used internally.
+    
+        By default, all communication is in bytes, and therefore any "input" should
+        be bytes, and the stdout and stderr will be bytes. If in text mode, any
+        "input" should be a string, and stdout and stderr will be strings decoded
+        according to locale encoding, or by "encoding" if set. Text mode is
+        triggered by setting any of text, encoding, errors or universal_newlines.
+    
+        The other arguments are the same as for the Popen constructor.
+        """
+        if input is not None:
+            if kwargs.get('stdin') is not None:
+                raise ValueError('stdin and input arguments may not both be used.')
+            kwargs['stdin'] = PIPE
+    
+        if capture_output:
+            if kwargs.get('stdout') is not None or kwargs.get('stderr') is not None:
+                raise ValueError('stdout and stderr arguments may not be used '
+                                 'with capture_output.')
+            kwargs['stdout'] = PIPE
+            kwargs['stderr'] = PIPE
+    
+        with Popen(*popenargs, **kwargs) as process:
+            try:
+                stdout, stderr = process.communicate(input, timeout=timeout)
+            except TimeoutExpired as exc:
+                process.kill()
+                if _mswindows:
+                    # Windows accumulates the output in a single blocking
+                    # read() call run on child threads, with the timeout
+                    # being done in a join() on those threads.  communicate()
+                    # _after_ kill() is required to collect that and add it
+                    # to the exception.
+                    exc.stdout, exc.stderr = process.communicate()
+                else:
+                    # POSIX _communicate already populated the output so
+                    # far into the TimeoutExpired exception.
+                    process.wait()
+                raise
+            except:  # Including KeyboardInterrupt, communicate handled that.
+                process.kill()
+                # We don't call process.wait() as .__exit__ does that for us.
+                raise
+            retcode = process.poll()
+            if check and retcode:
+>               raise CalledProcessError(retcode, process.args,
+                                         output=stdout, stderr=stderr)
+E               subprocess.CalledProcessError: Command '['/usr/local/python3.12.13/bin/python3.12', '/workspace/gru_alignment/fullcompat_queue_fix_20261201/queue_worker.py', 'D', '0', '1']' returned non-zero exit status 1.
+
+/usr/local/python3.12.13/lib/python3.12/subprocess.py:571: CalledProcessError
+_______________________ test_npu_isolated[True-False-E] ________________________
+
+case = 'E', custom_stream = False, read_each = True
+
+    @pytest.mark.parametrize('case', list(ORDERS))
+    @pytest.mark.parametrize('custom_stream', [False, True])
+    @pytest.mark.parametrize('read_each', [False, True])
+    def test_npu_isolated(case, custom_stream, read_each):
+        if os.environ.get('RNA_RUN_NPU') != '1':
+            pytest.skip('explicit target execution opt-in required')
+        # A fresh interpreter loads exactly one library: namespace stays frozen.
+>       subprocess.run([sys.executable, str(ROOT/'queue_worker.py'), case,
+                        str(int(custom_stream)), str(int(read_each))], check=True)
+
+test_queue.py:42: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+input = None, capture_output = False, timeout = None, check = True
+popenargs = (['/usr/local/python3.12.13/bin/python3.12', '/workspace/gru_alignment/fullcompat_queue_fix_20261201/queue_worker.py', 'E', '0', '1'],)
+kwargs = {}
+process = <Popen: returncode: 1 args: ['/usr/local/python3.12.13/bin/python3.12', '/wo...>
+stdout = None, stderr = None, retcode = 1
+
+    def run(*popenargs,
+            input=None, capture_output=False, timeout=None, check=False, **kwargs):
+        """Run command with arguments and return a CompletedProcess instance.
+    
+        The returned instance will have attributes args, returncode, stdout and
+        stderr. By default, stdout and stderr are not captured, and those attributes
+        will be None. Pass stdout=PIPE and/or stderr=PIPE in order to capture them,
+        or pass capture_output=True to capture both.
+    
+        If check is True and the exit code was non-zero, it raises a
+        CalledProcessError. The CalledProcessError object will have the return code
+        in the returncode attribute, and output & stderr attributes if those streams
+        were captured.
+    
+        If timeout (seconds) is given and the process takes too long,
+         a TimeoutExpired exception will be raised.
+    
+        There is an optional argument "input", allowing you to
+        pass bytes or a string to the subprocess's stdin.  If you use this argument
+        you may not also use the Popen constructor's "stdin" argument, as
+        it will be used internally.
+    
+        By default, all communication is in bytes, and therefore any "input" should
+        be bytes, and the stdout and stderr will be bytes. If in text mode, any
+        "input" should be a string, and stdout and stderr will be strings decoded
+        according to locale encoding, or by "encoding" if set. Text mode is
+        triggered by setting any of text, encoding, errors or universal_newlines.
+    
+        The other arguments are the same as for the Popen constructor.
+        """
+        if input is not None:
+            if kwargs.get('stdin') is not None:
+                raise ValueError('stdin and input arguments may not both be used.')
+            kwargs['stdin'] = PIPE
+    
+        if capture_output:
+            if kwargs.get('stdout') is not None or kwargs.get('stderr') is not None:
+                raise ValueError('stdout and stderr arguments may not be used '
+                                 'with capture_output.')
+            kwargs['stdout'] = PIPE
+            kwargs['stderr'] = PIPE
+    
+        with Popen(*popenargs, **kwargs) as process:
+            try:
+                stdout, stderr = process.communicate(input, timeout=timeout)
+            except TimeoutExpired as exc:
+                process.kill()
+                if _mswindows:
+                    # Windows accumulates the output in a single blocking
+                    # read() call run on child threads, with the timeout
+                    # being done in a join() on those threads.  communicate()
+                    # _after_ kill() is required to collect that and add it
+                    # to the exception.
+                    exc.stdout, exc.stderr = process.communicate()
+                else:
+                    # POSIX _communicate already populated the output so
+                    # far into the TimeoutExpired exception.
+                    process.wait()
+                raise
+            except:  # Including KeyboardInterrupt, communicate handled that.
+                process.kill()
+                # We don't call process.wait() as .__exit__ does that for us.
+                raise
+            retcode = process.poll()
+            if check and retcode:
+>               raise CalledProcessError(retcode, process.args,
+                                         output=stdout, stderr=stderr)
+E               subprocess.CalledProcessError: Command '['/usr/local/python3.12.13/bin/python3.12', '/workspace/gru_alignment/fullcompat_queue_fix_20261201/queue_worker.py', 'E', '0', '1']' returned non-zero exit status 1.
+
+/usr/local/python3.12.13/lib/python3.12/subprocess.py:571: CalledProcessError
+________________________ test_npu_isolated[True-True-A] ________________________
+
+case = 'A', custom_stream = True, read_each = True
+
+    @pytest.mark.parametrize('case', list(ORDERS))
+    @pytest.mark.parametrize('custom_stream', [False, True])
+    @pytest.mark.parametrize('read_each', [False, True])
+    def test_npu_isolated(case, custom_stream, read_each):
+        if os.environ.get('RNA_RUN_NPU') != '1':
+            pytest.skip('explicit target execution opt-in required')
+        # A fresh interpreter loads exactly one library: namespace stays frozen.
+>       subprocess.run([sys.executable, str(ROOT/'queue_worker.py'), case,
+                        str(int(custom_stream)), str(int(read_each))], check=True)
+
+test_queue.py:42: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+input = None, capture_output = False, timeout = None, check = True
+popenargs = (['/usr/local/python3.12.13/bin/python3.12', '/workspace/gru_alignment/fullcompat_queue_fix_20261201/queue_worker.py', 'A', '1', '1'],)
+kwargs = {}
+process = <Popen: returncode: 1 args: ['/usr/local/python3.12.13/bin/python3.12', '/wo...>
+stdout = None, stderr = None, retcode = 1
+
+    def run(*popenargs,
+            input=None, capture_output=False, timeout=None, check=False, **kwargs):
+        """Run command with arguments and return a CompletedProcess instance.
+    
+        The returned instance will have attributes args, returncode, stdout and
+        stderr. By default, stdout and stderr are not captured, and those attributes
+        will be None. Pass stdout=PIPE and/or stderr=PIPE in order to capture them,
+        or pass capture_output=True to capture both.
+    
+        If check is True and the exit code was non-zero, it raises a
+        CalledProcessError. The CalledProcessError object will have the return code
+        in the returncode attribute, and output & stderr attributes if those streams
+        were captured.
+    
+        If timeout (seconds) is given and the process takes too long,
+         a TimeoutExpired exception will be raised.
+    
+        There is an optional argument "input", allowing you to
+        pass bytes or a string to the subprocess's stdin.  If you use this argument
+        you may not also use the Popen constructor's "stdin" argument, as
+        it will be used internally.
+    
+        By default, all communication is in bytes, and therefore any "input" should
+        be bytes, and the stdout and stderr will be bytes. If in text mode, any
+        "input" should be a string, and stdout and stderr will be strings decoded
+        according to locale encoding, or by "encoding" if set. Text mode is
+        triggered by setting any of text, encoding, errors or universal_newlines.
+    
+        The other arguments are the same as for the Popen constructor.
+        """
+        if input is not None:
+            if kwargs.get('stdin') is not None:
+                raise ValueError('stdin and input arguments may not both be used.')
+            kwargs['stdin'] = PIPE
+    
+        if capture_output:
+            if kwargs.get('stdout') is not None or kwargs.get('stderr') is not None:
+                raise ValueError('stdout and stderr arguments may not be used '
+                                 'with capture_output.')
+            kwargs['stdout'] = PIPE
+            kwargs['stderr'] = PIPE
+    
+        with Popen(*popenargs, **kwargs) as process:
+            try:
+                stdout, stderr = process.communicate(input, timeout=timeout)
+            except TimeoutExpired as exc:
+                process.kill()
+                if _mswindows:
+                    # Windows accumulates the output in a single blocking
+                    # read() call run on child threads, with the timeout
+                    # being done in a join() on those threads.  communicate()
+                    # _after_ kill() is required to collect that and add it
+                    # to the exception.
+                    exc.stdout, exc.stderr = process.communicate()
+                else:
+                    # POSIX _communicate already populated the output so
+                    # far into the TimeoutExpired exception.
+                    process.wait()
+                raise
+            except:  # Including KeyboardInterrupt, communicate handled that.
+                process.kill()
+                # We don't call process.wait() as .__exit__ does that for us.
+                raise
+            retcode = process.poll()
+            if check and retcode:
+>               raise CalledProcessError(retcode, process.args,
+                                         output=stdout, stderr=stderr)
+E               subprocess.CalledProcessError: Command '['/usr/local/python3.12.13/bin/python3.12', '/workspace/gru_alignment/fullcompat_queue_fix_20261201/queue_worker.py', 'A', '1', '1']' returned non-zero exit status 1.
+
+/usr/local/python3.12.13/lib/python3.12/subprocess.py:571: CalledProcessError
+________________________ test_npu_isolated[True-True-B] ________________________
+
+case = 'B', custom_stream = True, read_each = True
+
+    @pytest.mark.parametrize('case', list(ORDERS))
+    @pytest.mark.parametrize('custom_stream', [False, True])
+    @pytest.mark.parametrize('read_each', [False, True])
+    def test_npu_isolated(case, custom_stream, read_each):
+        if os.environ.get('RNA_RUN_NPU') != '1':
+            pytest.skip('explicit target execution opt-in required')
+        # A fresh interpreter loads exactly one library: namespace stays frozen.
+>       subprocess.run([sys.executable, str(ROOT/'queue_worker.py'), case,
+                        str(int(custom_stream)), str(int(read_each))], check=True)
+
+test_queue.py:42: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+input = None, capture_output = False, timeout = None, check = True
+popenargs = (['/usr/local/python3.12.13/bin/python3.12', '/workspace/gru_alignment/fullcompat_queue_fix_20261201/queue_worker.py', 'B', '1', '1'],)
+kwargs = {}
+process = <Popen: returncode: 1 args: ['/usr/local/python3.12.13/bin/python3.12', '/wo...>
+stdout = None, stderr = None, retcode = 1
+
+    def run(*popenargs,
+            input=None, capture_output=False, timeout=None, check=False, **kwargs):
+        """Run command with arguments and return a CompletedProcess instance.
+    
+        The returned instance will have attributes args, returncode, stdout and
+        stderr. By default, stdout and stderr are not captured, and those attributes
+        will be None. Pass stdout=PIPE and/or stderr=PIPE in order to capture them,
+        or pass capture_output=True to capture both.
+    
+        If check is True and the exit code was non-zero, it raises a
+        CalledProcessError. The CalledProcessError object will have the return code
+        in the returncode attribute, and output & stderr attributes if those streams
+        were captured.
+    
+        If timeout (seconds) is given and the process takes too long,
+         a TimeoutExpired exception will be raised.
+    
+        There is an optional argument "input", allowing you to
+        pass bytes or a string to the subprocess's stdin.  If you use this argument
+        you may not also use the Popen constructor's "stdin" argument, as
+        it will be used internally.
+    
+        By default, all communication is in bytes, and therefore any "input" should
+        be bytes, and the stdout and stderr will be bytes. If in text mode, any
+        "input" should be a string, and stdout and stderr will be strings decoded
+        according to locale encoding, or by "encoding" if set. Text mode is
+        triggered by setting any of text, encoding, errors or universal_newlines.
+    
+        The other arguments are the same as for the Popen constructor.
+        """
+        if input is not None:
+            if kwargs.get('stdin') is not None:
+                raise ValueError('stdin and input arguments may not both be used.')
+            kwargs['stdin'] = PIPE
+    
+        if capture_output:
+            if kwargs.get('stdout') is not None or kwargs.get('stderr') is not None:
+                raise ValueError('stdout and stderr arguments may not be used '
+                                 'with capture_output.')
+            kwargs['stdout'] = PIPE
+            kwargs['stderr'] = PIPE
+    
+        with Popen(*popenargs, **kwargs) as process:
+            try:
+                stdout, stderr = process.communicate(input, timeout=timeout)
+            except TimeoutExpired as exc:
+                process.kill()
+                if _mswindows:
+                    # Windows accumulates the output in a single blocking
+                    # read() call run on child threads, with the timeout
+                    # being done in a join() on those threads.  communicate()
+                    # _after_ kill() is required to collect that and add it
+                    # to the exception.
+                    exc.stdout, exc.stderr = process.communicate()
+                else:
+                    # POSIX _communicate already populated the output so
+                    # far into the TimeoutExpired exception.
+                    process.wait()
+                raise
+            except:  # Including KeyboardInterrupt, communicate handled that.
+                process.kill()
+                # We don't call process.wait() as .__exit__ does that for us.
+                raise
+            retcode = process.poll()
+            if check and retcode:
+>               raise CalledProcessError(retcode, process.args,
+                                         output=stdout, stderr=stderr)
+E               subprocess.CalledProcessError: Command '['/usr/local/python3.12.13/bin/python3.12', '/workspace/gru_alignment/fullcompat_queue_fix_20261201/queue_worker.py', 'B', '1', '1']' returned non-zero exit status 1.
+
+/usr/local/python3.12.13/lib/python3.12/subprocess.py:571: CalledProcessError
+________________________ test_npu_isolated[True-True-C] ________________________
+
+case = 'C', custom_stream = True, read_each = True
+
+    @pytest.mark.parametrize('case', list(ORDERS))
+    @pytest.mark.parametrize('custom_stream', [False, True])
+    @pytest.mark.parametrize('read_each', [False, True])
+    def test_npu_isolated(case, custom_stream, read_each):
+        if os.environ.get('RNA_RUN_NPU') != '1':
+            pytest.skip('explicit target execution opt-in required')
+        # A fresh interpreter loads exactly one library: namespace stays frozen.
+>       subprocess.run([sys.executable, str(ROOT/'queue_worker.py'), case,
+                        str(int(custom_stream)), str(int(read_each))], check=True)
+
+test_queue.py:42: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+input = None, capture_output = False, timeout = None, check = True
+popenargs = (['/usr/local/python3.12.13/bin/python3.12', '/workspace/gru_alignment/fullcompat_queue_fix_20261201/queue_worker.py', 'C', '1', '1'],)
+kwargs = {}
+process = <Popen: returncode: 1 args: ['/usr/local/python3.12.13/bin/python3.12', '/wo...>
+stdout = None, stderr = None, retcode = 1
+
+    def run(*popenargs,
+            input=None, capture_output=False, timeout=None, check=False, **kwargs):
+        """Run command with arguments and return a CompletedProcess instance.
+    
+        The returned instance will have attributes args, returncode, stdout and
+        stderr. By default, stdout and stderr are not captured, and those attributes
+        will be None. Pass stdout=PIPE and/or stderr=PIPE in order to capture them,
+        or pass capture_output=True to capture both.
+    
+        If check is True and the exit code was non-zero, it raises a
+        CalledProcessError. The CalledProcessError object will have the return code
+        in the returncode attribute, and output & stderr attributes if those streams
+        were captured.
+    
+        If timeout (seconds) is given and the process takes too long,
+         a TimeoutExpired exception will be raised.
+    
+        There is an optional argument "input", allowing you to
+        pass bytes or a string to the subprocess's stdin.  If you use this argument
+        you may not also use the Popen constructor's "stdin" argument, as
+        it will be used internally.
+    
+        By default, all communication is in bytes, and therefore any "input" should
+        be bytes, and the stdout and stderr will be bytes. If in text mode, any
+        "input" should be a string, and stdout and stderr will be strings decoded
+        according to locale encoding, or by "encoding" if set. Text mode is
+        triggered by setting any of text, encoding, errors or universal_newlines.
+    
+        The other arguments are the same as for the Popen constructor.
+        """
+        if input is not None:
+            if kwargs.get('stdin') is not None:
+                raise ValueError('stdin and input arguments may not both be used.')
+            kwargs['stdin'] = PIPE
+    
+        if capture_output:
+            if kwargs.get('stdout') is not None or kwargs.get('stderr') is not None:
+                raise ValueError('stdout and stderr arguments may not be used '
+                                 'with capture_output.')
+            kwargs['stdout'] = PIPE
+            kwargs['stderr'] = PIPE
+    
+        with Popen(*popenargs, **kwargs) as process:
+            try:
+                stdout, stderr = process.communicate(input, timeout=timeout)
+            except TimeoutExpired as exc:
+                process.kill()
+                if _mswindows:
+                    # Windows accumulates the output in a single blocking
+                    # read() call run on child threads, with the timeout
+                    # being done in a join() on those threads.  communicate()
+                    # _after_ kill() is required to collect that and add it
+                    # to the exception.
+                    exc.stdout, exc.stderr = process.communicate()
+                else:
+                    # POSIX _communicate already populated the output so
+                    # far into the TimeoutExpired exception.
+                    process.wait()
+                raise
+            except:  # Including KeyboardInterrupt, communicate handled that.
+                process.kill()
+                # We don't call process.wait() as .__exit__ does that for us.
+                raise
+            retcode = process.poll()
+            if check and retcode:
+>               raise CalledProcessError(retcode, process.args,
+                                         output=stdout, stderr=stderr)
+E               subprocess.CalledProcessError: Command '['/usr/local/python3.12.13/bin/python3.12', '/workspace/gru_alignment/fullcompat_queue_fix_20261201/queue_worker.py', 'C', '1', '1']' returned non-zero exit status 1.
+
+/usr/local/python3.12.13/lib/python3.12/subprocess.py:571: CalledProcessError
+________________________ test_npu_isolated[True-True-D] ________________________
+
+case = 'D', custom_stream = True, read_each = True
+
+    @pytest.mark.parametrize('case', list(ORDERS))
+    @pytest.mark.parametrize('custom_stream', [False, True])
+    @pytest.mark.parametrize('read_each', [False, True])
+    def test_npu_isolated(case, custom_stream, read_each):
+        if os.environ.get('RNA_RUN_NPU') != '1':
+            pytest.skip('explicit target execution opt-in required')
+        # A fresh interpreter loads exactly one library: namespace stays frozen.
+>       subprocess.run([sys.executable, str(ROOT/'queue_worker.py'), case,
+                        str(int(custom_stream)), str(int(read_each))], check=True)
+
+test_queue.py:42: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+input = None, capture_output = False, timeout = None, check = True
+popenargs = (['/usr/local/python3.12.13/bin/python3.12', '/workspace/gru_alignment/fullcompat_queue_fix_20261201/queue_worker.py', 'D', '1', '1'],)
+kwargs = {}
+process = <Popen: returncode: 1 args: ['/usr/local/python3.12.13/bin/python3.12', '/wo...>
+stdout = None, stderr = None, retcode = 1
+
+    def run(*popenargs,
+            input=None, capture_output=False, timeout=None, check=False, **kwargs):
+        """Run command with arguments and return a CompletedProcess instance.
+    
+        The returned instance will have attributes args, returncode, stdout and
+        stderr. By default, stdout and stderr are not captured, and those attributes
+        will be None. Pass stdout=PIPE and/or stderr=PIPE in order to capture them,
+        or pass capture_output=True to capture both.
+    
+        If check is True and the exit code was non-zero, it raises a
+        CalledProcessError. The CalledProcessError object will have the return code
+        in the returncode attribute, and output & stderr attributes if those streams
+        were captured.
+    
+        If timeout (seconds) is given and the process takes too long,
+         a TimeoutExpired exception will be raised.
+    
+        There is an optional argument "input", allowing you to
+        pass bytes or a string to the subprocess's stdin.  If you use this argument
+        you may not also use the Popen constructor's "stdin" argument, as
+        it will be used internally.
+    
+        By default, all communication is in bytes, and therefore any "input" should
+        be bytes, and the stdout and stderr will be bytes. If in text mode, any
+        "input" should be a string, and stdout and stderr will be strings decoded
+        according to locale encoding, or by "encoding" if set. Text mode is
+        triggered by setting any of text, encoding, errors or universal_newlines.
+    
+        The other arguments are the same as for the Popen constructor.
+        """
+        if input is not None:
+            if kwargs.get('stdin') is not None:
+                raise ValueError('stdin and input arguments may not both be used.')
+            kwargs['stdin'] = PIPE
+    
+        if capture_output:
+            if kwargs.get('stdout') is not None or kwargs.get('stderr') is not None:
+                raise ValueError('stdout and stderr arguments may not be used '
+                                 'with capture_output.')
+            kwargs['stdout'] = PIPE
+            kwargs['stderr'] = PIPE
+    
+        with Popen(*popenargs, **kwargs) as process:
+            try:
+                stdout, stderr = process.communicate(input, timeout=timeout)
+            except TimeoutExpired as exc:
+                process.kill()
+                if _mswindows:
+                    # Windows accumulates the output in a single blocking
+                    # read() call run on child threads, with the timeout
+                    # being done in a join() on those threads.  communicate()
+                    # _after_ kill() is required to collect that and add it
+                    # to the exception.
+                    exc.stdout, exc.stderr = process.communicate()
+                else:
+                    # POSIX _communicate already populated the output so
+                    # far into the TimeoutExpired exception.
+                    process.wait()
+                raise
+            except:  # Including KeyboardInterrupt, communicate handled that.
+                process.kill()
+                # We don't call process.wait() as .__exit__ does that for us.
+                raise
+            retcode = process.poll()
+            if check and retcode:
+>               raise CalledProcessError(retcode, process.args,
+                                         output=stdout, stderr=stderr)
+E               subprocess.CalledProcessError: Command '['/usr/local/python3.12.13/bin/python3.12', '/workspace/gru_alignment/fullcompat_queue_fix_20261201/queue_worker.py', 'D', '1', '1']' returned non-zero exit status 1.
+
+/usr/local/python3.12.13/lib/python3.12/subprocess.py:571: CalledProcessError
+________________________ test_npu_isolated[True-True-E] ________________________
+
+case = 'E', custom_stream = True, read_each = True
+
+    @pytest.mark.parametrize('case', list(ORDERS))
+    @pytest.mark.parametrize('custom_stream', [False, True])
+    @pytest.mark.parametrize('read_each', [False, True])
+    def test_npu_isolated(case, custom_stream, read_each):
+        if os.environ.get('RNA_RUN_NPU') != '1':
+            pytest.skip('explicit target execution opt-in required')
+        # A fresh interpreter loads exactly one library: namespace stays frozen.
+>       subprocess.run([sys.executable, str(ROOT/'queue_worker.py'), case,
+                        str(int(custom_stream)), str(int(read_each))], check=True)
+
+test_queue.py:42: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+input = None, capture_output = False, timeout = None, check = True
+popenargs = (['/usr/local/python3.12.13/bin/python3.12', '/workspace/gru_alignment/fullcompat_queue_fix_20261201/queue_worker.py', 'E', '1', '1'],)
+kwargs = {}
+process = <Popen: returncode: 1 args: ['/usr/local/python3.12.13/bin/python3.12', '/wo...>
+stdout = None, stderr = None, retcode = 1
+
+    def run(*popenargs,
+            input=None, capture_output=False, timeout=None, check=False, **kwargs):
+        """Run command with arguments and return a CompletedProcess instance.
+    
+        The returned instance will have attributes args, returncode, stdout and
+        stderr. By default, stdout and stderr are not captured, and those attributes
+        will be None. Pass stdout=PIPE and/or stderr=PIPE in order to capture them,
+        or pass capture_output=True to capture both.
+    
+        If check is True and the exit code was non-zero, it raises a
+        CalledProcessError. The CalledProcessError object will have the return code
+        in the returncode attribute, and output & stderr attributes if those streams
+        were captured.
+    
+        If timeout (seconds) is given and the process takes too long,
+         a TimeoutExpired exception will be raised.
+    
+        There is an optional argument "input", allowing you to
+        pass bytes or a string to the subprocess's stdin.  If you use this argument
+        you may not also use the Popen constructor's "stdin" argument, as
+        it will be used internally.
+    
+        By default, all communication is in bytes, and therefore any "input" should
+        be bytes, and the stdout and stderr will be bytes. If in text mode, any
+        "input" should be a string, and stdout and stderr will be strings decoded
+        according to locale encoding, or by "encoding" if set. Text mode is
+        triggered by setting any of text, encoding, errors or universal_newlines.
+    
+        The other arguments are the same as for the Popen constructor.
+        """
+        if input is not None:
+            if kwargs.get('stdin') is not None:
+                raise ValueError('stdin and input arguments may not both be used.')
+            kwargs['stdin'] = PIPE
+    
+        if capture_output:
+            if kwargs.get('stdout') is not None or kwargs.get('stderr') is not None:
+                raise ValueError('stdout and stderr arguments may not be used '
+                                 'with capture_output.')
+            kwargs['stdout'] = PIPE
+            kwargs['stderr'] = PIPE
+    
+        with Popen(*popenargs, **kwargs) as process:
+            try:
+                stdout, stderr = process.communicate(input, timeout=timeout)
+            except TimeoutExpired as exc:
+                process.kill()
+                if _mswindows:
+                    # Windows accumulates the output in a single blocking
+                    # read() call run on child threads, with the timeout
+                    # being done in a join() on those threads.  communicate()
+                    # _after_ kill() is required to collect that and add it
+                    # to the exception.
+                    exc.stdout, exc.stderr = process.communicate()
+                else:
+                    # POSIX _communicate already populated the output so
+                    # far into the TimeoutExpired exception.
+                    process.wait()
+                raise
+            except:  # Including KeyboardInterrupt, communicate handled that.
+                process.kill()
+                # We don't call process.wait() as .__exit__ does that for us.
+                raise
+            retcode = process.poll()
+            if check and retcode:
+>               raise CalledProcessError(retcode, process.args,
+                                         output=stdout, stderr=stderr)
+E               subprocess.CalledProcessError: Command '['/usr/local/python3.12.13/bin/python3.12', '/workspace/gru_alignment/fullcompat_queue_fix_20261201/queue_worker.py', 'E', '1', '1']' returned non-zero exit status 1.
+
+/usr/local/python3.12.13/lib/python3.12/subprocess.py:571: CalledProcessError
+=============================== warnings summary ===============================
+../../../usr/local/python3.12.13/lib/python3.12/site-packages/torch/jit/_script.py:362: 14 warnings
+  /usr/local/python3.12.13/lib/python3.12/site-packages/torch/jit/_script.py:362: DeprecationWarning: `torch.jit.script_method` is deprecated. Please switch to `torch.compile` or `torch.export`.
+    warnings.warn(
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+=========================== short test summary info ============================
+FAILED test_queue.py::test_npu_isolated[False-False-A] - subprocess.CalledPro...
+FAILED test_queue.py::test_npu_isolated[False-False-B] - subprocess.CalledPro...
+FAILED test_queue.py::test_npu_isolated[False-False-C] - subprocess.CalledPro...
+FAILED test_queue.py::test_npu_isolated[False-False-D] - subprocess.CalledPro...
+FAILED test_queue.py::test_npu_isolated[False-False-E] - subprocess.CalledPro...
+FAILED test_queue.py::test_npu_isolated[False-True-A] - subprocess.CalledProc...
+FAILED test_queue.py::test_npu_isolated[False-True-B] - subprocess.CalledProc...
+FAILED test_queue.py::test_npu_isolated[False-True-C] - subprocess.CalledProc...
+FAILED test_queue.py::test_npu_isolated[False-True-D] - subprocess.CalledProc...
+FAILED test_queue.py::test_npu_isolated[False-True-E] - subprocess.CalledProc...
+FAILED test_queue.py::test_npu_isolated[True-False-A] - subprocess.CalledProc...
+FAILED test_queue.py::test_npu_isolated[True-False-B] - subprocess.CalledProc...
+FAILED test_queue.py::test_npu_isolated[True-False-C] - subprocess.CalledProc...
+FAILED test_queue.py::test_npu_isolated[True-False-D] - subprocess.CalledProc...
+FAILED test_queue.py::test_npu_isolated[True-False-E] - subprocess.CalledProc...
+FAILED test_queue.py::test_npu_isolated[True-True-A] - subprocess.CalledProce...
+FAILED test_queue.py::test_npu_isolated[True-True-B] - subprocess.CalledProce...
+FAILED test_queue.py::test_npu_isolated[True-True-C] - subprocess.CalledProce...
+FAILED test_queue.py::test_npu_isolated[True-True-D] - subprocess.CalledProce...
+FAILED test_queue.py::test_npu_isolated[True-True-E] - subprocess.CalledProce...
+20 failed, 2 passed, 14 warnings in 86.93s (0:01:26)
+{"event": "task_exit", "utc": "2026-12-02T02:24:18.615759+00:00", "code": 1, "task_seconds": 87.93356981873512, "tainted": false, "timed_out": false}
+{"event": "release_check", "utc": "2026-12-02T02:24:19.303110+00:00", "inventory": {"physical": "0000:91:00.0", "health": "OK", "util_percent": 0, "used_mib": 5242, "total_mib": 131072, "pids": []}}
+{"event": "lease_released", "utc": "2026-12-02T02:24:19.303430+00:00", "ticket": 135}

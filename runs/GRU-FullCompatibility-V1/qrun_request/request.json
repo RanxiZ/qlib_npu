@@ -1,0 +1,67 @@
+{
+  "status": "completed_clean_precision_regressed",
+  "experiment": "P04-Q1",
+  "candidate": "FullCompatibility-V1 combined candidate, not RNA-only",
+  "files": [
+    {
+      "source": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/GRU-FullCompatibility-V1/qrun_request/run.py",
+      "sha256": "66a5b3486a5ea8a2e6d262ea8e3b96893fcdb595ced06a29c1245a145605b2df",
+      "destination": "/workspace/gru_alignment/fullcompat_v1_qrun_20261202/run.py"
+    }
+  ],
+  "device_runs": 1,
+  "hard_stop_seconds": 900,
+  "queue_wait": "separate",
+  "compile_seconds": 0,
+  "a100_runs": 0,
+  "full_qruns": 1,
+  "parameter_updates": 9210,
+  "source_configuration": "frozen original npu.yaml SHA26b44bcbf060a2a9dded8a3ccc482fbeb00f1df227a948f302c69d027b6407f5",
+  "reuse_library_sha256": "ce8a8861e41a1fb31496b2e285aa11b087ef33cceb7d2a57cc585b2ca6e5d18e",
+  "preflight": "local syntax PASS; target actual import/CPU preflight must pass after separate upload approval",
+  "scope": "fresh isolated recorder/checkpoint, natural early stop/best; train only combined candidate; eval/valid/predict GSPEC16",
+  "required_outputs": [
+    "raw epoch train/valid loss+score",
+    "natural total/best epochs",
+    "four signals and all14 original business metrics",
+    "Decimal ROUND_DOWN4/5/6/7/8 comparison vs frozen A100 and GSPEC16",
+    "end-to-end time and actual NPU path"
+  ],
+  "no_auto_retry": true,
+  "reviewer": "sufficient basis to submit one exploratory qrun, not formal promotion or unconditional correctness",
+  "reviewer_report": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/GRU-P02-I-20261202/project/precision_diagnosis/GRU-P01-M-20261202/final_report.md",
+  "readiness_evidence": [
+    "FIFO13920/20 independent device and88dualGolden outputs",
+    "FIFO143 fixedU original-output wholeSHA bridge to pairedmature",
+    "FIFO143 initial realLoss pairedmature RMS0/0 and sole gradient topology",
+    "FIFO143 two true updates,10slots clip/Adam/RNG checks"
+  ],
+  "residual_limits": [
+    "No per-update same-operand mature result for second update",
+    "FIFO126 vs143 second inputL1 raw/clip/m/v/param differ substantially; historical training unaffected not established",
+    "Existing candidate audit snapshot clones and h.step timing synchronizations influence observation",
+    "Qrun entry clears audit dw_calls per batch, changing snapshot lifetime; actual target preflight required",
+    "No fullA100 trueLoss gradient or full-model CPU Golden proof"
+  ],
+  "authorization_required": [
+    "one new run.py upload with listed SHA to listed newisolated directory",
+    "one950PR sharedFIFO full natural qrun,900second hardstop,queue separate",
+    "zero compile,zero newA100; no automatic retry"
+  ],
+  "authorization": "User P04-Q1 exact single file,900s oneFIFO fullnatural qrun,zero compile/A100/otheruploads/retry",
+  "authorized_at": "2026-12-02T14:39:10.140558+08:00",
+  "source_lifecycle_review": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/GRU-FullCompatibility-V1/qrun_request/lifecycle_review.md",
+  "upload_sha_verified": true,
+  "target_cpu_preflight": "PASS exact entry --preflight exit0, NPU uninitialized",
+  "initial_audit_print_error": "supplemental inspect.getfile(dynamic cell class) TypeError; approved entry preflight itself passed; no payload change",
+  "device_runs_submitted": 1,
+  "ticket": 144,
+  "queue_wait_seconds": 1.3857580432668328,
+  "device_runs_completed": 1,
+  "full_qruns_completed": 1,
+  "remaining_device_authorizations": 0,
+  "recorder": "115bc9b201374fd4891e63d8f5351ecd",
+  "qrun_seconds": 306.5169302597642,
+  "task_seconds": 310.5058219851926,
+  "result_branch": "C business all14 absolute errors worsened; preserve GSPEC; official diagnosis followup running"
+}

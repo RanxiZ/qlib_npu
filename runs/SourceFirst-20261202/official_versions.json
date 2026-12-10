@@ -1,0 +1,30 @@
+{
+  "qlib": {
+    "url": "https://api.github.com/repos/microsoft/qlib/commits/main",
+    "error": "HTTP Error 403: rate limit exceeded",
+    "ref": "main",
+    "commit_resolution": "UNRESOLVED_API_RATE_LIMIT",
+    "symbolic_ref": "main",
+    "resolved_commit": null
+  },
+  "pytorch_custom": {
+    "url": "https://api.github.com/repos/pytorch/pytorch/commits/b4e4ee81d3",
+    "error": "HTTP Error 403: rate limit exceeded"
+  },
+  "pytorch_release": {
+    "url": "https://api.github.com/repos/pytorch/pytorch/commits/v2.10.0",
+    "error": "HTTP Error 403: rate limit exceeded",
+    "ref": "v2.10.0",
+    "commit_resolution": "UNRESOLVED_API_RATE_LIMIT",
+    "symbolic_ref": "v2.10.0",
+    "resolved_commit": null
+  },
+  "torch_npu_release": {
+    "url": "https://api.github.com/repos/Ascend/pytorch/commits/v2.10.0",
+    "error": "HTTP Error 403: rate limit exceeded",
+    "ref": "v2.10.0",
+    "commit_resolution": "UNRESOLVED_API_RATE_LIMIT",
+    "symbolic_ref": "v2.10.0",
+    "resolved_commit": null
+  }
+}

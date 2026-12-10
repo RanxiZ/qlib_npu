@@ -1,0 +1,73 @@
+
+__aicore__ inline void SetLreluMode(bool lreluMode)
+{
+    if (lreluMode) {
+        set_ctrl(sbitset1(get_ctrl(), LEAKY_RELU_MODE_BIT));
+    } else {
+        set_ctrl(sbitset0(get_ctrl(), LEAKY_RELU_MODE_BIT));
+    }
+}
+
+__aicore__ inline void SetHF32ModeImpl(bool hf32Mode)
+{
+    if (hf32Mode) {
+        set_ctrl(sbitset1(get_ctrl(), HF32_MODE_BIT));
+    } else {
+        set_ctrl(sbitset0(get_ctrl(), HF32_MODE_BIT));
+    }
+}
+
+__aicore__ inline void SetHF32TransModeImpl(bool hf32TransMode)
+{
+    if (hf32TransMode) {
+        set_ctrl(sbitset1(get_ctrl(), HF32_TRANS_MODE_BIT));
+    } else {
+        set_ctrl(sbitset0(get_ctrl(), HF32_TRANS_MODE_BIT));
+    }
+}
+
+__aicore__ inline void SetMMLayoutTransformImpl(bool mmLayoutMode)
+{
+    if (mmLayoutMode) {
+        set_ctrl(sbitset1(get_ctrl(), MM_LAYOUT_MODE_BIT));
+    } else {
+        set_ctrl(sbitset0(get_ctrl(), MM_LAYOUT_MODE_BIT));
+    }
+}
+
+template <bool castMode>
+__aicore__ inline void SetCastOverflowModeImpl()
+{
+    if constexpr (castMode) {
+        set_ctrl(sbitset1(get_ctrl(), CAST_MODE_BIT));
+    } else {
+        set_ctrl(sbitset0(get_ctrl(), CAST_MODE_BIT));
+    }
+    if (unlikely(enableHF32)) {
+        SetHF32Mode(1);
+    } else {
+        SetHF32Mode(0);
+    }
+    if (unlikely(transMode == 1)) {
+        SetHF32TransMode(1);
+    } else {
+        SetHF32TransMode(0);
+    }
+}
+
+template <
+    class A_TYPE, class B_TYPE, class C_TYPE, class BIAS_TYPE, const auto& MM_CFG, class MM_CB,
+layout 0.0 [[-17.0, -27.0, 14.0, 18.0], [-3.0, -16.0, -20.0, -17.0]] [[-17.0, -27.0, 14.0, 18.0], [-3.0, -16.0, -20.0, -17.0]]
+CAPABILITY={"large_small_cancel": {"measured": 0.0, "fp64": 1.0}, "cancel_small": {"measured": 1.0, "fp64": 1.0}, "low_bits": {"measured": 1.0000152587890625, "fp64": 1.0000152587890625}}
+  File "/usr/local/python3.12.13/lib/python3.12/site-packages/torch_npu/npu/utils.py", line 72, in synchronize
+    return torch_npu._C._npu_synchronize()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: npuSynchronizeDevice:../torch_npu/csrc/core/npu/NPUStream.cpp:703 NPU function error: device error type 3, error code is 507015
+[ERROR] 2026-11-26-08:24:04 (PID:1072332, Device:0, RankID:-1) ERR00100 PTA call acl api failed
+ties {"K": 20, "side": "left", "c": [1.00048828125, 1.00146484375, 1.00244140625, -1.00048828125, -1.00146484375, -1.00244140625], "b": [1.0009765625, 1.001953125, 1.0029296875, -1.0009765625, -1.001953125, -1.0029296875], "expected": [1, 1.001953125, 1.001953125, -1, -1.001953125, -1.001953125]}
+ties {"K": 20, "side": "right", "c": [1.00048828125, 1.00146484375, 1.00244140625, -1.00048828125, -1.00146484375, -1.00244140625], "b": [1.0009765625, 1.001953125, 1.0029296875, -1.0009765625, -1.001953125, -1.0029296875], "expected": [1, 1.001953125, 1.001953125, -1, -1.001953125, -1.001953125]}
+ties {"K": 64, "side": "left", "c": [1.00048828125, 1.00146484375, 1.00244140625, -1.00048828125, -1.00146484375, -1.00244140625], "b": [1.0009765625, 1.001953125, 1.0029296875, -1.0009765625, -1.001953125, -1.0029296875], "expected": [1, 1.001953125, 1.001953125, -1, -1.001953125, -1.001953125]}
+ties {"K": 64, "side": "right", "c": [1.00048828125, 1.00146484375, 1.00244140625, -1.00048828125, -1.00146484375, -1.00244140625], "b": [1.0009765625, 1.001953125, 1.0029296875, -1.0009765625, -1.001953125, -1.0029296875], "expected": [1, 1.001953125, 1.001953125, -1, -1.001953125, -1.001953125]}
+acc small_bits 1.0000038146972656 1.0000038146972656
+acc carry 0.0 1.0
+acc cancel 1.0 1.0

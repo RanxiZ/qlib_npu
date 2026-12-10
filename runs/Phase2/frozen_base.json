@@ -1,0 +1,132 @@
+{
+  "time": "2026-11-27T16:20:24.212663+08:00",
+  "model": "GRU",
+  "candidate": "MixedProjection-FusedGatesTrainOnly",
+  "recorder": "de447b0b0e1f415989dd434e26eaaba1",
+  "formal_reference": "b4d9ae54eb4143b99a5f6449f3f05260",
+  "rule": "Decimal ROUND_DOWN; sign and integer part included",
+  "identity": {
+    "checkpoint_named_sha256": "63c408608847bdbc07ce826af628ba2b101d28e462d40b417e2bcfa5e0682fb2",
+    "checkpoint_file_sha256": "ef1129cde5865133bb86ba205e1179a96a6288fd3fc26276a4ea45d1088c67c0",
+    "prediction_rows": 261207,
+    "days": 871,
+    "exit_status": 0,
+    "remote": "/workspace/gru_alignment/gspec16_trainonly"
+  },
+  "train": "MixedProjection projections + mature _thnn_fused_gru_cell, dual biases supplied once",
+  "train_eval_valid_selection_predict": "original D MixedProjection; no FusedGates or Addmv",
+  "production_batches": [
+    16000,
+    5207
+  ],
+  "phase1": {
+    "train_mse4": 15,
+    "valid_mse4": 15,
+    "total_epochs": 15,
+    "best_epoch_zero_based": 4,
+    "signals4": 4
+  },
+  "higher_signal_protection": {
+    "IC": 6,
+    "ICIR": 5,
+    "Rank IC": 5,
+    "Rank ICIR": 5
+  },
+  "counts": {
+    "all": [
+      10,
+      10,
+      3,
+      2,
+      2
+    ],
+    "model_related": [
+      10,
+      10,
+      3,
+      2,
+      2
+    ],
+    "signal": [
+      4,
+      4,
+      1,
+      0,
+      0
+    ],
+    "backtest": [
+      6,
+      6,
+      2,
+      2,
+      2
+    ]
+  },
+  "seconds": "368.52604887261987",
+  "remaining_backtest4": {
+    "1day.excess_return_with_cost.annualized_return": {
+      "pass": false,
+      "target": {
+        "low": "0.0388",
+        "high": "0.0389",
+        "low_included": true,
+        "high_included": false,
+        "sign": "positive"
+      },
+      "reference_prefix": "0.0388",
+      "candidate_prefix": "0.0386",
+      "distance": "0.000129246816686515",
+      "at_excluded_boundary": false
+    },
+    "1day.excess_return_with_cost.information_ratio": {
+      "pass": false,
+      "target": {
+        "low": "0.5336",
+        "high": "0.5337",
+        "low_included": true,
+        "high_included": false,
+        "sign": "positive"
+      },
+      "reference_prefix": "0.5336",
+      "candidate_prefix": "0.5317",
+      "distance": "0.0018120923856627",
+      "at_excluded_boundary": false
+    },
+    "1day.excess_return_without_cost.annualized_return": {
+      "pass": false,
+      "target": {
+        "low": "0.0824",
+        "high": "0.0825",
+        "low_included": true,
+        "high_included": false,
+        "sign": "positive"
+      },
+      "reference_prefix": "0.0824",
+      "candidate_prefix": "0.0823",
+      "distance": "0.0000801102278543",
+      "at_excluded_boundary": false
+    },
+    "1day.excess_return_without_cost.information_ratio": {
+      "pass": false,
+      "target": {
+        "low": "1.1332",
+        "high": "1.1333",
+        "low_included": true,
+        "high_included": false,
+        "sign": "positive"
+      },
+      "reference_prefix": "1.1332",
+      "candidate_prefix": "1.1319",
+      "distance": "0.0012658349865749",
+      "at_excluded_boundary": false
+    }
+  },
+  "unrounded_and_7_8_mse": "UNKNOWN; no rerun",
+  "code_sha256": {
+    "runs/GSPEC-16/formal.py": "cb4a1b424e4f79cd3dcaa17855a323f7bbd21407c2c3e9ff806ea066f3fee844",
+    "runs/Acceleration/candidates.py": "37137232966e97bb386e58d8d40c87c0a9c6c87bdf70e289cced2ae768c52304"
+  },
+  "next_candidate": null,
+  "new_runs": 0,
+  "next_candidate_gate": "distinct mature-operator production mechanism with concrete evidence; preserve phase1 and prioritize existing signal5/IC6; do not repeat closed routes"
+}

@@ -1,0 +1,22 @@
+{
+  "role": "official Reviewer",
+  "task": "/root/p02_official_diagnosis/official_reviewer",
+  "decision": "STATIC_REVIEW_PASS_READY_FOR_SPECIFIC_AUTHORIZATION",
+  "source_sha256": "9cda2a19983bba69a4d23b2cc487498c351fee0db4a758f642c5e7ee5f2e3f3e",
+  "target_runtime_import": "NOT_RUN",
+  "device": "NOT_RUN",
+  "updates_authorized": false,
+  "source_changes": 0,
+  "AST_only": true,
+  "zero_update_mechanism": "preAdam exception +10param/fullinitialSHA+emptyoptimizerstate",
+  "A100_trueLoss_accuracy_claim": "UNKNOWN",
+  "fixedU_runs": 0,
+  "reviewed_files_sha256": {
+    "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/GRU-FullCompatibility-V1/l0_scope_evidence/l0_scope_evidence.py": "9cda2a19983bba69a4d23b2cc487498c351fee0db4a758f642c5e7ee5f2e3f3e",
+    "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/GRU-FullCompatibility-V1/l0_scope_evidence/request.json": "f3d3ddc914d904e3ea18b1fbe093b1fedfd7fcc2967df81ffdd119e524c4ed10",
+    "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/GRU-FullCompatibility-V1/l0_scope_evidence/local_preflight.json": "7589a14e274f7c7bbd2bd1dc07b4d197c6370c8804e322ed60ecb0f21b63451a",
+    "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/GRU-FullCompatibility-V1/integration/candidate.py": "0d6f94f1ddc2cb3a260557f25137eb588aa7fd7c842a9eb38830a03b57123c7f",
+    "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/Acceleration/candidates.py": "37137232966e97bb386e58d8d40c87c0a9c6c87bdf70e289cced2ae768c52304",
+    "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/source/qlib/contrib/model/GRU_NPU.py": "c1493c69421f8ff71c1df706969b4b050675a6dc0e824fa3a72ff74f61531594"
+  }
+}

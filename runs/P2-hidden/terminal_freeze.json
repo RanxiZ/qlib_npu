@@ -1,0 +1,23 @@
+{
+  "checkpoint": "cb4dce507ccb488b82b9fddedd94212f",
+  "fp64_weight_sha": "bea1e8c07ad9f8b710f86e7477e6f7d76ab7e3c70cce63f032b0c135cfeecf6d",
+  "a100_result": "/tmp/gru_terminal_full_MEE336",
+  "recorder": "d47b855df8404966b15c0e41e7982adb",
+  "remote_only": [
+    "prediction.pkl",
+    "daily.pkl",
+    "portfolio.pkl",
+    "indicators.pkl",
+    "mlruns"
+  ],
+  "remote_hashes_verified": false,
+  "local_sha256": {
+    "runs/P2-hidden/a100_layer.json": "74cab6c6f9c0c9e7aa36d8ff0356030527e66123e684694169ddfece11ce0eea",
+    "runs/P2-hidden/a100_prefix.json": "8803da0132bc289b2896721c3474f04ef2779a73561c9480138d959162e3c2d8",
+    "runs/P2-hidden/terminal_full.json": "b322a61e6dff4ad491b0fa1da69290345a550dccf2741aee1287497d3447b6fc",
+    "runs/P2-hidden/time_split.log": "12e3ca748f21f4721af0557cdbf9aa857347103125430398127cc41c74ba0806",
+    "runs/P2-hidden/decision.md": "25dd5fd514953a0be9ca6df29ed6857bace7230ce194dc49e838b5ce4c66c161",
+    "tools/a100_last_step.sh": "c84f2e51fd839757c96dae55b890bac538b19fb5a0364ab98efc1b9d7bdd296e",
+    "tools/a100_terminal_full.sh": "713fb8665c73c170402083438d60e779a03c2f566274f2f05ebd7393d020e44e"
+  }
+}

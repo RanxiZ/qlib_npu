@@ -1,0 +1,19 @@
+/workspace/gru_alignment/gru_rspec_V0AZ8I
+See the caveats in the documentation: https://pandas.pydata.org/pandas-docs/stable/user_guide/indexing.html#returning-a-view-versus-a-copy
+  df[cols] = t
+[1280709:MainThread](2026-11-26 09:30:40,805) INFO - qlib.timer - [log.py:127] - Time cost: 0.138s | CSRankNorm Done
+[1280709:MainThread](2026-11-26 09:30:40,805) INFO - qlib.timer - [log.py:127] - Time cost: 0.670s | fit & process data Done
+[1280709:MainThread](2026-11-26 09:30:40,806) INFO - qlib.timer - [log.py:127] - Time cost: 12.554s | Init data Done
+[1280709:MainThread](2026-11-26 09:30:42,417) INFO - qlib.GRU_NPU - [GRU_NPU.py:282] - training...
+[1280709:MainThread](2026-11-26 09:30:42,417) INFO - qlib.GRU_NPU - [GRU_NPU.py:286] - Epoch0:
+[1280709:MainThread](2026-11-26 09:30:42,418) INFO - qlib.GRU_NPU - [GRU_NPU.py:287] - training...
+[1280709:MainThread](2026-11-26 09:30:43,163) ERROR - qlib.workflow - [utils.py:41] - An exception has been raised[AssertionError: ].
+  File "/workspace/gru_alignment/gru_rspec_V0AZ8I/probe.py", line 59, in <module>
+    try:m.fit(ds)
+        ^^^^^^^^^
+  File "/workspace/gru_publish_20261124/qlib/contrib/model/GRU_NPU.py", line 288, in fit
+    self.train_epoch(train_loader)
+  File "/workspace/gru_alignment/gru_rspec_V0AZ8I/probe.py", line 37, in audit
+    assert hashlib.sha256(x.numpy().tobytes()).hexdigest()=='598add0a9585efc275e1d91849d03e230901233908277e61c0550b09897809a5'
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 

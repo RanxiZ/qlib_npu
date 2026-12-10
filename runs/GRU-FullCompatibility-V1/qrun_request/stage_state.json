@@ -1,0 +1,20 @@
+{
+  "P04_Q1": "COMPLETE_RESEARCH_NOT_PROMOTED",
+  "candidate": "FullCompatibility-V1 preserved research combination",
+  "formal_baseline": "GSPEC16 unchanged",
+  "business_counts": [
+    8,
+    5,
+    0,
+    0,
+    0
+  ],
+  "source": "request.json",
+  "next": "official diagnosis localfollowup,secondbatch reference requestpending",
+  "new_device_budget_remaining": 0,
+  "official_followup": "REVIEWED",
+  "specific_root_cause": "insufficient evidence",
+  "next_request": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/GRU-FullCompatibility-V1/second_batch_evidence/request.json",
+  "next_entry_sha256": "5e1af9619f74216b47f47edc38668a119a8b18ae427fb9ffc12b89d23ed21f33",
+  "next_execution_authorized": false
+}

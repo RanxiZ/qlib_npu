@@ -1,0 +1,28 @@
+{
+  "published": "GRU-Program-P01-P06-ReviewPlan-20261202",
+  "received": [
+    "ALSTM-FullCompatibility-V1-FIFO140-CleanPass-20261202",
+    "TF-Evolution-1.0.1-Codex-ToolBridge-20261202"
+  ],
+  "peer_receipts": {
+    "ALSTM": false,
+    "Transformer": false,
+    "TCN": false
+  },
+  "pending_receivers": [
+    "ALSTM",
+    "Transformer",
+    "TCN"
+  ],
+  "reused": [
+    "FIFO13920/20及新库",
+    "ALSTM检查方法，不移用结果",
+    "TF性能进化工具桥限制及方法"
+  ],
+  "avoided": [
+    "20项重跑",
+    "RNA/CPU故障模拟重跑",
+    "重编译",
+    "新增A100诊断"
+  ]
+}

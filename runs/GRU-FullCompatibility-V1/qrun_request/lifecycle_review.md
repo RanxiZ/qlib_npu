@@ -1,0 +1,7 @@
+# P04-Q1生命周期前置审核
+
+批准run.py原SHA未改。候选weight_gradient先返回compute原始value给Autograd，另将value.detach().clone()存入dw_calls；clone是独立审计存储，不是模型梯度的唯一所有者或RNA pack依赖。训练loader在原train_epoch完成loss.backward/clip/Adam后恢复yield，才清理审计列表；不改变返回对象、不修改.grad、不改dX/dH边，也没有加入同步。
+
+自定义WeightVJP对原权重detach，仅在正确槽位返回RNA，source/gate准备保留原计算规范。RNA Host队列闭包按值持有s/g/os/og四Tensor，任务执行时在调用者流recordStream四存储，worker设备guard生效；后续matmul/clone/Adam依赖由原torch-npu任务顺序及框架分配器管理。清理独立clone不应删除框架仍持有的原梯度或Host闭包Tensor。已有模型optimizer保留原p.grad直到后续zero_grad。
+
+结论：源码未见明确提前释放或梯度路径阻塞，不增加局部设备实验。此为源码/官方接口契约审核，不能宣称清理后的全部异步生命周期已实测；本次完整运行提供该生产路径的实际证据，不能代替所有调度证明。保留第二批成熟参考缺口，按用户批准的探索性范围继续；如目标实际导入发现明确错误则停止，不修改获批SHA。

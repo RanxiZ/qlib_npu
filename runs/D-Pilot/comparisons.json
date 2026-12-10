@@ -1,0 +1,1377 @@
+{
+  "A": {
+    "counts": [
+      12,
+      11,
+      10
+    ],
+    "metrics": {
+      "IC": {
+        "left": "0.029288093199504043",
+        "right": "0.02928810613058359",
+        "difference": "-1.2931079547E-8",
+        "checks": [
+          [
+            true,
+            "0"
+          ],
+          [
+            true,
+            "0"
+          ],
+          [
+            false,
+            "1.1800495957E-8"
+          ]
+        ]
+      },
+      "ICIR": {
+        "left": "0.23321681434296374",
+        "right": "0.23321691446501233",
+        "difference": "-1.0012204859E-7",
+        "checks": [
+          [
+            true,
+            "0"
+          ],
+          [
+            false,
+            "3.565703626E-8"
+          ],
+          [
+            false,
+            "9.065703626E-8"
+          ]
+        ]
+      },
+      "Rank IC": {
+        "left": "0.04089040665604684",
+        "right": "0.0408912309076274",
+        "difference": "-8.2425158056E-7",
+        "checks": [
+          [
+            false,
+            "9.334395316E-8"
+          ],
+          [
+            false,
+            "7.4334395316E-7"
+          ],
+          [
+            false,
+            "8.1834395316E-7"
+          ]
+        ]
+      },
+      "Rank ICIR": {
+        "left": "0.33366602066265316",
+        "right": "0.33367340614647517",
+        "difference": "-0.00000738548382201",
+        "checks": [
+          [
+            false,
+            "0.00000647933734684"
+          ],
+          [
+            false,
+            "0.00000732933734684"
+          ],
+          [
+            false,
+            "0.00000738433734684"
+          ]
+        ]
+      },
+      "1day.excess_return_with_cost.mean": {
+        "left": "0.00015288737128863665",
+        "right": "0.00015288737128863665",
+        "difference": "0E-20",
+        "checks": [
+          [
+            true,
+            "0"
+          ],
+          [
+            true,
+            "0"
+          ],
+          [
+            true,
+            "0"
+          ]
+        ]
+      },
+      "1day.excess_return_with_cost.std": {
+        "left": "0.004710199515981037",
+        "right": "0.004710199515981037",
+        "difference": "0E-18",
+        "checks": [
+          [
+            true,
+            "0"
+          ],
+          [
+            true,
+            "0"
+          ],
+          [
+            true,
+            "0"
+          ]
+        ]
+      },
+      "1day.excess_return_with_cost.annualized_return": {
+        "left": "0.036387194366695526",
+        "right": "0.036387194366695526",
+        "difference": "0E-18",
+        "checks": [
+          [
+            true,
+            "0"
+          ],
+          [
+            true,
+            "0"
+          ],
+          [
+            true,
+            "0"
+          ]
+        ]
+      },
+      "1day.excess_return_with_cost.information_ratio": {
+        "left": "0.5007498047181094",
+        "right": "0.5007498047181094",
+        "difference": "0E-16",
+        "checks": [
+          [
+            true,
+            "0"
+          ],
+          [
+            true,
+            "0"
+          ],
+          [
+            true,
+            "0"
+          ]
+        ]
+      },
+      "1day.excess_return_with_cost.max_drawdown": {
+        "left": "-0.12958890361158812",
+        "right": "-0.12958890361158812",
+        "difference": "0E-17",
+        "checks": [
+          [
+            true,
+            "0"
+          ],
+          [
+            true,
+            "0"
+          ],
+          [
+            true,
+            "0"
+          ]
+        ]
+      },
+      "1day.excess_return_without_cost.mean": {
+        "left": "0.00033630251683854935",
+        "right": "0.00033630251683854935",
+        "difference": "0E-20",
+        "checks": [
+          [
+            true,
+            "0"
+          ],
+          [
+            true,
+            "0"
+          ],
+          [
+            true,
+            "0"
+          ]
+        ]
+      },
+      "1day.excess_return_without_cost.std": {
+        "left": "0.004710498589577238",
+        "right": "0.004710498589577238",
+        "difference": "0E-18",
+        "checks": [
+          [
+            true,
+            "0"
+          ],
+          [
+            true,
+            "0"
+          ],
+          [
+            true,
+            "0"
+          ]
+        ]
+      },
+      "1day.excess_return_without_cost.annualized_return": {
+        "left": "0.08003999900757475",
+        "right": "0.08003999900757475",
+        "difference": "0E-17",
+        "checks": [
+          [
+            true,
+            "0"
+          ],
+          [
+            true,
+            "0"
+          ],
+          [
+            true,
+            "0"
+          ]
+        ]
+      },
+      "1day.excess_return_without_cost.information_ratio": {
+        "left": "1.1014168543563423",
+        "right": "1.1014168543563423",
+        "difference": "0E-16",
+        "checks": [
+          [
+            true,
+            "0"
+          ],
+          [
+            true,
+            "0"
+          ],
+          [
+            true,
+            "0"
+          ]
+        ]
+      },
+      "1day.excess_return_without_cost.max_drawdown": {
+        "left": "-0.10634137317468367",
+        "right": "-0.10634137317468367",
+        "difference": "0E-17",
+        "checks": [
+          [
+            true,
+            "0"
+          ],
+          [
+            true,
+            "0"
+          ],
+          [
+            true,
+            "0"
+          ]
+        ]
+      }
+    }
+  },
+  "B": {
+    "counts": [
+      13,
+      12,
+      10
+    ],
+    "metrics": {
+      "IC": {
+        "left": "0.029288093199504043",
+        "right": "0.029288097285734255",
+        "difference": "-4.086230212E-9",
+        "checks": [
+          [
+            true,
+            "0"
+          ],
+          [
+            true,
+            "0"
+          ],
+          [
+            false,
+            "1.800495957E-9"
+          ]
+        ]
+      },
+      "ICIR": {
+        "left": "0.23321681434296374",
+        "right": "0.23321684453790978",
+        "difference": "-3.019494604E-8",
+        "checks": [
+          [
+            true,
+            "0"
+          ],
+          [
+            true,
+            "0"
+          ],
+          [
+            false,
+            "2.065703626E-8"
+          ]
+        ]
+      },
+      "Rank IC": {
+        "left": "0.04089040665604684",
+        "right": "0.04089020166625647",
+        "difference": "2.0498979037E-7",
+        "checks": [
+          [
+            true,
+            "0"
+          ],
+          [
+            false,
+            "1.5665604684E-7"
+          ],
+          [
+            false,
+            "2.0165604684E-7"
+          ]
+        ]
+      },
+      "Rank ICIR": {
+        "left": "0.33366602066265316",
+        "right": "0.333664207264423",
+        "difference": "0.00000181339823016",
+        "checks": [
+          [
+            false,
+            "0.00000152066265316"
+          ],
+          [
+            false,
+            "0.00000177066265316"
+          ],
+          [
+            false,
+            "0.00000180566265316"
+          ]
+        ]
+      },
+      "1day.excess_return_with_cost.mean": {
+        "left": "0.00015288737128863665",
+        "right": "0.00015288737128863665",
+        "difference": "0E-20",
+        "checks": [
+          [
+            true,
+            "0"
+          ],
+          [
+            true,
+            "0"
+          ],
+          [
+            true,
+            "0"
+          ]
+        ]
+      },
+      "1day.excess_return_with_cost.std": {
+        "left": "0.004710199515981037",
+        "right": "0.004710199515981037",
+        "difference": "0E-18",
+        "checks": [
+          [
+            true,
+            "0"
+          ],
+          [
+            true,
+            "0"
+          ],
+          [
+            true,
+            "0"
+          ]
+        ]
+      },
+      "1day.excess_return_with_cost.annualized_return": {
+        "left": "0.036387194366695526",
+        "right": "0.036387194366695526",
+        "difference": "0E-18",
+        "checks": [
+          [
+            true,
+            "0"
+          ],
+          [
+            true,
+            "0"
+          ],
+          [
+            true,
+            "0"
+          ]
+        ]
+      },
+      "1day.excess_return_with_cost.information_ratio": {
+        "left": "0.5007498047181094",
+        "right": "0.5007498047181094",
+        "difference": "0E-16",
+        "checks": [
+          [
+            true,
+            "0"
+          ],
+          [
+            true,
+            "0"
+          ],
+          [
+            true,
+            "0"
+          ]
+        ]
+      },
+      "1day.excess_return_with_cost.max_drawdown": {
+        "left": "-0.12958890361158812",
+        "right": "-0.12958890361158812",
+        "difference": "0E-17",
+        "checks": [
+          [
+            true,
+            "0"
+          ],
+          [
+            true,
+            "0"
+          ],
+          [
+            true,
+            "0"
+          ]
+        ]
+      },
+      "1day.excess_return_without_cost.mean": {
+        "left": "0.00033630251683854935",
+        "right": "0.00033630251683854935",
+        "difference": "0E-20",
+        "checks": [
+          [
+            true,
+            "0"
+          ],
+          [
+            true,
+            "0"
+          ],
+          [
+            true,
+            "0"
+          ]
+        ]
+      },
+      "1day.excess_return_without_cost.std": {
+        "left": "0.004710498589577238",
+        "right": "0.004710498589577238",
+        "difference": "0E-18",
+        "checks": [
+          [
+            true,
+            "0"
+          ],
+          [
+            true,
+            "0"
+          ],
+          [
+            true,
+            "0"
+          ]
+        ]
+      },
+      "1day.excess_return_without_cost.annualized_return": {
+        "left": "0.08003999900757475",
+        "right": "0.08003999900757475",
+        "difference": "0E-17",
+        "checks": [
+          [
+            true,
+            "0"
+          ],
+          [
+            true,
+            "0"
+          ],
+          [
+            true,
+            "0"
+          ]
+        ]
+      },
+      "1day.excess_return_without_cost.information_ratio": {
+        "left": "1.1014168543563423",
+        "right": "1.1014168543563423",
+        "difference": "0E-16",
+        "checks": [
+          [
+            true,
+            "0"
+          ],
+          [
+            true,
+            "0"
+          ],
+          [
+            true,
+            "0"
+          ]
+        ]
+      },
+      "1day.excess_return_without_cost.max_drawdown": {
+        "left": "-0.10634137317468367",
+        "right": "-0.10634137317468367",
+        "difference": "0E-17",
+        "checks": [
+          [
+            true,
+            "0"
+          ],
+          [
+            true,
+            "0"
+          ],
+          [
+            true,
+            "0"
+          ]
+        ]
+      }
+    }
+  },
+  "C": {
+    "counts": [
+      14,
+      12,
+      11
+    ],
+    "metrics": {
+      "IC": {
+        "left": "0.02928810613058359",
+        "right": "0.029288103739234385",
+        "difference": "2.391349205E-9",
+        "checks": [
+          [
+            true,
+            "0"
+          ],
+          [
+            true,
+            "0"
+          ],
+          [
+            false,
+            "1.13058359E-9"
+          ]
+        ]
+      },
+      "ICIR": {
+        "left": "0.23321691446501233",
+        "right": "0.2332169055085696",
+        "difference": "8.95644273E-9",
+        "checks": [
+          [
+            true,
+            "0"
+          ],
+          [
+            true,
+            "0"
+          ],
+          [
+            true,
+            "0"
+          ]
+        ]
+      },
+      "Rank IC": {
+        "left": "0.0408912309076274",
+        "right": "0.040891080589377064",
+        "difference": "1.50318250336E-7",
+        "checks": [
+          [
+            true,
+            "0"
+          ],
+          [
+            false,
+            "8.09076274E-8"
+          ],
+          [
+            false,
+            "1.459076274E-7"
+          ]
+        ]
+      },
+      "Rank ICIR": {
+        "left": "0.33367340614647517",
+        "right": "0.3336727750050702",
+        "difference": "6.3114140497E-7",
+        "checks": [
+          [
+            true,
+            "0"
+          ],
+          [
+            false,
+            "5.5614647517E-7"
+          ],
+          [
+            false,
+            "6.2114647517E-7"
+          ]
+        ]
+      },
+      "1day.excess_return_with_cost.mean": {
+        "left": "0.00015288737128863665",
+        "right": "0.00015288737128863665",
+        "difference": "0E-20",
+        "checks": [
+          [
+            true,
+            "0"
+          ],
+          [
+            true,
+            "0"
+          ],
+          [
+            true,
+            "0"
+          ]
+        ]
+      },
+      "1day.excess_return_with_cost.std": {
+        "left": "0.004710199515981037",
+        "right": "0.004710199515981037",
+        "difference": "0E-18",
+        "checks": [
+          [
+            true,
+            "0"
+          ],
+          [
+            true,
+            "0"
+          ],
+          [
+            true,
+            "0"
+          ]
+        ]
+      },
+      "1day.excess_return_with_cost.annualized_return": {
+        "left": "0.036387194366695526",
+        "right": "0.036387194366695526",
+        "difference": "0E-18",
+        "checks": [
+          [
+            true,
+            "0"
+          ],
+          [
+            true,
+            "0"
+          ],
+          [
+            true,
+            "0"
+          ]
+        ]
+      },
+      "1day.excess_return_with_cost.information_ratio": {
+        "left": "0.5007498047181094",
+        "right": "0.5007498047181094",
+        "difference": "0E-16",
+        "checks": [
+          [
+            true,
+            "0"
+          ],
+          [
+            true,
+            "0"
+          ],
+          [
+            true,
+            "0"
+          ]
+        ]
+      },
+      "1day.excess_return_with_cost.max_drawdown": {
+        "left": "-0.12958890361158812",
+        "right": "-0.12958890361158812",
+        "difference": "0E-17",
+        "checks": [
+          [
+            true,
+            "0"
+          ],
+          [
+            true,
+            "0"
+          ],
+          [
+            true,
+            "0"
+          ]
+        ]
+      },
+      "1day.excess_return_without_cost.mean": {
+        "left": "0.00033630251683854935",
+        "right": "0.00033630251683854935",
+        "difference": "0E-20",
+        "checks": [
+          [
+            true,
+            "0"
+          ],
+          [
+            true,
+            "0"
+          ],
+          [
+            true,
+            "0"
+          ]
+        ]
+      },
+      "1day.excess_return_without_cost.std": {
+        "left": "0.004710498589577238",
+        "right": "0.004710498589577238",
+        "difference": "0E-18",
+        "checks": [
+          [
+            true,
+            "0"
+          ],
+          [
+            true,
+            "0"
+          ],
+          [
+            true,
+            "0"
+          ]
+        ]
+      },
+      "1day.excess_return_without_cost.annualized_return": {
+        "left": "0.08003999900757475",
+        "right": "0.08003999900757475",
+        "difference": "0E-17",
+        "checks": [
+          [
+            true,
+            "0"
+          ],
+          [
+            true,
+            "0"
+          ],
+          [
+            true,
+            "0"
+          ]
+        ]
+      },
+      "1day.excess_return_without_cost.information_ratio": {
+        "left": "1.1014168543563423",
+        "right": "1.1014168543563423",
+        "difference": "0E-16",
+        "checks": [
+          [
+            true,
+            "0"
+          ],
+          [
+            true,
+            "0"
+          ],
+          [
+            true,
+            "0"
+          ]
+        ]
+      },
+      "1day.excess_return_without_cost.max_drawdown": {
+        "left": "-0.10634137317468367",
+        "right": "-0.10634137317468367",
+        "difference": "0E-17",
+        "checks": [
+          [
+            true,
+            "0"
+          ],
+          [
+            true,
+            "0"
+          ],
+          [
+            true,
+            "0"
+          ]
+        ]
+      }
+    }
+  },
+  "D": {
+    "counts": [
+      12,
+      11,
+      10
+    ],
+    "metrics": {
+      "IC": {
+        "left": "0.02928810613058359",
+        "right": "0.029288097285734255",
+        "difference": "8.844849335E-9",
+        "checks": [
+          [
+            true,
+            "0"
+          ],
+          [
+            true,
+            "0"
+          ],
+          [
+            false,
+            "1.13058359E-9"
+          ]
+        ]
+      },
+      "ICIR": {
+        "left": "0.23321691446501233",
+        "right": "0.23321684453790978",
+        "difference": "6.992710255E-8",
+        "checks": [
+          [
+            true,
+            "0"
+          ],
+          [
+            false,
+            "6.446501233E-8"
+          ],
+          [
+            false,
+            "6.946501233E-8"
+          ]
+        ]
+      },
+      "Rank IC": {
+        "left": "0.0408912309076274",
+        "right": "0.04089020166625647",
+        "difference": "0.00000102924137093",
+        "checks": [
+          [
+            false,
+            "7.309076274E-7"
+          ],
+          [
+            false,
+            "9.809076274E-7"
+          ],
+          [
+            false,
+            "0.0000010259076274"
+          ]
+        ]
+      },
+      "Rank ICIR": {
+        "left": "0.33367340614647517",
+        "right": "0.333664207264423",
+        "difference": "0.00000919888205217",
+        "checks": [
+          [
+            false,
+            "0.00000890614647517"
+          ],
+          [
+            false,
+            "0.00000915614647517"
+          ],
+          [
+            false,
+            "0.00000919114647517"
+          ]
+        ]
+      },
+      "1day.excess_return_with_cost.mean": {
+        "left": "0.00015288737128863665",
+        "right": "0.00015288737128863665",
+        "difference": "0E-20",
+        "checks": [
+          [
+            true,
+            "0"
+          ],
+          [
+            true,
+            "0"
+          ],
+          [
+            true,
+            "0"
+          ]
+        ]
+      },
+      "1day.excess_return_with_cost.std": {
+        "left": "0.004710199515981037",
+        "right": "0.004710199515981037",
+        "difference": "0E-18",
+        "checks": [
+          [
+            true,
+            "0"
+          ],
+          [
+            true,
+            "0"
+          ],
+          [
+            true,
+            "0"
+          ]
+        ]
+      },
+      "1day.excess_return_with_cost.annualized_return": {
+        "left": "0.036387194366695526",
+        "right": "0.036387194366695526",
+        "difference": "0E-18",
+        "checks": [
+          [
+            true,
+            "0"
+          ],
+          [
+            true,
+            "0"
+          ],
+          [
+            true,
+            "0"
+          ]
+        ]
+      },
+      "1day.excess_return_with_cost.information_ratio": {
+        "left": "0.5007498047181094",
+        "right": "0.5007498047181094",
+        "difference": "0E-16",
+        "checks": [
+          [
+            true,
+            "0"
+          ],
+          [
+            true,
+            "0"
+          ],
+          [
+            true,
+            "0"
+          ]
+        ]
+      },
+      "1day.excess_return_with_cost.max_drawdown": {
+        "left": "-0.12958890361158812",
+        "right": "-0.12958890361158812",
+        "difference": "0E-17",
+        "checks": [
+          [
+            true,
+            "0"
+          ],
+          [
+            true,
+            "0"
+          ],
+          [
+            true,
+            "0"
+          ]
+        ]
+      },
+      "1day.excess_return_without_cost.mean": {
+        "left": "0.00033630251683854935",
+        "right": "0.00033630251683854935",
+        "difference": "0E-20",
+        "checks": [
+          [
+            true,
+            "0"
+          ],
+          [
+            true,
+            "0"
+          ],
+          [
+            true,
+            "0"
+          ]
+        ]
+      },
+      "1day.excess_return_without_cost.std": {
+        "left": "0.004710498589577238",
+        "right": "0.004710498589577238",
+        "difference": "0E-18",
+        "checks": [
+          [
+            true,
+            "0"
+          ],
+          [
+            true,
+            "0"
+          ],
+          [
+            true,
+            "0"
+          ]
+        ]
+      },
+      "1day.excess_return_without_cost.annualized_return": {
+        "left": "0.08003999900757475",
+        "right": "0.08003999900757475",
+        "difference": "0E-17",
+        "checks": [
+          [
+            true,
+            "0"
+          ],
+          [
+            true,
+            "0"
+          ],
+          [
+            true,
+            "0"
+          ]
+        ]
+      },
+      "1day.excess_return_without_cost.information_ratio": {
+        "left": "1.1014168543563423",
+        "right": "1.1014168543563423",
+        "difference": "0E-16",
+        "checks": [
+          [
+            true,
+            "0"
+          ],
+          [
+            true,
+            "0"
+          ],
+          [
+            true,
+            "0"
+          ]
+        ]
+      },
+      "1day.excess_return_without_cost.max_drawdown": {
+        "left": "-0.10634137317468367",
+        "right": "-0.10634137317468367",
+        "difference": "0E-17",
+        "checks": [
+          [
+            true,
+            "0"
+          ],
+          [
+            true,
+            "0"
+          ],
+          [
+            true,
+            "0"
+          ]
+        ]
+      }
+    }
+  },
+  "E": {
+    "counts": [
+      12,
+      11,
+      11
+    ],
+    "metrics": {
+      "IC": {
+        "left": "0.029288097285734255",
+        "right": "0.029288103739234385",
+        "difference": "-6.453500130E-9",
+        "checks": [
+          [
+            true,
+            "0"
+          ],
+          [
+            true,
+            "0"
+          ],
+          [
+            true,
+            "0"
+          ]
+        ]
+      },
+      "ICIR": {
+        "left": "0.23321684453790978",
+        "right": "0.2332169055085696",
+        "difference": "-6.097065982E-8",
+        "checks": [
+          [
+            true,
+            "0"
+          ],
+          [
+            false,
+            "5.46209022E-9"
+          ],
+          [
+            false,
+            "6.046209022E-8"
+          ]
+        ]
+      },
+      "Rank IC": {
+        "left": "0.04089020166625647",
+        "right": "0.040891080589377064",
+        "difference": "-8.78923120594E-7",
+        "checks": [
+          [
+            false,
+            "2.9833374353E-7"
+          ],
+          [
+            false,
+            "8.4833374353E-7"
+          ],
+          [
+            false,
+            "8.7333374353E-7"
+          ]
+        ]
+      },
+      "Rank ICIR": {
+        "left": "0.333664207264423",
+        "right": "0.3336727750050702",
+        "difference": "-0.0000085677406472",
+        "checks": [
+          [
+            false,
+            "0.000008292735577"
+          ],
+          [
+            false,
+            "0.000008542735577"
+          ],
+          [
+            false,
+            "0.000008567735577"
+          ]
+        ]
+      },
+      "1day.excess_return_with_cost.mean": {
+        "left": "0.00015288737128863665",
+        "right": "0.00015288737128863665",
+        "difference": "0E-20",
+        "checks": [
+          [
+            true,
+            "0"
+          ],
+          [
+            true,
+            "0"
+          ],
+          [
+            true,
+            "0"
+          ]
+        ]
+      },
+      "1day.excess_return_with_cost.std": {
+        "left": "0.004710199515981037",
+        "right": "0.004710199515981037",
+        "difference": "0E-18",
+        "checks": [
+          [
+            true,
+            "0"
+          ],
+          [
+            true,
+            "0"
+          ],
+          [
+            true,
+            "0"
+          ]
+        ]
+      },
+      "1day.excess_return_with_cost.annualized_return": {
+        "left": "0.036387194366695526",
+        "right": "0.036387194366695526",
+        "difference": "0E-18",
+        "checks": [
+          [
+            true,
+            "0"
+          ],
+          [
+            true,
+            "0"
+          ],
+          [
+            true,
+            "0"
+          ]
+        ]
+      },
+      "1day.excess_return_with_cost.information_ratio": {
+        "left": "0.5007498047181094",
+        "right": "0.5007498047181094",
+        "difference": "0E-16",
+        "checks": [
+          [
+            true,
+            "0"
+          ],
+          [
+            true,
+            "0"
+          ],
+          [
+            true,
+            "0"
+          ]
+        ]
+      },
+      "1day.excess_return_with_cost.max_drawdown": {
+        "left": "-0.12958890361158812",
+        "right": "-0.12958890361158812",
+        "difference": "0E-17",
+        "checks": [
+          [
+            true,
+            "0"
+          ],
+          [
+            true,
+            "0"
+          ],
+          [
+            true,
+            "0"
+          ]
+        ]
+      },
+      "1day.excess_return_without_cost.mean": {
+        "left": "0.00033630251683854935",
+        "right": "0.00033630251683854935",
+        "difference": "0E-20",
+        "checks": [
+          [
+            true,
+            "0"
+          ],
+          [
+            true,
+            "0"
+          ],
+          [
+            true,
+            "0"
+          ]
+        ]
+      },
+      "1day.excess_return_without_cost.std": {
+        "left": "0.004710498589577238",
+        "right": "0.004710498589577238",
+        "difference": "0E-18",
+        "checks": [
+          [
+            true,
+            "0"
+          ],
+          [
+            true,
+            "0"
+          ],
+          [
+            true,
+            "0"
+          ]
+        ]
+      },
+      "1day.excess_return_without_cost.annualized_return": {
+        "left": "0.08003999900757475",
+        "right": "0.08003999900757475",
+        "difference": "0E-17",
+        "checks": [
+          [
+            true,
+            "0"
+          ],
+          [
+            true,
+            "0"
+          ],
+          [
+            true,
+            "0"
+          ]
+        ]
+      },
+      "1day.excess_return_without_cost.information_ratio": {
+        "left": "1.1014168543563423",
+        "right": "1.1014168543563423",
+        "difference": "0E-16",
+        "checks": [
+          [
+            true,
+            "0"
+          ],
+          [
+            true,
+            "0"
+          ],
+          [
+            true,
+            "0"
+          ]
+        ]
+      },
+      "1day.excess_return_without_cost.max_drawdown": {
+        "left": "-0.10634137317468367",
+        "right": "-0.10634137317468367",
+        "difference": "0E-17",
+        "checks": [
+          [
+            true,
+            "0"
+          ],
+          [
+            true,
+            "0"
+          ],
+          [
+            true,
+            "0"
+          ]
+        ]
+      }
+    }
+  }
+}

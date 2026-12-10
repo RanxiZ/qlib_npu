@@ -1,0 +1,23 @@
+# FIFO135测试入口单文件纠正
+
+本轮仅本机新增修正版queue_worker.py，保留原implementation/queue_worker.py和13文件清单；不改RNA device/host或新库。完整新SHA见manifest/request。属于项目测试接线错误的Codex修正，不修改CANNBot安装的通用workflow，也不冒充新算子研发。
+
+## 冻结接口及实际预检
+
+只读取得目标torch_npu2.10.0.post4安装npu_config.py：_CubeMathType定义KEEP_DTYPE0/ALLOW_FP32_DOWN_PRECISION1/USE_FP16 2/USE_HF32 3/USE_FP32_ADD4；cube setter要求该枚举。getter读CUBE_MATH_TYPE，不存在时返回None。None表示没有显式覆盖，不是一个合法可写枚举，也不能擅自以KEEP_DTYPE代替默认。
+
+原机实际运行接口预检（precision_runtime_preflight.log）：枚举读取、getter默认None、setter拒绝None、合法allow_hf32原值写回与恢复通过，torch2.10.0+cpu、torch-npu2.10.0.post4，NPU未初始化。只读取配置并写回既有bool，不设置任何其他cube模式，没有设备运行。
+
+修正版precision_scope完全不写cube_math_type；进入时若cube非None，直接报错而不替换精度。保留实验allow_hf32=False要求，保存原bool，在正常/异常finally恢复；cube被外部意外改变时明确失败，不尝试向setter写None以假装恢复。合法枚举只作为接口规范记录，不在实验中新增设置。独立worker进程结束也不代表可忽略正确恢复。
+
+新worker增加--preflight，实际导入依赖后执行同一个precision_scope正常及异常退出，并核验配置恢复与NPU未初始化；不会加载库、分配设备tensor或运行104600位字。目标完整新入口预检仍须在单文件上传获准后执行，不能用本轮接口运行替代。
+
+本机实际执行新precision_scope函数的5项插桩测试：两种原bool×正常/异常4项、非默认cube拒绝1项全部通过，cube setter调用次数均0；worker数值主体AST与原版删去两行配置写入后的AST完全一致，未改变算子调用、输入、Golden、stream或数值验收。此测试仅预检配置分支，不代替冻结目标运行。
+
+## 新库复用及设备门禁
+
+原机只读SHA确认库仍为ce8a8861e41a1fb31496b2e285aa11b087ef33cceb7d2a57cc585b2ca6e5d18e，源码仍c246571ade451f1b7b38d734aa9e0941a0acd6a719c44d210ba9ebbbbe59f2f0，不编译、不上传原13文件。
+
+纠正性申请仅上传queue_worker.py替换原目标同名测试文件，替换前本机同端备份旧worker。获准后先执行确切worker --preflight，再一次FIFO180秒：轻量入口检查→首个A用例单独pytest -x→其余19用例pytest -x（明确deselect首项，不重复已过CPU算术）→原有固定U/真实Loss证据入口→原两批更新。任何失败停止，不能把getter有限或两路hash不同当正确。预算不是已取得的性能结果。
+
+本轮新设备0、参数更新0、编译0。20项、修复后固定U两路误差、真实Loss与两批更新均未新测；不具备完整qrun依据。保持GSPEC-16及FIFO126/131/135原裁决。当前申请详见request.json，未获批准不提交新工单。

@@ -1,0 +1,2045 @@
+{
+  "status": "complete",
+  "exit": 0,
+  "local": "/tmp/gru_cudnn_sequence_direct.evBJpj",
+  "receipt_sha256": "72ae8cbf65382df7ffeb7a97fe2e38a3c52502f44d63da5bfa7ce69511b24670",
+  "same_tensor_sha_as_ticket3": {
+    "A": 12,
+    "B": 13,
+    "C": 13
+  },
+  "saved": [
+    "A",
+    "B",
+    "C"
+  ],
+  "RMS_relative_change_C_vs_B": {
+    "sequence": -8.257847079140568e-05,
+    "final": -0.00037329907258243367,
+    "dX": 1.4448117068077693e-05,
+    "dH0": -2.6835044949158338e-05,
+    "d.weight_ih_l0": -0.00047632062674074493,
+    "d.weight_hh_l0": 0.00781321684523939,
+    "d.bias_ih_l0": -0.014691705734977023,
+    "d.bias_hh_l0": -0.011487860999715993,
+    "d.weight_ih_l1": 0.006652848248710486,
+    "d.weight_hh_l1": 0.0014341841175613546,
+    "d.bias_ih_l1": -0.001129442480422016,
+    "d.bias_hh_l1": 0.002515676115593335
+  },
+  "metadata": {
+    "direct_precheck": {
+      "uuid": "GPU-ae9c7ba9-1d46-547f-775d-7b602db4391c",
+      "pids": [],
+      "util": 0
+    },
+    "launch_mode": "direct_gpu5",
+    "environment": [
+      "2.10.0a0+b4e4ee81d3.nv25.12",
+      "13.1",
+      91700,
+      "NVIDIA A100-SXM4-80GB",
+      [
+        true,
+        true,
+        true
+      ],
+      false,
+      false,
+      "high"
+    ],
+    "identity": {
+      "recorder": "b4d9ae54eb4143b99a5f6449f3f05260",
+      "seed": 20261123,
+      "init": "b8f18913bffb07db3c11c5ec6d68f5b9ba1b731d05e96fe93cd70d1133777b8a",
+      "batch": [
+        "598add0a9585efc275e1d91849d03e230901233908277e61c0550b09897809a5",
+        "1e1f5344a982b6e649461bebed11967b53be8f6017c3855c2da6ad82c0da90c1",
+        "e6b8b8a54e4eff0e6eac5d5ba655608355c51ab266ca8247c9c31f27b5a08c5c"
+      ],
+      "layouts": [
+        [
+          400,
+          20,
+          1
+        ],
+        [
+          51200,
+          64,
+          1
+        ],
+        [
+          1280,
+          64,
+          1
+        ]
+      ],
+      "h0": "d58201a30b35a60612306667b083ca4dfaf9efa107386fff36188e42c34c3c19",
+      "dY": "6d578f2f715e2093350f0813132b6b433ce44b186dcaadd72056b26675b7dcb6",
+      "training": true
+    },
+    "decomposition_only": [
+      [
+        "B",
+        "l0_input",
+        "076583de63739cfb18891b979596cb4596c4ab6db8f00a652785fe3bdd1e3a0f",
+        [
+          "215d650958c55195eb002e253614336fdad5c80a6c4173ce5ad36dfc6d5da324",
+          "cba60810c327897b08765246f49f3f42096c775e4b49f02e5db5cdac18e562da",
+          "c3bdab5fa15e6c6509d99975ec2dc68dd020f623dac847f093e4bbab3e9ee035"
+        ]
+      ],
+      [
+        "B",
+        "l0_recurrent",
+        "bfe544326b631fc352c5a038ddfdc24c72deb2dce9a234d5b3e1bb5c4ceb2fbb",
+        [
+          "d0bac00ac535c7fe6043c774e5ba6cf0febae6923f7e17881251fb9741b29977",
+          "824a3625398c851241a58b4e71f610c96be7c90089f8a529bf7ec7e1f08c231b",
+          "d2edf726754cda7497d16ada4115c3a5c971a1994b48d0d318116b135f6adcc8"
+        ]
+      ],
+      [
+        "B",
+        "l1_input",
+        "fc70273cd7a684192359604ddab17b4064d71cc6d326dcec2650132edd076561",
+        [
+          "bf8d9ff0409fe9186c4f9ace155ac6062047e74aa943461dc78c2d2b8b8e1245",
+          "0b1d4acf2548f41df92b24332ad5ee5a7d83b49bd13f60223f7f4b360d12fc9c",
+          "2c84f0366a74ce6e5cb87daf298f22246c9780e98f32167d3173a860ad624d07"
+        ]
+      ],
+      [
+        "B",
+        "l1_recurrent",
+        "e2aedda7e9ce8a780d8765ef998e71043471b440438924a010ceecb32b095b4b",
+        [
+          "aac5bf3fc972e73915ec47e1129cee50099a7b36cfb0ffcab4647dbaa99a62ae",
+          "5f4015b011515cbdb39615e29d62da050f408261be3e99de32279c1ac5fcc7f2",
+          "2b386a07c555dd1af46902d75346114edd5d106f1a77f8d4ce89a1a3e7f22a27"
+        ]
+      ],
+      [
+        "C",
+        "l0_input",
+        "f5e446846955e9c734c9c9eb072863841acdc3c7bedf7ff635677a76c7b8c3be",
+        [
+          "4d1b0c6e20923a859c026a2eeef6c9f0103c9912b14b53f5c3c255f3498e307b",
+          "6c90a10e9c726a4da533a95f5a125663c44cf189cfe582baa149ea796de8994d",
+          "cda809b8cae4e65a5e92fa600d4c6fa01c725dc97d89f04fb686c674dc41e8bc"
+        ]
+      ],
+      [
+        "C",
+        "l0_recurrent",
+        "a704f16d566043e98ca19bce797247d7b29f19461ec38e3a8a0e1e0f7d92b79b",
+        [
+          "36cca841fd55ed041ab2ccce1a61a84d4046b5d0ae14cf17e64a1bd36c8059f4",
+          "3258d9d864525b0b22c4f381c36e39cf377bca8672cf7eb91ad222c9f205da65",
+          "ed19463fc42356fdf29ba66b5aa5b19dd9e353b72b6608180f1625efaa25f2bb"
+        ]
+      ],
+      [
+        "C",
+        "l1_input",
+        "ccbc9afa114d7eb11031f2385a5f1f84354b64f981a19336dc573c8612d1bc8f",
+        [
+          "891d7d169d2bc9572aeda4de22870c2aafc39cf6671815207a3f2c1b7719e23d",
+          "f227a32b9aacc57dbaec6079b52be04e34f7d6452a445ffbbe97a0eed3dd0829",
+          "b804b0c2cda44b40f1397b1093a3f85d6c54c952f4969b959f29702c3975bb39"
+        ]
+      ],
+      [
+        "C",
+        "l1_recurrent",
+        "6c117367a1b7c141a3fdbac566e288728fc820bcc03eb44324213fece00ee0a8",
+        [
+          "a7ad2d25433d9b3617a3fec7fd63fd9115885723ffa3d1260b68bbc7d7fe1941",
+          "2688079fdc963327f4ae390f63b2009a7e0e73a0f45ced1e9c1d6f797ca0fe07",
+          "9bbdb53f436fb2ce334d0dd843e6a08f0ecba14e6211034ae410ec59556ce747"
+        ]
+      ]
+    ],
+    "complete": {
+      "arms": "ABC",
+      "updates": 0,
+      "native_layer0": "UNKNOWN",
+      "native_internal_time_reduction": "UNKNOWN",
+      "stats": "bit_diff,rms,max_abs"
+    },
+    "direct_device_exit": 0,
+    "offline": {
+      "device_status": 0,
+      "arms": [
+        "A",
+        "B",
+        "C"
+      ],
+      "scope": "direct_complete"
+    },
+    "paired_complete": true
+  },
+  "tensors": {
+    "A": {
+      "sequence": {
+        "shape": [
+          800,
+          20,
+          64
+        ],
+        "stride": [
+          64,
+          51200,
+          1
+        ],
+        "sha256": "12e6130126eef8357f5a30fa15556d87f95fe3fbdd954f6ec33c152a8a79681f"
+      },
+      "final": {
+        "shape": [
+          2,
+          800,
+          64
+        ],
+        "stride": [
+          51200,
+          64,
+          1
+        ],
+        "sha256": "50b4931e6dd7fb6265502223f3fa41cc86e5200efc6faf4b8c80e0494652e54a"
+      },
+      "dX": {
+        "shape": [
+          800,
+          20,
+          20
+        ],
+        "stride": [
+          20,
+          16000,
+          1
+        ],
+        "sha256": "c5291744641a5698f4f2871cc7d94a5537b956bdc921abecfd39c504bf16f978"
+      },
+      "dH0": {
+        "shape": [
+          2,
+          800,
+          64
+        ],
+        "stride": [
+          51200,
+          64,
+          1
+        ],
+        "sha256": "f3fc0e3c561fa26c63430a5a88f445ce6fe9a01982a4393ce899b918a65f1894"
+      },
+      "d.weight_ih_l0": {
+        "shape": [
+          192,
+          20
+        ],
+        "stride": [
+          20,
+          1
+        ],
+        "sha256": "c5dfbb8edcd1c30d6a8c523baac4fa8c348a01199379465b797e2387d6124e40"
+      },
+      "d.weight_hh_l0": {
+        "shape": [
+          192,
+          64
+        ],
+        "stride": [
+          64,
+          1
+        ],
+        "sha256": "0e736d06f908ceb014e54502d7dcdc3cd14126db1cd30e8c370a8d5a565f7f24"
+      },
+      "d.bias_ih_l0": {
+        "shape": [
+          192
+        ],
+        "stride": [
+          1
+        ],
+        "sha256": "f2518a25ae60917a812038ce18dc40d62c157dc248ba52e686c7ba112ca3051b"
+      },
+      "d.bias_hh_l0": {
+        "shape": [
+          192
+        ],
+        "stride": [
+          1
+        ],
+        "sha256": "980f393195f923bcb5a9c027c74fc95123218ebc158da0291af1019d12d10fd5"
+      },
+      "d.weight_ih_l1": {
+        "shape": [
+          192,
+          64
+        ],
+        "stride": [
+          64,
+          1
+        ],
+        "sha256": "9fd8bfc9d09754ac0044ea16a06832345cd061bab7f8613c63aab1b4d800ea39"
+      },
+      "d.weight_hh_l1": {
+        "shape": [
+          192,
+          64
+        ],
+        "stride": [
+          64,
+          1
+        ],
+        "sha256": "74be98a3f9b1c9add10a49d2a9871c820302e0c74bb502387a76c515013ec8d3"
+      },
+      "d.bias_ih_l1": {
+        "shape": [
+          192
+        ],
+        "stride": [
+          1
+        ],
+        "sha256": "2e06a0830c4450cff950a0e83361369f7c2a6506bebda46e21027ed5b6af9545"
+      },
+      "d.bias_hh_l1": {
+        "shape": [
+          192
+        ],
+        "stride": [
+          1
+        ],
+        "sha256": "5d82dfb67f6dda51314ad41936a32f0db693ad97d1f5ec8839d40d11dfa78332"
+      }
+    },
+    "B": {
+      "sequence": {
+        "shape": [
+          800,
+          20,
+          64
+        ],
+        "stride": [
+          1280,
+          64,
+          1
+        ],
+        "sha256": "7405b29b8874e72a4b04c15de4580f1bcb0f1182210f767a380787e690bed6e9"
+      },
+      "final": {
+        "shape": [
+          2,
+          800,
+          64
+        ],
+        "stride": [
+          51200,
+          64,
+          1
+        ],
+        "sha256": "5bd2f908cdf8f1faec6f9101053b4a9f648cd21204407ef062acd2b0e1fe2511"
+      },
+      "dX": {
+        "shape": [
+          800,
+          20,
+          20
+        ],
+        "stride": [
+          400,
+          20,
+          1
+        ],
+        "sha256": "69120dfe6d14f118362671771eea2ca74fec5c82038465d6fc2bdcf07e964d2e"
+      },
+      "dH0": {
+        "shape": [
+          2,
+          800,
+          64
+        ],
+        "stride": [
+          51200,
+          64,
+          1
+        ],
+        "sha256": "7dace0c52f898e0f153fcaf04c84f3e74973f413d7c2704802592b5af5b779a1"
+      },
+      "d.weight_ih_l0": {
+        "shape": [
+          192,
+          20
+        ],
+        "stride": [
+          20,
+          1
+        ],
+        "sha256": "18914888e75755ef835b82a90c006952ae51fc3236315eba1ccec59a2a76d0ec"
+      },
+      "d.weight_hh_l0": {
+        "shape": [
+          192,
+          64
+        ],
+        "stride": [
+          64,
+          1
+        ],
+        "sha256": "43a3b1e466969cf84b9dcff68e3a4fbb468390f9a53be1545cc7cdc118fcb8ee"
+      },
+      "d.bias_ih_l0": {
+        "shape": [
+          192
+        ],
+        "stride": [
+          1
+        ],
+        "sha256": "2b3e9394e82d2137fc10f38257b9fb0847e81c8dae37c792fbc06d0859d02bc1"
+      },
+      "d.bias_hh_l0": {
+        "shape": [
+          192
+        ],
+        "stride": [
+          1
+        ],
+        "sha256": "5a8b5b1ee9de769d2815b68c93138c68cdcec7116361a00092d2594423158d70"
+      },
+      "d.weight_ih_l1": {
+        "shape": [
+          192,
+          64
+        ],
+        "stride": [
+          64,
+          1
+        ],
+        "sha256": "91c3e27728a24624eec3b42803cb78b3ddddbdae4201f8acc40c24642cf4311c"
+      },
+      "d.weight_hh_l1": {
+        "shape": [
+          192,
+          64
+        ],
+        "stride": [
+          64,
+          1
+        ],
+        "sha256": "dca645b410cae118559d07df65f4e49fdb61c8d3cf28857341b0b414b6b9788f"
+      },
+      "d.bias_ih_l1": {
+        "shape": [
+          192
+        ],
+        "stride": [
+          1
+        ],
+        "sha256": "a91507d1c57f5ef0e1603a90279f0cf77f8938e2561804e8c25fb667e58714e9"
+      },
+      "d.bias_hh_l1": {
+        "shape": [
+          192
+        ],
+        "stride": [
+          1
+        ],
+        "sha256": "c1a255d2f3c769d902b0e847937a7feb70ca9fc8e0d95e710cf16870ccc63c9e"
+      },
+      "layer0": {
+        "shape": [
+          800,
+          20,
+          64
+        ],
+        "stride": [
+          1280,
+          64,
+          1
+        ],
+        "sha256": "6b9021dcf2796f481962a526eb3ef919bc1d8ae6c26ae9e6280558ec9130e565"
+      }
+    },
+    "C": {
+      "sequence": {
+        "shape": [
+          800,
+          20,
+          64
+        ],
+        "stride": [
+          1280,
+          64,
+          1
+        ],
+        "sha256": "f46469b1ced092fb9f3b6c93c13bb05125a4bbaa80e12f9e88ff5c0aafb2c770"
+      },
+      "final": {
+        "shape": [
+          2,
+          800,
+          64
+        ],
+        "stride": [
+          51200,
+          64,
+          1
+        ],
+        "sha256": "87cff23d617e0febca1349dfdd926616297ba0047cc17a41c14db7dd00a8fb7d"
+      },
+      "dX": {
+        "shape": [
+          800,
+          20,
+          20
+        ],
+        "stride": [
+          400,
+          20,
+          1
+        ],
+        "sha256": "98691dce4b8ce278e75d4af689e1595390e166fa3f0712ee6e40e3a6cbc9b616"
+      },
+      "dH0": {
+        "shape": [
+          2,
+          800,
+          64
+        ],
+        "stride": [
+          51200,
+          64,
+          1
+        ],
+        "sha256": "007fc8aa032af7b0ee36a449f8bceb92c4ec37be8b3d591d712a8aa09fb0445d"
+      },
+      "d.weight_ih_l0": {
+        "shape": [
+          192,
+          20
+        ],
+        "stride": [
+          20,
+          1
+        ],
+        "sha256": "35218b371ca54efdc486aa8f6c7c589f17aa52c7fb8651dac93db03cbfb9db39"
+      },
+      "d.weight_hh_l0": {
+        "shape": [
+          192,
+          64
+        ],
+        "stride": [
+          64,
+          1
+        ],
+        "sha256": "f2c7d79ddfb28d53faecc3e78e97d54f7cc1fcb7a9f5abd035d5a44d63495662"
+      },
+      "d.bias_ih_l0": {
+        "shape": [
+          192
+        ],
+        "stride": [
+          1
+        ],
+        "sha256": "f0f7fb9a885ab3b02b783c70a59721dea7ca93660b9d8d212f3fff114d7e70a4"
+      },
+      "d.bias_hh_l0": {
+        "shape": [
+          192
+        ],
+        "stride": [
+          1
+        ],
+        "sha256": "8d39b3ac3dbf01a352105d7a44f973b4c2a298b133b3d4a06d2a311fcb6cca7d"
+      },
+      "d.weight_ih_l1": {
+        "shape": [
+          192,
+          64
+        ],
+        "stride": [
+          64,
+          1
+        ],
+        "sha256": "5cf349dff8c7be8a5f22be88bfe287562044d0eda365689fe87c285c090bdff3"
+      },
+      "d.weight_hh_l1": {
+        "shape": [
+          192,
+          64
+        ],
+        "stride": [
+          64,
+          1
+        ],
+        "sha256": "79124b2aef2c9235b1bb41ab04730400087af9a2d722b8f1ae806462b0891392"
+      },
+      "d.bias_ih_l1": {
+        "shape": [
+          192
+        ],
+        "stride": [
+          1
+        ],
+        "sha256": "ce9c4ee45729d96a57a7eb16a0422a14a8fffae16ff264a0358a07364609afe1"
+      },
+      "d.bias_hh_l1": {
+        "shape": [
+          192
+        ],
+        "stride": [
+          1
+        ],
+        "sha256": "47e54832b9272d1d226dfc33820f7791f854f3389bb855cf6c3d8318e9e1fd95"
+      },
+      "layer0": {
+        "shape": [
+          800,
+          20,
+          64
+        ],
+        "stride": [
+          1280,
+          64,
+          1
+        ],
+        "sha256": "6fcc2c43f45ed35c2339ddeb058f94d049592d11ddfae637540a3dddd1c46cfd"
+      }
+    }
+  },
+  "dispatch": {
+    "A": {
+      "ops": [
+        "aten::_cudnn_rnn",
+        "aten::_cudnn_rnn_backward",
+        "aten::gru",
+        "gru_A_backward",
+        "gru_A_forward",
+        "void GRU_elementWise_bp1<float, float, float>(int, int, float*, float*, float*, float*, float*, float*, float*, int, int)",
+        "void GRU_elementWise_bp2<float, float, float, 3, (cudnnRNNBiasMode_t)2>(int, int, float*, float*, cudnn::reduced_divisor, float*)",
+        "void RNN_blockPersist_bp_GRU_FMA<float, float, float, 64>(block_bp_args_gru<float, float>)",
+        "void RNN_blockPersist_fp_GRU<float, float, float, 64>(float const*, float*, float const*, float*, float const*, float const*, float*, int, int, int, int, int, int)"
+      ],
+      "kernels": [
+        "Memset (Device)",
+        "ampere_sgemm_32x128_tn",
+        "gru_A_forward",
+        "void GRU_elementWise_bp1<float, float, float>(int, int, float*, float*, float*, float*, float*, float*, float*, int, int)",
+        "void GRU_elementWise_bp2<float, float, float, 3, (cudnnRNNBiasMode_t)2>(int, int, float*, float*, cudnn::reduced_divisor, float*)",
+        "void RNN_blockPersist_bp_GRU_FMA<float, float, float, 64>(block_bp_args_gru<float, float>)",
+        "void RNN_blockPersist_fp_GRU<float, float, float, 64>(float const*, float*, float const*, float*, float const*, float const*, float*, int, int, int, int, int, int)",
+        "void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl_nocast<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#3}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}>(at::TensorIteratorBase&, at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#3}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1} const&)::{lambda(int)#1}>(int, at::native::gpu_kernel_impl_nocast<at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#3}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}>(at::TensorIteratorBase&, at::native::direct_copy_kernel_cuda(at::TensorIteratorBase&)::{lambda()#3}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1} const&)::{lambda(int)#1})",
+        "void at::native::vectorized_elementwise_kernel<4, at::native::FillFunctor<float>, std::array<char*, 1ul> >(int, at::native::FillFunctor<float>, std::array<char*, 1ul>)",
+        "void cutlass::Kernel2<cutlass_80_tensorop_s1688gemm_64x256_16x4_tn_align4>(cutlass_80_tensorop_s1688gemm_64x256_16x4_tn_align4::Params)",
+        "void cutlass::Kernel2<cutlass_80_tensorop_s1688gemm_64x64_16x6_nn_align4>(cutlass_80_tensorop_s1688gemm_64x64_16x6_nn_align4::Params)",
+        "void cutlass::Kernel2<cutlass_80_tensorop_s1688gemm_64x64_32x6_nt_align4>(cutlass_80_tensorop_s1688gemm_64x64_32x6_nt_align4::Params)",
+        "void persistRNN_addBias<float, float>(cudnnRNNMode_t, int, int, float*, float*)"
+      ],
+      "profiled_seconds": 0.14353190991096199
+    },
+    "B": {
+      "ops": [
+        "gru_B_backward",
+        "gru_B_forward",
+        "gru_l0_input",
+        "gru_l0_recurrent",
+        "gru_l1_input",
+        "gru_l1_recurrent"
+      ],
+      "kernels": [
+        "Memset (Device)",
+        "ampere_sgemm_32x128_tn",
+        "gru_B_forward",
+        "gru_l0_input",
+        "gru_l0_recurrent",
+        "gru_l1_input",
+        "gru_l1_recurrent",
+        "void at::native::(anonymous namespace)::CatArrayBatchedCopy_vectorized<at::native::(anonymous namespace)::OpaqueType<4u>, unsigned int, 1, 128, 1, 16, 4>(char*, at::native::(anonymous namespace)::CatArrInputTensorMetadata<at::native::(anonymous namespace)::OpaqueType<4u>, unsigned int, 128, 1>, at::native::(anonymous namespace)::TensorSizeStride<unsigned int, 4u>, int, unsigned int)",
+        "void at::native::(anonymous namespace)::CatArrayBatchedCopy_vectorized<at::native::(anonymous namespace)::OpaqueType<4u>, unsigned int, 2, 128, 1, 16, 4>(char*, at::native::(anonymous namespace)::CatArrInputTensorMetadata<at::native::(anonymous namespace)::OpaqueType<4u>, unsigned int, 128, 1>, at::native::(anonymous namespace)::TensorSizeStride<unsigned int, 4u>, int, unsigned int)",
+        "void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl_nocast<at::native::BinaryFunctor<float, float, float, at::native::binary_internal::MulFunctor<float> > >(at::TensorIteratorBase&, at::native::BinaryFunctor<float, float, float, at::native::binary_internal::MulFunctor<float> > const&)::{lambda(int)#1}>(int, at::native::gpu_kernel_impl_nocast<at::native::BinaryFunctor<float, float, float, at::native::binary_internal::MulFunctor<float> > >(at::TensorIteratorBase&, at::native::BinaryFunctor<float, float, float, at::native::binary_internal::MulFunctor<float> > const&)::{lambda(int)#1})",
+        "void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl_nocast<at::native::CUDAFunctor_add<float> >(at::TensorIteratorBase&, at::native::CUDAFunctor_add<float> const&)::{lambda(int)#1}>(int, at::native::gpu_kernel_impl_nocast<at::native::CUDAFunctor_add<float> >(at::TensorIteratorBase&, at::native::CUDAFunctor_add<float> const&)::{lambda(int)#1})",
+        "void at::native::reduce_kernel<128, 4, at::native::ReduceOp<float, at::native::func_wrapper_t<float, at::native::sum_functor<float, float, float>::operator()(at::TensorIterator&)::{lambda(float, float)#1}>, unsigned int, float, 4, 4> >(at::native::ReduceOp<float, at::native::func_wrapper_t<float, at::native::sum_functor<float, float, float>::operator()(at::TensorIterator&)::{lambda(float, float)#1}>, unsigned int, float, 4, 4>)",
+        "void at::native::vectorized_elementwise_kernel<4, at::native::BinaryFunctor<float, float, float, at::native::binary_internal::MulFunctor<float> >, std::array<char*, 3ul> >(int, at::native::BinaryFunctor<float, float, float, at::native::binary_internal::MulFunctor<float> >, std::array<char*, 3ul>)",
+        "void at::native::vectorized_elementwise_kernel<4, at::native::CUDAFunctorOnOther_add<float>, std::array<char*, 2ul> >(int, at::native::CUDAFunctorOnOther_add<float>, std::array<char*, 2ul>)",
+        "void at::native::vectorized_elementwise_kernel<4, at::native::CUDAFunctor_add<float>, std::array<char*, 3ul> >(int, at::native::CUDAFunctor_add<float>, std::array<char*, 3ul>)",
+        "void at::native::vectorized_elementwise_kernel<4, at::native::neg_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}, std::array<char*, 2ul> >(int, at::native::neg_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#7}::operator()() const::{lambda(float)#1}, std::array<char*, 2ul>)",
+        "void at::native::vectorized_elementwise_kernel<4, at::native::sigmoid_backward_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#2}::operator()() const::{lambda(float, float)#1}, std::array<char*, 3ul> >(int, at::native::sigmoid_backward_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#2}::operator()() const::{lambda(float, float)#1}, std::array<char*, 3ul>)",
+        "void at::native::vectorized_elementwise_kernel<4, at::native::sigmoid_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#2}::operator()() const::{lambda(float)#1}, std::array<char*, 2ul> >(int, at::native::sigmoid_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#2}::operator()() const::{lambda(float)#1}, std::array<char*, 2ul>)",
+        "void at::native::vectorized_elementwise_kernel<4, at::native::tanh_backward_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#2}::operator()() const::{lambda(float, float)#1}, std::array<char*, 3ul> >(int, at::native::tanh_backward_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#2}::operator()() const::{lambda(float, float)#1}, std::array<char*, 3ul>)",
+        "void at::native::vectorized_elementwise_kernel<4, at::native::tanh_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#2}::operator()() const::{lambda(float)#1}, std::array<char*, 2ul> >(int, at::native::tanh_kernel_cuda(at::TensorIteratorBase&)::{lambda()#2}::operator()() const::{lambda()#2}::operator()() const::{lambda(float)#1}, std::array<char*, 2ul>)",
+        "void cublasLt::splitKreduce_kernel<32, 16, int, float, float, float, float, false, float, float, float, true, false, false, false>(cublasLt::cublasSplitKParams<float>, float const*, float const*, float*, float*, float const*, float const*, float const*, float const*, float*, void*, long, float*, int*, float*, float*, float const*, float const*, float const*, float const*, float const*)",
+        "void cutlass::Kernel2<cutlass_80_tensorop_s1688gemm_64x256_16x4_tn_align4>(cutlass_80_tensorop_s1688gemm_64x256_16x4_tn_align4::Params)",
+        "void cutlass::Kernel2<cutlass_80_tensorop_s1688gemm_64x64_16x10_nt_align4>(cutlass_80_tensorop_s1688gemm_64x64_16x10_nt_align4::Params)",
+        "void cutlass::Kernel2<cutlass_80_tensorop_s1688gemm_64x64_16x6_nn_align4>(cutlass_80_tensorop_s1688gemm_64x64_16x6_nn_align4::Params)",
+        "void cutlass::Kernel2<cutlass_80_tensorop_s1688gemm_64x64_16x6_tn_align4>(cutlass_80_tensorop_s1688gemm_64x64_16x6_tn_align4::Params)",
+        "void cutlass::Kernel2<cutlass_80_tensorop_s1688gemm_64x64_32x6_nn_align4>(cutlass_80_tensorop_s1688gemm_64x64_32x6_nn_align4::Params)",
+        "void cutlass::Kernel2<cutlass_80_tensorop_s1688gemm_64x64_32x6_nt_align4>(cutlass_80_tensorop_s1688gemm_64x64_32x6_nt_align4::Params)"
+      ],
+      "profiled_seconds": 2.9340177269186825
+    },
+    "C": {
+      "ops": [
+        "ThnnFusedGruCellBackward0",
+        "aten::_thnn_fused_gru_cell",
+        "aten::_thnn_fused_gru_cell_backward",
+        "autograd::engine::evaluate_function: ThnnFusedGruCellBackward0",
+        "gru_C_backward",
+        "gru_C_forward",
+        "gru_l0_input",
+        "gru_l0_recurrent",
+        "gru_l1_input",
+        "gru_l1_recurrent",
+        "void at::native::(anonymous namespace)::kernel::gru_cell_backward<float, float, int, 1>(at::cuda::detail::TensorInfo<float, int>, at::cuda::detail::TensorInfo<float, int>, at::cuda::detail::TensorInfo<float, int>, at::cuda::detail::TensorInfo<float, int>, at::cuda::detail::TensorInfo<float, int>, int, int)",
+        "void at::native::(anonymous namespace)::kernel::gru_cell_backward<float, float, int, 2>(at::cuda::detail::TensorInfo<float, int>, at::cuda::detail::TensorInfo<float, int>, at::cuda::detail::TensorInfo<float, int>, at::cuda::detail::TensorInfo<float, int>, at::cuda::detail::TensorInfo<float, int>, int, int)",
+        "void at::native::(anonymous namespace)::kernel::gru_cell_forward<float, float, int, 2>(at::cuda::detail::TensorInfo<float, int>, at::cuda::detail::TensorInfo<float, int>, at::cuda::detail::TensorInfo<float, int>, at::cuda::detail::TensorInfo<float, int>, at::cuda::detail::TensorInfo<float, int>, at::cuda::detail::TensorInfo<float, int>, at::cuda::detail::TensorInfo<float, int>, int, int)"
+      ],
+      "kernels": [
+        "ampere_sgemm_32x128_tn",
+        "gru_C_forward",
+        "gru_l0_input",
+        "gru_l0_recurrent",
+        "gru_l1_input",
+        "gru_l1_recurrent",
+        "void at::native::(anonymous namespace)::CatArrayBatchedCopy_vectorized<at::native::(anonymous namespace)::OpaqueType<4u>, unsigned int, 1, 128, 1, 16, 4>(char*, at::native::(anonymous namespace)::CatArrInputTensorMetadata<at::native::(anonymous namespace)::OpaqueType<4u>, unsigned int, 128, 1>, at::native::(anonymous namespace)::TensorSizeStride<unsigned int, 4u>, int, unsigned int)",
+        "void at::native::(anonymous namespace)::CatArrayBatchedCopy_vectorized<at::native::(anonymous namespace)::OpaqueType<4u>, unsigned int, 2, 128, 1, 16, 4>(char*, at::native::(anonymous namespace)::CatArrInputTensorMetadata<at::native::(anonymous namespace)::OpaqueType<4u>, unsigned int, 128, 1>, at::native::(anonymous namespace)::TensorSizeStride<unsigned int, 4u>, int, unsigned int)",
+        "void at::native::(anonymous namespace)::kernel::gru_cell_backward<float, float, int, 1>(at::cuda::detail::TensorInfo<float, int>, at::cuda::detail::TensorInfo<float, int>, at::cuda::detail::TensorInfo<float, int>, at::cuda::detail::TensorInfo<float, int>, at::cuda::detail::TensorInfo<float, int>, int, int)",
+        "void at::native::(anonymous namespace)::kernel::gru_cell_backward<float, float, int, 2>(at::cuda::detail::TensorInfo<float, int>, at::cuda::detail::TensorInfo<float, int>, at::cuda::detail::TensorInfo<float, int>, at::cuda::detail::TensorInfo<float, int>, at::cuda::detail::TensorInfo<float, int>, int, int)",
+        "void at::native::(anonymous namespace)::kernel::gru_cell_forward<float, float, int, 2>(at::cuda::detail::TensorInfo<float, int>, at::cuda::detail::TensorInfo<float, int>, at::cuda::detail::TensorInfo<float, int>, at::cuda::detail::TensorInfo<float, int>, at::cuda::detail::TensorInfo<float, int>, at::cuda::detail::TensorInfo<float, int>, at::cuda::detail::TensorInfo<float, int>, int, int)",
+        "void at::native::elementwise_kernel<128, 2, at::native::gpu_kernel_impl_nocast<at::native::CUDAFunctor_add<float> >(at::TensorIteratorBase&, at::native::CUDAFunctor_add<float> const&)::{lambda(int)#1}>(int, at::native::gpu_kernel_impl_nocast<at::native::CUDAFunctor_add<float> >(at::TensorIteratorBase&, at::native::CUDAFunctor_add<float> const&)::{lambda(int)#1})",
+        "void at::native::reduce_kernel<128, 4, at::native::ReduceOp<float, at::native::func_wrapper_t<float, at::native::sum_functor<float, float, float>::operator()(at::TensorIterator&)::{lambda(float, float)#1}>, unsigned int, float, 4, 4> >(at::native::ReduceOp<float, at::native::func_wrapper_t<float, at::native::sum_functor<float, float, float>::operator()(at::TensorIterator&)::{lambda(float, float)#1}>, unsigned int, float, 4, 4>)",
+        "void at::native::vectorized_elementwise_kernel<4, at::native::CUDAFunctor_add<float>, std::array<char*, 3ul> >(int, at::native::CUDAFunctor_add<float>, std::array<char*, 3ul>)",
+        "void cublasLt::splitKreduce_kernel<32, 16, int, float, float, float, float, false, float, float, float, true, false, false, false>(cublasLt::cublasSplitKParams<float>, float const*, float const*, float*, float*, float const*, float const*, float const*, float const*, float*, void*, long, float*, int*, float*, float*, float const*, float const*, float const*, float const*, float const*)",
+        "void cutlass::Kernel2<cutlass_80_tensorop_s1688gemm_64x256_16x4_tn_align4>(cutlass_80_tensorop_s1688gemm_64x256_16x4_tn_align4::Params)",
+        "void cutlass::Kernel2<cutlass_80_tensorop_s1688gemm_64x64_16x10_nt_align4>(cutlass_80_tensorop_s1688gemm_64x64_16x10_nt_align4::Params)",
+        "void cutlass::Kernel2<cutlass_80_tensorop_s1688gemm_64x64_16x6_nn_align4>(cutlass_80_tensorop_s1688gemm_64x64_16x6_nn_align4::Params)",
+        "void cutlass::Kernel2<cutlass_80_tensorop_s1688gemm_64x64_16x6_tn_align4>(cutlass_80_tensorop_s1688gemm_64x64_16x6_tn_align4::Params)",
+        "void cutlass::Kernel2<cutlass_80_tensorop_s1688gemm_64x64_32x6_nn_align4>(cutlass_80_tensorop_s1688gemm_64x64_32x6_nn_align4::Params)",
+        "void cutlass::Kernel2<cutlass_80_tensorop_s1688gemm_64x64_32x6_nt_align4>(cutlass_80_tensorop_s1688gemm_64x64_32x6_nt_align4::Params)"
+      ],
+      "profiled_seconds": 0.05619671707972884
+    }
+  },
+  "comparisons": {
+    "AB": {
+      "sequence": {
+        "stats": [
+          1023208,
+          1.6862365451663843e-05,
+          0.0001294165849685669
+        ],
+        "indices": [
+          0,
+          341333,
+          682666,
+          1023999
+        ],
+        "bits": [
+          [
+            1026449747,
+            1037505737,
+            -1108865407,
+            -1102168329
+          ],
+          [
+            1026449521,
+            1037504349,
+            -1108865083,
+            -1102165704
+          ]
+        ],
+        "signed_delta": [
+          -8.419156074523926e-07,
+          -1.0341405868530273e-05,
+          -2.4139881134033203e-06,
+          -3.91155481338501e-05
+        ],
+        "per_step_unequal": [
+          50708,
+          51165,
+          51179,
+          51182,
+          51187,
+          51174,
+          51184,
+          51187,
+          51187,
+          51190,
+          51186,
+          51192,
+          51188,
+          51178,
+          51185,
+          51187,
+          51189,
+          51187,
+          51185,
+          51188
+        ],
+        "first_step_0based": 0
+      },
+      "final": {
+        "stats": [
+          102352,
+          1.7495890726392724e-05,
+          0.00011774897575378418
+        ],
+        "indices": [
+          0,
+          34133,
+          68266,
+          102399
+        ],
+        "bits": [
+          [
+            -1111506788,
+            1026678649,
+            1023565775,
+            -1102168329
+          ],
+          [
+            -1111504779,
+            1026675618,
+            1023562991,
+            -1102165704
+          ]
+        ],
+        "signed_delta": [
+          -1.496821641921997e-05,
+          -1.1291354894638062e-05,
+          -1.0371208190917969e-05,
+          -3.91155481338501e-05
+        ]
+      },
+      "dX": {
+        "stats": [
+          319960,
+          5.176358986526417e-07,
+          3.566499799489975e-06
+        ],
+        "indices": [
+          0,
+          106666,
+          213333,
+          319999
+        ],
+        "bits": [
+          [
+            956443746,
+            -1155316938,
+            -1162465116,
+            973697941
+          ],
+          [
+            956437005,
+            -1155314181,
+            -1162464906,
+            973695667
+          ]
+        ],
+        "signed_delta": [
+          -9.809446055442095e-08,
+          -6.419140845537186e-07,
+          -2.444721758365631e-08,
+          -1.3236422091722488e-07
+        ]
+      },
+      "dH0": {
+        "stats": [
+          102379,
+          8.707940892237407e-07,
+          4.78280708193779e-06
+        ],
+        "indices": [
+          0,
+          34133,
+          68266,
+          102399
+        ],
+        "bits": [
+          [
+            993750428,
+            -1175681744,
+            -1140711824,
+            976529509
+          ],
+          [
+            993753023,
+            -1175673382,
+            -1140711493,
+            976541011
+          ]
+        ],
+        "signed_delta": [
+          6.041955202817917e-07,
+          -2.4336623027920723e-07,
+          -3.082677721977234e-07,
+          6.695045158267021e-07
+        ]
+      },
+      "d.weight_ih_l0": {
+        "stats": [
+          3840,
+          8.052002622497973e-05,
+          0.0005627721548080444
+        ],
+        "indices": [
+          0,
+          1280,
+          2560,
+          3839
+        ],
+        "bits": [
+          [
+            998379343,
+            1022391371,
+            -1091427179,
+            -1083574515
+          ],
+          [
+            998374967,
+            1022387837,
+            -1091416426,
+            -1083570913
+          ]
+        ],
+        "signed_delta": [
+          -2.037733793258667e-06,
+          -6.582587957382202e-06,
+          -0.0003204643726348877,
+          -0.00021469593048095703
+        ]
+      },
+      "d.weight_hh_l0": {
+        "stats": [
+          12286,
+          1.2537931139921398e-05,
+          0.0001014508306980133
+        ],
+        "indices": [
+          0,
+          4096,
+          8192,
+          12287
+        ],
+        "bits": [
+          [
+            -1172664001,
+            1000695916,
+            1019911679,
+            1035115506
+          ],
+          [
+            -1172659130,
+            1000694840,
+            1019908480,
+            1035112338
+          ]
+        ],
+        "signed_delta": [
+          -2.8352951630949974e-07,
+          -5.010515451431274e-07,
+          -5.9586018323898315e-06,
+          -2.3603439331054688e-05
+        ]
+      },
+      "d.bias_ih_l0": {
+        "stats": [
+          192,
+          6.713294344681897e-05,
+          0.0002976730465888977
+        ],
+        "indices": [
+          0,
+          64,
+          128,
+          191
+        ],
+        "bits": [
+          [
+            -1138237417,
+            -1121965910,
+            1024951202,
+            1043236328
+          ],
+          [
+            -1138233021,
+            -1121965535,
+            1024991484,
+            1043222698
+          ]
+        ],
+        "signed_delta": [
+          -4.0940940380096436e-06,
+          -1.3969838619232178e-06,
+          0.00015006214380264282,
+          -0.00020310282707214355
+        ]
+      },
+      "d.bias_hh_l0": {
+        "stats": [
+          192,
+          3.480252529387707e-05,
+          0.0001440318301320076
+        ],
+        "indices": [
+          0,
+          64,
+          128,
+          191
+        ],
+        "bits": [
+          [
+            -1138237417,
+            -1121965910,
+            998330224,
+            1028900284
+          ],
+          [
+            -1138233031,
+            -1121965537,
+            998492226,
+            1028875062
+          ]
+        ],
+        "signed_delta": [
+          -4.084780812263489e-06,
+          -1.389533281326294e-06,
+          7.543805986642838e-05,
+          -9.39592719078064e-05
+        ]
+      },
+      "d.weight_ih_l1": {
+        "stats": [
+          12287,
+          4.230052711369432e-05,
+          0.0002498030662536621
+        ],
+        "indices": [
+          0,
+          4096,
+          8192,
+          12287
+        ],
+        "bits": [
+          [
+            -1153131052,
+            -1125199691,
+            1049580989,
+            1049150422
+          ],
+          [
+            -1153123916,
+            -1125197688,
+            1049579586,
+            1049150820
+          ]
+        ],
+        "signed_delta": [
+          -1.6614794731140137e-06,
+          -3.730878233909607e-06,
+          -4.1812658309936523e-05,
+          1.1861324310302734e-05
+        ]
+      },
+      "d.weight_hh_l1": {
+        "stats": [
+          12288,
+          1.643761599351036e-05,
+          0.00012145936489105225
+        ],
+        "indices": [
+          0,
+          4096,
+          8192,
+          12287
+        ],
+        "bits": [
+          [
+            968074326,
+            -1140243736,
+            1025869248,
+            1020986363
+          ],
+          [
+            968142193,
+            -1140245645,
+            1025875951,
+            1020997335
+          ]
+        ],
+        "signed_delta": [
+          1.9751896616071463e-06,
+          1.7778947949409485e-06,
+          2.497062087059021e-05,
+          2.043694257736206e-05
+        ]
+      },
+      "d.bias_ih_l1": {
+        "stats": [
+          192,
+          5.054940242284061e-05,
+          0.00018890202045440674
+        ],
+        "indices": [
+          0,
+          64,
+          128,
+          191
+        ],
+        "bits": [
+          [
+            -1161675336,
+            -1115717200,
+            -1096562376,
+            -1103475372
+          ],
+          [
+            -1161807144,
+            -1115718130,
+            -1096563766,
+            -1103482929
+          ]
+        ],
+        "signed_delta": [
+          1.5344470739364624e-05,
+          3.46451997756958e-06,
+          4.1425228118896484e-05,
+          0.00011260807514190674
+        ]
+      },
+      "d.bias_hh_l1": {
+        "stats": [
+          192,
+          2.6545554585086893e-05,
+          9.242445230484009e-05
+        ],
+        "indices": [
+          0,
+          64,
+          128,
+          191
+        ],
+        "bits": [
+          [
+            -1161675336,
+            -1115717200,
+            -1102515721,
+            -1133817632
+          ],
+          [
+            -1161807070,
+            -1115718126,
+            -1102516986,
+            -1133883770
+          ]
+        ],
+        "signed_delta": [
+          1.533585600554943e-05,
+          3.4496188163757324e-06,
+          1.8849968910217285e-05,
+          6.159581243991852e-05
+        ]
+      }
+    },
+    "AC": {
+      "sequence": {
+        "stats": [
+          1023130,
+          1.686097298331092e-05,
+          0.0001294165849685669
+        ],
+        "indices": [
+          0,
+          341333,
+          682666,
+          1023999
+        ],
+        "bits": [
+          [
+            1026449747,
+            1037505737,
+            -1108865407,
+            -1102168329
+          ],
+          [
+            1026449521,
+            1037504349,
+            -1108865084,
+            -1102165322
+          ]
+        ],
+        "signed_delta": [
+          -8.419156074523926e-07,
+          -1.0341405868530273e-05,
+          -2.4065375328063965e-06,
+          -4.48077917098999e-05
+        ],
+        "per_step_unequal": [
+          50653,
+          51170,
+          51181,
+          51182,
+          51181,
+          51182,
+          51186,
+          51178,
+          51187,
+          51189,
+          51184,
+          51189,
+          51188,
+          51179,
+          51177,
+          51179,
+          51189,
+          51184,
+          51189,
+          51183
+        ],
+        "first_step_0based": 0
+      },
+      "final": {
+        "stats": [
+          102353,
+          1.7489359526610558e-05,
+          0.00011777877807617188
+        ],
+        "indices": [
+          0,
+          34133,
+          68266,
+          102399
+        ],
+        "bits": [
+          [
+            -1111506788,
+            1026678649,
+            1023565775,
+            -1102168329
+          ],
+          [
+            -1111504777,
+            1026675618,
+            1023562990,
+            -1102165322
+          ]
+        ],
+        "signed_delta": [
+          -1.4983117580413818e-05,
+          -1.1291354894638062e-05,
+          -1.037493348121643e-05,
+          -4.48077917098999e-05
+        ]
+      },
+      "dX": {
+        "stats": [
+          319964,
+          5.17643377516704e-07,
+          3.566499799489975e-06
+        ],
+        "indices": [
+          0,
+          106666,
+          213333,
+          319999
+        ],
+        "bits": [
+          [
+            956443746,
+            -1155316938,
+            -1162465116,
+            973697941
+          ],
+          [
+            956437005,
+            -1155314181,
+            -1162464906,
+            973696815
+          ]
+        ],
+        "signed_delta": [
+          -9.809446055442095e-08,
+          -6.419140845537186e-07,
+          -2.444721758365631e-08,
+          -6.55418261885643e-08
+        ]
+      },
+      "dH0": {
+        "stats": [
+          102379,
+          8.70770721425215e-07,
+          4.78280708193779e-06
+        ],
+        "indices": [
+          0,
+          34133,
+          68266,
+          102399
+        ],
+        "bits": [
+          [
+            993750428,
+            -1175681744,
+            -1140711824,
+            976529509
+          ],
+          [
+            993753023,
+            -1175673382,
+            -1140711493,
+            976540889
+          ]
+        ],
+        "signed_delta": [
+          6.041955202817917e-07,
+          -2.4336623027920723e-07,
+          -3.082677721977234e-07,
+          6.624031811952591e-07
+        ]
+      },
+      "d.weight_ih_l0": {
+        "stats": [
+          3840,
+          8.048167287562306e-05,
+          0.0005619525909423828
+        ],
+        "indices": [
+          0,
+          1280,
+          2560,
+          3839
+        ],
+        "bits": [
+          [
+            998379343,
+            1022391371,
+            -1091427179,
+            -1083574515
+          ],
+          [
+            998375160,
+            1022389403,
+            -1091416495,
+            -1083570902
+          ]
+        ],
+        "signed_delta": [
+          -1.9478611648082733e-06,
+          -3.6656856536865234e-06,
+          -0.0003184080123901367,
+          -0.00021535158157348633
+        ]
+      },
+      "d.weight_hh_l0": {
+        "stats": [
+          12287,
+          1.2635892714708283e-05,
+          0.00010785460472106934
+        ],
+        "indices": [
+          0,
+          4096,
+          8192,
+          12287
+        ],
+        "bits": [
+          [
+            -1172664001,
+            1000695916,
+            1019911679,
+            1035115506
+          ],
+          [
+            -1172664582,
+            1000694617,
+            1019909206,
+            1035112219
+          ]
+        ],
+        "signed_delta": [
+          3.3818650990724564e-08,
+          -6.048940122127533e-07,
+          -4.606321454048157e-06,
+          -2.4490058422088623e-05
+        ]
+      },
+      "d.bias_ih_l0": {
+        "stats": [
+          192,
+          6.614664599657545e-05,
+          0.00028634071350097656
+        ],
+        "indices": [
+          0,
+          64,
+          128,
+          191
+        ],
+        "bits": [
+          [
+            -1138237417,
+            -1121965910,
+            1024951202,
+            1043236328
+          ],
+          [
+            -1138232606,
+            -1121965325,
+            1024993508,
+            1043221835
+          ]
+        ],
+        "signed_delta": [
+          -4.480592906475067e-06,
+          -2.1792948246002197e-06,
+          0.00015760213136672974,
+          -0.00021596252918243408
+        ]
+      },
+      "d.bias_hh_l0": {
+        "stats": [
+          192,
+          3.440271872086191e-05,
+          0.00014292355626821518
+        ],
+        "indices": [
+          0,
+          64,
+          128,
+          191
+        ],
+        "bits": [
+          [
+            -1138237417,
+            -1121965910,
+            998330224,
+            1028900284
+          ],
+          [
+            -1138232606,
+            -1121965325,
+            998504710,
+            1028873556
+          ]
+        ],
+        "signed_delta": [
+          -4.480592906475067e-06,
+          -2.1792948246002197e-06,
+          8.125137537717819e-05,
+          -9.956955909729004e-05
+        ]
+      },
+      "d.weight_ih_l1": {
+        "stats": [
+          12288,
+          4.2581946101422186e-05,
+          0.0002650916576385498
+        ],
+        "indices": [
+          0,
+          4096,
+          8192,
+          12287
+        ],
+        "bits": [
+          [
+            -1153131052,
+            -1125199691,
+            1049580989,
+            1049150422
+          ],
+          [
+            -1153122998,
+            -1125197761,
+            1049579382,
+            1049150719
+          ]
+        ],
+        "signed_delta": [
+          -1.875218003988266e-06,
+          -3.594905138015747e-06,
+          -4.789233207702637e-05,
+          8.851289749145508e-06
+        ]
+      },
+      "d.weight_hh_l1": {
+        "stats": [
+          12287,
+          1.6461190561298824e-05,
+          0.00011903047561645508
+        ],
+        "indices": [
+          0,
+          4096,
+          8192,
+          12287
+        ],
+        "bits": [
+          [
+            968074326,
+            -1140243736,
+            1025869248,
+            1020986363
+          ],
+          [
+            968144269,
+            -1140245805,
+            1025875551,
+            1020997884
+          ]
+        ],
+        "signed_delta": [
+          2.0356092136353254e-06,
+          1.926906406879425e-06,
+          2.3480504751205444e-05,
+          2.1459534764289856e-05
+        ]
+      },
+      "d.bias_ih_l1": {
+        "stats": [
+          192,
+          5.0492309780384304e-05,
+          0.00018809735774993896
+        ],
+        "indices": [
+          0,
+          64,
+          128,
+          191
+        ],
+        "bits": [
+          [
+            -1161675336,
+            -1115717200,
+            -1096562376,
+            -1103475372
+          ],
+          [
+            -1161813498,
+            -1115717998,
+            -1096563869,
+            -1103483147
+          ]
+        ],
+        "signed_delta": [
+          1.6084173694252968e-05,
+          2.9727816581726074e-06,
+          4.44948673248291e-05,
+          0.00011585652828216553
+        ]
+      },
+      "d.bias_hh_l1": {
+        "stats": [
+          192,
+          2.6612334602731778e-05,
+          9.363144636154175e-05
+        ],
+        "indices": [
+          0,
+          64,
+          128,
+          191
+        ],
+        "bits": [
+          [
+            -1161675336,
+            -1115717200,
+            -1102515721,
+            -1133817632
+          ],
+          [
+            -1161813498,
+            -1115717998,
+            -1102517021,
+            -1133885652
+          ]
+        ],
+        "signed_delta": [
+          1.6084173694252968e-05,
+          2.9727816581726074e-06,
+          1.9371509552001953e-05,
+          6.334856152534485e-05
+        ]
+      }
+    },
+    "BC": {
+      "sequence": {
+        "stats": [
+          507282,
+          9.229281945639634e-07,
+          5.0224363803863525e-05
+        ],
+        "indices": [
+          0,
+          341333,
+          682666,
+          1023999
+        ],
+        "bits": [
+          [
+            1026449521,
+            1037504349,
+            -1108865083,
+            -1102165704
+          ],
+          [
+            1026449521,
+            1037504349,
+            -1108865084,
+            -1102165322
+          ]
+        ],
+        "signed_delta": [
+          0.0,
+          0.0,
+          7.450580596923828e-09,
+          -5.692243576049805e-06
+        ],
+        "per_step_unequal": [
+          15312,
+          22428,
+          23296,
+          23887,
+          24579,
+          25034,
+          25747,
+          25987,
+          25970,
+          26167,
+          26556,
+          26575,
+          26687,
+          26702,
+          27028,
+          26994,
+          26904,
+          27083,
+          27132,
+          27214
+        ],
+        "first_step_0based": 0
+      },
+      "final": {
+        "stats": [
+          54331,
+          8.425915324095474e-07,
+          3.46451997756958e-05
+        ],
+        "indices": [
+          0,
+          34133,
+          68266,
+          102399
+        ],
+        "bits": [
+          [
+            -1111504779,
+            1026675618,
+            1023562991,
+            -1102165704
+          ],
+          [
+            -1111504777,
+            1026675618,
+            1023562990,
+            -1102165322
+          ]
+        ],
+        "signed_delta": [
+          -1.4901161193847656e-08,
+          0.0,
+          -3.725290298461914e-09,
+          -5.692243576049805e-06
+        ]
+      },
+      "dX": {
+        "stats": [
+          83135,
+          1.0185738862438047e-07,
+          1.906591933220625e-06
+        ],
+        "indices": [
+          0,
+          106666,
+          213333,
+          319999
+        ],
+        "bits": [
+          [
+            956437005,
+            -1155314181,
+            -1162464906,
+            973695667
+          ],
+          [
+            956437005,
+            -1155314181,
+            -1162464906,
+            973696815
+          ]
+        ],
+        "signed_delta": [
+          0.0,
+          0.0,
+          0.0,
+          6.682239472866058e-08
+        ]
+      },
+      "dH0": {
+        "stats": [
+          32030,
+          9.201065086548325e-08,
+          1.821550540626049e-06
+        ],
+        "indices": [
+          0,
+          34133,
+          68266,
+          102399
+        ],
+        "bits": [
+          [
+            993753023,
+            -1175673382,
+            -1140711493,
+            976541011
+          ],
+          [
+            993753023,
+            -1175673382,
+            -1140711493,
+            976540889
+          ]
+        ],
+        "signed_delta": [
+          0.0,
+          0.0,
+          0.0,
+          -7.101334631443024e-09
+        ]
+      },
+      "d.weight_ih_l0": {
+        "stats": [
+          3838,
+          1.4120856338618805e-05,
+          8.986890316009521e-05
+        ],
+        "indices": [
+          0,
+          1280,
+          2560,
+          3839
+        ],
+        "bits": [
+          [
+            998374967,
+            1022387837,
+            -1091416426,
+            -1083570913
+          ],
+          [
+            998375160,
+            1022389403,
+            -1091416495,
+            -1083570902
+          ]
+        ],
+        "signed_delta": [
+          8.987262845039368e-08,
+          2.9169023036956787e-06,
+          2.0563602447509766e-06,
+          -6.556510925292969e-07
+        ]
+      },
+      "d.weight_hh_l0": {
+        "stats": [
+          12280,
+          1.9658316861404472e-06,
+          1.595914363861084e-05
+        ],
+        "indices": [
+          0,
+          4096,
+          8192,
+          12287
+        ],
+        "bits": [
+          [
+            -1172659130,
+            1000694840,
+            1019908480,
+            1035112338
+          ],
+          [
+            -1172664582,
+            1000694617,
+            1019909206,
+            1035112219
+          ]
+        ],
+        "signed_delta": [
+          3.173481673002243e-07,
+          -1.0384246706962585e-07,
+          1.3522803783416748e-06,
+          -8.866190910339355e-07
+        ]
+      },
+      "d.bias_ih_l0": {
+        "stats": [
+          192,
+          7.562073890580695e-06,
+          3.565289080142975e-05
+        ],
+        "indices": [
+          0,
+          64,
+          128,
+          191
+        ],
+        "bits": [
+          [
+            -1138233021,
+            -1121965535,
+            1024991484,
+            1043222698
+          ],
+          [
+            -1138232606,
+            -1121965325,
+            1024993508,
+            1043221835
+          ]
+        ],
+        "signed_delta": [
+          -3.864988684654236e-07,
+          -7.82310962677002e-07,
+          7.539987564086914e-06,
+          -1.2859702110290527e-05
+        ]
+      },
+      "d.bias_hh_l0": {
+        "stats": [
+          192,
+          3.8599211066008845e-06,
+          1.822039484977722e-05
+        ],
+        "indices": [
+          0,
+          64,
+          128,
+          191
+        ],
+        "bits": [
+          [
+            -1138233031,
+            -1121965537,
+            998492226,
+            1028875062
+          ],
+          [
+            -1138232606,
+            -1121965325,
+            998504710,
+            1028873556
+          ]
+        ],
+        "signed_delta": [
+          -3.9581209421157837e-07,
+          -7.897615432739258e-07,
+          5.813315510749817e-06,
+          -5.610287189483643e-06
+        ]
+      },
+      "d.weight_ih_l1": {
+        "stats": [
+          12274,
+          4.342758778914199e-06,
+          3.549829125404358e-05
+        ],
+        "indices": [
+          0,
+          4096,
+          8192,
+          12287
+        ],
+        "bits": [
+          [
+            -1153123916,
+            -1125197688,
+            1049579586,
+            1049150820
+          ],
+          [
+            -1153122998,
+            -1125197761,
+            1049579382,
+            1049150719
+          ]
+        ],
+        "signed_delta": [
+          -2.1373853087425232e-07,
+          1.3597309589385986e-07,
+          -6.079673767089844e-06,
+          -3.0100345611572266e-06
+        ]
+      },
+      "d.weight_hh_l1": {
+        "stats": [
+          12281,
+          1.7108275984169663e-06,
+          1.1146068572998047e-05
+        ],
+        "indices": [
+          0,
+          4096,
+          8192,
+          12287
+        ],
+        "bits": [
+          [
+            968142193,
+            -1140245645,
+            1025875951,
+            1020997335
+          ],
+          [
+            968144269,
+            -1140245805,
+            1025875551,
+            1020997884
+          ]
+        ],
+        "signed_delta": [
+          6.041955202817917e-08,
+          1.4901161193847656e-07,
+          -1.4901161193847656e-06,
+          1.0225921869277954e-06
+        ]
+      },
+      "d.bias_ih_l1": {
+        "stats": [
+          192,
+          3.6090730223857164e-06,
+          1.8015503883361816e-05
+        ],
+        "indices": [
+          0,
+          64,
+          128,
+          191
+        ],
+        "bits": [
+          [
+            -1161807144,
+            -1115718130,
+            -1096563766,
+            -1103482929
+          ],
+          [
+            -1161813498,
+            -1115717998,
+            -1096563869,
+            -1103483147
+          ]
+        ],
+        "signed_delta": [
+          7.397029548883438e-07,
+          -4.917383193969727e-07,
+          3.069639205932617e-06,
+          3.248453140258789e-06
+        ]
+      },
+      "d.bias_hh_l1": {
+        "stats": [
+          190,
+          1.9743996772218037e-06,
+          1.0360032320022583e-05
+        ],
+        "indices": [
+          0,
+          64,
+          128,
+          191
+        ],
+        "bits": [
+          [
+            -1161807070,
+            -1115718126,
+            -1102516986,
+            -1133883770
+          ],
+          [
+            -1161813498,
+            -1115717998,
+            -1102517021,
+            -1133885652
+          ]
+        ],
+        "signed_delta": [
+          7.48317688703537e-07,
+          -4.76837158203125e-07,
+          5.21540641784668e-07,
+          1.7527490854263306e-06
+        ]
+      },
+      "layer0": {
+        "stats": [
+          509229,
+          3.596009009759541e-07,
+          3.7085264921188354e-05
+        ],
+        "indices": [
+          0,
+          341333,
+          682666,
+          1023999
+        ],
+        "bits": [
+          [
+            -1114036121,
+            -1098499892,
+            1039323553,
+            -1116268688
+          ],
+          [
+            -1114036121,
+            -1098499892,
+            1039323553,
+            -1116268691
+          ]
+        ],
+        "signed_delta": [
+          0.0,
+          0.0,
+          0.0,
+          1.1175870895385742e-08
+        ],
+        "per_step_unequal": [
+          11524,
+          22380,
+          24269,
+          25283,
+          25728,
+          26076,
+          26130,
+          26501,
+          26640,
+          26615,
+          26819,
+          26589,
+          26651,
+          26635,
+          26884,
+          26866,
+          26900,
+          26812,
+          26810,
+          27117
+        ],
+        "first_step_0based": 0
+      }
+    }
+  }
+}

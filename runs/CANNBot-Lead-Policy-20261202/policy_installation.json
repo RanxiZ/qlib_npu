@@ -1,0 +1,14 @@
+{
+  "policy": "/Users/zranxi/Projects/qlib-npu/z30084427/_handoff/CANNBOT_PROFESSIONAL_LEAD_RULE_20261202.md",
+  "policy_sha256": "b40390e0885bca75a9d37545026506de6657918969e89120a97d75580d1cd97d",
+  "updated_project_AGENTS": [
+    "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/AGENTS.md",
+    "/Users/zranxi/Projects/qlib-npu/z30084427/alstm_phase2/AGENTS.md",
+    "/Users/zranxi/Projects/qlib-npu/z30084427/Transformer_remigration/AGENTS.md",
+    "/Users/zranxi/Projects/qlib-npu/z30084427/TCN_restart_20261125/AGENTS.md",
+    "/Users/zranxi/Projects/qlib-npu/z30084427/lightgbm_evolution_20261202/AGENTS.md",
+    "/Users/zranxi/Projects/qlib-npu/z30084427/xgboost/AGENTS.md"
+  ],
+  "common_AGENTS": "/Users/zranxi/Projects/qlib-npu/z30084427/AGENTS.md",
+  "scope": "Outside GRU only policy documents changed; no model source/state/baseline/authorization changes"
+}

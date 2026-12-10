@@ -1,0 +1,59 @@
+{
+  "backend": "ascendc",
+  "created_at": "2026-11-30T11:52:37.501172Z",
+  "current_stage": null,
+  "dsl": null,
+  "events": [
+    {
+      "at": "2026-11-30T11:52:37.501191Z",
+      "kind": "start",
+      "message": "输入与配置已冻结"
+    },
+    {
+      "at": "2026-11-30T11:52:37.588962Z",
+      "awaiting": true,
+      "kind": "decision",
+      "message": "Await A100 profiled candidate-state witness under the validated shared GPU queue; no evidence-backed numeric edit yet."
+    }
+  ],
+  "manifest": {
+    "kind": "file",
+    "path": "/workspace/gru_alignment/aligned_gru_cannbot_rxDT4c/run-manifest.json",
+    "sha256": "1305582f431e779b6091620aebe074d135781a1638366e979a2f8a753dccacb9"
+  },
+  "operator": {
+    "awaiting": true,
+    "question": "Await A100 profiled candidate-state witness under the validated shared GPU queue; no evidence-backed numeric edit yet.",
+    "requested_at": "2026-11-30T11:52:37.588950Z",
+    "safe_restore_point": "frozen case inventory and trusted NPU baseline source, baseline stage pending device gates"
+  },
+  "optimization_intent": "safe_incremental",
+  "performance_effect_policy": {
+    "id": "confidence_effect_v1",
+    "version": 1
+  },
+  "precision": {
+    "current_hypothesis": null,
+    "excluded_hypotheses": [],
+    "known_baseline_failures": [],
+    "new_or_worsened_failures": [],
+    "next_action": null,
+    "policy": "persistent"
+  },
+  "reference_perf": null,
+  "safe_restore_point": "frozen case inventory and trusted NPU baseline source, baseline stage pending device gates",
+  "schedule_policy": {
+    "id": "schedule_contract_v1",
+    "version": 1
+  },
+  "schema_version": 3,
+  "search_policy": {
+    "id": "architecture_search_v1",
+    "version": 1
+  },
+  "stages": {},
+  "structural_directions": [],
+  "tuning_mode": "standard",
+  "updated_at": "2026-11-30T11:52:37.588965Z",
+  "workflow_version": "4.1.0"
+}

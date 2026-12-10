@@ -1,0 +1,29 @@
+{
+  "status": "REVIEWED",
+  "decision": "PASS_BOUNDED_POINT_BRANCH_AND_LOCAL_VJP_SPEC_ONLY",
+  "role": "model-train-precision-reviewer-agent",
+  "version": "1.0.0",
+  "bridge": "generic Codex official role; not native Claude/msProbe",
+  "review_section": "有限值偏差",
+  "root_cause_confidence": "insufficient evidence",
+  "main_R0": "OPEN FIFO144 business six-decimal0/14",
+  "ticket": 177,
+  "raw_five_payloads_equal_result": true,
+  "raw_sha_verified": true,
+  "source_sha_verified": true,
+  "post_scope_and_final_numerical_packet_consumed": true,
+  "source_changes": 0,
+  "new_runtime_actions": 0,
+  "runtime_authority": 0,
+  "read_artifact_sha256": {
+    "z30084427/gru_phase2/runs/GRU-P02-I-20261202/project/precision_diagnosis/GRU-P01-M-20261202/attempts/L0-B-NativePoints-Approved/intake_record.md": "e8bf162aed9d084567aa7bc795debe619c4f1eba4f9f878d40219e8e4cf2e51b",
+    "z30084427/gru_phase2/runs/GRU-P02-I-20261202/project/precision_diagnosis/GRU-P01-M-20261202/attempts/L0-B-NativePoints-Approved/preflight_record.md": "8a0f21cb253d04ceca0a31bda8192c2934bac3ee6421003fd1e0e122cd16d708",
+    "z30084427/gru_phase2/runs/GRU-P02-I-20261202/project/precision_diagnosis/GRU-P01-M-20261202/attempts/L0-B-NativePoints-Approved/scope_record.md": "30d4dcd3dfb83673385cb31e9b6a35b0a6e3210eecf24b8091e1ce59088aa845",
+    "z30084427/gru_phase2/runs/GRU-P02-I-20261202/project/precision_diagnosis/GRU-P01-M-20261202/attempts/L0-B-NativePoints-Approved/experiment_matrix.md": "c95a0a248459ba778af86eae0e4f76fa5789ecf2525e6c0981be6853305983a4",
+    "z30084427/gru_phase2/runs/GRU-P02-I-20261202/project/precision_diagnosis/GRU-P01-M-20261202/attempts/L0-B-NativePoints-Approved/evidence_index.md": "df76b51d3241660d3e81a94a62a5d0750151469753b6225eef43a4e89fe8a052",
+    "z30084427/gru_phase2/runs/GRU-P02-I-20261202/project/precision_diagnosis/GRU-P01-M-20261202/attempts/L0-B-NativePoints-Approved/post_device_scope_receipt.json": "4e23d2f6d604e0747ab15f4deaddbaf4c66440400ab8c9d25416325fe192b3ad",
+    "z30084427/gru_phase2/runs/GRU-P02-I-20261202/project/precision_diagnosis/GRU-P01-M-20261202/attempts/L0-B-NativePoints-Approved/numerical_diagnosis.md": "b13497455bf1f7b39a329361a83aa8bb78670f07e2ba4aaa276e2b94d0ddb821",
+    "z30084427/gru_phase2/runs/GRU-P02-I-20261202/project/precision_diagnosis/GRU-P01-M-20261202/attempts/L0-B-NativePoints-Approved/L0_VJP_contract_spec.md": "7c030683858a457ea3e199bdf6cf22aef9e617c34d5edcb850963d51a02c0467",
+    "z30084427/gru_phase2/runs/GRU-P02-I-20261202/project/precision_diagnosis/GRU-P01-M-20261202/attempts/L0-B-NativePoints-Approved/final_report.md": "8e5975588e32f1f964679ae9275281acae177e1e28142e092c97e81b3b0ef2e6"
+  }
+}
