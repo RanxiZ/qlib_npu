@@ -1,5 +1,5 @@
 {
-  ".gitignore": "9d076de22cc13ad7f0a6ae4ea530f929c7e5d95c5fbf24ffc69d0c59ba36d6e6",
+  ".gitignore": "ea2e4399ce0dc0214de523c4ed52f1704c4ab9a18b2c5093aa553147a936743a",
   "AGENTS.md": "82063c05e132e41afc66df36b3b1dbceaecdd13bf6c3f00f638c7a0bce3a8228",
   "CANNBOT_MANDATORY_WORKFLOW_20261202.md": "b40390e0885bca75a9d37545026506de6657918969e89120a97d75580d1cd97d",
   "CANNBOT_PROFESSIONAL_LEAD_RULE_20261202.md": "b40390e0885bca75a9d37545026506de6657918969e89120a97d75580d1cd97d",
@@ -888,8 +888,6 @@
   "source/SECURITY.md": "830e94b83c3b6f45ceee5609de6249b2125927f95532e68427f09c99eed5e663",
   "source/build_docker_image.sh": "0398eb90ce4f03e6e304defd9e6c99fdfae076db2203de29cd8f6ac5d41a0c4d",
   "source/examples/benchmarks/GRU/README.md": "a54e5c98c45d4425e9e84396573ffd9d163dda63e9669a7abad0cffef24d204d",
-  "source/examples/benchmarks/GRU/csi300_gru_ts.pkl": "c8d677e91468b3490622602d7762d2f69e4e0d160a47c38362354a1a7234d508",
-  "source/examples/benchmarks/GRU/model_gru_csi300.pkl": "477b8bef5726bc0c131a9525d7cad1076b4544ca917e5489868f02956ca98975",
   "source/examples/benchmarks/GRU/requirements.txt": "df444b6eb5909cfbf4a692ac901c7e2c57a43f5c4fdef1fe86ebf89b9c5c4e15",
   "source/examples/benchmarks/GRU/workflow_config_gru_Alpha158.yaml": "ae8ca5db667e2e2c39d637c0a585aa6447b3f3c4fcd55c1011603d4862b101b0",
   "source/examples/benchmarks/GRU/workflow_config_gru_Alpha360.yaml": "eb897f9272fb892d216a3db6f6be700e153b140cea509a4018cb2398212af9ef",
