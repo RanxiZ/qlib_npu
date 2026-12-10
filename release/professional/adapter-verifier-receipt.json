@@ -1,0 +1,20 @@
+{
+  "status": "READY_FOR_TARGET_CPU_PREFLIGHT",
+  "role": "frozen official general-verifier standalone compatibility-host reuse",
+  "strict_verdict": "fail",
+  "static_checks": "PASS: arithmetic AST equality, complete YAML equality, Python compile, all source receipt hashes",
+  "cpu_runtime": "NOT_RUN",
+  "npu_runtime": "NOT_RUN",
+  "qrun_runtime": "NOT_RUN",
+  "pending": [
+    "actual new-clone/.venv CPU preflight",
+    "authorized guarded complete NPU qrun"
+  ],
+  "implementation_modified": false,
+  "final_gate_static_review": "PASS: imports/3 noninitialization assertions, clone modules, venv text interpreter, activated qrun shebang and console entry, compile and receipt SHA",
+  "signed_sha256": {
+    "delivery_gru_20261210/qlib/contrib/model/gru_gspec16.py": "ab4ca9b43e37ac6dacfc8dedca073b999f24debec673517f0343ce1fff1e5e7e",
+    "delivery_gru_20261210/examples/benchmarks/GRU/workflow_config_gru_Alpha158.yaml": "3cb826bc0b938965cb6407c6d1cfdcfcb60fbc2b21b48136afdba2ee30c93757",
+    "delivery_gru_20261210/release/professional/cpu_preflight.py": "e414ea1ca978796b7d1a9f4155d8314bcd4ba7ee5ca362cc2049920b2065d715"
+  }
+}

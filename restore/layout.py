@@ -10,7 +10,7 @@ def add(src,dest):
  else:mapping.append((src,dest))
 base='fullcompat_effective_20261201_v1';fix='fullcompat_queue_fix_20261201';native='native_bias.cILeeL/share_native_act_v2.Q4bNbi';v='runs/GRU-FullCompatibility-V1';a='runs/AlignedGRUCell/cannbot_native/native_act_v2'
 add('restore/npu.yaml','GRU-N01_qf3bn2t1/npu.yaml');add('restore/native_act_v2',native)
-for name in ['GRU_NPU.py','npu_rnn.py']:add('source/qlib/contrib/model/'+name,base+'/frozen_qlib/'+name)
+for name in ['GRU_NPU.py','npu_rnn.py']:add('qlib/contrib/model/'+name,base+'/frozen_qlib/'+name)
 for name in ['candidate.py','effective_vjp.py']:add(v+'/integration/'+name,base+'/'+name)
 add('runs/Acceleration/candidates.py',base+'/candidates.py');add('runs/Acceleration/candidates.py','gspec16_trainonly/candidates.py')
 add('runs/GSPEC-16/formal.py','gspec16_trainonly/formal.py')

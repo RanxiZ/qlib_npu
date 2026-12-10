@@ -1,0 +1,40 @@
+{
+  "frozen_diagnosis_plugin": "1.0.0",
+  "frozen_cannbot_commit": "8f85393b0a1d3ffc547c28caa35a46a0298715f4",
+  "scope": "delivery engineering, not symptomatic training diagnosis; standalone official generic Executor/Verifier roles, no plugin or stack upgrade",
+  "checks": [
+    {
+      "url": "https://raw.githubusercontent.com/hicann/cannbot/master/plugins-community/model-train-precision-diagnose/quickstart.md",
+      "checked_at": "2026-12-10T16:10:05.008137+08:00",
+      "http_status": 200,
+      "status": "retrieved",
+      "sha256": "9050df95b8b4bc63377f021b4b31a6dd6f4fa91a58447912799e37f772dd9971",
+      "matches_frozen": true,
+      "local_external_evidence": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/Delivery-GSPEC16-20261210/online_evidence/online_quickstart_a6362e.md"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/hicann/cannbot/master/plugins-official/ops-registry-invoke/README.md",
+      "checked_at": "2026-12-10T16:10:05.008435+08:00",
+      "http_status": 200,
+      "status": "retrieved",
+      "sha256": "e07d6e2396e8c90bee32accde87ede887e45f23fe36259e41d4f6a0ea4292b36",
+      "matches_frozen": true,
+      "local_external_evidence": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/Delivery-GSPEC16-20261210/online_evidence/online_README_6a6ec8.md"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/hicann/cannbot/master/plugins-official/ops-registry-invoke/agents/general-executor.md",
+      "checked_at": "2026-12-10T16:10:05.008543+08:00",
+      "status": "failed",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/hicann/cannbot/master/plugins-official/ops-registry-invoke/agents/general-verifier.md",
+      "checked_at": "2026-12-10T16:10:05.008669+08:00",
+      "status": "failed",
+      "error": "HTTP Error 404: Not Found"
+    }
+  ],
+  "raw_body_storage": "Local evidence outside deliverable repository: /Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/Delivery-GSPEC16-20261210/online_evidence",
+  "role_provenance_correction": "Root-level generated agents URL returned404. Actual tracked standalone engineering role is plugins-official/ops-registry-invoke/skills/ops-registry-invoke/agents/general-executor.md and corresponding general-verifier.md in frozen cannbot checkout; only role dispatch, no full kernel plugin claim.",
+  "delivery_scope": "GSPEC16 packaging engineering. Training plugin1.0.0 retained but E01/E02 symptom workflow not applicable; frozen official generic engineering Executor and independent Verifier roles reused explicitly."
+}

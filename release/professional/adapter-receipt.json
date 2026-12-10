@@ -1,0 +1,45 @@
+{
+  "status": "executed; independent verification pending",
+  "role": "official general-executor standalone engineering role (compatibility host, not native full plugin workflow)",
+  "static_checks": "PASS: parse, frozen SHA identities, candidate arithmetic AST equality, YAML exact three-field replacement",
+  "cpu_runtime": {
+    "command": "python3 -c \"import torch,yaml\"",
+    "exit_code": 1,
+    "error": "ModuleNotFoundError: No module named torch",
+    "status": "blocked in /usr/bin/python3; CPU preflight supplied",
+    "additional_attempts": [
+      {
+        "command": "PYTHONPATH=/private/tmp/gru_vjp_cpu_deps:<delivery-root> /usr/bin/python3 release/professional/cpu_preflight.py",
+        "exit_code": 1,
+        "error": "ModuleNotFoundError: No module named yaml"
+      },
+      {
+        "command": "PYTHONPATH=/private/tmp/gru_vjp_cpu_deps:<delivery-root> /usr/bin/python3 -c import-torch-version-and-model",
+        "exit_code": 1,
+        "error": "AttributeError: module torch has no attribute __version__"
+      }
+    ]
+  },
+  "npu_execution": false,
+  "qrun_execution": false,
+  "source_sha256": {
+    "z30084427/gru_phase2/runs/GSPEC-16/formal.py": "cb4a1b424e4f79cd3dcaa17855a323f7bbd21407c2c3e9ff806ea066f3fee844",
+    "z30084427/gru_phase2/runs/Acceleration/candidates.py": "37137232966e97bb386e58d8d40c87c0a9c6c87bdf70e289cced2ae768c52304",
+    "delivery_gru_20261210/restore/npu.yaml": "26b44bcbf060a2a9dded8a3ccc482fbeb00f1df227a948f302c69d027b6407f5",
+    "delivery_gru_20261210/qlib/contrib/model/GRU_NPU.py": "c1493c69421f8ff71c1df706969b4b050675a6dc0e824fa3a72ff74f61531594",
+    "delivery_gru_20261210/qlib/contrib/model/npu_rnn.py": "c7ea94b3293ea04b390befa15f86eac1ee13ad0f381879ba021a63c59f4610eb",
+    "delivery_gru_20261210/qlib/contrib/model/gru_gspec16.py": "ab4ca9b43e37ac6dacfc8dedca073b999f24debec673517f0343ce1fff1e5e7e",
+    "delivery_gru_20261210/examples/benchmarks/GRU/workflow_config_gru_Alpha158.yaml": "3cb826bc0b938965cb6407c6d1cfdcfcb60fbc2b21b48136afdba2ee30c93757",
+    "delivery_gru_20261210/release/professional/cpu_preflight.py": "e414ea1ca978796b7d1a9f4155d8314bcd4ba7ee5ca362cc2049920b2065d715",
+    "delivery_gru_20261210/release/professional/adapter-implementation.md": "6f5837637bddf9c0d3ca48ddc5d0832df3d45b0aa76210e9f7436d22f8001a5d"
+  },
+  "verifier_requested_followup": {
+    "status": "implemented; Python static compilation PASS; target runtime pending",
+    "scope": [
+      "clone module ownership",
+      "venv prefix/textual executable/qrun location/shebang/entrypoint",
+      "torch_npu import and NPU is_initialized false assertions"
+    ],
+    "device_execution": false
+  }
+}
