@@ -13,9 +13,9 @@
 
 构建、加载及恢复步骤见RESUME.md。二进制不能跨栈冒用，重建SHA可能不同，须保留原身份记录并经专业审核建立新的构建身份，不能静默修改历史入口常量。
 
-## 标准qrun交付入口（验收进行中）
+## 标准qrun交付入口（已通过完整验收）
 
-默认实现为GRU_GSPEC16，复用冻结GRU_NPU与GSPEC-16训练/评估计算作用域；不是FullCompatibility-V1。配置完整包含SignalRecord、SigAnaRecord、PortAnaRecord，seed20261123、n_epochs200、patience10保持冻结。新交付适配尚待独立审核与新目录完整运行，不能把旧FIFO证据替代本次验收。
+默认实现为GRU_GSPEC16，复用冻结GRU_NPU与GSPEC-16训练/评估计算作用域；不是FullCompatibility-V1。配置完整包含SignalRecord、SigAnaRecord、PortAnaRecord，seed20261123、n_epochs200、patience10保持冻结。新交付适配已通过独立审核、新GitHub克隆wheel安装和FIFO214完整标准qrun验收。
 
 基础Linux/Ascend950PR环境准备Python3.12.13、CANN9.1.0、Torch2.10.0、torch_npu2.10.0.post4及原合法Qlib cn_data。请遵守原数据权限；本仓不分发数据。冻结环境已有Qlib依赖时，可隔离安装：
 
@@ -37,4 +37,4 @@ cd examples
 qrun benchmarks/GRU/workflow_config_gru_Alpha158.yaml
 ```
 
-Qlib主机Cython扩展需C++编译器、Cython、numpy和setuptools-scm；不需要为默认GSPEC-16构建研究RNA/NativeAct动态库。共享设备实际执行必须由现有FIFO守卫调度上述qrun，不能绕过守卫。依赖不齐时按pyproject.toml安装到隔离环境，禁止隐式升级冻结Torch/CANN。数据默认/root/.qlib/qlib_data/cn_data，可依据合法部署更正provider_uri，其他冻结参数不变。验收日志与recorder路径将以真实回执补充。
+Qlib主机Cython扩展需C++编译器、Cython、numpy和setuptools-scm；不需要为默认GSPEC-16构建研究RNA/NativeAct动态库。共享设备实际执行必须由现有FIFO守卫调度上述qrun，不能绕过守卫。依赖不齐时按pyproject.toml安装到隔离环境，禁止隐式升级冻结Torch/CANN。数据默认/root/.qlib/qlib_data/cn_data，可依据合法部署更正provider_uri，其他冻结参数不变。验收原始记录及标量摘要见release/DELIVERY_ACCEPTANCE.md。

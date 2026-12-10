@@ -21,3 +21,8 @@ python3 restore/check_snapshot.py
 ## 默认标准入口
 
 当前交付新增默认GRU_GSPEC16标准入口，操作命令见README“标准qrun交付入口”。恢复GSPEC正常使用不再要求执行历史formal.py或手动patch；历史launcher保留仅作原始证据。FullCompatibility-V1仍是未晋级研究候选，其原路径和构建要求与默认路径分开。新标准入口验收状态以release目录及最终交付回执为准。
+
+
+## 2026-12-10最终交付验收
+
+默认标准qrun已在实际GitHub新克隆中通过完整验收，使用完整wheel安装（不要采用历史editable方案）。准确步骤以README标准入口为准。FIFO213旧安装入口失败被保留，FIFO214纠正后完整通过。详见release/DELIVERY_ACCEPTANCE.md。

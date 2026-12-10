@@ -1,0 +1,138 @@
+{
+  "recorder": "de4633ce1c0342cbbb5d207819445f6d",
+  "root": "/workspace/gru_delivery_acceptance_corrected_20261210/qlib/examples/mlruns/754093389226239560/de4633ce1c0342cbbb5d207819445f6d",
+  "meta_yaml": "artifact_uri: file:///workspace/gru_delivery_acceptance_corrected_20261210/qlib/examples/mlruns/754093389226239560/de4633ce1c0342cbbb5d207819445f6d/artifacts\nend_time: 1796893242865\nentry_point_name: ''\nexperiment_id: '754093389226239560'\nlifecycle_stage: active\nrun_id: de4633ce1c0342cbbb5d207819445f6d\nrun_name: mlflow_recorder\nsource_name: ''\nsource_type: 4\nsource_version: ''\nstart_time: 1796892905312\nstatus: 3\ntags: []\nuser_id: root\n",
+  "metrics": {
+    "IC": [
+      "1796893214793 0.02929148302590223 0"
+    ],
+    "ICIR": [
+      "1796893214795 0.2332348526235332 0"
+    ],
+    "Rank IC": [
+      "1796893214797 0.04088633958499939 0"
+    ],
+    "Rank ICIR": [
+      "1796893214798 0.3335912579766475 0"
+    ],
+    "1day.excess_return_without_cost.mean": [
+      "1796893242214 0.0003458818897989318 0"
+    ],
+    "1day.excess_return_without_cost.std": [
+      "1796893242232 0.0047140602980276294 0"
+    ],
+    "1day.excess_return_without_cost.annualized_return": [
+      "1796893242301 0.08231988977214576 0"
+    ],
+    "1day.excess_return_without_cost.information_ratio": [
+      "1796893242357 1.1319341650134291 0"
+    ],
+    "1day.excess_return_without_cost.max_drawdown": [
+      "1796893242415 -0.10634137317468328 0"
+    ],
+    "1day.excess_return_with_cost.mean": [
+      "1796893242474 0.00016248215623241 0"
+    ],
+    "1day.excess_return_with_cost.std": [
+      "1796893242475 0.00471363222951831 0"
+    ],
+    "1day.excess_return_with_cost.annualized_return": [
+      "1796893242476 0.038670753183313575 0"
+    ],
+    "1day.excess_return_with_cost.information_ratio": [
+      "1796893242493 0.5317879076143398 0"
+    ],
+    "1day.excess_return_with_cost.max_drawdown": [
+      "1796893242522 -0.12958890361158765 0"
+    ],
+    "1day.ffr": [
+      "1796893242554 1.0 0"
+    ],
+    "1day.pa": [
+      "1796893242592 0.0 0"
+    ],
+    "1day.pos": [
+      "1796893242623 0.0 0"
+    ]
+  },
+  "artifacts": {
+    "code_diff.txt": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "code_status.txt": {
+      "bytes": 351,
+      "sha256": "dffbb3aaccca11f670a6e4a35137e39c35cf88df9c93bb951b25d717052f7f99"
+    },
+    "code_cached.txt": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "task": {
+      "bytes": 2032,
+      "sha256": "5360fc72f51d8f0588c34098657a75bf71f6a03cf1dfe9c90cab591b9aa4acfe"
+    },
+    "params.pkl": {
+      "bytes": 515834,
+      "sha256": "19446b3092685ad73d5492b8906e34c392ab52812dec3edc5d0dfdd594c8b343"
+    },
+    "dataset": {
+      "bytes": 85093,
+      "sha256": "192d4d27330d5fb8cc9be3bf58b91d29d9a9d1e29e98e5b32280254fac1754aa"
+    },
+    "pred.pkl": {
+      "bytes": 2123230,
+      "sha256": "db5966b46bd39b663151a6dc13aecc0496d089560e835566b8f66fc04fd4005e"
+    },
+    "label.pkl": {
+      "bytes": 2123277,
+      "sha256": "88b596ac89cd997ce5dbf8e968d565b1f853f4a786b7048984cafee0639944b6"
+    },
+    "config": {
+      "bytes": 604037,
+      "sha256": "68ec3a0df8d7686392379d2f30621120c8f55834aece789943a299030f55b510"
+    },
+    "sig_analysis/ic.pkl": {
+      "bytes": 21835,
+      "sha256": "b2ba55ff49f0c8e742df7ce6bff8c06fefefa409764b37b8f5424cb71604e220"
+    },
+    "sig_analysis/ric.pkl": {
+      "bytes": 21835,
+      "sha256": "c1818d3c06fb4bcc7c134bc01e97747621730103272dc804c529fa175dec5861"
+    },
+    "portfolio_analysis/report_normal_1day.pkl": {
+      "bytes": 67741,
+      "sha256": "6ab92671c03b1ed2c6c2915d801256d09c21f86670d35238b8331d2302d3f547"
+    },
+    "portfolio_analysis/positions_normal_1day.pkl": {
+      "bytes": 3555285,
+      "sha256": "4c8fd32c26dd176080f1adf69f5dc5678d4f2778df336938e4cdad697fb23d4b"
+    },
+    "portfolio_analysis/indicators_normal_1day.pkl": {
+      "bytes": 49878,
+      "sha256": "25abc20a98bf09c5ced85ffcf5120a01fa9c2f6a7fdbb0450952a779be839230"
+    },
+    "portfolio_analysis/indicators_normal_1day_obj.pkl": {
+      "bytes": 8491671,
+      "sha256": "1a1896d718e1de5142f012109bc76d64ccd7ea5a51b60797a89f740790a8a072"
+    },
+    "portfolio_analysis/port_analysis_1day.pkl": {
+      "bytes": 1091,
+      "sha256": "0928a3b6fbff60a40938e2f438f4a4f49865634e07edb1e6c91f41da8f6acd89"
+    },
+    "portfolio_analysis/indicator_analysis_1day.pkl": {
+      "bytes": 663,
+      "sha256": "73f37569140848d805bf987555bbdc8d2f75a00b1227d1218cb1dcf124b75048"
+    }
+  },
+  "counts": {
+    "pred.pkl": {
+      "rows": 261207,
+      "days": 871
+    },
+    "report_normal_1day.pkl": {
+      "rows": 871,
+      "days": 871
+    }
+  }
+}

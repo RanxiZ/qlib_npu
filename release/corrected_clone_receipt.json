@@ -1,0 +1,10 @@
+{
+  "tool_chunk": "aa030d",
+  "push_exit": 0,
+  "branch": "qlib_npu_GRU_wip_20261210",
+  "remote_sha": "51963d336a7c03afceabd03627d9ff20f5dae050",
+  "actual_GitHub_clone": "/workspace/gru_delivery_acceptance_corrected_20261210/qlib",
+  "clone_sha": "51963d336a7c03afceabd03627d9ff20f5dae050",
+  "fresh": true,
+  "not_bundle_checkout": true
+}

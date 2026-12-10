@@ -1,0 +1,105 @@
+{
+  "scope": "independent business acceptance vs existing GSPEC16 raw values, not new precision diagnosis",
+  "rows": [
+    {
+      "metric": "IC",
+      "GSPEC16": "0.02929148302590223",
+      "delivery": "0.02929148302590223",
+      "absolute_delta": "0E-17",
+      "equal": true
+    },
+    {
+      "metric": "ICIR",
+      "GSPEC16": "0.2332348526235332",
+      "delivery": "0.2332348526235332",
+      "absolute_delta": "0E-16",
+      "equal": true
+    },
+    {
+      "metric": "Rank IC",
+      "GSPEC16": "0.04088633958499939",
+      "delivery": "0.04088633958499939",
+      "absolute_delta": "0E-17",
+      "equal": true
+    },
+    {
+      "metric": "Rank ICIR",
+      "GSPEC16": "0.3335912579766475",
+      "delivery": "0.3335912579766475",
+      "absolute_delta": "0E-16",
+      "equal": true
+    },
+    {
+      "metric": "1day.excess_return_without_cost.mean",
+      "GSPEC16": "0.0003458818897989315",
+      "delivery": "0.0003458818897989318",
+      "absolute_delta": "3E-19",
+      "equal": false
+    },
+    {
+      "metric": "1day.excess_return_without_cost.std",
+      "GSPEC16": "0.004714060298027642",
+      "delivery": "0.0047140602980276294",
+      "absolute_delta": "1.26E-17",
+      "equal": false
+    },
+    {
+      "metric": "1day.excess_return_without_cost.annualized_return",
+      "GSPEC16": "0.0823198897721457",
+      "delivery": "0.08231988977214576",
+      "absolute_delta": "6E-17",
+      "equal": false
+    },
+    {
+      "metric": "1day.excess_return_without_cost.information_ratio",
+      "GSPEC16": "1.1319341650134251",
+      "delivery": "1.1319341650134291",
+      "absolute_delta": "4.0E-15",
+      "equal": false
+    },
+    {
+      "metric": "1day.excess_return_without_cost.max_drawdown",
+      "GSPEC16": "-0.10634137317468367",
+      "delivery": "-0.10634137317468328",
+      "absolute_delta": "3.9E-16",
+      "equal": false
+    },
+    {
+      "metric": "1day.excess_return_with_cost.mean",
+      "GSPEC16": "0.0001624821562324096",
+      "delivery": "0.00016248215623241",
+      "absolute_delta": "4E-19",
+      "equal": false
+    },
+    {
+      "metric": "1day.excess_return_with_cost.std",
+      "GSPEC16": "0.004713632229518322",
+      "delivery": "0.00471363222951831",
+      "absolute_delta": "1.2E-17",
+      "equal": false
+    },
+    {
+      "metric": "1day.excess_return_with_cost.annualized_return",
+      "GSPEC16": "0.038670753183313485",
+      "delivery": "0.038670753183313575",
+      "absolute_delta": "9.0E-17",
+      "equal": false
+    },
+    {
+      "metric": "1day.excess_return_with_cost.information_ratio",
+      "GSPEC16": "0.5317879076143373",
+      "delivery": "0.5317879076143398",
+      "absolute_delta": "2.5E-15",
+      "equal": false
+    },
+    {
+      "metric": "1day.excess_return_with_cost.max_drawdown",
+      "GSPEC16": "-0.12958890361158812",
+      "delivery": "-0.12958890361158765",
+      "absolute_delta": "4.7E-16",
+      "equal": false
+    }
+  ],
+  "eight_decimal_truncation_matches": 14,
+  "not_A100_acceptance": true
+}

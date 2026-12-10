@@ -1,0 +1,18 @@
+{
+  "status": "ENGINEERING_END_TO_END_PASS",
+  "commit": "51963d336a7c03afceabd03627d9ff20f5dae050",
+  "hard_stop_seconds": 893,
+  "prior_entry_failure_seconds": 6.321254262700677,
+  "purpose": "same delivery acceptance, no new candidate or research",
+  "entry": "qrun benchmarks/GRU/workflow_config_gru_Alpha158.yaml",
+  "ticket": 214,
+  "exit_code": 0,
+  "task_seconds": 343.1692904923111,
+  "queue_seconds": 1.4075671592727304,
+  "epochs": 15,
+  "best_epoch": 4,
+  "prediction_rows": 261207,
+  "trading_days": 871,
+  "recorder": "de4633ce1c0342cbbb5d207819445f6d",
+  "device_released": true
+}

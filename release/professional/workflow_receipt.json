@@ -15,9 +15,9 @@
     }
   ],
   "capability_boundary": "Explicit frozen official engineering-role dispatch. Not complete ops-registry-invoke operator workflow, not E01/E02 training diagnosis, no nativeClaude hooks or kernel development claim. model-train-precision-diagnose remains1.0.0 unchanged.",
-  "state": "CORRECTED_STATIC_GATE_PASS_AWAIT_TARGET_WHEEL_AND_CONSOLE",
+  "state": "ENGINEERING_END_TO_END_PASS",
   "actual_target_cpu": "FIRST_ROOT_CWD_PREFLIGHT_PASSED_BUT_INSUFFICIENT_FOR_CONSOLE_IMPORT",
-  "actual_newclone_qrun": "FIFO213_ENTRY_FAILURE_GLOBAL_QLIB_ZERO_TRAINING_UPDATES",
+  "actual_newclone_qrun": "FIFO214_EXIT0_CLEAN_NPU15EPOCHS_BEST4",
   "npu_operator_compile": false,
   "a100": false,
   "runtime_gate": "Fresh real GitHub clone; complete verified wheel installed in new .venv; actual qrun --delivery-check-only from examples must pass, then independent runtime review before remaining893s guard.",
@@ -28,7 +28,15 @@
     "adapter-code-review.md",
     "adapter-verifier-receipt.json",
     "corrected-packaging-review.md",
-    "corrected-packaging-review-receipt.json"
+    "corrected-packaging-review-receipt.json",
+    "corrected-run-gate-review.md",
+    "corrected-run-gate-receipt.json",
+    "../corrected_fresh_clone_cpu.log",
+    "../corrected_clone_receipt.json",
+    "../corrected_qrun_receipt.log",
+    "final-delivery-review.md",
+    "final-delivery-review-receipt.json",
+    "../recorder_summary.json"
   ],
   "failed_attempt": {
     "fifo": 213,
@@ -44,8 +52,26 @@
     "protected_guard_remaining_seconds": 893,
     "frozen_model_math_changed": false,
     "review_pending": false,
-    "signed_review": "corrected-packaging-review-receipt.json"
+    "signed_review": "corrected-packaging-review-receipt.json",
+    "runtime_review": "corrected-run-gate-receipt.json"
   },
-  "actual_corrected_target_wheel": "NOT_RUN",
-  "actual_corrected_console_gate": "NOT_RUN"
+  "actual_corrected_target_wheel": "PASSED_FRESH_GITHUB_CLONE_HEAD51963d336a7c03afceabd03627d9ff20f5dae050",
+  "actual_corrected_console_gate": "PASSED_TRUE_QRUN_FROM_EXAMPLES_79_LOADED_MODULES_NPU_UNINITIALIZED",
+  "successful_attempt": {
+    "fifo": 214,
+    "task_seconds": 343.1692904923111,
+    "queue_seconds": 1.4075671592727304,
+    "exit_code": 0,
+    "tainted": false,
+    "timed_out": false,
+    "lease_released": true,
+    "epochs": 15,
+    "best_epoch": 4,
+    "recorder": "de4633ce1c0342cbbb5d207819445f6d",
+    "evidence": "../corrected_qrun_receipt.log",
+    "business_precision": "ROOT_INDEPENDENT_14_RAW_METRIC_COMPARISON",
+    "artifact_review": "FINISHED recorder;261207 predictions/871days;871report rows;artifact SHA+sizes verified"
+  },
+  "engineering_final_review": "final-delivery-review-receipt.json",
+  "public_evidence_boundary": "Raw log retained outside published repo with SHA; only five per-sample prediction preview lines redacted in published log; train/metrics/guard unchanged."
 }

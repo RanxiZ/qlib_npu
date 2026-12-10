@@ -1,0 +1,34 @@
+[
+  {
+    "public_log": "release/corrected_qrun_receipt.log",
+    "raw_path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/Delivery-GSPEC16-20261210/private_raw_logs/release/corrected_qrun_receipt.log",
+    "raw_sha256": "78aec45a83070b642ec873719f07cba3fc69c65e73e9a1d8f6249bbebc5d2458",
+    "public_sha256": "fa8f7b51d1e939adad405bc5f65b06fe2535ddaeceaca6e5762e98c6abd2d709",
+    "redacted_lines": 5,
+    "scope": "per-row prediction previews only; training/metrics/guard preserved"
+  },
+  {
+    "public_log": "runs/GRU-FullCompatibility-V1/qrun_request/receipt.log",
+    "raw_path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/Delivery-GSPEC16-20261210/private_raw_logs/runs/GRU-FullCompatibility-V1/qrun_request/receipt.log",
+    "raw_sha256": "68ae1dcdb3cb8386e7193e9884ed9bb599c922cc71b7ff41ffbf157c225fe921",
+    "public_sha256": "df42018cb1ae626e5cc14ec6e523b44502daa2989bcd479f95f348cdbd4251b1",
+    "redacted_lines": 5,
+    "scope": "per-row prediction previews only; training/metrics/guard preserved"
+  },
+  {
+    "public_log": "runs/AlignedGRUCell/cannbot_native/native_act_v2/controlled_sequence/qrun.log",
+    "raw_path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/Delivery-GSPEC16-20261210/private_raw_logs/runs/AlignedGRUCell/cannbot_native/native_act_v2/controlled_sequence/qrun.log",
+    "raw_sha256": "472bb70b7668ea91f0a30f2f327a592ba67bade562a72e5f437ec0ebf59da66c",
+    "public_sha256": "9f00340c2f3c2885c903ca0ca6eff5f132c2a7aab63f5315a3d01907aac31671",
+    "redacted_lines": 5,
+    "scope": "per-row prediction previews only; training/metrics/guard preserved"
+  },
+  {
+    "public_log": "runs/AlignedGRUCell/cannbot_native/native_act_v2/native_bias/first_qrun.log",
+    "raw_path": "/Users/zranxi/Projects/qlib-npu/z30084427/gru_phase2/runs/Delivery-GSPEC16-20261210/private_raw_logs/runs/AlignedGRUCell/cannbot_native/native_act_v2/native_bias/first_qrun.log",
+    "raw_sha256": "41ea8fd9bed6cea5fb95f357f084e62f912da0497ff477103f1e44bcb0993f3d",
+    "public_sha256": "02f7bf1b83d0f5f23697e3bd6cefe113568d84581e327fcc2ba92bb95d158a6a",
+    "redacted_lines": 5,
+    "scope": "per-row prediction previews only; training/metrics/guard preserved"
+  }
+]

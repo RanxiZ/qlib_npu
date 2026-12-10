@@ -1,0 +1,35 @@
+{
+  "status": "ENGINEERING_END_TO_END_PASS",
+  "scope": "recoverable standard delivery, real NPU natural training/evaluation/prediction/backtest/artifact completion; not independent14-metric numerical acceptance",
+  "commit": "51963d336a7c03afceabd03627d9ff20f5dae050",
+  "fifo_ticket": 214,
+  "exit_code": 0,
+  "task_seconds": 343.1692904923111,
+  "queue_wait_seconds": 1.4075671592727304,
+  "tainted": false,
+  "timed_out": false,
+  "lease_released": true,
+  "epochs": 15,
+  "best_epoch": 4,
+  "best_score_logged": -0.993045,
+  "recorder": "de4633ce1c0342cbbb5d207819445f6d",
+  "prediction_rows": 261207,
+  "prediction_days": 871,
+  "backtest_days": 871,
+  "business_accuracy": "root independent14-metric comparison required; not decided by this engineering review",
+  "evidence_sha256": {
+    "release/corrected_qrun_receipt.log": "78aec45a83070b642ec873719f07cba3fc69c65e73e9a1d8f6249bbebc5d2458",
+    "release/recorder_summary.json": "7acaa6ace7e09ddabba659c6112b814c0d58bcdc4d24a49216fd958478d94a4a"
+  },
+  "new_device_runs_by_verifier": 0,
+  "source_modified": false,
+  "public_log_boundary": {
+    "original_raw_log_sha256": "78aec45a83070b642ec873719f07cba3fc69c65e73e9a1d8f6249bbebc5d2458",
+    "original_storage": "root-controlled external local evidence; exact path pending coordinator registration",
+    "public_redacted_log": "release/corrected_qrun_receipt.log",
+    "redaction_scope": "only five per-sample prediction preview rows hidden; training, metrics and FIFO evidence preserved",
+    "public_redacted_sha256": "must be recorded separately by coordinator after redaction; not the original raw SHA",
+    "evidence_preservation": "original retained outside Git with its original SHA; omission from Git is not loss of evidence"
+  },
+  "evidence_sha256_semantics": "corrected_qrun_receipt.log entry identifies original raw bytes reviewed before redaction, not the later public redacted file"
+}
