@@ -1,5 +1,5 @@
 {
-  "state": "STANDARD_ENTRY_REVIEWED_FULL_QRUN_PENDING",
+  "state": "PUBLISHED_STANDARD_ENTRY_ACCEPTANCE_BLOCKED_SSH",
   "default": "MSPEC-07",
   "user_authorization": "2026-12-10 standard qrun delivery acceptance once; no new candidate/tuning",
   "device_run_limit": 1,
@@ -8,5 +8,21 @@
   "claim_clone_then_qrun_verified": false,
   "isolated_transport": "GitHub target branch; bundle transport only if needed and disclosed",
   "claim_GitHub_clone_verified": false,
-  "publication_visibility": "public repository explicitly authorized by user for filtered deliverable"
+  "publication_visibility": "public repository explicitly authorized by user for filtered deliverable",
+  "training_exit_code": null,
+  "recorder": null,
+  "SSH_exit_code": 255,
+  "SSH_errors": [
+    "Connection timed out during banner exchange",
+    "Connection closed by UNKNOWN port 65535"
+  ],
+  "standard_entry": "cd examples && qrun benchmarks/ALSTM/workflow_config_alstm_Alpha158.yaml",
+  "checks_passed": [
+    "1222 manifest files static check",
+    "12 adapter interface checks independently reviewed",
+    "original model/rnn/helper byte identities",
+    "YAML only model.module_path change"
+  ],
+  "installed_environment_check": "NOT_EXECUTED: SSH unavailable",
+  "remaining_authorized_full_qrun_runs": 1
 }

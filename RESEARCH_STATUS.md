@@ -14,3 +14,9 @@
 12. 最新FIFO160：clean0/taintedfalse/timedoutfalse，任务23.95045618992299秒/排队1.3838095683604479；新受控原生模型初态、CPU15梯度门禁+一次真实Loss反向、0更新。仅受观察路径，非141回接；P相对本端CPU RMS5.257831261031015e-8，max7.152557373046875e-7，非A100差异；分支U、无观察异步、clip/Adam消费无新增证明。
 13. A100180秒原机paste已批准但尚无回执；NPU120秒一次额度已用，不能把剩余时间当重跑权。所有研发因本次保存任务暂停；旧批准不等于恢复后的新设备授权，执行前核最新状态与资源。A100待执行先确认是否已实际执行，避免重复。
 14. 外部原始证据：MSPEC07 params.pkl SHA12212cad928c445f488f9ae98c5b247f9e214167d86ee0ba22e9918010b0fea8，原机/workspace/alstm_phase2/MSPEC07_full/mlruns/331364249529155648/d30f002d168c499494bbe4732576049c/artifacts；141 params SHA36617e6c7994c07a1ef7865c22d555f7e8108e0490ba8f5e7b9621fdd835cdd8，原机/workspace/alstm_nativeact_v2.GvoSwm/fullcompat_v1_qrun_20261202/mlruns/711565139557465041/c9197dfcb75e4b2e85d77e5a76ece955/artifacts。文件存在不证明实际生产加载逐值身份；不可经GitHub中转。原A100 tensors留原机，元数据/用途/其他被排除文件SHA见EXTERNAL_EVIDENCE.json及既有receipt。没有新增数值机制根因已确认。
+
+## 2026-12-10标准qrun交付更新
+
+根目录已提供完整Qlib安装包及examples/benchmarks/ALSTM/workflow_config_alstm_Alpha158.yaml。默认qlib.contrib.model.alstm_mspec07.ALSTM，自包含原helper，fit/eval/best/predict保持原MSPEC07全阶段L0输入投影兼容scope，非TrainOnly、非141。冻结参数不变。12项接口检查及官方not-applicable Reviewer通过，尚非真实训练验收。
+
+用户已明确允许公开推送过滤后的交付内容，指定GitHub分支已发布；不是私有仓库，不携权重/数据/内部张量/认证。完整qrun验收因同一已验证SSH别名banner超时/连接关闭（exit255）未启动。训练退出码和recorder为UNKNOWN/未产生；安装、真实模型导入和完整训练结果尚待验证，不能声称拉取后已经完整运行。未消耗本次一次qrun额度，未执行新设备实验或改核。SSH通道恢复后首项是从此GitHub分支新clone、按README安装与核身份，再执行用户已授权一次冻结标准qrun。
