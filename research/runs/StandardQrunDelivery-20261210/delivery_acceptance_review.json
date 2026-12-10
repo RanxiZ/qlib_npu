@@ -1,0 +1,140 @@
+{
+  "verdict": "PASS_FOR_STANDARD_QRUN_DELIVERY",
+  "role": "model-train-precision-reviewer-agent@1.0.0",
+  "section": "not-applicable",
+  "source_commit": "c4d3053ff57017c82b3aad276b2e2bd9bb156775",
+  "fifo_ticket": 211,
+  "source_closure_matches_checked_commit": true,
+  "metrics_exact": 14,
+  "metrics8dp": 22,
+  "max_abs_difference": "1.4E-15",
+  "metric_checks": {
+    "IC": {
+      "difference": "0E-17",
+      "absolute_difference": "0E-17",
+      "8dp_equal": true
+    },
+    "ICIR": {
+      "difference": "0E-17",
+      "absolute_difference": "0E-17",
+      "8dp_equal": true
+    },
+    "Rank IC": {
+      "difference": "0E-17",
+      "absolute_difference": "0E-17",
+      "8dp_equal": true
+    },
+    "Rank ICIR": {
+      "difference": "0E-16",
+      "absolute_difference": "0E-16",
+      "8dp_equal": true
+    },
+    "1day.excess_return_without_cost.mean": {
+      "difference": "6E-20",
+      "absolute_difference": "6E-20",
+      "8dp_equal": true
+    },
+    "1day.excess_return_without_cost.std": {
+      "difference": "5E-18",
+      "absolute_difference": "5E-18",
+      "8dp_equal": true
+    },
+    "1day.excess_return_without_cost.annualized_return": {
+      "difference": "2E-17",
+      "absolute_difference": "2E-17",
+      "8dp_equal": true
+    },
+    "1day.excess_return_without_cost.information_ratio": {
+      "difference": "-1.4E-15",
+      "absolute_difference": "1.4E-15",
+      "8dp_equal": true
+    },
+    "1day.excess_return_without_cost.max_drawdown": {
+      "difference": "-1.35E-16",
+      "absolute_difference": "1.35E-16",
+      "8dp_equal": true
+    },
+    "1day.excess_return_with_cost.mean": {
+      "difference": "0E-19",
+      "absolute_difference": "0E-19",
+      "8dp_equal": true
+    },
+    "1day.excess_return_with_cost.std": {
+      "difference": "3E-18",
+      "absolute_difference": "3E-18",
+      "8dp_equal": true
+    },
+    "1day.excess_return_with_cost.annualized_return": {
+      "difference": "0E-17",
+      "absolute_difference": "0E-17",
+      "8dp_equal": true
+    },
+    "1day.excess_return_with_cost.information_ratio": {
+      "difference": "-6E-16",
+      "absolute_difference": "6E-16",
+      "8dp_equal": true
+    },
+    "1day.excess_return_with_cost.max_drawdown": {
+      "difference": "1.5E-16",
+      "absolute_difference": "1.5E-16",
+      "8dp_equal": true
+    },
+    "1day.ffr": {
+      "difference": "0.0",
+      "absolute_difference": "0.0",
+      "8dp_equal": true
+    },
+    "1day.pa": {
+      "difference": "0.0",
+      "absolute_difference": "0.0",
+      "8dp_equal": true
+    },
+    "1day.pos": {
+      "difference": "0.0",
+      "absolute_difference": "0.0",
+      "8dp_equal": true
+    },
+    "1day.benchmark.mean": {
+      "difference": "0E-18",
+      "absolute_difference": "0E-18",
+      "8dp_equal": true
+    },
+    "1day.benchmark.std": {
+      "difference": "0E-18",
+      "absolute_difference": "0E-18",
+      "8dp_equal": true
+    },
+    "1day.benchmark.annualized_return": {
+      "difference": "0E-17",
+      "absolute_difference": "0E-17",
+      "8dp_equal": true
+    },
+    "1day.benchmark.information_ratio": {
+      "difference": "0E-15",
+      "absolute_difference": "0E-15",
+      "8dp_equal": true
+    },
+    "1day.benchmark.max_drawdown": {
+      "difference": "0E-17",
+      "absolute_difference": "0E-17",
+      "8dp_equal": true
+    }
+  },
+  "evidence_limit": "Full local original training/FIFO/install/identity/time/exit text independently read; model/pred/label tensor contents not independently deserialized by Reviewer",
+  "no_new_device": true,
+  "no_new_source_edits": true,
+  "not_claimed": [
+    "bitwise reproduction",
+    "A100 precision acceptance",
+    "multiple-run stability",
+    "parameter tensor equality",
+    "raw epoch MSE recovery"
+  ],
+  "actual_raw_text_evidence": {
+    "full_fifo_qrun.log": "9af04bdc364ba9fa7a7e7a4eaa689cc6da2bb9cbb57bc6248d06ac172fdacadd",
+    "install.log": "35ae4cb47c658f527402e59d8e731722d3b9679ec149d5323689560f3f247bf1",
+    "import_identity_examples.json": "1b8e00c9c1e5d75c089dbf852106552812c86153b4020c3e4e1f06ab8d0756c9",
+    "qrun.seconds": "32efd00c674a6465b9af09d66e96fc99e69f66e0f5272616ad0cb4e46d965336",
+    "full_qrun.exit": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+  }
+}

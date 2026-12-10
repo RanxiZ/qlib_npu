@@ -1,47 +1,62 @@
 {
-  "source_model_sha": "24a7f59fbe7c97e006b06bc9fc3628c3197c30abc2073fdbf076d0435680c897",
-  "source_expected_sha": "24a7f59fbe7c97e006b06bc9fc3628c3197c30abc2073fdbf076d0435680c897",
-  "static_full_model": true,
-  "release_source_manifest": true,
-  "prepared_both_isolated_runs": true,
-  "python_AST": true,
-  "shell_syntax": true,
-  "secret_binary_scan": true,
-  "compressed_source_payloads": [
-    {
-      "file": "research/runs/ALSTM-FullCompatibility-V1/native_discriminator/a100_paste.sh",
-      "decoded_bytes": 22862,
-      "decoded_sha256": "d75f074e444b9cf68a4bb10d222ab69fc696657357afedbab0ca96dcd071abd2",
-      "type": "source/command payload; no model archive magic"
-    },
-    {
-      "file": "research/runs/ALSTM-FullCompatibility-V1/native_discriminator/a100_authorized_paste.sh",
-      "decoded_bytes": 13447,
-      "decoded_sha256": "aee55dd657262166abcae6bf38c11cd01e2bb430b24bbc1a01ec1788c1288c92",
-      "type": "source/command payload; no model archive magic"
-    },
-    {
-      "file": "research/runs/Compatibility-system/pair_v2/a100_copy.sh",
-      "decoded_bytes": 6347,
-      "decoded_sha256": "1cb3c94b74a0a64fbe5bf79b2795ff5ebd837c5663ae25857fdaad01de1bcdb7",
-      "type": "source/command payload; no model archive magic"
-    },
-    {
-      "file": "research/runs/Compatibility-system/pair_v2/a100_fifo_install_only.sh",
-      "decoded_bytes": 9948,
-      "decoded_sha256": "cf840a456e7d0a169a6a555bbc4055876a331292eae46ce2eb39fea9ef96cdb3",
-      "type": "source/command payload; no model archive magic"
-    },
-    {
-      "file": "research/runs/GRUReuse-20261202/plugin_project/precision_diagnosis/ALSTM-Independent-20261202/attempts/PairedCapture-Ready-20261202/a100_paste.sh",
-      "decoded_bytes": 8479,
-      "decoded_sha256": "53c62408d74f34f82e6b71fe6388ec2dbea61c985af65bde4c530c2d714baae6",
-      "type": "source/command payload; no model archive magic"
-    }
-  ],
-  "new_build": false,
-  "new_device": false,
-  "new_training": false,
-  "CPU_numerical_tests": "historical evidence only; not rerun; current host no Torch",
-  "history_policy": "new isolated root commit, no other-model ancestry; reachable blobs checked"
+  "original_static_save_stage": {
+    "source_model_sha": "24a7f59fbe7c97e006b06bc9fc3628c3197c30abc2073fdbf076d0435680c897",
+    "source_expected_sha": "24a7f59fbe7c97e006b06bc9fc3628c3197c30abc2073fdbf076d0435680c897",
+    "static_full_model": true,
+    "release_source_manifest": true,
+    "prepared_both_isolated_runs": true,
+    "python_AST": true,
+    "shell_syntax": true,
+    "secret_binary_scan": true,
+    "compressed_source_payloads": [
+      {
+        "file": "research/runs/ALSTM-FullCompatibility-V1/native_discriminator/a100_paste.sh",
+        "decoded_bytes": 22862,
+        "decoded_sha256": "d75f074e444b9cf68a4bb10d222ab69fc696657357afedbab0ca96dcd071abd2",
+        "type": "source/command payload; no model archive magic"
+      },
+      {
+        "file": "research/runs/ALSTM-FullCompatibility-V1/native_discriminator/a100_authorized_paste.sh",
+        "decoded_bytes": 13447,
+        "decoded_sha256": "aee55dd657262166abcae6bf38c11cd01e2bb430b24bbc1a01ec1788c1288c92",
+        "type": "source/command payload; no model archive magic"
+      },
+      {
+        "file": "research/runs/Compatibility-system/pair_v2/a100_copy.sh",
+        "decoded_bytes": 6347,
+        "decoded_sha256": "1cb3c94b74a0a64fbe5bf79b2795ff5ebd837c5663ae25857fdaad01de1bcdb7",
+        "type": "source/command payload; no model archive magic"
+      },
+      {
+        "file": "research/runs/Compatibility-system/pair_v2/a100_fifo_install_only.sh",
+        "decoded_bytes": 9948,
+        "decoded_sha256": "cf840a456e7d0a169a6a555bbc4055876a331292eae46ce2eb39fea9ef96cdb3",
+        "type": "source/command payload; no model archive magic"
+      },
+      {
+        "file": "research/runs/GRUReuse-20261202/plugin_project/precision_diagnosis/ALSTM-Independent-20261202/attempts/PairedCapture-Ready-20261202/a100_paste.sh",
+        "decoded_bytes": 8479,
+        "decoded_sha256": "53c62408d74f34f82e6b71fe6388ec2dbea61c985af65bde4c530c2d714baae6",
+        "type": "source/command payload; no model archive magic"
+      }
+    ],
+    "new_build": false,
+    "new_device": false,
+    "new_training": false,
+    "CPU_numerical_tests": "historical evidence only; not rerun; current host no Torch",
+    "history_policy": "new isolated root commit, no other-model ancestry; reachable blobs checked"
+  },
+  "standard_delivery_stage": {
+    "fresh_GitHub_clone": true,
+    "isolated_wheel_install": true,
+    "CPU_extensions_built": true,
+    "NPU_kernel_build": false,
+    "one_full_standard_qrun": true,
+    "FIFO": 211,
+    "exit_code": 0,
+    "source_commit": "c4d3053ff57017c82b3aad276b2e2bd9bb156775",
+    "default": "MSPEC-07",
+    "numerical_sources_unchanged": true,
+    "comparison": "22/22 at8dp vsMSPEC07;14exact;notA0qualification"
+  }
 }

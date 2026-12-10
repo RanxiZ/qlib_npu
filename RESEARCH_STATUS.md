@@ -20,3 +20,9 @@
 根目录已提供完整Qlib安装包及examples/benchmarks/ALSTM/workflow_config_alstm_Alpha158.yaml。默认qlib.contrib.model.alstm_mspec07.ALSTM，自包含原helper，fit/eval/best/predict保持原MSPEC07全阶段L0输入投影兼容scope，非TrainOnly、非141。冻结参数不变。12项接口检查及官方not-applicable Reviewer通过，尚非真实训练验收。
 
 用户已明确允许公开推送过滤后的交付内容，指定GitHub分支已发布；不是私有仓库，不携权重/数据/内部张量/认证。完整qrun验收因同一已验证SSH别名banner超时/连接关闭（exit255）未启动。训练退出码和recorder为UNKNOWN/未产生；安装、真实模型导入和完整训练结果尚待验证，不能声称拉取后已经完整运行。未消耗本次一次qrun额度，未执行新设备实验或改核。SSH通道恢复后首项是从此GitHub分支新clone、按README安装与核身份，再执行用户已授权一次冻结标准qrun。
+
+## 标准qrun实际验收完成
+
+SSH恢复后，从GitHub实际分支commit c4d3053ff57017c82b3aad276b2e2bd9bb156775在新目录克隆、完整wheel隔离安装并验证examples目录真实导入身份后，唯一FIFO211完整标准qrun退出0、无taint/timeout、释放PID为空。自然13轮/最佳零基2，261207预测/871回测日。qrun363.80秒、任务363.8596890438348秒、排队1.3769302414730191秒。22项相对MSPEC07直接截断八位一致（14exact/8末位差异），四信号原值完全相同。recorder d97d9f81faac4b0e90c10ac3b969ce49。详细原值/显示MSE及结果边界在DELIVERY_REPORT.md/acceptance_result.json；新增原始未舍入MSE仍UNKNOWN。
+
+本段取代上段“因SSH未启动”的当时状态，保留失败历史不掩盖。无新增候选/调参/改核；后续提交仅文档和CPU汇总工具，已验模型/兼容源码不变。当前正式A0业务精度目标及1.3倍/稳定性尚未完成，不因工程验收改变。公开仓库为用户最新明确批准的过滤交付方式。

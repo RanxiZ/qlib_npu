@@ -1,28 +1,64 @@
 {
-  "state": "PUBLISHED_STANDARD_ENTRY_ACCEPTANCE_BLOCKED_SSH",
+  "state": "FULL_STANDARD_QRUN_PASS",
+  "source_commit": "c4d3053ff57017c82b3aad276b2e2bd9bb156775",
+  "remote_origin": "https://github.com/RanxiZ/qlib_npu.git",
   "default": "MSPEC-07",
-  "user_authorization": "2026-12-10 standard qrun delivery acceptance once; no new candidate/tuning",
-  "device_run_limit": 1,
-  "task_hard_limit_seconds_proposed_from_original_MSPEC07": 838,
-  "full_qrun_executed": false,
-  "claim_clone_then_qrun_verified": false,
-  "isolated_transport": "GitHub target branch; bundle transport only if needed and disclosed",
-  "claim_GitHub_clone_verified": false,
-  "publication_visibility": "public repository explicitly authorized by user for filtered deliverable",
-  "training_exit_code": null,
-  "recorder": null,
-  "SSH_exit_code": 255,
-  "SSH_errors": [
-    "Connection timed out during banner exchange",
-    "Connection closed by UNKNOWN port 65535"
-  ],
-  "standard_entry": "cd examples && qrun benchmarks/ALSTM/workflow_config_alstm_Alpha158.yaml",
-  "checks_passed": [
-    "1222 manifest files static check",
-    "12 adapter interface checks independently reviewed",
-    "original model/rnn/helper byte identities",
-    "YAML only model.module_path change"
-  ],
-  "installed_environment_check": "NOT_EXECUTED: SSH unavailable",
-  "remaining_authorized_full_qrun_runs": 1
+  "command": "qrun benchmarks/ALSTM/workflow_config_alstm_Alpha158.yaml",
+  "cwd": "/workspace/ALSTM_delivery_accept_20261210/qlib/examples",
+  "python": "/workspace/ALSTM_delivery_accept_20261210/qlib/.venv-alstm/bin/python",
+  "exit_code": 0,
+  "fifo_ticket": 211,
+  "task_seconds": 363.8596890438348,
+  "queue_seconds": 1.3769302414730191,
+  "qrun_seconds": "363.80",
+  "tainted": false,
+  "timed_out": false,
+  "lease_released": true,
+  "release_inventory": {
+    "physical": "0000:91:00.0",
+    "health": "OK",
+    "util_percent": 0,
+    "used_mib": 5277,
+    "total_mib": 131072,
+    "pids": []
+  },
+  "epochs": 13,
+  "best_zero_based": 2,
+  "predictions": 261207,
+  "trading_days": 871,
+  "recorder": "d97d9f81faac4b0e90c10ac3b969ce49",
+  "artifact_root": "/workspace/ALSTM_delivery_accept_20261210/qlib/examples/mlruns/580025804752640889/d97d9f81faac4b0e90c10ac3b969ce49/artifacts",
+  "recorder_status": "artifact_uri: file:///workspace/ALSTM_delivery_accept_20261210/qlib/examples/mlruns/580025804752640889/d97d9f81faac4b0e90c10ac3b969ce49/artifacts\nend_time: 1796891667013\nentry_point_name: ''\nexperiment_id: '580025804752640889'\nlifecycle_stage: active\nrun_id: d97d9f81faac4b0e90c10ac3b969ce49\nrun_name: mlflow_recorder\nsource_name: ''\nsource_type: 4\nsource_version: ''\nstart_time: 1796891308016\nstatus: 3\ntags: []\nuser_id: root\n",
+  "metrics_exact_equal": 14,
+  "installed_sources": {
+    "alstm_mspec07.py": {
+      "path": "/workspace/ALSTM_delivery_accept_20261210/qlib/.venv-alstm/lib/python3.12/site-packages/qlib/contrib/model/alstm_mspec07.py",
+      "sha256": "eb0c3ca6b6ddc1e56d8f36dd1d5ea86a2c6861c007c9977e29adbc7a3b6a6dc5"
+    },
+    "alstm_mspec07_projection.py": {
+      "path": "/workspace/ALSTM_delivery_accept_20261210/qlib/.venv-alstm/lib/python3.12/site-packages/qlib/contrib/model/alstm_mspec07_projection.py",
+      "sha256": "36de0397a4bcc0c418626f508eb05af73776164066e5760bd7a27a4ab22748fe"
+    },
+    "pytorch_alstm_ts.py": {
+      "path": "/workspace/ALSTM_delivery_accept_20261210/qlib/.venv-alstm/lib/python3.12/site-packages/qlib/contrib/model/pytorch_alstm_ts.py",
+      "sha256": "24a7f59fbe7c97e006b06bc9fc3628c3197c30abc2073fdbf076d0435680c897"
+    },
+    "npu_rnn.py": {
+      "path": "/workspace/ALSTM_delivery_accept_20261210/qlib/.venv-alstm/lib/python3.12/site-packages/qlib/contrib/model/npu_rnn.py",
+      "sha256": "c7ea94b3293ea04b390befa15f86eac1ee13ad0f381879ba021a63c59f4610eb"
+    }
+  },
+  "epoch_raw_MSE": "UNKNOWN; six-place displayed negative scores only",
+  "index_comparison": "same logical index after sort; original order differs",
+  "log": "/workspace/ALSTM_delivery_accept_20261210/full_fifo_qrun.log",
+  "installation_log": "/workspace/ALSTM_delivery_accept_20261210/install.log",
+  "metrics_8dp_equal": 22,
+  "claim_clone_then_qrun_verified": true,
+  "claim_GitHub_clone_verified": true,
+  "one_full_run_limit_used": 1,
+  "new_candidate": false,
+  "full_qrun_verified": true,
+  "publication_visibility": "public filtered publication explicitly authorized by user",
+  "private_repository": false,
+  "original_failure_records_preserved": true
 }
